@@ -1,0 +1,956 @@
+﻿index,code,name_vi,name_zh,category,category_label,sub_type,variant,folder_name,atlas_file,spine_file,source_version,bone_count,slot_count,anim_count,animations
+1,character_caiwenji,Thái Văn Cơ,蔡文姬,hero,Tướng & Binh,Quần,Thường,character_caiwenji,character_caiwenji.atlas,character_caiwenji.spine,3.8.99,40,37,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+2,character_caocao,Tào Tháo,曹操,hero,Tướng & Binh,Ngụy,Thường,character_caocao,character_caocao.atlas,character_caocao.spine,3.8.99,61,53,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+3,character_caopi,Tào Phi,曹丕,hero,Tướng & Binh,Ngụy,Thường,character_caopi,character_caopi.atlas,character_caopi.spine,3.8.99,122,110,17,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|weak|win
+4,character_changqiangbing,Trường Thương Binh,长枪兵,hero,Tướng & Binh,Binh chủng,Thường,character_changqiangbing,character_changqiangbing.atlas,character_changqiangbing.spine,3.8.99,24,19,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+5,character_chanshi,Thiền Sư,禅师,hero,Tướng & Binh,Binh chủng,Thường,character_chanshi,character_chanshi.atlas,character_chanshi.spine,3.8.99,36,42,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+6,character_daobing,Đao Binh,刀兵,hero,Tướng & Binh,Binh chủng,Thường,character_daobing,character_daobing.atlas,character_daobing.spine,3.8.99,26,21,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+7,character_daodunbing,Đao Thuẫn Binh,刀盾兵,hero,Tướng & Binh,Binh chủng,Thường,character_daodunbing,character_daodunbing.atlas,character_daodunbing.spine,2.1.27,28,24,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+8,character_daoshi,Đạo Sĩ,道士,hero,Tướng & Binh,Binh chủng,Thường,character_daoshi,character_daoshi.atlas,character_daoshi.spine,3.8.99,29,25,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+9,character_daqiao,Đại Kiều,大乔,hero,Tướng & Binh,Ngô,Thường,character_daqiao,character_daqiao.atlas,character_daqiao.spine,3.8.99,47,43,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+10,character_dianwei,Điển Vi,典韦,hero,Tướng & Binh,Ngụy,Thường,character_dianwei,character_dianwei.atlas,character_dianwei.spine,3.8.99,65,57,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+11,character_dianwei_2,Điển Vi (Biến thể 2),典韦,hero,Tướng & Binh,Ngụy,Biến thể 2,character_dianwei_2,character_dianwei_2.atlas,character_dianwei_2.spine,3.8.99,66,61,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+12,character_diaochan,Điêu Thuyền,貂蝉,hero,Tướng & Binh,Quần,Thường,character_diaochan,character_diaochan.atlas,character_diaochan.spine,3.8.99,53,59,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+13,character_dingfeng,Đinh Phụng,丁奉,hero,Tướng & Binh,Ngô,Thường,character_dingfeng,character_dingfeng.atlas,character_dingfeng.spine,3.8.99,39,35,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+14,character_dongbai,Đổng Bạch,董白,hero,Tướng & Binh,Quần,Thường,character_dongbai,character_dongbai.atlas,character_dongbai.spine,3.8.99,195,173,17,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|weak|win
+15,character_dongzhuo,Đổng Trác,董卓,hero,Tướng & Binh,Quần,Thường,character_dongzhuo,character_dongzhuo.atlas,character_dongzhuo.spine,3.8.99,59,54,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+16,character_dongzhuo_sp,Đổng Trác (SP),董卓,hero,Tướng & Binh,Quần,SP,character_dongzhuo_sp,character_dongzhuo_sp.atlas,character_dongzhuo_sp.spine,3.8.99,83,52,17,behit|block|die|dodge|idle|jump|move|pickup|run|show|skill0|skill1|skill2|skill3|skill4|weak|win
+17,character_dunqibing,Thuẫn Kỵ Binh,盾骑兵,hero,Tướng & Binh,Binh chủng,Thường,character_dunqibing,character_dunqibing.atlas,character_dunqibing.spine,3.8.99,47,48,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+18,character_fazheng,Pháp Chính,法正,hero,Tướng & Binh,Thục,Thường,character_fazheng,character_fazheng.atlas,character_fazheng.spine,3.8.99,72,66,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+19,character_ganning,Cam Ninh,甘宁,hero,Tướng & Binh,Ngô,Thường,character_ganning,character_ganning.atlas,character_ganning.spine,3.8.99,38,42,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+20,character_gongjianshou,Cung Tiễn Thủ,弓箭手,hero,Tướng & Binh,Binh chủng,Thường,character_gongjianshou,character_gongjianshou.atlas,character_gongjianshou.spine,3.8.99,30,28,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+21,character_gongqibing,Cung Kỵ Binh,弓骑兵,hero,Tướng & Binh,Binh chủng,Thường,character_gongqibing,character_gongqibing.atlas,character_gongqibing.spine,2.1.27,47,52,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+22,character_gongsunzan,Công Tôn Toản,公孙瓒,hero,Tướng & Binh,Quần,Thường,character_gongsunzan,character_gongsunzan.atlas,character_gongsunzan.spine,3.8.99,57,59,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+23,character_gongsunzan_2,Công Tôn Toản (Biến thể 2),公孙瓒,hero,Tướng & Binh,Quần,Biến thể 2,character_gongsunzan_2,character_gongsunzan_2.atlas,character_gongsunzan_2.spine,3.8.99,77,72,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+24,character_guanfeng,Quan Phượng,关凤,hero,Tướng & Binh,Thục,Thường,character_guanfeng,character_guanfeng.atlas,character_guanfeng.spine,3.8.99,43,37,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+25,character_guanyu,Quan Vũ,关羽,hero,Tướng & Binh,Thục,Thường,character_guanyu,character_guanyu.atlas,character_guanyu.spine,3.8.99,56,46,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+26,character_guanyu_2,Quan Vũ (Biến thể 2),关羽,hero,Tướng & Binh,Thục,Biến thể 2,character_guanyu_2,character_guanyu_2.atlas,character_guanyu_2.spine,3.8.99,69,58,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+27,character_guojia,Quách Gia,郭嘉,hero,Tướng & Binh,Ngụy,Thường,character_guojia,character_guojia.atlas,character_guojia.spine,3.8.99,42,35,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+28,character_gushi,Cổ Sư,鼓师,hero,Tướng & Binh,Binh chủng,Thường,character_gushi,character_gushi.atlas,character_gushi.spine,3.8.99,32,29,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+29,character_gushou,Cổ Thủ,鼓手,hero,Tướng & Binh,Binh chủng,Thường,character_gushou,character_gushou.atlas,character_gushou.spine,3.8.99,29,25,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+30,character_huangjinlishi,Hoàng Cân Lực Sĩ,黄巾力士,hero,Tướng & Binh,Binh chủng,Thường,character_huangjinlishi,character_huangjinlishi.atlas,character_huangjinlishi.spine,3.8.99,26,23,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+31,character_huangyueying,Hoàng Nguyệt Anh,黄月英,hero,Tướng & Binh,Thục,Thường,character_huangyueying,character_huangyueying.atlas,character_huangyueying.spine,2.1.27,47,47,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+32,character_huangyueying_2,Hoàng Nguyệt Anh (Biến thể 2),黄月英,hero,Tướng & Binh,Thục,Biến thể 2,character_huangyueying_2,character_huangyueying_2.atlas,character_huangyueying_2.spine,3.8.99,84,67,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+33,character_huangzhong,Hoàng Trung,黄忠,hero,Tướng & Binh,Thục,Thường,character_huangzhong,character_huangzhong.atlas,character_huangzhong.spine,3.8.99,45,49,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+34,character_huatuo,Hoa Đà,华佗,hero,Tướng & Binh,Quần,Thường,character_huatuo,character_huatuo.atlas,character_huatuo.spine,3.8.99,38,33,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+35,character_hubaoqi,Hổ Báo Kỵ,虎豹骑,hero,Tướng & Binh,Binh chủng,Thường,character_hubaoqi,character_hubaoqi.atlas,character_hubaoqi.spine,3.8.99,110,106,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+36,character_hubenjun,Hổ Bôn Quân,虎贲军,hero,Tướng & Binh,Binh chủng,Thường,character_hubenjun,character_hubenjun.atlas,character_hubenjun.spine,3.8.99,35,31,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+37,character_huoyoukongmingdeng,Hỏa Du Khổng Minh Đăng,火油孔明灯,hero,Tướng & Binh,Khí giới,Thường,character_huoyoukongmingdeng,character_huoyoukongmingdeng.atlas,character_huoyoukongmingdeng.spine,3.8.99,11,12,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+38,character_jiangwei2,Khương Duy (Biến thể 2),姜维,hero,Tướng & Binh,Thục,Biến thể 2,character_jiangwei2,character_jiangwei2.atlas,character_jiangwei2.spine,3.8.99,75,67,17,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|weak|win
+39,character_jiaxu,Giả Hủ,贾诩,hero,Tướng & Binh,Quần,Thường,character_jiaxu,character_jiaxu.atlas,character_jiaxu.spine,3.8.99,55,66,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+40,character_jinfanzei,Cẩm Phàm Tặc,锦帆贼,hero,Tướng & Binh,Binh chủng,Thường,character_jinfanzei,character_jinfanzei.atlas,character_jinfanzei.spine,3.8.99,36,48,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+41,character_judunbing,Cự Thuẫn Binh,巨盾兵,hero,Tướng & Binh,Binh chủng,Thường,character_judunbing,character_judunbing.atlas,character_judunbing.spine,3.8.99,30,25,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+42,character_lejin,Nhạc Tiến,乐进,hero,Tướng & Binh,Ngụy,Thường,character_lejin,character_lejin.atlas,character_lejin.spine,3.8.99,57,60,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+43,character_lianyaoshi,Luyện Yêu Sư,炼妖师,hero,Tướng & Binh,Binh chủng,Thường,character_lianyaoshi,character_lianyaoshi.atlas,character_lianyaoshi.spine,3.8.99,44,41,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+44,character_liubei,Lưu Bị,刘备,hero,Tướng & Binh,Thục,Thường,character_liubei,character_liubei.atlas,character_liubei.spine,3.8.99,64,67,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+45,character_liubiao,Lưu Biểu,刘表,hero,Tướng & Binh,Quần,Thường,character_liubiao,character_liubiao.atlas,character_liubiao.spine,3.8.99,44,41,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+46,character_liuchan,Lưu Thiện,刘禅,hero,Tướng & Binh,Thục,Thường,character_liushan,character_liuchan.atlas,character_liuchan.spine,3.8.99,162,133,19,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1_1|skill1_2|skill2|skill3|skill4_1|skill4_2|weak|win
+47,character_lusu,Lỗ Túc,鲁肃,hero,Tướng & Binh,Ngô,Thường,character_lusu,character_lusu.atlas,character_lusu.spine,3.8.99,42,45,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+48,character_luxun,Lục Tốn,陆逊,hero,Tướng & Binh,Ngô,Thường,character_luxun,character_luxun.atlas,character_luxun.spine,3.8.99,44,44,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+49,character_luxun_2,Lục Tốn (Biến thể 2),陆逊,hero,Tướng & Binh,Ngô,Biến thể 2,character_luxun_2,character_luxun_2.atlas,character_luxun_2.spine,3.8.99,72,64,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+50,character_lvbu,Lữ Bố,吕布,hero,Tướng & Binh,Quần,Thường,character_lvbu,character_lvbu.atlas,character_lvbu.spine,3.8.99,49,45,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+51,character_lvbu_2,Lữ Bố (Biến thể 2),吕布,hero,Tướng & Binh,Quần,Biến thể 2,character_lvbu_2,character_lvbu_2.atlas,character_lvbu_2.spine,3.8.99,58,47,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+52,character_lvbu_3,Lữ Bố (Biến thể 3),吕布,hero,Tướng & Binh,Quần,Biến thể 3,character_lvbu_3,character_lvbu_3.atlas,character_lvbu_3.spine,3.8.99,184,165,19,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill1_1|skill1_2|skill2|skill3|skill4|weak|win
+53,character_lvmeng,Lữ Mông,吕蒙,hero,Tướng & Binh,Ngô,Thường,character_lvmeng,character_lvmeng.atlas,character_lvmeng.spine,3.8.99,34,34,20,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1_1|skill1_2|skill1_3|skill2|skill3|skill4|skill5|weak|win
+54,character_lvqilin,Lữ Linh Khởi,吕绮玲,hero,Tướng & Binh,Quần,Thường,character_lvqilin,character_lvqilin.atlas,character_lvqilin.spine,2.1.27,46,45,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+55,character_machao,Mã Siêu,马超,hero,Tướng & Binh,Thục,Thường,character_machao,character_machao.atlas,character_machao.spine,3.8.99,59,62,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+56,character_mateng,Mã Đằng,马腾,hero,Tướng & Binh,Quần,Thường,character_mateng,character_mateng.atlas,character_mateng.spine,3.8.99,84,81,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+57,character_menghuo,Mạnh Hoạch,孟获,hero,Tướng & Binh,Quần,Thường,character_menghuo,character_menghuo.atlas,character_menghuo.spine,3.8.99,49,47,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+58,character_moushi,Mưu Sĩ,谋士,hero,Tướng & Binh,Binh chủng,Thường,character_moushi,character_moushi.atlas,character_moushi.spine,3.8.99,35,32,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+59,character_muniuliuma,Mộc Ngưu Lưu Mã,木牛流马,hero,Tướng & Binh,Khí giới,Thường,character_muniuliuma,character_muniuliuma.atlas,character_muniuliuma.spine,3.8.99,16,13,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+60,character_nanhuaxiangu,Nam Hoa Tiên Cô,南华仙姑,hero,Tướng & Binh,Quần,Thường,character_nanhuaxiangu,character_nanhuaxiangu.atlas,character_nanhuaxiangu.spine,3.8.99,49,46,11,idle|jumpmove|move|phyattack|run|show|skill1|skill2|skill3|skill4|skill5
+61,character_nubing,Nỗ Binh,弩兵,hero,Tướng & Binh,Binh chủng,Thường,character_nubing,character_nubing.atlas,character_nubing.spine,3.8.99,31,29,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+62,character_nupao,Nỗ Pháo,弩炮,hero,Tướng & Binh,Khí giới,Thường,character_nupao,character_nupao.atlas,character_nupao.spine,3.8.99,19,15,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+63,character_pangde,Bàng Đức,庞德,hero,Tướng & Binh,Ngụy,Thường,character_pangde,character_pangde.atlas,character_pangde.spine,3.8.99,59,55,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+64,character_pangtong,Bàng Thống,庞统,hero,Tướng & Binh,Thục,Thường,character_pangtong,character_pangtong.atlas,character_pangtong.spine,3.8.99,45,49,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+65,character_piliche,Phích Lịch Xa,霹雳车,hero,Tướng & Binh,Khí giới,Thường,character_piliche,character_piliche.atlas,character_piliche.spine,3.8.99,25,19,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+66,character_qiangqibing,Thương Kỵ Binh,枪骑兵,hero,Tướng & Binh,Binh chủng,Thường,character_qiangqibing,character_qiangqibing.atlas,character_qiangqibing.spine,3.8.99,38,42,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+67,character_shuangdaobing,Song Đao Binh,双刀兵,hero,Tướng & Binh,Binh chủng,Thường,character_shuangdaobing,character_shuangdaobing.atlas,character_shuangdaobing.spine,3.8.99,40,40,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+68,character_simayi,Tư Mã Ý,司马懿,hero,Tướng & Binh,Ngụy,Thường,character_simayi,character_simayi.atlas,character_simayi.spine,3.8.99,42,41,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+69,character_simayi_2,Tư Mã Ý (Biến thể 2),司马懿,hero,Tướng & Binh,Ngụy,Biến thể 2,character_simayi_2,character_simayi_2.atlas,character_simayi_2.spine,3.8.99,66,56,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+70,character_sunce,Tôn Sách,孙策,hero,Tướng & Binh,Ngô,Thường,character_sunce,character_sunce.atlas,character_sunce.spine,3.8.99,68,61,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+71,character_sunce_2,Tôn Sách (Biến thể 2),孙策,hero,Tướng & Binh,Ngô,Biến thể 2,character_sunce_2,character_sunce_2.atlas,character_sunce_2.spine,3.8.99,65,59,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+72,character_sunhao,Tôn Hạo,孙皓,hero,Tướng & Binh,Ngô,Thường,character_sunhao,character_sunhao.atlas,character_sunhao.spine,3.8.99,149,135,17,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|weak|win
+73,character_sunjian,Tôn Kiên,孙坚,hero,Tướng & Binh,Ngô,Thường,character_sunjian,character_sunjian.atlas,character_sunjian.spine,3.8.99,50,42,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+74,character_sunjian_2,Tôn Kiên (Biến thể 2),孙坚,hero,Tướng & Binh,Ngô,Biến thể 2,character_sunjian_2,character_sunjian_2.atlas,character_sunjian_2.spine,3.8.99,62,47,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+75,character_sunquan,Tôn Quyền,孙权,hero,Tướng & Binh,Ngô,Thường,character_sunquan,character_sunquan.atlas,character_sunquan.spine,3.8.99,85,84,18,behit|block|die|idle|jumpmove|move|pase|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+76,character_sunshangxiang,Tôn Thượng Hương,孙尚香,hero,Tướng & Binh,Ngô,Thường,character_sunshangxiang,character_sunshangxiang.atlas,character_sunshangxiang.spine,3.8.99,36,34,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+77,character_taishici,Thái Sử Từ,太史慈,hero,Tướng & Binh,Ngô,Thường,character_taishici,character_taishici.atlas,character_taishici.spine,3.8.99,50,52,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+78,character_taishici_2,Thái Sử Từ (Biến thể 2),太史慈,hero,Tướng & Binh,Ngô,Biến thể 2,character_taishici_2,character_taishici_2.atlas,character_taishici_2.spine,3.8.99,58,54,17,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|weak|win
+79,character_tengjiabing,Đằng Giáp Binh,藤甲兵,hero,Tướng & Binh,Binh chủng,Thường,character_tengjiabing,character_tengjiabing.atlas,character_tengjiabing.spine,3.8.99,28,28,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+80,character_tiefutu,Thiết Phù Đồ,铁浮屠,hero,Tướng & Binh,Binh chủng,Thường,character_tiefutu,character_tiefutu.atlas,character_tiefutu.spine,3.8.99,49,45,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+81,character_toumaobing,Đầu Mâu Binh,投矛兵,hero,Tướng & Binh,Binh chủng,Thường,character_toumaobing,character_toumaobing.atlas,character_toumaobing.spine,3.8.99,31,31,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+82,character_toushiche,Đầu Thạch Xa,投石车,hero,Tướng & Binh,Khí giới,Thường,character_toushiche,character_toushiche.atlas,character_toushiche.spine,3.8.99,11,13,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+83,character_weiyan,Ngụy Diên,魏延,hero,Tướng & Binh,Thục,Thường,character_weiyan,character_weiyan.atlas,character_weiyan.spine,3.8.99,38,39,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+84,character_wudangfeijun,Vô Đương Phi Quân,无当飞军,hero,Tướng & Binh,Binh chủng,Thường,character_wudangfeijun,character_wudangfeijun.atlas,character_wudangfeijun.spine,3.8.99,39,37,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+85,character_wuji,Vũ Cơ,舞姬,hero,Tướng & Binh,Binh chủng,Thường,character_wuji,character_wuji.atlas,character_wuji.spine,3.8.99,29,27,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+86,character_wushi,Vũ Sĩ,武士,hero,Tướng & Binh,Binh chủng,Thường,character_wushi,character_wushi.atlas,character_wushi.spine,3.8.99,40,38,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+87,character_xiahouchun,Hạ Hầu Đôn,夏侯惇,hero,Tướng & Binh,Ngụy,Thường,character_xiahouchun,character_xiahouchun.atlas,character_xiahouchun.spine,3.8.99,51,47,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+88,character_xiahouchun_2,Hạ Hầu Đôn (Biến thể 2),夏侯惇,hero,Tướng & Binh,Ngụy,Biến thể 2,character_xiahouchun_2,character_xiahouchun_2.atlas,character_xiahouchun_2.spine,3.8.99,53,44,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+89,character_xiahouyuan,Hạ Hầu Uyên,夏侯渊,hero,Tướng & Binh,Ngụy,Thường,character_xiahouyuan,character_xiahouyuan.atlas,character_xiahouyuan.spine,3.8.99,35,37,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+90,character_xiandengsishi,Tiên Đăng Tử Sĩ,先登死士,hero,Tướng & Binh,Binh chủng,Thường,character_xiandengsishi,character_xiandengsishi.atlas,character_xiandengsishi.spine,3.8.99,33,32,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+91,character_xiangbing,Tượng Binh,象兵,hero,Tướng & Binh,Binh chủng,Thường,character_xiangbing,character_xiangbing.atlas,character_xiangbing.spine,3.8.99,32,33,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+92,character_xiaoqiao,Tiểu Kiều,小乔,hero,Tướng & Binh,Ngô,Thường,character_xiaoqiao,character_xiaoqiao.atlas,character_xiaoqiao.spine,3.8.99,45,49,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+93,character_xingcai,Tinh Thái,星彩,hero,Tướng & Binh,Thục,Thường,character_xingcai,character_xingcai.atlas,character_xingcai.spine,3.8.99,54,51,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+94,character_xuchu,Hứa Chử,许褚,hero,Tướng & Binh,Ngụy,Thường,character_xuchu,character_xuchu.atlas,character_xuchu.spine,3.8.99,36,31,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+95,character_xuchu_2,Hứa Chử (Biến thể 2),许褚,hero,Tướng & Binh,Ngụy,Biến thể 2,character_xuchu_2,character_xuchu_2.atlas,character_xuchu_2.spine,3.8.99,65,61,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill1_2|skill2|skill3|skill4|weak|win
+96,character_xuhuang,Từ Hoảng,徐晃,hero,Tướng & Binh,Ngụy,Thường,character_xuhuang,character_xuhuang.atlas,character_xuhuang.spine,2.1.27,35,38,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+97,character_xunyou,Tuân Du,荀攸,hero,Tướng & Binh,Ngụy,Thường,character_xunyou,character_xunyou.atlas,character_xunyou.spine,2.1.27,39,41,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+98,character_xunyu,Tuân Úc,荀彧,hero,Tướng & Binh,Ngụy,Thường,character_xunyu,character_xunyu.atlas,character_xunyu.spine,3.8.99,58,56,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+99,character_xusheng,Từ Thịnh,徐盛,hero,Tướng & Binh,Ngô,Thường,character_xusheng,character_xusheng.atlas,character_xusheng.spine,3.8.99,49,48,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+100,character_yishi,Y Sĩ,医士,hero,Tướng & Binh,Binh chủng,Thường,character_yishi,character_yishi.atlas,character_yishi.spine,3.8.99,33,31,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+101,character_yuanshao,Viên Thiệu,袁绍,hero,Tướng & Binh,Quần,Thường,character_yuanshao,character_yuanshao.atlas,character_yuanshao.spine,3.8.99,43,40,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+102,character_yuanshu,Viên Thuật,袁术,hero,Tướng & Binh,Quần,Thường,character_yuanshu,character_yuanshu.atlas,character_yuanshu.spine,3.8.99,38,38,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+103,character_yuji,Vu Cát,于吉,hero,Tướng & Binh,Quần,Thường,character_yuji,character_yuji.atlas,character_yuji.spine,3.8.99,42,41,19,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1_1|skill1_2|skill2|skill3|skill4|skill5|weak|win
+104,character_yuji_2,Vu Cát (Biến thể 2),于吉,hero,Tướng & Binh,Quần,Biến thể 2,character_yuji_2,character_yuji_2.atlas,character_yuji_2.spine,3.8.99,54,47,20,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill3_1|skill3_2|skill4|skill5|weak|win
+105,character_yujin,Vu Cấm,于禁,hero,Tướng & Binh,Ngụy,Thường,character_yujin,character_yujin.atlas,character_yujin.spine,3.8.99,39,36,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+106,character_zhangchunhua,Trương Xuân Hoa,张春华,hero,Tướng & Binh,Ngụy,Thường,character_zhangchunhua,character_zhangchunhua.atlas,character_zhangchunhua.spine,3.8.99,40,45,22,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1_1|skill1_2|skill1_3|skill2|skill3_1|skill3_2|skill3_3|skill4|skill5|weak|win
+107,character_zhangfei,Trương Phi,张飞,hero,Tướng & Binh,Thục,Thường,character_zhangfei,character_zhangfei.atlas,character_zhangfei.spine,3.8.99,53,43,19,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|test|weak|win
+108,character_zhangfei_2,Trương Phi (Biến thể 2),张飞,hero,Tướng & Binh,Thục,Biến thể 2,character_zhangfei_2,character_zhangfei_2.atlas,character_zhangfei_2.spine,3.8.99,62,58,17,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|weak|win
+109,character_zhanghe,Trương Cáp,张郃,hero,Tướng & Binh,Ngụy,Thường,character_zhanghe,character_zhanghe.atlas,character_zhanghe.spine,3.8.99,40,41,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+110,character_zhangjiao,Trương Giác,张角,hero,Tướng & Binh,Quần,Thường,character_zhangjiao,character_zhangjiao.atlas,character_zhangjiao.spine,3.8.99,72,72,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+111,character_zhangliao_sp,Trương Liêu (SP),张辽,hero,Tướng & Binh,Ngụy,SP,character_zhangliao_sp,character_zhangliao_sp.atlas,character_zhangliao_sp.spine,3.8.99,63,59,18,behit|block|die|dodge|idle|jump|move|pickup|run|show|skill0|skill1_1|skill1_2|skill2|skill3|skill4|weak|win
+112,character_zhangxingcai,Trương Tinh Thái,张星彩,hero,Tướng & Binh,Thục,Thường,character_zhangxingcai,character_zhangxingcai.atlas,character_zhangxingcai.spine,3.8.99,54,51,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+113,character_zhangzhao,Trương Chiêu,张昭,hero,Tướng & Binh,Ngô,Thường,character_zhangzhao,character_zhangzhao.atlas,character_zhangzhao.spine,3.8.99,61,54,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+114,character_zhangzhongjin,Trương Trọng Cảnh,张仲景,hero,Tướng & Binh,Quần,Thường,character_zhangzhongjin,character_zhangzhongjin.atlas,character_zhangzhongjin.spine,3.8.99,56,51,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+115,character_zhaoyun,Triệu Vân,赵云,hero,Tướng & Binh,Thục,Thường,character_zhaoyun,character_zhaoyun.atlas,character_zhaoyun.spine,3.8.99,50,45,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+116,character_zhaoyun_2,Triệu Vân (Biến thể 2),赵云,hero,Tướng & Binh,Thục,Biến thể 2,character_zhaoyun_2,character_zhaoyun_2.atlas,character_zhaoyun_2.spine,3.8.99,70,57,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+117,character_zhayaobing,Tạc Dược Binh,炸药兵,hero,Tướng & Binh,Binh chủng,Thường,character_zhayaobing,character_zhayaobing.atlas,character_zhayaobing.spine,3.8.99,34,32,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+118,character_zhenfashi,Trận Pháp Sư,阵法师,hero,Tướng & Binh,Binh chủng,Thường,character_zhenfashi,character_zhenfashi.atlas,character_zhenfashi.spine,3.8.99,48,42,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+119,character_zhengji,Chân Cơ,甄姬,hero,Tướng & Binh,Ngụy,Thường,character_zhengji,character_zhengji.atlas,character_zhengji.spine,3.8.99,44,46,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+120,character_zhengji2,Chân Cơ (Biến thể 2),甄姬,hero,Tướng & Binh,Ngụy,Biến thể 2,character_zhengji2,character_zhengji2.atlas,character_zhengji2.spine,2.1.27,67,59,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+121,character_zhoutai,Chu Thái,周泰,hero,Tướng & Binh,Ngô,Thường,character_zhoutai,character_zhoutai.atlas,character_zhoutai.spine,3.8.99,61,59,21,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4_1|skill4_2|skill4_3|skill4_4|skill5|weak|win
+122,character_zhouyu,Chu Du,周瑜,hero,Tướng & Binh,Ngô,Thường,character_zhouyu,character_zhouyu.atlas,character_zhouyu.spine,3.8.99,53,53,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+123,character_zhouyu_2,Chu Du (Biến thể 2),周瑜,hero,Tướng & Binh,Ngô,Biến thể 2,character_zhouyu_2,character_zhouyu_2.atlas,character_zhouyu_2.spine,3.8.99,67,52,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+124,character_zhouyu_sp,Chu Du (SP),周瑜,hero,Tướng & Binh,Ngô,SP,character_zhouyu_sp,character_zhouyu_sp.atlas,character_zhouyu_sp.spine,3.8.99,76,57,18,behit|block|die|dodge|idle|jump|move|pickup|run|show|skill0|skill1_1|skill1_2|skill2|skill3|skill4|weak|win
+125,character_zhugeliang,Gia Cát Lượng,诸葛亮,hero,Tướng & Binh,Thục,Thường,character_zhugeliang,character_zhugeliang.atlas,character_zhugeliang.spine,3.8.99,50,49,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+126,character_zhugeliang_2,Gia Cát Lượng (Biến thể 2),诸葛亮,hero,Tướng & Binh,Thục,Biến thể 2,character_zhugeliang_2,character_zhugeliang_2.atlas,character_zhugeliang_2.spine,3.8.99,64,62,17,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|weak|win
+127,character_zhujue1,Chủ Tướng 1,主角1,hero,Tướng & Binh,Chủ tướng,Thường,character_zhujue1,character_zhujue1.atlas,character_zhujue1.spine,3.8.99,39,38,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+128,character_zhujue2,Chủ Tướng 2,主角2,hero,Tướng & Binh,Chủ tướng,Thường,character_zhujue2,character_zhujue2.atlas,character_zhujue2.spine,3.8.99,45,44,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+129,character_zhurong,Chúc Dung,祝融,hero,Tướng & Binh,Quần,Thường,character_zhurong,character_zhurong.atlas,character_zhurong.spine,3.8.99,56,60,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+130,character_zuoci,Tả Từ,左慈,hero,Tướng & Binh,Quần,Thường,character_zuoci,character_zuoci.atlas,character_zuoci.spine,3.8.99,82,81,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+131,character_zuoci_2,Tả Từ (Biến thể 2),左慈,hero,Tướng & Binh,Quần,Biến thể 2,character_zuoci_2,character_zuoci_2.atlas,character_zuoci_2.spine,3.8.99,93,84,18,behit|block|die|dodge|idle|jumpmove|move|phyattack|pickup|run|show|skill1|skill2|skill3|skill4|skill5|weak|win
+132,scene_city_1_1,Thành 1.1,,building,Cảnh & Thành trì,Thành thường,Ngày thường,scene_city/scene_city_1_1,scene_city_1_1.atlas,scene_city_1_1.spine,2.1.27,4,2,1,animation
+133,scene_city_1_2,Thành 1.2,,building,Cảnh & Thành trì,Thành thường,Ngày thường,scene_city/scene_city_1_2,scene_city_1_2.atlas,scene_city_1_2.spine,2.1.27,8,6,1,animation
+134,scene_city_3_1,Thành 3.1,,building,Cảnh & Thành trì,Thành thường,Ngày thường,scene_city/scene_city_3_1,scene_city_3_1.atlas,scene_city_3_1.spine,2.1.27,9,3,1,animation
+135,scene_city_3_3,Thành 3.3,,building,Cảnh & Thành trì,Thành thường,Ngày thường,scene_city/scene_city_3_3,scene_city_3_3.atlas,scene_city_3_3.spine,2.1.27,172,146,1,animation
+136,scene_city_3_4,Thành 3.4,,building,Cảnh & Thành trì,Thành thường,Ngày thường,scene_city/scene_city_3_4,scene_city_3_4.atlas,scene_city_3_4.spine,2.1.27,4,4,3,animation|animation2|animation3
+137,scene_city_3_5,Thành 3.5,,building,Cảnh & Thành trì,Thành thường,Ngày thường,scene_city/scene_city_3_5,scene_city_3_5.atlas,scene_city_3_5.spine,2.1.27,4,2,1,animation
+138,scene_feng,Thành phong cảnh,,building,Cảnh & Thành trì,Thành thường,Ngày thường,scene_city/scene_feng,scene_feng.atlas,scene_feng.spine,2.1.27,11,10,1,animation
+139,scene_citysnow_1_1,Thành tuyết 1.1,,building,Cảnh & Thành trì,Thành tuyết,Mùa tuyết,scene_citysnow/scene_citysnow_1_1,scene_citysnow_1_1.atlas,scene_citysnow_1_1.spine,2.1.27,4,2,1,animation
+140,scene_citysnow_1_2,Thành tuyết 1.2,,building,Cảnh & Thành trì,Thành tuyết,Mùa tuyết,scene_citysnow/scene_citysnow_1_2,scene_citysnow_1_2.atlas,scene_citysnow_1_2.spine,2.1.27,8,6,1,animation
+141,scene_citysnow_3_1,Thành tuyết 3.1,,building,Cảnh & Thành trì,Thành tuyết,Mùa tuyết,scene_citysnow/scene_citysnow_3_1,scene_citysnow_3_1.atlas,scene_citysnow_3_1.spine,2.1.27,9,3,1,animation
+142,scene_citysnow_3_3,Thành tuyết 3.3,,building,Cảnh & Thành trì,Thành tuyết,Mùa tuyết,scene_citysnow/scene_citysnow_3_3,scene_citysnow_3_3.atlas,scene_citysnow_3_3.spine,2.1.27,176,162,1,animation
+143,scene_citysnow_3_4,Thành tuyết 3.4,,building,Cảnh & Thành trì,Thành tuyết,Mùa tuyết,scene_citysnow/scene_citysnow_3_4,scene_citysnow_3_4.atlas,scene_citysnow_3_4.spine,2.1.27,4,4,3,animation|animation2|animation3
+144,scene_citysnow_3_5,Thành tuyết 3.5,,building,Cảnh & Thành trì,Thành tuyết,Mùa tuyết,scene_citysnow/scene_citysnow_3_5,scene_citysnow_3_5.atlas,scene_citysnow_3_5.spine,2.1.27,12,10,1,animation
+145,scene_fengsnow,Thành phong tuyết,,building,Cảnh & Thành trì,Thành tuyết,Mùa tuyết,scene_citysnow/scene_fengsnow,scene_fengsnow.atlas,scene_fengsnow.spine,2.1.27,17,15,1,animation
+146,50lianchou_xunyou1_tubiao,50lianchou_xunyou1_tubiao,,effect,Hiệu ứng,Giao diện UI,-,50lianchou_xunyou1_tubiao,50lianchou_xunyou1_tubiao.atlas,50lianchou_xunyou1_tubiao.spine,2.1.27,4,4,1,animation
+147,anniu,anniu,,effect,Hiệu ứng,Giao diện UI,-,anniu,anniu.atlas,anniu.spine,2.1.27,3,3,3,animation|animation2|animation3
+148,attack_daoguang1,attack_daoguang1,,effect,Hiệu ứng,Đòn đánh,-,attack_daoguang1,attack_daoguang1.atlas,attack_daoguang1.spine,2.1.27,7,5,1,animation
+149,attack_daoguang2,attack_daoguang2,,effect,Hiệu ứng,Đòn đánh,-,attack_daoguang2,attack_daoguang2.atlas,attack_daoguang2.spine,2.1.27,7,5,1,animation
+150,attack_daoguang3,attack_daoguang3,,effect,Hiệu ứng,Đòn đánh,-,attack_daoguang3,attack_daoguang3.atlas,attack_daoguang3.spine,2.1.27,7,5,1,animation
+151,attack_daoguang4,attack_daoguang4,,effect,Hiệu ứng,Đòn đánh,-,attack_daoguang4,attack_daoguang4.atlas,attack_daoguang4.spine,2.1.27,7,5,1,animation
+152,attack_daoguang5,attack_daoguang5,,effect,Hiệu ứng,Đòn đánh,-,attack_daoguang5,attack_daoguang5.atlas,attack_daoguang5.spine,2.1.27,7,5,1,animation
+153,baohushijian,baohushijian,,effect,Hiệu ứng,Hiệu ứng khác,-,baohushijian,baohushijian.atlas,baohushijian.spine,2.1.27,3,1,1,animation
+154,buff_daoguang,buff_daoguang,,effect,Hiệu ứng,Buff / Trạng thái,-,base_attack_daoguang,buff_daoguang.atlas,buff_daoguang.spine,2.1.05,2,1,1,animation
+155,buff_arrow,buff_arrow,,effect,Hiệu ứng,Buff / Trạng thái,-,base_fly_arrow,buff_arrow.atlas,buff_arrow.spine,2.1.27,2,1,1,animation
+156,buff_fire,buff_fire,,effect,Hiệu ứng,Buff / Trạng thái,-,base_fly_fire,buff_fire.atlas,buff_fire.spine,2.1.27,2,1,1,animation
+157,buff_poison,buff_poison,,effect,Hiệu ứng,Buff / Trạng thái,-,base_fly_poison,buff_poison.atlas,buff_poison.spine,2.1.27,2,1,1,animation
+158,buff_thunder,buff_thunder,,effect,Hiệu ứng,Buff / Trạng thái,-,base_fly_thunder,buff_thunder.atlas,buff_thunder.spine,2.1.27,2,1,1,animation
+159,beijingxiaoguo_l,beijingxiaoguo_l,,effect,Hiệu ứng,Hiệu ứng khác,-,beijingxiaoguo_l,beijingxiaoguo_l.atlas,beijingxiaoguo_l.spine,2.1.27,4,2,3,animation1|animation2|animation3
+160,beijingxiaoguo_r,beijingxiaoguo_r,,effect,Hiệu ứng,Hiệu ứng khác,-,beijingxiaoguo_r,beijingxiaoguo_r.atlas,beijingxiaoguo_r.spine,2.1.27,4,2,3,animation1|animation2|animation3
+161,bosscycle,bosscycle,,effect,Hiệu ứng,Hiệu ứng khác,-,bosscycle,bosscycle.atlas,bosscycle.spine,2.1.27,3,2,1,animation
+162,beihouguangxiao1_yellow,beihouguangxiao1_yellow,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/beihouguangxiao1_yellow,beihouguangxiao1_yellow.atlas,beihouguangxiao1_yellow.spine,2.1.27,4,3,1,animation
+163,beihouguangxiao1_yellow_2,beihouguangxiao1_yellow_2,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/beihouguangxiao1_yellow_2,beihouguangxiao1_yellow_2.atlas,beihouguangxiao1_yellow_2.spine,2.1.27,3,2,1,animation
+164,beihouguangxiao3_yellow_2,beihouguangxiao3_yellow_2,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/beihouguangxiao3_yellow_2,beihouguangxiao3_yellow_2.atlas,beihouguangxiao3_yellow_2.spine,2.1.27,2,1,1,animation
+165,buff_chenmo,buff_chenmo,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_chenmo,buff_chenmo.atlas,buff_chenmo.spine,2.1.27,3,2,1,animation
+166,buff_dianran,buff_dianran,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_dianran,buff_dianran.atlas,buff_dianran.spine,2.1.27,8,6,1,animation
+167,buff_dianran2,buff_dianran2,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_dianran2,buff_dianran2.atlas,buff_dianran2.spine,2.1.27,3,1,1,animation
+168,buff_dongyao,buff_dongyao,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_dongyao,buff_dongyao.atlas,buff_dongyao.spine,2.1.27,4,3,1,animation
+169,buff_duijue,buff_duijue,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_duijue,buff_duijue.atlas,buff_duijue.spine,2.1.27,8,6,1,animation
+170,buff_fangzhu,buff_fangzhu,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_fangzhu,buff_fangzhu.atlas,buff_fangzhu.spine,2.1.27,14,12,1,animation
+171,buff_hunluan,buff_hunluan,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_hunluan,buff_hunluan.atlas,buff_hunluan.spine,2.1.27,9,6,1,animation
+172,buff_hunmi,buff_hunmi,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_hunmi,buff_hunmi.atlas,buff_hunmi.spine,2.1.27,7,4,1,animation
+173,buff_jiaoxie,buff_jiaoxie,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_jiaoxie,buff_jiaoxie.atlas,buff_jiaoxie.spine,3.6.53,8,6,1,animation
+174,buff_kanpo,buff_kanpo,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_kanpo,buff_kanpo.atlas,buff_kanpo.spine,2.1.27,3,3,1,animation
+175,buff_lijie,buff_lijie,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_lijie,buff_lijie.atlas,buff_lijie.spine,2.1.27,4,3,1,animation
+176,buff_my_tiejia,buff_my_tiejia,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_my_tiejia,buff_my_tiejia.atlas,buff_my_tiejia.spine,2.1.27,3,1,1,animation
+177,buff_qingxing,buff_qingxing,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_qingxing,buff_qingxing.atlas,buff_qingxing.spine,2.1.27,4,3,1,animation
+178,buff_sh_gudu,buff_sh_gudu,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_sh_gudu,buff_sh_gudu.atlas,buff_sh_gudu.spine,2.1.27,3,1,1,animation
+179,buff_shalu,buff_shalu,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_shalu,buff_shalu.atlas,buff_shalu.spine,2.1.27,3,2,1,animation
+180,buff_weishe,buff_weishe,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_weishe,buff_weishe.atlas,buff_weishe.spine,2.1.27,10,9,1,animation
+181,buff_zd_jiuqi,buff_zd_jiuqi,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_zd_jiuqi,buff_zd_jiuqi.atlas,buff_zd_jiuqi.spine,2.1.27,3,1,1,animation
+182,buff_zd_leidiandaoti,buff_zd_leidiandaoti,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_zd_leidiandaoti,buff_zd_leidiandaoti.atlas,buff_zd_leidiandaoti.spine,2.1.27,3,1,1,animation
+183,buff_zd_qinshi,buff_zd_qinshi,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_zd_qinshi,buff_zd_qinshi.atlas,buff_zd_qinshi.spine,2.1.27,2,1,1,animation
+184,buff_zhanli,buff_zhanli,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_zhanli,buff_zhanli.atlas,buff_zhanli.spine,2.1.27,8,7,1,animation
+185,buff_zhongdu,buff_zhongdu,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_zhongdu,buff_zhongdu.atlas,buff_zhongdu.spine,2.1.27,3,1,1,animation
+186,buff_zhongshang,buff_zhongshang,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_zhongshang,buff_zhongshang.atlas,buff_zhongshang.spine,2.1.27,4,2,1,animation
+187,buff_zhongzi,buff_zhongzi,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_zhongzi,buff_zhongzi.atlas,buff_zhongzi.spine,2.1.27,4,2,1,animation
+188,buff_zhuoshao,buff_zhuoshao,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/buff_zhuoshao,buff_zhuoshao.atlas,buff_zhuoshao.spine,2.1.27,11,9,1,animation
+189,caiwenji_skill1_2,Thái Văn Cơ · caiwenji_skill1_2,,effect,Hiệu ứng,Buff / Trạng thái,Thái Văn Cơ,buff/caiwenji_skill1_2,caiwenji_skill1_2.atlas,caiwenji_skill1_2.spine,2.1.27,4,2,1,animation
+190,chanshi_skill1_2,Thiền Sư · chanshi_skill1_2,,effect,Hiệu ứng,Buff / Trạng thái,Thiền Sư,buff/chanshi_skill1_2,chanshi_skill1_2.atlas,chanshi_skill1_2.spine,2.1.27,3,3,1,animation
+191,chanshi_skill1_4,Thiền Sư · chanshi_skill1_4,,effect,Hiệu ứng,Buff / Trạng thái,Thiền Sư,buff/chanshi_skill1_4,chanshi_skill1_4.atlas,chanshi_skill1_4.spine,2.1.27,3,3,1,animation
+192,daodunbing_skill1_2,Đao Thuẫn Binh · daodunbing_skill1_2,,effect,Hiệu ứng,Buff / Trạng thái,Đao Thuẫn Binh,buff/daodunbing_skill1_2,daodunbing_skill1_2.atlas,daodunbing_skill1_2.spine,2.1.27,3,1,1,animation
+193,daqiao_skill1_2,Đại Kiều · daqiao_skill1_2,,effect,Hiệu ứng,Buff / Trạng thái,Đại Kiều,buff/daqiao_skill1_2,daqiao_skill1_2.atlas,daqiao_skill1_2.spine,2.1.27,14,13,1,animation
+194,dingfeng_skill2_2,Đinh Phụng · dingfeng_skill2_2,,effect,Hiệu ứng,Buff / Trạng thái,Đinh Phụng,buff/dingfeng_skill2_2,dingfeng_skill2_2.atlas,dingfeng_skill2_2.spine,2.1.27,13,8,1,animation
+195,dongbai_skill2_01,Đổng Bạch · dongbai_skill2_01,,effect,Hiệu ứng,Buff / Trạng thái,Đổng Bạch,buff/dongbai_skill2_01,dongbai_skill2_01.atlas,dongbai_skill2_01.spine,2.1.27,4,1,1,animation
+196,dun_gudingzhi,dun_gudingzhi,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/dun_gudingzhi,dun_gudingzhi.atlas,dun_gudingzhi.spine,2.1.27,6,4,1,animation
+197,dun_mianyi,dun_mianyi,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/dun_mianyi,dun_mianyi.atlas,dun_mianyi.spine,2.1.27,4,2,1,animation
+198,dun_mianyifashu,dun_mianyifashu,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/dun_mianyifashu,dun_mianyifashu.atlas,dun_mianyifashu.spine,2.1.27,4,2,1,animation
+199,dun_mianyiwuli,dun_mianyiwuli,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/dun_mianyiwuli,dun_mianyiwuli.atlas,dun_mianyiwuli.spine,2.1.27,3,2,1,animation
+200,dun_xishoufashu,dun_xishoufashu,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/dun_xishoufashu,dun_xishoufashu.atlas,dun_xishoufashu.spine,2.1.27,5,3,1,animation
+201,dun_xishouwuli,dun_xishouwuli,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/dun_xishouwuli,dun_xishouwuli.atlas,dun_xishouwuli.spine,2.1.27,5,3,1,animation
+202,dun_xixue,dun_xixue,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/dun_xixue,dun_xixue.atlas,dun_xixue.spine,2.1.27,6,38,1,animation
+203,fangcunhe_03,fangcunhe_03,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/fangcunhe_03,fangcunhe_03.atlas,fangcunhe_03.spine,2.1.27,13,8,1,animation
+204,fengyin,fengyin,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/fengyin,fengyin.atlas,fengyin.spine,2.1.27,3,1,1,animation
+205,huanrao_blue,huanrao_blue,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/huanrao_blue,huanrao_blue.atlas,huanrao_blue.spine,2.1.27,76,1,1,animation
+206,jiuqi,jiuqi,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/jiuqi,jiuqi.atlas,jiuqi.spine,2.1.27,4,2,1,animation
+207,judunbing_skill1_2,Cự Thuẫn Binh · judunbing_skill1_2,,effect,Hiệu ứng,Buff / Trạng thái,Cự Thuẫn Binh,buff/judunbing_skill1_2,judunbing_skill1_2.atlas,judunbing_skill1_2.spine,2.1.27,2,1,1,animation
+208,liubei_skill1_2,Lưu Bị · liubei_skill1_2,,effect,Hiệu ứng,Buff / Trạng thái,Lưu Bị,buff/liubei_skill1_2,liubei_skill1_2.atlas,liubei_skill1_2.spine,2.1.27,3,2,1,animation
+209,liuchan_skill1_02,Lưu Thiện · liuchan_skill1_02,,effect,Hiệu ứng,Buff / Trạng thái,Lưu Thiện,buff/liuchan_skill1_02,liuchan_skill1_02.atlas,liuchan_skill1_02.spine,2.1.27,7,3,1,animation
+210,liuchan_skill1_04,Lưu Thiện · liuchan_skill1_04,,effect,Hiệu ứng,Buff / Trạng thái,Lưu Thiện,buff/liuchan_skill1_04,liuchan_skill1_04.atlas,liuchan_skill1_04.spine,2.1.27,10,6,1,animation
+211,liuchan_skill1_06,Lưu Thiện · liuchan_skill1_06,,effect,Hiệu ứng,Buff / Trạng thái,Lưu Thiện,buff/liuchan_skill1_06,liuchan_skill1_06.atlas,liuchan_skill1_06.spine,2.1.27,9,5,1,animation
+212,mabi,mabi,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/mabi,mabi.atlas,mabi.spine,2.1.27,4,2,1,animation
+213,nanmantengjia_2,nanmantengjia_2,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/nanmantengjia_2,nanmantengjia_2.atlas,nanmantengjia_2.spine,2.1.27,20,55,1,animation
+214,pangde_skill1_3,Bàng Đức · pangde_skill1_3,,effect,Hiệu ứng,Buff / Trạng thái,Bàng Đức,buff/pangde_skill1_3,pangde_skill1_3.atlas,pangde_skill1_3.spine,2.1.27,4,1,1,animation
+215,sunce_phyattack_2,Tôn Sách · sunce_phyattack_2,,effect,Hiệu ứng,Buff / Trạng thái,Tôn Sách,buff/sunce_phyattack_2,sunce_phyattack_2.atlas,sunce_phyattack_2.spine,2.1.27,2,1,1,animation
+216,sunhao_skill3_01,Tôn Hạo · sunhao_skill3_01,,effect,Hiệu ứng,Buff / Trạng thái,Tôn Hạo,buff/sunhao_skill3_01,sunhao_skill3_01.atlas,sunhao_skill3_01.spine,2.1.27,3,2,1,animation
+217,sunhao_skill3_02,Tôn Hạo · sunhao_skill3_02,,effect,Hiệu ứng,Buff / Trạng thái,Tôn Hạo,buff/sunhao_skill3_02,sunhao_skill3_02.atlas,sunhao_skill3_02.spine,2.1.27,3,2,1,animation
+218,suoding,suoding,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/suoding,suoding.atlas,suoding.spine,2.1.27,3,1,1,animation
+219,taishici_skill2_1,Thái Sử Từ · taishici_skill2_1,,effect,Hiệu ứng,Buff / Trạng thái,Thái Sử Từ,buff/taishici_skill2_1,taishici_skill2_1.atlas,taishici_skill2_1.spine,2.1.27,3,2,1,animation
+220,tiejia,tiejia,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/tiejia,tiejia.atlas,tiejia.spine,2.1.27,3,1,1,animation
+221,wushi_skill1_2,Vũ Sĩ · wushi_skill1_2,,effect,Hiệu ứng,Buff / Trạng thái,Vũ Sĩ,buff/wushi_skill1_2,wushi_skill1_2.atlas,wushi_skill1_2.spine,2.1.27,2,1,1,animation
+222,wushi_skill2_0,Vũ Sĩ · wushi_skill2_0,,effect,Hiệu ứng,Buff / Trạng thái,Vũ Sĩ,buff/wushi_skill2_0,wushi_skill2_0.atlas,wushi_skill2_0.spine,2.1.27,4,1,1,animation
+223,xiandengsishi_skill1_1,Tiên Đăng Tử Sĩ · xiandengsishi_skill1_1,,effect,Hiệu ứng,Buff / Trạng thái,Tiên Đăng Tử Sĩ,buff/xiandengsishi_skill1_1,xiandengsishi_skill1_1.atlas,xiandengsishi_skill1_1.spine,2.1.27,2,1,1,animation
+224,xingcai_skill3,Tinh Thái · xingcai_skill3,,effect,Hiệu ứng,Buff / Trạng thái,Tinh Thái,buff/xingcai_skill3,xingcai_skill3.atlas,xingcai_skill3.spine,2.1.27,7,3,1,animation
+225,xuanwupifeng_3,xuanwupifeng_3,,effect,Hiệu ứng,Buff / Trạng thái,-,buff/xuanwupifeng_3,xuanwupifeng_3.atlas,xuanwupifeng_3.spine,2.1.27,10,7,1,animation
+226,xuhuang_skill1_2,Từ Hoảng · xuhuang_skill1_2,,effect,Hiệu ứng,Buff / Trạng thái,Từ Hoảng,buff/xuhuang_skill1_2,xuhuang_skill1_2.atlas,xuhuang_skill1_2.spine,2.1.27,6,14,1,animation
+227,yuji_2_skill3_2,Vu Cát · yuji_2_skill3_2,,effect,Hiệu ứng,Buff / Trạng thái,Vu Cát,buff/yuji_2_skill3_2,yuji_2_skill3_2.atlas,yuji_2_skill3_2.spine,2.1.27,13,11,3,enter|exit|animation
+228,yuji_skill1_1,Vu Cát · yuji_skill1_1,,effect,Hiệu ứng,Buff / Trạng thái,Vu Cát,buff/yuji_skill1_1,yuji_skill1_1.atlas,yuji_skill1_1.spine,3.6.53,9,7,1,animation
+229,zhangchunhua_skill3_2,Trương Xuân Hoa · zhangchunhua_skill3_2,,effect,Hiệu ứng,Buff / Trạng thái,Trương Xuân Hoa,buff/zhangchunhua_skill3_2,zhangchunhua_skill3_2.atlas,zhangchunhua_skill3_2.spine,2.1.27,4,5,1,animation
+230,zhangfei_skill05,Trương Phi · zhangfei_skill05,,effect,Hiệu ứng,Buff / Trạng thái,Trương Phi,buff/zhangfei_skill05,zhangfei_skill05.atlas,zhangfei_skill05.spine,2.1.27,3,1,1,animation
+231,zhaoyun_2_skill3_2,Triệu Vân · zhaoyun_2_skill3_2,,effect,Hiệu ứng,Buff / Trạng thái,Triệu Vân,buff/zhaoyun_2_skill3_2,zhaoyun_2_skill3_2.atlas,zhaoyun_2_skill3_2.spine,2.1.27,6,4,1,animation
+232,zhaoyun_skill3_2,Triệu Vân · zhaoyun_skill3_2,,effect,Hiệu ứng,Buff / Trạng thái,Triệu Vân,buff/zhaoyun_skill3_2,zhaoyun_skill3_2.atlas,zhaoyun_skill3_2.spine,2.1.27,6,5,1,animation
+233,zhengji_skill4_3,Chân Cơ · zhengji_skill4_3,,effect,Hiệu ứng,Buff / Trạng thái,Chân Cơ,buff/zhengji_skill4_3,zhengji_skill4_3.atlas,zhengji_skill4_3.spine,2.1.27,5,3,1,animation
+234,zhoutai_skill3_1,Chu Thái · zhoutai_skill3_1,,effect,Hiệu ứng,Buff / Trạng thái,Chu Thái,buff/zhoutai_skill3_1,zhoutai_skill3_1.atlas,zhoutai_skill3_1.spine,2.1.27,5,3,1,animation
+235,zhurong_skill1_2,Chúc Dung · zhurong_skill1_2,,effect,Hiệu ứng,Buff / Trạng thái,Chúc Dung,buff/zhurong_skill1_2,zhurong_skill1_2.atlas,zhurong_skill1_2.spine,2.1.27,11,8,1,animation
+236,caiwenji_phyattack,Thái Văn Cơ · caiwenji_phyattack #001,,effect,Hiệu ứng,Đòn đánh,Thái Văn Cơ,caiwenji_phyattack/001,caiwenji_phyattack.atlas,caiwenji_phyattack.spine,2.1.27,43,23,1,animation
+237,caiwenji_phyattack_1,Thái Văn Cơ · caiwenji_phyattack_1 #002,,effect,Hiệu ứng,Đòn đánh,Thái Văn Cơ,caiwenji_phyattack/002,caiwenji_phyattack_1.atlas,caiwenji_phyattack_1.spine,2.1.27,41,21,1,animation
+238,caiwenji_skill1,Thái Văn Cơ · caiwenji_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Thái Văn Cơ,caiwenji_skill1/001,caiwenji_skill1.atlas,caiwenji_skill1.spine,2.1.27,81,58,1,animation
+239,caiwenji_skill1_1,Thái Văn Cơ · caiwenji_skill1_1 #002,,effect,Hiệu ứng,Kỹ năng,Thái Văn Cơ,caiwenji_skill1/002,caiwenji_skill1_1.atlas,caiwenji_skill1_1.spine,2.1.27,41,21,1,animation
+240,caiwenji_skill2,Thái Văn Cơ · caiwenji_skill2 #001,,effect,Hiệu ứng,Kỹ năng,Thái Văn Cơ,caiwenji_skill2/001,caiwenji_skill2.atlas,caiwenji_skill2.spine,2.1.27,29,26,1,animation
+241,caiwenji_skill2_2,Thái Văn Cơ · caiwenji_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Thái Văn Cơ,caiwenji_skill2/002,caiwenji_skill2_2.atlas,caiwenji_skill2_2.spine,2.1.27,12,11,1,animation
+242,caiwenji_skill4_2,Thái Văn Cơ · caiwenji_skill4_2,,effect,Hiệu ứng,Kỹ năng,Thái Văn Cơ,caiwenji_skill4,caiwenji_skill4_2.atlas,caiwenji_skill4_2.spine,2.1.27,5,3,1,animation
+243,changqiangbing_skill1,Trường Thương Binh · changqiangbing_skill1,,effect,Hiệu ứng,Kỹ năng,Trường Thương Binh,changqiangbing_skill1,changqiangbing_skill1.atlas,changqiangbing_skill1.spine,2.1.27,26,21,1,animation
+244,chanshi_phyattack,Thiền Sư · chanshi_phyattack,,effect,Hiệu ứng,Đòn đánh,Thiền Sư,chanshi_phyattack,chanshi_phyattack.atlas,chanshi_phyattack.spine,2.1.27,4,3,1,animation
+245,chanshi_skill1,Thiền Sư · chanshi_skill1,,effect,Hiệu ứng,Kỹ năng,Thiền Sư,chanshi_skill1,chanshi_skill1.atlas,chanshi_skill1.spine,2.1.27,17,15,1,animation
+246,character_moushi_weapon,character_moushi_weapon,,effect,Hiệu ứng,Hiệu ứng khác,-,character_moushi_weapon,character_moushi_weapon.atlas,character_moushi_weapon.spine,2.1.27,3,1,1,animation
+247,character_nubing_weapon,character_nubing_weapon,,effect,Hiệu ứng,Hiệu ứng khác,-,character_nubing_weapon,character_nubing_weapon.atlas,character_nubing_weapon.spine,2.1.27,3,1,1,animation
+248,character_toushiche_weapon,character_toushiche_weapon,,effect,Hiệu ứng,Hiệu ứng khác,-,character_toushiche_weapon,character_toushiche_weapon.atlas,character_toushiche_weapon.spine,2.1.27,3,1,1,animation
+249,character_yanwu,character_yanwu,,effect,Hiệu ứng,Hiệu ứng khác,-,character_yanwu,character_yanwu.atlas,character_yanwu.spine,2.1.27,6,4,4,die|jumpmove|move|run
+250,daodunbing_skill1,Đao Thuẫn Binh · daodunbing_skill1,,effect,Hiệu ứng,Kỹ năng,Đao Thuẫn Binh,daodunbing_skill1,daodunbing_skill1.atlas,daodunbing_skill1.spine,2.1.27,58,74,1,animation
+251,daoshi_phyattack,Đạo Sĩ · daoshi_phyattack,,effect,Hiệu ứng,Đòn đánh,Đạo Sĩ,daoshi_phyattack,daoshi_phyattack.atlas,daoshi_phyattack.spine,2.1.27,3,2,1,animation
+252,daoshi_skill1,Đạo Sĩ · daoshi_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Đạo Sĩ,daoshi_skill1/001,daoshi_skill1.atlas,daoshi_skill1.spine,2.1.27,9,8,1,animation
+253,daoshi_skill1_2,Đạo Sĩ · daoshi_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Đạo Sĩ,daoshi_skill1/002,daoshi_skill1_2.atlas,daoshi_skill1_2.spine,2.1.27,2,1,1,animation
+254,daoshi_skill2,Đạo Sĩ · daoshi_skill2,,effect,Hiệu ứng,Kỹ năng,Đạo Sĩ,daoshi_skill2,daoshi_skill2.atlas,daoshi_skill2.spine,2.1.27,3,1,1,animation
+255,daqiao_phyattack,Đại Kiều · daqiao_phyattack #000,,effect,Hiệu ứng,Đòn đánh,Đại Kiều,daqiao_phyattack/000,daqiao_phyattack.atlas,daqiao_phyattack.spine,2.1.27,21,19,1,animation
+256,daqiao_phyattack_1,Đại Kiều · daqiao_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Đại Kiều,daqiao_phyattack/001,daqiao_phyattack_1.atlas,daqiao_phyattack_1.spine,2.1.27,3,3,1,animation
+257,daqiao_phyattack_2,Đại Kiều · daqiao_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Đại Kiều,daqiao_phyattack/002,daqiao_phyattack_2.atlas,daqiao_phyattack_2.spine,2.1.27,3,4,1,animation
+258,daqiao_skill1,Đại Kiều · daqiao_skill1 #000,,effect,Hiệu ứng,Kỹ năng,Đại Kiều,daqiao_skill1/000,daqiao_skill1.atlas,daqiao_skill1.spine,2.1.27,28,25,1,animation
+259,daqiao_skill2,Đại Kiều · daqiao_skill2 #000,,effect,Hiệu ứng,Kỹ năng,Đại Kiều,daqiao_skill2/000,daqiao_skill2.atlas,daqiao_skill2.spine,2.1.27,4,5,1,animation
+260,daqiao_skill2_1,Đại Kiều · daqiao_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Đại Kiều,daqiao_skill2/001,daqiao_skill2_1.atlas,daqiao_skill2_1.spine,2.1.27,3,4,1,animation
+261,dianwei_phyattack_01,Điển Vi · dianwei_phyattack_01,,effect,Hiệu ứng,Đòn đánh,Điển Vi,dianwei_phyattack,dianwei_phyattack_01.atlas,dianwei_phyattack_01.spine,2.1.27,10,7,1,animation
+262,dianwei_skill1_01,Điển Vi · dianwei_skill1_01 #001,,effect,Hiệu ứng,Kỹ năng,Điển Vi,dianwei_skill1/001,dianwei_skill1_01.atlas,dianwei_skill1_01.spine,2.1.27,22,17,1,animation
+263,dianwei_skill1_02,Điển Vi · dianwei_skill1_02 #002,,effect,Hiệu ứng,Kỹ năng,Điển Vi,dianwei_skill1/002,dianwei_skill1_02.atlas,dianwei_skill1_02.spine,2.1.27,11,8,1,animation
+264,diaochan_skill1,Điêu Thuyền · diaochan_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Điêu Thuyền,diaochan_skill1/001,diaochan_skill1.atlas,diaochan_skill1.spine,2.1.27,73,39,1,animation
+265,diaochan_skill1_2,Điêu Thuyền · diaochan_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Điêu Thuyền,diaochan_skill1/002,diaochan_skill1_2.atlas,diaochan_skill1_2.spine,2.1.27,38,26,1,animation
+266,diaochan_skill2,Điêu Thuyền · diaochan_skill2,,effect,Hiệu ứng,Kỹ năng,Điêu Thuyền,diaochan_skill2,diaochan_skill2.atlas,diaochan_skill2.spine,2.1.27,4,2,1,skill2
+267,die_1,die_1,,effect,Hiệu ứng,Hiệu ứng khác,-,die_1,die_1.atlas,die_1.spine,2.1.27,27,25,1,animation
+268,dingfeng_phyattack,Đinh Phụng · dingfeng_phyattack,,effect,Hiệu ứng,Đòn đánh,Đinh Phụng,dingfeng_phyattack,dingfeng_phyattack.atlas,dingfeng_phyattack.spine,2.1.27,4,2,1,animation
+269,dingfeng_skill1_1,Đinh Phụng · dingfeng_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Đinh Phụng,dingfeng_skill1/001,dingfeng_skill1_1.atlas,dingfeng_skill1_1.spine,2.1.27,36,30,1,animation
+270,dingfeng_skill1_2,Đinh Phụng · dingfeng_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Đinh Phụng,dingfeng_skill1/002,dingfeng_skill1_2.atlas,dingfeng_skill1_2.spine,2.1.27,15,15,1,animation
+271,dingfeng_skill1_3,Đinh Phụng · dingfeng_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Đinh Phụng,dingfeng_skill1/003,dingfeng_skill1_3.atlas,dingfeng_skill1_3.spine,2.1.27,13,13,1,animation
+272,dingfeng_skill2_1,Đinh Phụng · dingfeng_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Đinh Phụng,dingfeng_skill2/001,dingfeng_skill2_1.atlas,dingfeng_skill2_1.spine,2.1.27,23,18,1,animation
+273,dingfeng_skill3,Đinh Phụng · dingfeng_skill3,,effect,Hiệu ứng,Kỹ năng,Đinh Phụng,dingfeng_skill3,dingfeng_skill3.atlas,dingfeng_skill3.spine,2.1.27,24,20,1,animation
+274,dongbai_phyattack_01,Đổng Bạch · dongbai_phyattack_01 #001,,effect,Hiệu ứng,Đòn đánh,Đổng Bạch,dongbai_phyattack/001,dongbai_phyattack_01.atlas,dongbai_phyattack_01.spine,2.1.27,9,3,1,animation
+275,dongbai_phyattack_02,Đổng Bạch · dongbai_phyattack_02 #002,,effect,Hiệu ứng,Đòn đánh,Đổng Bạch,dongbai_phyattack/002,dongbai_phyattack_02.atlas,dongbai_phyattack_02.spine,2.1.27,7,4,1,animation
+276,dongbai_skill1_01,Đổng Bạch · dongbai_skill1_01 #001,,effect,Hiệu ứng,Kỹ năng,Đổng Bạch,dongbai_skill1/001,dongbai_skill1_01.atlas,dongbai_skill1_01.spine,2.1.27,21,18,1,animation
+277,dongbai_skill1_02,Đổng Bạch · dongbai_skill1_02 #002,,effect,Hiệu ứng,Kỹ năng,Đổng Bạch,dongbai_skill1/002,dongbai_skill1_02.atlas,dongbai_skill1_02.spine,2.1.27,14,11,1,animation
+278,dongbai_skill1_03,Đổng Bạch · dongbai_skill1_03 #003,,effect,Hiệu ứng,Kỹ năng,Đổng Bạch,dongbai_skill1/003,dongbai_skill1_03.atlas,dongbai_skill1_03.spine,2.1.27,5,2,2,enter|loop
+279,dongbai_skill1_05,Đổng Bạch · dongbai_skill1_05 #005,,effect,Hiệu ứng,Kỹ năng,Đổng Bạch,dongbai_skill1/005,dongbai_skill1_05.atlas,dongbai_skill1_05.spine,2.1.27,13,10,1,animation
+280,dongzhuo_skill1_01,Đổng Trác · dongzhuo_skill1_01,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,dongzhuo_skill1,dongzhuo_skill1_01.atlas,dongzhuo_skill1_01.spine,2.1.27,52,50,1,animation
+281,dunqibing_skill1,Thuẫn Kỵ Binh · dunqibing_skill1,,effect,Hiệu ứng,Kỹ năng,Thuẫn Kỵ Binh,dunqibing_skill1,dunqibing_skill1.atlas,dunqibing_skill1.spine,2.1.27,23,11,1,animation
+282,fazheng_phyattack_1,Pháp Chính · fazheng_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Pháp Chính,fazheng_phyattack/001,fazheng_phyattack_1.atlas,fazheng_phyattack_1.spine,2.1.27,2,2,1,animation
+283,fazheng_phyattack_2,Pháp Chính · fazheng_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Pháp Chính,fazheng_phyattack/002,fazheng_phyattack_2.atlas,fazheng_phyattack_2.spine,2.1.27,2,2,1,animation
+284,fazheng_skill1_1,Pháp Chính · fazheng_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Pháp Chính,fazheng_skill1/001,fazheng_skill1_1.atlas,fazheng_skill1_1.spine,2.1.27,55,47,1,animation
+285,fazheng_skill1_2,Pháp Chính · fazheng_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Pháp Chính,fazheng_skill1/002,fazheng_skill1_2.atlas,fazheng_skill1_2.spine,2.1.27,28,21,1,animation
+286,fazheng_skill2_1,Pháp Chính · fazheng_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Pháp Chính,fazheng_skill2/001,fazheng_skill2_1.atlas,fazheng_skill2_1.spine,2.1.27,23,19,1,animation
+287,fazheng_skill2_2,Pháp Chính · fazheng_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Pháp Chính,fazheng_skill2/002,fazheng_skill2_2.atlas,fazheng_skill2_2.spine,2.1.27,18,13,1,anination
+288,ganning_phyattack,Cam Ninh · ganning_phyattack,,effect,Hiệu ứng,Đòn đánh,Cam Ninh,ganning_phyattack,ganning_phyattack.atlas,ganning_phyattack.spine,2.1.27,4,4,1,animation
+289,ganning_skill1_1,Cam Ninh · ganning_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Cam Ninh,ganning_skill1/001,ganning_skill1_1.atlas,ganning_skill1_1.spine,2.1.27,68,58,1,animation
+290,ganning_skill1_2,Cam Ninh · ganning_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Cam Ninh,ganning_skill1/002,ganning_skill1_2.atlas,ganning_skill1_2.spine,2.1.27,5,3,1,animation
+291,ganning_skill1_3,Cam Ninh · ganning_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Cam Ninh,ganning_skill1/003,ganning_skill1_3.atlas,ganning_skill1_3.spine,2.1.27,37,30,1,animation
+292,ganning_skill2_1,Cam Ninh · ganning_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Cam Ninh,ganning_skill2/001,ganning_skill2_1.atlas,ganning_skill2_1.spine,2.1.27,4,2,1,animation
+293,ganning_skill2_2,Cam Ninh · ganning_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Cam Ninh,ganning_skill2/002,ganning_skill2_2.atlas,ganning_skill2_2.spine,2.1.27,4,3,1,animation
+294,ganning_skill4_1,Cam Ninh · ganning_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Cam Ninh,ganning_skill4/001,ganning_skill4_1.atlas,ganning_skill4_1.spine,2.1.27,26,21,1,animation
+295,ganning_skill4_2,Cam Ninh · ganning_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Cam Ninh,ganning_skill4/002,ganning_skill4_2.atlas,ganning_skill4_2.spine,2.1.27,26,21,1,animation
+296,gongjianshou_skill1,Cung Tiễn Thủ · gongjianshou_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Cung Tiễn Thủ,gongjianshou_skill1/001,gongjianshou_skill1.atlas,gongjianshou_skill1.spine,2.1.27,14,20,1,animation
+297,gongjianshou_skill1_2,Cung Tiễn Thủ · gongjianshou_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Cung Tiễn Thủ,gongjianshou_skill1/002,gongjianshou_skill1_2.atlas,gongjianshou_skill1_2.spine,2.1.27,12,14,1,animation
+298,gongqibing_skill1,Cung Kỵ Binh · gongqibing_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Cung Kỵ Binh,gongqibing_skill1/001,gongqibing_skill1.atlas,gongqibing_skill1.spine,2.1.27,17,44,1,animation
+299,gongqibing_skill1_2,Cung Kỵ Binh · gongqibing_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Cung Kỵ Binh,gongqibing_skill1/002,gongqibing_skill1_2.atlas,gongqibing_skill1_2.spine,2.1.27,7,9,1,animation
+300,gongsunzan_skill1_01,Công Tôn Toản · gongsunzan_skill1_01 #001,,effect,Hiệu ứng,Kỹ năng,Công Tôn Toản,gongsunzan_skill1/001,gongsunzan_skill1_01.atlas,gongsunzan_skill1_01.spine,2.1.27,3,1,1,skill1
+301,gongsunzan_skill1_02,Công Tôn Toản · gongsunzan_skill1_02 #002,,effect,Hiệu ứng,Kỹ năng,Công Tôn Toản,gongsunzan_skill1/002,gongsunzan_skill1_02.atlas,gongsunzan_skill1_02.spine,2.1.27,5,4,1,skill1
+302,guanfeng_phyattack,Quan Phượng · guanfeng_phyattack,,effect,Hiệu ứng,Đòn đánh,Quan Phượng,guanfeng_phyattack,guanfeng_phyattack.atlas,guanfeng_phyattack.spine,2.1.27,2,2,1,animation
+303,guanfeng_skill1,Quan Phượng · guanfeng_skill1,,effect,Hiệu ứng,Kỹ năng,Quan Phượng,guanfeng_skill1,guanfeng_skill1.atlas,guanfeng_skill1.spine,2.1.27,41,34,1,animation
+304,guanfeng_skill2_1,Quan Phượng · guanfeng_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Quan Phượng,guanfeng_skill2/001,guanfeng_skill2_1.atlas,guanfeng_skill2_1.spine,2.1.27,5,4,1,animation
+305,guanfeng_skill2_2,Quan Phượng · guanfeng_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Quan Phượng,guanfeng_skill2/002,guanfeng_skill2_2.atlas,guanfeng_skill2_2.spine,2.1.27,12,11,1,animation
+306,guanfeng_skill4,Quan Phượng · guanfeng_skill4,,effect,Hiệu ứng,Kỹ năng,Quan Phượng,guanfeng_skill4,guanfeng_skill4.atlas,guanfeng_skill4.spine,2.1.27,27,22,1,animation
+307,guang_guangzhu,guang_guangzhu,,effect,Hiệu ứng,Hiệu ứng khác,-,guang_guangzhu,guang_guangzhu.atlas,guang_guangzhu.spine,2.1.27,14,11,1,animation
+308,guanyu_2_phyattack_1,Quan Vũ · guanyu_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Quan Vũ,guanyu_2phyattack/001,guanyu_2_phyattack_1.atlas,guanyu_2_phyattack_1.spine,2.1.27,13,11,1,animation
+309,guanyu_2_phyattack_2,Quan Vũ · guanyu_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Quan Vũ,guanyu_2phyattack/002,guanyu_2_phyattack_2.atlas,guanyu_2_phyattack_2.spine,2.1.27,8,8,1,animation
+310,guanyu_2_skill1_1,Quan Vũ · guanyu_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_2skill1/001,guanyu_2_skill1_1.atlas,guanyu_2_skill1_1.spine,2.1.27,20,18,1,animation
+311,guanyu_2_skill1_2,Quan Vũ · guanyu_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_2skill1/002,guanyu_2_skill1_2.atlas,guanyu_2_skill1_2.spine,2.1.27,15,13,1,animation
+312,guanyu_2_skill2,Quan Vũ · guanyu_2_skill2,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_2skill2,guanyu_2_skill2.atlas,guanyu_2_skill2.spine,2.1.27,20,18,1,animation
+313,guanyu_2_skill3,Quan Vũ · guanyu_2_skill3,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_2skill3,guanyu_2_skill3.atlas,guanyu_2_skill3.spine,2.1.27,20,16,1,animation
+314,guanyu_phyattack,Quan Vũ · guanyu_phyattack,,effect,Hiệu ứng,Đòn đánh,Quan Vũ,guanyu_phyattack,guanyu_phyattack.atlas,guanyu_phyattack.spine,2.1.27,4,2,1,animation
+315,guanyu_skill1,Quan Vũ · guanyu_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_skill1/001,guanyu_skill1.atlas,guanyu_skill1.spine,2.1.27,53,37,1,animation
+316,guanyu_skill1_2,Quan Vũ · guanyu_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_skill1/002,guanyu_skill1_2.atlas,guanyu_skill1_2.spine,2.1.27,2,1,1,animation
+317,guanyu_skill1_3,Quan Vũ · guanyu_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_skill1/003,guanyu_skill1_3.atlas,guanyu_skill1_3.spine,2.1.27,6,5,1,animation
+318,guanyu_skill2,Quan Vũ · guanyu_skill2,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_skill2,guanyu_skill2.atlas,guanyu_skill2.spine,2.1.27,5,3,1,animation
+319,guanyu_skill3,Quan Vũ · guanyu_skill3,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_skill3,guanyu_skill3.atlas,guanyu_skill3.spine,2.1.27,17,14,1,animation
+320,guanyu_skill4,Quan Vũ · guanyu_skill4,,effect,Hiệu ứng,Kỹ năng,Quan Vũ,guanyu_skill4,guanyu_skill4.atlas,guanyu_skill4.spine,2.1.27,6,4,1,animation
+321,guojia_phyattack,Quách Gia · guojia_phyattack,,effect,Hiệu ứng,Đòn đánh,Quách Gia,guojia_phyattack,guojia_phyattack.atlas,guojia_phyattack.spine,2.1.27,29,24,1,animation
+322,guojia_skill1,Quách Gia · guojia_skill1,,effect,Hiệu ứng,Kỹ năng,Quách Gia,guojia_skill1,guojia_skill1.atlas,guojia_skill1.spine,2.1.27,22,31,1,animation
+323,guojia_skill2,Quách Gia · guojia_skill2,,effect,Hiệu ứng,Kỹ năng,Quách Gia,guojia_skill2,guojia_skill2.atlas,guojia_skill2.spine,2.1.27,36,34,1,animation
+324,guojia_skill4,Quách Gia · guojia_skill4,,effect,Hiệu ứng,Kỹ năng,Quách Gia,guojia_skill4,guojia_skill4.atlas,guojia_skill4.spine,2.1.27,28,47,1,animation
+325,gushi_skill1,Cổ Sư · gushi_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Cổ Sư,gushi_skill1/001,gushi_skill1.atlas,gushi_skill1.spine,2.1.27,7,37,1,animation
+326,gushi_skill1_2,Cổ Sư · gushi_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Cổ Sư,gushi_skill1/002,gushi_skill1_2.atlas,gushi_skill1_2.spine,2.1.27,20,35,1,animation
+327,gushi_skill3,Cổ Sư · gushi_skill3,,effect,Hiệu ứng,Kỹ năng,Cổ Sư,gushi_skill3,gushi_skill3.atlas,gushi_skill3.spine,2.1.27,73,75,1,animation
+328,gushou_phyattack,Cổ Thủ · gushou_phyattack #001,,effect,Hiệu ứng,Đòn đánh,Cổ Thủ,gushou_phyattack/001,gushou_phyattack.atlas,gushou_phyattack.spine,2.1.27,9,8,1,animation
+329,gushou_phyattack_2,Cổ Thủ · gushou_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Cổ Thủ,gushou_phyattack/002,gushou_phyattack_2.atlas,gushou_phyattack_2.spine,2.1.27,3,2,1,animation
+330,gushou_skill2,Cổ Thủ · gushou_skill2,,effect,Hiệu ứng,Kỹ năng,Cổ Thủ,gushou_skill2,gushou_skill2.atlas,gushou_skill2.spine,2.1.27,28,19,1,animation
+331,huangjinlishi_skill1,Hoàng Cân Lực Sĩ · huangjinlishi_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Hoàng Cân Lực Sĩ,huangjinyishi_skill1/001,huangjinlishi_skill1.atlas,huangjinlishi_skill1.spine,2.1.27,19,17,1,animation
+332,huangjinlishi_skill1_2,Hoàng Cân Lực Sĩ · huangjinlishi_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Hoàng Cân Lực Sĩ,huangjinyishi_skill1/002,huangjinlishi_skill1_2.atlas,huangjinlishi_skill1_2.spine,2.1.27,15,13,1,animation
+333,huangyueying_phyattack_1,Hoàng Nguyệt Anh · huangyueying_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Hoàng Nguyệt Anh,huangyueying_phyattack/001,huangyueying_phyattack_1.atlas,huangyueying_phyattack_1.spine,2.1.27,3,1,1,animation
+334,huangyueying_phyattack_2,Hoàng Nguyệt Anh · huangyueying_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Hoàng Nguyệt Anh,huangyueying_phyattack/002,huangyueying_phyattack_2.atlas,huangyueying_phyattack_2.spine,2.1.27,12,7,1,animation
+335,huangyueying_skill1_1,Hoàng Nguyệt Anh · huangyueying_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,huangyueying_skill1/001,huangyueying_skill1_1.atlas,huangyueying_skill1_1.spine,2.1.27,134,115,1,animation
+336,huangyueying_skill1_2,Hoàng Nguyệt Anh · huangyueying_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,huangyueying_skill1/002,huangyueying_skill1_2.atlas,huangyueying_skill1_2.spine,2.1.27,35,33,1,animation
+337,huangyueying_skill2_1,Hoàng Nguyệt Anh · huangyueying_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,huangyueying_skill2/001,huangyueying_skill2_1.atlas,huangyueying_skill2_1.spine,2.1.27,52,46,1,animation
+338,huangyueying_skill2_2,Hoàng Nguyệt Anh · huangyueying_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,huangyueying_skill2/002,huangyueying_skill2_2.atlas,huangyueying_skill2_2.spine,2.1.27,13,13,1,animation
+339,huangzhong_skill1_1,Hoàng Trung · huangzhong_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Hoàng Trung,huangzhong_skill1/001,huangzhong_skill1_1.atlas,huangzhong_skill1_1.spine,2.1.27,86,76,1,animation
+340,huangzhong_skill1_2,Hoàng Trung · huangzhong_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Hoàng Trung,huangzhong_skill1/002,huangzhong_skill1_2.atlas,huangzhong_skill1_2.spine,2.1.27,4,6,1,animation
+341,huangzhong_skill1_3,Hoàng Trung · huangzhong_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Hoàng Trung,huangzhong_skill1/003,huangzhong_skill1_3.atlas,huangzhong_skill1_3.spine,2.1.27,10,19,1,animation
+342,huangzhong_skill2_1,Hoàng Trung · huangzhong_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Hoàng Trung,huangzhong_skill2/001,huangzhong_skill2_1.atlas,huangzhong_skill2_1.spine,2.1.27,29,26,1,animation
+343,huangzhong_skill2_2,Hoàng Trung · huangzhong_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Hoàng Trung,huangzhong_skill2/002,huangzhong_skill2_2.atlas,huangzhong_skill2_2.spine,2.1.27,4,6,1,animation
+344,huatuo_phyattack,Hoa Đà · huatuo_phyattack #001,,effect,Hiệu ứng,Đòn đánh,Hoa Đà,huatuo_phyattack/001,huatuo_phyattack.atlas,huatuo_phyattack.spine,2.1.27,7,27,1,animation
+345,huatuo_phyattack_2,Hoa Đà · huatuo_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Hoa Đà,huatuo_phyattack/002,huatuo_phyattack_2.atlas,huatuo_phyattack_2.spine,2.1.27,16,20,1,animation
+346,huatuo_skill1,Hoa Đà · huatuo_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Hoa Đà,huatuo_skill1/001,huatuo_skill1.atlas,huatuo_skill1.spine,2.1.27,11,34,1,animation
+347,huatuo_skill1_2,Hoa Đà · huatuo_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Hoa Đà,huatuo_skill1/002,huatuo_skill1_2.atlas,huatuo_skill1_2.spine,2.1.27,22,58,1,animation
+348,hubenjun_phyattack,Hổ Bôn Quân · hubenjun_phyattack,,effect,Hiệu ứng,Đòn đánh,Hổ Bôn Quân,hubenjun_phyattack,hubenjun_phyattack.atlas,hubenjun_phyattack.spine,2.1.27,5,4,1,animation
+349,hubenjun_skill1,Hổ Bôn Quân · hubenjun_skill1,,effect,Hiệu ứng,Kỹ năng,Hổ Bôn Quân,hubenjun_skill1,hubenjun_skill1.atlas,hubenjun_skill1.spine,2.1.27,30,29,1,animation
+350,hubenjun_skill2,Hổ Bôn Quân · hubenjun_skill2,,effect,Hiệu ứng,Kỹ năng,Hổ Bôn Quân,hubenjun_skill2,hubenjun_skill2.atlas,hubenjun_skill2.spine,2.1.27,25,24,1,animation
+351,huoyoukongmingdeng_phyattack,Hỏa Du Khổng Minh Đăng · huoyoukongmingdeng_phyattack #000,,effect,Hiệu ứng,Đòn đánh,Hỏa Du Khổng Minh Đăng,huoyoukongmingdeng_phyattack/000,huoyoukongmingdeng_phyattack.atlas,huoyoukongmingdeng_phyattack.spine,2.1.27,4,3,1,animation
+352,huoyoukongmingdeng_phyattack_1,Hỏa Du Khổng Minh Đăng · huoyoukongmingdeng_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Hỏa Du Khổng Minh Đăng,huoyoukongmingdeng_phyattack/001,huoyoukongmingdeng_phyattack_1.atlas,huoyoukongmingdeng_phyattack_1.spine,2.1.27,2,1,1,animation
+353,huoyoukongmingdeng_skill1,Hỏa Du Khổng Minh Đăng · huoyoukongmingdeng_skill1 #000,,effect,Hiệu ứng,Kỹ năng,Hỏa Du Khổng Minh Đăng,huoyoukongmingdeng_skill1/000,huoyoukongmingdeng_skill1.atlas,huoyoukongmingdeng_skill1.spine,2.1.27,17,15,1,animation
+354,huoyoukongmingdeng_skill1_2,Hỏa Du Khổng Minh Đăng · huoyoukongmingdeng_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Hỏa Du Khổng Minh Đăng,huoyoukongmingdeng_skill1/002,huoyoukongmingdeng_skill1_2.atlas,huoyoukongmingdeng_skill1_2.spine,2.1.27,3,3,1,animation
+355,huoyoukongmingdeng_skill2,Hỏa Du Khổng Minh Đăng · huoyoukongmingdeng_skill2,,effect,Hiệu ứng,Kỹ năng,Hỏa Du Khổng Minh Đăng,huoyoukongmingdeng_skill2,huoyoukongmingdeng_skill2.atlas,huoyoukongmingdeng_skill2.spine,2.1.27,9,8,1,animation
+356,jiangwei_phyattack_01,Khương Duy · jiangwei_phyattack_01 #001,,effect,Hiệu ứng,Đòn đánh,Khương Duy,jiangwei_phyattack/001,jiangwei_phyattack_01.atlas,jiangwei_phyattack_01.spine,2.1.27,4,3,1,animation
+357,jiangwei_phyattack_02,Khương Duy · jiangwei_phyattack_02 #002,,effect,Hiệu ứng,Đòn đánh,Khương Duy,jiangwei_phyattack/002,jiangwei_phyattack_02.atlas,jiangwei_phyattack_02.spine,2.1.27,3,2,1,animation
+358,jiangwei_skill1_01,Khương Duy · jiangwei_skill1_01,,effect,Hiệu ứng,Kỹ năng,Khương Duy,jiangwei_skill1,jiangwei_skill1_01.atlas,jiangwei_skill1_01.spine,2.1.27,20,19,1,animation
+359,jiangwei_skill2_01,Khương Duy · jiangwei_skill2_01 #001,,effect,Hiệu ứng,Kỹ năng,Khương Duy,jiangwei_skill2/001,jiangwei_skill2_01.atlas,jiangwei_skill2_01.spine,2.1.27,10,9,1,animation
+360,jiaxu_phyattack_01,Giả Hủ · jiaxu_phyattack_01 #001,,effect,Hiệu ứng,Đòn đánh,Giả Hủ,jiaxu_phyattack/001,jiaxu_phyattack_01.atlas,jiaxu_phyattack_01.spine,2.1.27,11,8,1,animation
+361,jiaxu_phyattack_02,Giả Hủ · jiaxu_phyattack_02 #002,,effect,Hiệu ứng,Đòn đánh,Giả Hủ,jiaxu_phyattack/002,jiaxu_phyattack_02.atlas,jiaxu_phyattack_02.spine,2.1.27,7,3,1,animation
+362,jiaxu_phyattack_03,Giả Hủ · jiaxu_phyattack_03 #003,,effect,Hiệu ứng,Đòn đánh,Giả Hủ,jiaxu_phyattack/003,jiaxu_phyattack_03.atlas,jiaxu_phyattack_03.spine,2.1.27,12,9,1,animation
+363,jiaxu_skill1_01,Giả Hủ · jiaxu_skill1_01 #001,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill1/001,jiaxu_skill1_01.atlas,jiaxu_skill1_01.spine,2.1.27,7,4,1,animation
+364,jiaxu_skill1_02,Giả Hủ · jiaxu_skill1_02 #002,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill1/002,jiaxu_skill1_02.atlas,jiaxu_skill1_02.spine,2.1.27,15,13,1,animation
+365,jiaxu_skill1_03,Giả Hủ · jiaxu_skill1_03 #003,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill1/003,jiaxu_skill1_03.atlas,jiaxu_skill1_03.spine,2.1.27,28,45,1,animation
+366,jiaxu_skill1_04,Giả Hủ · jiaxu_skill1_04 #004,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill1/004,jiaxu_skill1_04.atlas,jiaxu_skill1_04.spine,2.1.27,43,41,1,animation
+367,jiaxu_skill2_01,Giả Hủ · jiaxu_skill2_01 #001,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill2/001,jiaxu_skill2_01.atlas,jiaxu_skill2_01.spine,2.1.27,13,10,1,skill2
+368,jiaxu_skill2_02,Giả Hủ · jiaxu_skill2_02 #002,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill2/002,jiaxu_skill2_02.atlas,jiaxu_skill2_02.spine,2.1.27,10,15,1,animation
+369,jiaxu_skill2_03,Giả Hủ · jiaxu_skill2_03 #003,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill2/003,jiaxu_skill2_03.atlas,jiaxu_skill2_03.spine,2.1.27,8,6,1,animation
+370,jiaxu_skill3_01,Giả Hủ · jiaxu_skill3_01 #001,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill3/001,jiaxu_skill3_01.atlas,jiaxu_skill3_01.spine,2.1.27,5,2,1,animation
+371,jiaxu_skill3_02,Giả Hủ · jiaxu_skill3_02 #002,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill3/002,jiaxu_skill3_02.atlas,jiaxu_skill3_02.spine,2.1.27,13,14,1,animation
+372,jiaxu_skill3_03,Giả Hủ · jiaxu_skill3_03 #003,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill3/003,jiaxu_skill3_03.atlas,jiaxu_skill3_03.spine,2.1.27,7,4,1,animation
+373,jiaxu_skill3_04,Giả Hủ · jiaxu_skill3_04 #004,,effect,Hiệu ứng,Kỹ năng,Giả Hủ,jiaxu_skill3/004,jiaxu_skill3_04.atlas,jiaxu_skill3_04.spine,2.1.27,14,16,1,animation
+374,jiaxue_01,jiaxue_01 #001,,effect,Hiệu ứng,Hiệu ứng khác,-,jiaxue/001,jiaxue_01.atlas,jiaxue_01.spine,2.1.27,25,21,1,animation
+375,jiaxue_02,jiaxue_02 #002,,effect,Hiệu ứng,Hiệu ứng khác,-,jiaxue/002,jiaxue_02.atlas,jiaxue_02.spine,2.1.27,5,3,1,animation
+376,jinfanzei_skill1,Cẩm Phàm Tặc · jinfanzei_skill1,,effect,Hiệu ứng,Kỹ năng,Cẩm Phàm Tặc,jinfanzei_skill1,jinfanzei_skill1.atlas,jinfanzei_skill1.spine,2.1.27,27,25,1,animation
+377,jinfanzei_skill2,Cẩm Phàm Tặc · jinfanzei_skill2,,effect,Hiệu ứng,Kỹ năng,Cẩm Phàm Tặc,jinfanzei_skill2,jinfanzei_skill2.atlas,jinfanzei_skill2.spine,2.1.27,6,5,1,animation
+378,judunbing_phyattack,Cự Thuẫn Binh · judunbing_phyattack,,effect,Hiệu ứng,Đòn đánh,Cự Thuẫn Binh,judunbing_phyattack,judunbing_phyattack.atlas,judunbing_phyattack.spine,2.1.27,5,4,1,animation
+379,judunbing_skill1,Cự Thuẫn Binh · judunbing_skill1,,effect,Hiệu ứng,Kỹ năng,Cự Thuẫn Binh,judunbing_skill1,judunbing_skill1.atlas,judunbing_skill1.spine,2.1.27,18,16,1,animation
+380,juexing_female,juexing_female,,effect,Hiệu ứng,Hiệu ứng khác,-,juexing_female,juexing_female.atlas,juexing_female.spine,2.1.27,17,16,1,animation
+381,lejin_skill1,Nhạc Tiến · lejin_skill1,,effect,Hiệu ứng,Kỹ năng,Nhạc Tiến,lejin_skill1,lejin_skill1.atlas,lejin_skill1.spine,2.1.27,80,68,1,animation
+382,lejin_skill2_1,Nhạc Tiến · lejin_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Nhạc Tiến,lejin_skill2/001,lejin_skill2_1.atlas,lejin_skill2_1.spine,2.1.27,27,18,1,animation
+383,lejin_skill2_2,Nhạc Tiến · lejin_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Nhạc Tiến,lejin_skill2/002,lejin_skill2_2.atlas,lejin_skill2_2.spine,2.1.27,25,27,1,animation
+384,lianyaoshi_phyattack,Luyện Yêu Sư · lianyaoshi_phyattack #001,,effect,Hiệu ứng,Đòn đánh,Luyện Yêu Sư,lianyaoshi_phyattack/001,lianyaoshi_phyattack.atlas,lianyaoshi_phyattack.spine,2.1.27,5,4,1,animation
+385,character_lianyaoshi_1,character_lianyaoshi_1 #002,,effect,Hiệu ứng,Hiệu ứng khác,-,lianyaoshi_phyattack/002,character_lianyaoshi_1.atlas,character_lianyaoshi_1.spine,2.1.27,4,2,1,animation
+386,lianyaoshi_skill1,Luyện Yêu Sư · lianyaoshi_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Luyện Yêu Sư,lianyaoshi_skill1/001,lianyaoshi_skill1.atlas,lianyaoshi_skill1.spine,2.1.27,21,20,1,animation
+387,lianyaoshi_skill1_1,Luyện Yêu Sư · lianyaoshi_skill1_1 #002,,effect,Hiệu ứng,Kỹ năng,Luyện Yêu Sư,lianyaoshi_skill1/002,lianyaoshi_skill1_1.atlas,lianyaoshi_skill1_1.spine,2.1.27,8,7,1,animation
+388,lianyaoshi_skill2_1,Luyện Yêu Sư · lianyaoshi_skill2_1 #002,,effect,Hiệu ứng,Kỹ năng,Luyện Yêu Sư,lianyaoshi_skill2/002,lianyaoshi_skill2_1.atlas,lianyaoshi_skill2_1.spine,2.1.27,12,10,1,animation
+389,liubei_skill1_01,Lưu Bị · liubei_skill1_01 #001,,effect,Hiệu ứng,Kỹ năng,Lưu Bị,liubei_skill1/001,liubei_skill1_01.atlas,liubei_skill1_01.spine,2.1.27,4,3,1,animation
+390,liubei_skill1_02,Lưu Bị · liubei_skill1_02 #002,,effect,Hiệu ứng,Kỹ năng,Lưu Bị,liubei_skill1/002,liubei_skill1_02.atlas,liubei_skill1_02.spine,2.1.27,3,2,1,animation
+391,liubei_skill2_2,Lưu Bị · liubei_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Lưu Bị,liubei_skill2/002,liubei_skill2_2.atlas,liubei_skill2_2.spine,2.1.27,23,13,1,animation
+392,liubei_skill2_3,Lưu Bị · liubei_skill2_3 #003,,effect,Hiệu ứng,Kỹ năng,Lưu Bị,liubei_skill2/003,liubei_skill2_3.atlas,liubei_skill2_3.spine,2.1.27,2,1,1,animation
+393,liubei_skill2_4,Lưu Bị · liubei_skill2_4 #004,,effect,Hiệu ứng,Kỹ năng,Lưu Bị,liubei_skill2/004,liubei_skill2_4.atlas,liubei_skill2_4.spine,2.1.27,25,14,1,animation
+394,liubiao_phyattack,Lưu Biểu · liubiao_phyattack #001,,effect,Hiệu ứng,Đòn đánh,Lưu Biểu,liubiao_phyattack/001,liubiao_phyattack.atlas,liubiao_phyattack.spine,2.1.27,7,6,1,phyattack
+395,liubiao_phyattack_1,Lưu Biểu · liubiao_phyattack_1 #002,,effect,Hiệu ứng,Đòn đánh,Lưu Biểu,liubiao_phyattack/002,liubiao_phyattack_1.atlas,liubiao_phyattack_1.spine,2.1.27,11,10,1,liubiao_phyattack_1
+396,liubiao_skill1,Lưu Biểu · liubiao_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Lưu Biểu,liubiao_skill1/001,liubiao_skill1.atlas,liubiao_skill1.spine,2.1.27,28,27,1,animation
+397,liubiao_skill1_1,Lưu Biểu · liubiao_skill1_1 #002,,effect,Hiệu ứng,Kỹ năng,Lưu Biểu,liubiao_skill1/002,liubiao_skill1_1.atlas,liubiao_skill1_1.spine,2.1.27,5,4,1,animation
+398,liubiao_skill2,Lưu Biểu · liubiao_skill2 #001,,effect,Hiệu ứng,Kỹ năng,Lưu Biểu,liubiao_skill2/001,liubiao_skill2.atlas,liubiao_skill2.spine,2.1.27,7,6,1,animation
+399,liubiao_skill2_1,Lưu Biểu · liubiao_skill2_1 #002,,effect,Hiệu ứng,Kỹ năng,Lưu Biểu,liubiao_skill2/002,liubiao_skill2_1.atlas,liubiao_skill2_1.spine,2.1.27,30,28,1,animation
+400,lusu_phyattack_1,Lỗ Túc · lusu_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Lỗ Túc,lusu_phyattack/001,lusu_phyattack_1.atlas,lusu_phyattack_1.spine,2.1.27,21,18,1,animation
+401,lusu_phyattack_2,Lỗ Túc · lusu_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Lỗ Túc,lusu_phyattack/002,lusu_phyattack_2.atlas,lusu_phyattack_2.spine,2.1.27,25,21,1,animation
+402,lusu_skill1_1,Lỗ Túc · lusu_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Lỗ Túc,lusu_skill1/001,lusu_skill1_1.atlas,lusu_skill1_1.spine,2.1.27,57,50,1,animation
+403,lusu_skill1_2,Lỗ Túc · lusu_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Lỗ Túc,lusu_skill1/002,lusu_skill1_2.atlas,lusu_skill1_2.spine,2.1.27,20,16,1,animation
+404,lusu_skill1_3,Lỗ Túc · lusu_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Lỗ Túc,lusu_skill1/003,lusu_skill1_3.atlas,lusu_skill1_3.spine,2.1.27,20,16,1,animation
+405,lusu_skill2_1,Lỗ Túc · lusu_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Lỗ Túc,lusu_skill2/001,lusu_skill2_1.atlas,lusu_skill2_1.spine,2.1.27,22,19,1,animation
+406,lusu_skill2_2,Lỗ Túc · lusu_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Lỗ Túc,lusu_skill2/002,lusu_skill2_2.atlas,lusu_skill2_2.spine,2.1.27,32,26,1,animation
+407,luxun_phyattack_01,Lục Tốn · luxun_phyattack_01 #001,,effect,Hiệu ứng,Đòn đánh,Lục Tốn,luxun/luxun_phyattack/001,luxun_phyattack_01.atlas,luxun_phyattack_01.spine,2.1.27,8,5,1,animation
+408,luxun_phyattack_02,Lục Tốn · luxun_phyattack_02 #002,,effect,Hiệu ứng,Đòn đánh,Lục Tốn,luxun/luxun_phyattack/002,luxun_phyattack_02.atlas,luxun_phyattack_02.spine,2.1.27,4,1,1,animation
+409,luxun_phyattack_02,Lục Tốn · luxun_phyattack_02 #002,,effect,Hiệu ứng,Đòn đánh,Lục Tốn,luxun/luxun_phyattack/002/002,luxun_phyattack_02.atlas,luxun_phyattack_02.spine,2.1.27,4,1,1,animation
+410,luxun_phyattack_03,Lục Tốn · luxun_phyattack_03 #003,,effect,Hiệu ứng,Đòn đánh,Lục Tốn,luxun/luxun_phyattack/003,luxun_phyattack_03.atlas,luxun_phyattack_03.spine,2.1.27,9,6,1,animation
+411,luxun_skill1_01,Lục Tốn · luxun_skill1_01,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,luxun/luxun_skill1,luxun_skill1_01.atlas,luxun_skill1_01.spine,2.1.27,41,38,1,animation
+412,luxun_skill2_01,Lục Tốn · luxun_skill2_01 #001,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,luxun/luxun_skill2/001,luxun_skill2_01.atlas,luxun_skill2_01.spine,2.1.27,11,7,1,animation
+413,luxun_skill2_02,Lục Tốn · luxun_skill2_02 #002,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,luxun/luxun_skill2/002,luxun_skill2_02.atlas,luxun_skill2_02.spine,2.1.27,11,8,1,animation
+414,luxun_skill2_03,Lục Tốn · luxun_skill2_03 #003,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,luxun/luxun_skill2/003,luxun_skill2_03.atlas,luxun_skill2_03.spine,2.1.27,7,4,1,animation
+415,luxun_skill3_2,Lục Tốn · luxun_skill3_2 #002,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,luxun/luxun_skill3/002,luxun_skill3_2.atlas,luxun_skill3_2.spine,3.6.53,10,7,1,animation
+416,lvbu_phyattack,Lữ Bố · lvbu_phyattack,,effect,Hiệu ứng,Đòn đánh,Lữ Bố,lvbu_phyattack,lvbu_phyattack.atlas,lvbu_phyattack.spine,2.1.27,4,3,1,animation
+417,lvbu_skill1,Lữ Bố · lvbu_skill1,,effect,Hiệu ứng,Kỹ năng,Lữ Bố,lvbu_skill1,lvbu_skill1.atlas,lvbu_skill1.spine,2.1.27,11,15,1,animation
+418,lvbu_skill2,Lữ Bố · lvbu_skill2 #001,,effect,Hiệu ứng,Kỹ năng,Lữ Bố,lvbu_skill2/001,lvbu_skill2.atlas,lvbu_skill2.spine,2.1.27,3,2,1,animation
+419,lvbu_skill2_1,Lữ Bố · lvbu_skill2_1 #002,,effect,Hiệu ứng,Kỹ năng,Lữ Bố,lvbu_skill2/002,lvbu_skill2_1.atlas,lvbu_skill2_1.spine,2.1.27,2,1,1,animation
+420,lvmeng_skill1_1,Lữ Mông · lvmeng_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Lữ Mông,lvmeng_skill1/001,lvmeng_skill1_1.atlas,lvmeng_skill1_1.spine,2.1.27,38,32,1,animation
+421,lvmeng_skill1_3,Lữ Mông · lvmeng_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Lữ Mông,lvmeng_skill1/003,lvmeng_skill1_3.atlas,lvmeng_skill1_3.spine,2.1.27,36,30,1,animation
+422,lvmeng_skill2,Lữ Mông · lvmeng_skill2,,effect,Hiệu ứng,Kỹ năng,Lữ Mông,lvmeng_skill4,lvmeng_skill2.atlas,lvmeng_skill2.spine,2.1.27,27,22,1,animation
+423,lvqilin_phyattack,Lữ Linh Khởi · lvqilin_phyattack,,effect,Hiệu ứng,Đòn đánh,Lữ Linh Khởi,lvqilin_phyattack,lvqilin_phyattack.atlas,lvqilin_phyattack.spine,2.1.27,5,3,1,animation
+424,lvqilin_skill1_1,Lữ Linh Khởi · lvqilin_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Lữ Linh Khởi,lvqilin_skill1/001,lvqilin_skill1_1.atlas,lvqilin_skill1_1.spine,2.1.27,38,32,1,animation
+425,lvqilin_skill1_2,Lữ Linh Khởi · lvqilin_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Lữ Linh Khởi,lvqilin_skill1/002,lvqilin_skill1_2.atlas,lvqilin_skill1_2.spine,2.1.27,13,9,1,animation
+426,lvqilin_skill2_1,Lữ Linh Khởi · lvqilin_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Lữ Linh Khởi,lvqilin_skill2/001,lvqilin_skill2_1.atlas,lvqilin_skill2_1.spine,2.1.27,14,12,1,animation
+427,lvqilin_skill3,Lữ Linh Khởi · lvqilin_skill3,,effect,Hiệu ứng,Kỹ năng,Lữ Linh Khởi,lvqilin_skill3,lvqilin_skill3.atlas,lvqilin_skill3.spine,2.1.27,24,20,1,animation
+428,machao_phyattack,Mã Siêu · machao_phyattack #000,,effect,Hiệu ứng,Đòn đánh,Mã Siêu,machao_phyattack/000,machao_phyattack.atlas,machao_phyattack.spine,2.1.27,7,5,1,animation
+429,machao_skill1,Mã Siêu · machao_skill1 #000,,effect,Hiệu ứng,Kỹ năng,Mã Siêu,machao_skill1/000,machao_skill1.atlas,machao_skill1.spine,2.1.27,24,22,1,animation
+430,machao_skill1_1,Mã Siêu · machao_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Mã Siêu,machao_skill1/001,machao_skill1_1.atlas,machao_skill1_1.spine,2.1.27,2,2,1,animation
+431,machao_skill1_2,Mã Siêu · machao_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Mã Siêu,machao_skill1/002,machao_skill1_2.atlas,machao_skill1_2.spine,2.1.27,4,3,1,animation
+432,machao_skill2,Mã Siêu · machao_skill2,,effect,Hiệu ứng,Kỹ năng,Mã Siêu,machao_skill2,machao_skill2.atlas,machao_skill2.spine,2.1.27,2,1,1,animation
+433,meiyuesaiji_dali1,meiyuesaiji_dali1,,effect,Hiệu ứng,Hiệu ứng khác,-,meiyuesaiji_dali1,meiyuesaiji_dali1.atlas,meiyuesaiji_dali1.spine,2.1.27,34,30,3,enter|exit|loop
+434,meiyuesaiji_hongbao1,meiyuesaiji_hongbao1,,effect,Hiệu ứng,Hiệu ứng khác,-,meiyuesaiji_hongbao1,meiyuesaiji_hongbao1.atlas,meiyuesaiji_hongbao1.spine,2.1.27,24,21,3,enter|exit|loop
+435,meiyuesaiji_s1_banner,meiyuesaiji_s1_banner,,effect,Hiệu ứng,Hiệu ứng khác,-,meiyuesaiji_s1_banner,meiyuesaiji_s1_banner.atlas,meiyuesaiji_s1_banner.spine,2.1.27,21,18,3,enter|exit|loop
+436,menghuo_phyattack,Mạnh Hoạch · menghuo_phyattack,,effect,Hiệu ứng,Đòn đánh,Mạnh Hoạch,menghuo_phyattack,menghuo_phyattack.atlas,menghuo_phyattack.spine,2.1.27,9,8,1,animation
+437,menghuo_skill1,Mạnh Hoạch · menghuo_skill1,,effect,Hiệu ứng,Kỹ năng,Mạnh Hoạch,menghuo_skill1,menghuo_skill1.atlas,menghuo_skill1.spine,2.1.27,25,24,1,animation
+438,moushi_skill1,Mưu Sĩ · moushi_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Mưu Sĩ,moushi_skill1/001,moushi_skill1.atlas,moushi_skill1.spine,2.1.27,6,5,1,animation
+439,moushi_skill1_2,Mưu Sĩ · moushi_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Mưu Sĩ,moushi_skill1/002,moushi_skill1_2.atlas,moushi_skill1_2.spine,2.1.27,6,2,1,animation
+440,moushi_skill2,Mưu Sĩ · moushi_skill2,,effect,Hiệu ứng,Kỹ năng,Mưu Sĩ,moushi_skill2,moushi_skill2.atlas,moushi_skill2.spine,2.1.27,6,5,1,animation
+441,moushi_skill3,Mưu Sĩ · moushi_skill3,,effect,Hiệu ứng,Kỹ năng,Mưu Sĩ,moushi_skill3,moushi_skill3.atlas,moushi_skill3.spine,2.1.27,6,5,1,animation
+442,muniuliuma_phyattack,Mộc Ngưu Lưu Mã · muniuliuma_phyattack,,effect,Hiệu ứng,Đòn đánh,Mộc Ngưu Lưu Mã,muniuliuma_phyattack,muniuliuma_phyattack.atlas,muniuliuma_phyattack.spine,2.1.27,5,5,1,animation
+443,muniuliuma_skill1,Mộc Ngưu Lưu Mã · muniuliuma_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Mộc Ngưu Lưu Mã,muniuliuma_skill1/001,muniuliuma_skill1.atlas,muniuliuma_skill1.spine,2.1.27,34,33,1,animation
+444,muniuliuma_skill1_1,Mộc Ngưu Lưu Mã · muniuliuma_skill1_1 #002,,effect,Hiệu ứng,Kỹ năng,Mộc Ngưu Lưu Mã,muniuliuma_skill1/002,muniuliuma_skill1_1.atlas,muniuliuma_skill1_1.spine,2.1.27,21,20,1,animation
+445,nanhuacun_01,nanhuacun_01,,effect,Hiệu ứng,Hiệu ứng khác,-,nanhuacun_01,nanhuacun_01.atlas,nanhuacun_01.spine,2.1.27,39,27,3,enter_lose|enter_win|loop
+446,nubing_skill1,Nỗ Binh · nubing_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Nỗ Binh,nubing_skill1/001,nubing_skill1.atlas,nubing_skill1.spine,2.1.27,59,32,1,animation
+447,nubing_skill1_2,Nỗ Binh · nubing_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Nỗ Binh,nubing_skill1/002,nubing_skill1_2.atlas,nubing_skill1_2.spine,2.1.27,12,8,1,animation
+448,nupao_skill1,Nỗ Pháo · nupao_skill1 #000,,effect,Hiệu ứng,Kỹ năng,Nỗ Pháo,nupao_skill1/000,nupao_skill1.atlas,nupao_skill1.spine,2.1.27,17,15,1,skill1
+449,nupao_skill1_1,Nỗ Pháo · nupao_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Nỗ Pháo,nupao_skill1/001,nupao_skill1_1.atlas,nupao_skill1_1.spine,2.1.27,9,5,1,animation
+450,pangde_skill1_1,Bàng Đức · pangde_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Bàng Đức,pangde_skill1/001,pangde_skill1_1.atlas,pangde_skill1_1.spine,2.1.27,142,72,1,animation
+451,pangde_skill1_2,Bàng Đức · pangde_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Bàng Đức,pangde_skill1/002,pangde_skill1_2.atlas,pangde_skill1_2.spine,2.1.27,8,3,1,animation
+452,pangde_skill2,Bàng Đức · pangde_skill2,,effect,Hiệu ứng,Kỹ năng,Bàng Đức,pangde_skill2,pangde_skill2.atlas,pangde_skill2.spine,2.1.27,18,32,1,animation
+453,pangde_skill4,Bàng Đức · pangde_skill4,,effect,Hiệu ứng,Kỹ năng,Bàng Đức,pangde_skill4,pangde_skill4.atlas,pangde_skill4.spine,2.1.27,41,20,1,animation
+454,pangtong_phyattack,Bàng Thống · pangtong_phyattack,,effect,Hiệu ứng,Đòn đánh,Bàng Thống,pangtong_phyattack,pangtong_phyattack.atlas,pangtong_phyattack.spine,2.1.27,24,20,1,animation
+455,pangtong_skill1_1,Bàng Thống · pangtong_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Bàng Thống,pangtong_skill1/001,pangtong_skill1_1.atlas,pangtong_skill1_1.spine,2.1.27,53,47,1,animation
+456,pangtong_skill1_2,Bàng Thống · pangtong_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Bàng Thống,pangtong_skill1/002,pangtong_skill1_2.atlas,pangtong_skill1_2.spine,2.1.27,28,24,1,animation
+457,pangtong_skill2_1,Bàng Thống · pangtong_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Bàng Thống,pangtong_skill2/001,pangtong_skill2_1.atlas,pangtong_skill2_1.spine,2.1.27,14,11,1,animation
+458,pangtong_skill2_2,Bàng Thống · pangtong_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Bàng Thống,pangtong_skill2/002,pangtong_skill2_2.atlas,pangtong_skill2_2.spine,2.1.27,30,25,1,animation
+459,piliche_phyattack,Phích Lịch Xa · piliche_phyattack #001,,effect,Hiệu ứng,Đòn đánh,Phích Lịch Xa,piliche_phyattack/001,piliche_phyattack.atlas,piliche_phyattack.spine,2.1.27,3,2,1,animation
+460,piliche_skill1,Phích Lịch Xa · piliche_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Phích Lịch Xa,piliche_skiil1/001,piliche_skill1.atlas,piliche_skill1.spine,2.1.27,21,19,1,animation
+461,piliche_skill3,Phích Lịch Xa · piliche_skill3 #001,,effect,Hiệu ứng,Kỹ năng,Phích Lịch Xa,piliche_skill3/001,piliche_skill3.atlas,piliche_skill3.spine,2.1.27,10,9,1,animation
+462,piliche_skill3_1,Phích Lịch Xa · piliche_skill3_1 #002,,effect,Hiệu ứng,Kỹ năng,Phích Lịch Xa,piliche_skill3/002,piliche_skill3_1.atlas,piliche_skill3_1.spine,2.1.27,15,13,1,animation
+463,qiangqibing_skill1,Thương Kỵ Binh · qiangqibing_skill1,,effect,Hiệu ứng,Kỹ năng,Thương Kỵ Binh,qiangqibing_skill1,qiangqibing_skill1.atlas,qiangqibing_skill1.spine,2.1.27,34,24,1,animation
+464,caocao_skill1_2,Tào Tháo · caocao_skill1_2,,effect,Hiệu ứng,Kỹ năng,Tào Tháo,role/caocao/skill1,caocao_skill1_2.atlas,caocao_skill1_2.spine,2.1.27,17,14,1,animation
+465,caocao_skill2,Tào Tháo · caocao_skill2,,effect,Hiệu ứng,Kỹ năng,Tào Tháo,role/caocao/skill2,caocao_skill2.atlas,caocao_skill2.spine,2.1.27,37,28,1,animation
+466,caocao_skill3_2,Tào Tháo · caocao_skill3_2,,effect,Hiệu ứng,Kỹ năng,Tào Tháo,role/caocao/skill3,caocao_skill3_2.atlas,caocao_skill3_2.spine,2.1.27,19,18,1,animation
+467,caopi_qizi,Tào Phi · caopi_qizi,,effect,Hiệu ứng,Kỹ năng,Tào Phi,role/caopi/qizi,caopi_qizi.atlas,caopi_qizi.spine,2.1.27,19,17,6,enter_bai|enter_hei|exit_bai|exit_hei|loop_bai|loop_hei
+468,caopi_phyattack_01,Tào Phi · caopi_phyattack_01,,effect,Hiệu ứng,Đòn đánh,Tào Phi,role/caopi/skill0,caopi_phyattack_01.atlas,caopi_phyattack_01.spine,2.1.27,19,16,1,animation
+469,caopi_skill1_01,Tào Phi · caopi_skill1_01 #001,,effect,Hiệu ứng,Kỹ năng,Tào Phi,role/caopi/skill1/001,caopi_skill1_01.atlas,caopi_skill1_01.spine,2.1.27,15,12,1,animation
+470,caopi_skill1_02,Tào Phi · caopi_skill1_02 #002,,effect,Hiệu ứng,Kỹ năng,Tào Phi,role/caopi/skill1/002,caopi_skill1_02.atlas,caopi_skill1_02.spine,2.1.27,10,7,1,animation
+471,dianwei_2_phyattack_1,Điển Vi · dianwei_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Điển Vi,role/dianwei_2/skill0/001,dianwei_2_phyattack_1.atlas,dianwei_2_phyattack_1.spine,2.1.27,17,14,1,animation
+472,dianwei_2_phyattack_2,Điển Vi · dianwei_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Điển Vi,role/dianwei_2/skill0/002,dianwei_2_phyattack_2.atlas,dianwei_2_phyattack_2.spine,2.1.27,5,3,1,animation
+473,dianwei_2_phyattack_3,Điển Vi · dianwei_2_phyattack_3 #003,,effect,Hiệu ứng,Đòn đánh,Điển Vi,role/dianwei_2/skill0/003,dianwei_2_phyattack_3.atlas,dianwei_2_phyattack_3.spine,2.1.27,6,5,1,animation
+474,dianwei_2_skill1,Điển Vi · dianwei_2_skill1,,effect,Hiệu ứng,Kỹ năng,Điển Vi,role/dianwei_2/skill1,dianwei_2_skill1.atlas,dianwei_2_skill1.spine,2.1.27,38,34,1,animation
+475,dianwei_2_skill2,Điển Vi · dianwei_2_skill2,,effect,Hiệu ứng,Kỹ năng,Điển Vi,role/dianwei_2/skill2,dianwei_2_skill2.atlas,dianwei_2_skill2.spine,2.1.27,19,17,1,animation
+476,dianwei_2_skill3,Điển Vi · dianwei_2_skill3,,effect,Hiệu ứng,Kỹ năng,Điển Vi,role/dianwei_2/skill3,dianwei_2_skill3.atlas,dianwei_2_skill3.spine,2.1.27,16,13,1,animation
+477,dianwei_2_skill4,Điển Vi · dianwei_2_skill4,,effect,Hiệu ứng,Kỹ năng,Điển Vi,role/dianwei_2/skill4,dianwei_2_skill4.atlas,dianwei_2_skill4.spine,2.1.27,15,14,1,animation
+478,dongbai_effect1_1,Đổng Bạch · dongbai_effect1_1,,effect,Hiệu ứng,Kỹ năng,Đổng Bạch,role/dongbai/dongbai_effect1_1,dongbai_effect1_1.atlas,dongbai_effect1_1.spine,2.1.27,5,2,1,animation
+479,dongbai_effect2_1,Đổng Bạch · dongbai_effect2_1,,effect,Hiệu ứng,Kỹ năng,Đổng Bạch,role/dongbai/dongbai_effect2_1,dongbai_effect2_1.atlas,dongbai_effect2_1.spine,2.1.27,6,3,1,animation
+480,dongzhuo_sp_effect1_1,Đổng Trác · dongzhuo_sp_effect1_1 #001,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/idle/001,dongzhuo_sp_effect1_1.atlas,dongzhuo_sp_effect1_1.spine,2.1.27,6,5,1,animation
+481,dongzhuo_sp_effect2_1,Đổng Trác · dongzhuo_sp_effect2_1 #002,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/idle/002,dongzhuo_sp_effect2_1.atlas,dongzhuo_sp_effect2_1.spine,2.1.27,10,9,1,animation
+482,dongzhuo_sp_skill0_1,Đổng Trác · dongzhuo_sp_skill0_1 #001,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/skill0/001,dongzhuo_sp_skill0_1.atlas,dongzhuo_sp_skill0_1.spine,2.1.27,37,35,1,animation
+483,dongzhuo_sp_skill0_2,Đổng Trác · dongzhuo_sp_skill0_2 #002,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/skill0/002,dongzhuo_sp_skill0_2.atlas,dongzhuo_sp_skill0_2.spine,2.1.27,4,2,1,animation
+484,dongzhuo_sp_skill1_1,Đổng Trác · dongzhuo_sp_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/skill1/001,dongzhuo_sp_skill1_1.atlas,dongzhuo_sp_skill1_1.spine,2.1.27,29,27,1,animation
+485,dongzhuo_sp_skill1_2,Đổng Trác · dongzhuo_sp_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/skill1/002,dongzhuo_sp_skill1_2.atlas,dongzhuo_sp_skill1_2.spine,2.1.27,35,33,1,animation
+486,dongzhuo_sp_skill2_1,Đổng Trác · dongzhuo_sp_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/skill2/001,dongzhuo_sp_skill2_1.atlas,dongzhuo_sp_skill2_1.spine,2.1.27,23,21,1,animation
+487,dongzhuo_sp_skill3,Đổng Trác · dongzhuo_sp_skill3,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/skill3,dongzhuo_sp_skill3.atlas,dongzhuo_sp_skill3.spine,2.1.27,16,15,1,animation
+488,dongzhuo_sp_skill4_1,Đổng Trác · dongzhuo_sp_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/skill4/001,dongzhuo_sp_skill4_1.atlas,dongzhuo_sp_skill4_1.spine,2.1.27,25,23,1,animation
+489,dongzhuo_sp_skill4_2,Đổng Trác · dongzhuo_sp_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Đổng Trác,role/dongzhuo_sp/skill4/002,dongzhuo_sp_skill4_2.atlas,dongzhuo_sp_skill4_2.spine,2.1.27,20,19,1,animation
+490,gongsunzan_2_phyattack1_1,Công Tôn Toản · gongsunzan_2_phyattack1_1 #001,,effect,Hiệu ứng,Đòn đánh,Công Tôn Toản,role/gongsunzan_2/skill0/001,gongsunzan_2_phyattack1_1.atlas,gongsunzan_2_phyattack1_1.spine,2.1.27,17,14,1,animation
+491,gongsunzan_2_phyattack1_2,Công Tôn Toản · gongsunzan_2_phyattack1_2 #002,,effect,Hiệu ứng,Đòn đánh,Công Tôn Toản,role/gongsunzan_2/skill0/002,gongsunzan_2_phyattack1_2.atlas,gongsunzan_2_phyattack1_2.spine,2.1.27,7,6,1,animation
+492,gongsunzan_2_phyattack1_3,Công Tôn Toản · gongsunzan_2_phyattack1_3 #003,,effect,Hiệu ứng,Đòn đánh,Công Tôn Toản,role/gongsunzan_2/skill0/003,gongsunzan_2_phyattack1_3.atlas,gongsunzan_2_phyattack1_3.spine,2.1.27,14,13,1,animation
+493,gongsunzan_2_skill1_1,Công Tôn Toản · gongsunzan_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Công Tôn Toản,role/gongsunzan_2/skill1/001,gongsunzan_2_skill1_1.atlas,gongsunzan_2_skill1_1.spine,2.1.27,19,16,1,animation
+494,gongsunzan_2_skill1_2,Công Tôn Toản · gongsunzan_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Công Tôn Toản,role/gongsunzan_2/skill1/002,gongsunzan_2_skill1_2.atlas,gongsunzan_2_skill1_2.spine,2.1.27,6,5,1,animation
+495,huangyueying_2_phyattack_1,Hoàng Nguyệt Anh · huangyueying_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Hoàng Nguyệt Anh,role/huangyueying_2/skill0/001,huangyueying_2_phyattack_1.atlas,huangyueying_2_phyattack_1.spine,2.1.27,17,14,1,animation
+496,huangyueying_2_phyattack_2,Hoàng Nguyệt Anh · huangyueying_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Hoàng Nguyệt Anh,role/huangyueying_2/skill0/002,huangyueying_2_phyattack_2.atlas,huangyueying_2_phyattack_2.spine,2.1.27,2,2,1,animation
+497,huangyueying_2_phyattack_3,Hoàng Nguyệt Anh · huangyueying_2_phyattack_3 #003,,effect,Hiệu ứng,Đòn đánh,Hoàng Nguyệt Anh,role/huangyueying_2/skill0/003,huangyueying_2_phyattack_3.atlas,huangyueying_2_phyattack_3.spine,2.1.27,9,7,1,animation
+498,huangyueying_2_skill1_1,Hoàng Nguyệt Anh · huangyueying_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,role/huangyueying_2/skill1/001,huangyueying_2_skill1_1.atlas,huangyueying_2_skill1_1.spine,2.1.27,32,29,1,animation
+499,huangyueying_2_skill1_2,Hoàng Nguyệt Anh · huangyueying_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,role/huangyueying_2/skill1/002,huangyueying_2_skill1_2.atlas,huangyueying_2_skill1_2.spine,2.1.27,8,7,1,animation
+500,huangyueying_2_skill1_3,Hoàng Nguyệt Anh · huangyueying_2_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,role/huangyueying_2/skill1/003,huangyueying_2_skill1_3.atlas,huangyueying_2_skill1_3.spine,2.1.27,27,24,1,animation
+501,huangyueying_2_skill2_1,Hoàng Nguyệt Anh · huangyueying_2_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,role/huangyueying_2/skill2/001,huangyueying_2_skill2_1.atlas,huangyueying_2_skill2_1.spine,2.1.27,9,7,1,animation
+502,huangyueying_2_skill2_2,Hoàng Nguyệt Anh · huangyueying_2_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,role/huangyueying_2/skill2/002,huangyueying_2_skill2_2.atlas,huangyueying_2_skill2_2.spine,2.1.27,11,9,1,animation
+503,huangyueying_2_skill4,Hoàng Nguyệt Anh · huangyueying_2_skill4,,effect,Hiệu ứng,Kỹ năng,Hoàng Nguyệt Anh,role/huangyueying_2/skill4,huangyueying_2_skill4.atlas,huangyueying_2_skill4.spine,2.1.27,15,13,1,animation
+504,liuchan_effect1_1,Lưu Thiện · liuchan_effect1_1,,effect,Hiệu ứng,Kỹ năng,Lưu Thiện,role/liuchan/liuchan_effect1_1,liuchan_effect1_1.atlas,liuchan_effect1_1.spine,2.1.27,6,3,1,animation
+505,liuchan_effect2_1,Lưu Thiện · liuchan_effect2_1,,effect,Hiệu ứng,Kỹ năng,Lưu Thiện,role/liuchan/liuchan_effect2_1,liuchan_effect2_1.atlas,liuchan_effect2_1.spine,2.1.27,6,3,1,animation
+506,liuchan_phyattack_01,Lưu Thiện · liuchan_phyattack_01 #001,,effect,Hiệu ứng,Đòn đánh,Lưu Thiện,role/liushan/skill0/001,liuchan_phyattack_01.atlas,liuchan_phyattack_01.spine,2.1.27,8,5,1,animation
+507,liuchan_phyattack_02,Lưu Thiện · liuchan_phyattack_02 #002,,effect,Hiệu ứng,Đòn đánh,Lưu Thiện,role/liushan/skill0/002,liuchan_phyattack_02.atlas,liuchan_phyattack_02.spine,2.1.27,10,7,1,animation
+508,liuchan_skill1_07,Lưu Thiện · liuchan_skill1_07 #001,,effect,Hiệu ứng,Kỹ năng,Lưu Thiện,role/liushan/skill1/001,liuchan_skill1_07.atlas,liuchan_skill1_07.spine,2.1.27,15,11,1,animation
+509,liuchan_skill1_08,Lưu Thiện · liuchan_skill1_08 #002,,effect,Hiệu ứng,Kỹ năng,Lưu Thiện,role/liushan/skill1/002,liuchan_skill1_08.atlas,liuchan_skill1_08.spine,2.1.27,7,4,1,animation
+510,luxun_2_phyattack_1,Lục Tốn · luxun_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Lục Tốn,role/luxun_2/skill0/001,luxun_2_phyattack_1.atlas,luxun_2_phyattack_1.spine,2.1.27,14,13,1,animation
+511,luxun_2_phyattack_2,Lục Tốn · luxun_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Lục Tốn,role/luxun_2/skill0/002,luxun_2_phyattack_2.atlas,luxun_2_phyattack_2.spine,2.1.27,17,16,1,animation
+512,luxun_2_phyattack_3,Lục Tốn · luxun_2_phyattack_3 #003,,effect,Hiệu ứng,Đòn đánh,Lục Tốn,role/luxun_2/skill0/003,luxun_2_phyattack_3.atlas,luxun_2_phyattack_3.spine,2.1.27,14,12,1,animation
+513,luxun_2_skill1_1,Lục Tốn · luxun_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,role/luxun_2/skill1/001,luxun_2_skill1_1.atlas,luxun_2_skill1_1.spine,2.1.27,25,22,1,animation
+514,luxun_2_skill1_2,Lục Tốn · luxun_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,role/luxun_2/skill1/002,luxun_2_skill1_2.atlas,luxun_2_skill1_2.spine,2.1.27,126,118,1,animation
+515,luxun_2_skill2,Lục Tốn · luxun_2_skill2,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,role/luxun_2/skill2,luxun_2_skill2.atlas,luxun_2_skill2.spine,2.1.27,24,21,1,animation
+516,luxun_2_skill3,Lục Tốn · luxun_2_skill3,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,role/luxun_2/skill3,luxun_2_skill3.atlas,luxun_2_skill3.spine,2.1.27,17,15,1,animation
+517,luxun_2_skill4_1,Lục Tốn · luxun_2_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,role/luxun_2/skill4/001,luxun_2_skill4_1.atlas,luxun_2_skill4_1.spine,2.1.27,17,15,1,animation
+518,luxun_2_skill4_2,Lục Tốn · luxun_2_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Lục Tốn,role/luxun_2/skill4/002,luxun_2_skill4_2.atlas,luxun_2_skill4_2.spine,2.1.27,4,2,1,animation
+519,lvbu_3_skill2_01,Lữ Bố · lvbu_3_skill2_01,,effect,Hiệu ứng,Kỹ năng,Lữ Bố,role/lvbu/lvbu_3_skill2_01,lvbu_3_skill2_01.atlas,lvbu_3_skill2_01.spine,2.1.27,5,2,1,animation
+520,lvbu_3_skill2_02,Lữ Bố · lvbu_3_skill2_02,,effect,Hiệu ứng,Kỹ năng,Lữ Bố,role/lvbu/lvbu_3_skill2_02,lvbu_3_skill2_02.atlas,lvbu_3_skill2_02.spine,2.1.27,10,7,1,animation
+521,lvbu_3effect1_1,Lữ Bố · lvbu_3effect1_1,,effect,Hiệu ứng,Kỹ năng,Lữ Bố,role/lvbu/lvbu_3effect1_1,lvbu_3effect1_1.atlas,lvbu_3effect1_1.spine,2.1.27,4,1,1,animation
+522,lvbu_3effect2_1,Lữ Bố · lvbu_3effect2_1,,effect,Hiệu ứng,Kỹ năng,Lữ Bố,role/lvbu/lvbu_3effect2_1,lvbu_3effect2_1.atlas,lvbu_3effect2_1.spine,2.1.27,11,8,1,animation
+523,simayi_2_phyattack_1,Tư Mã Ý · simayi_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Tư Mã Ý,role/simayi_2/skill0/001,simayi_2_phyattack_1.atlas,simayi_2_phyattack_1.spine,2.1.27,22,19,1,animation
+524,simayi_2_phyattack_2,Tư Mã Ý · simayi_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Tư Mã Ý,role/simayi_2/skill0/002,simayi_2_phyattack_2.atlas,simayi_2_phyattack_2.spine,2.1.27,18,16,1,animation
+525,simayi_2_skill1_1,Tư Mã Ý · simayi_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,role/simayi_2/skill1/001,simayi_2_skill1_1.atlas,simayi_2_skill1_1.spine,2.1.27,15,13,1,animation
+526,simayi_2_skill1_2,Tư Mã Ý · simayi_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,role/simayi_2/skill1/002,simayi_2_skill1_2.atlas,simayi_2_skill1_2.spine,2.1.27,36,33,1,animation
+527,simayi_2_skill1_3,Tư Mã Ý · simayi_2_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,role/simayi_2/skill1/003,simayi_2_skill1_3.atlas,simayi_2_skill1_3.spine,2.1.27,15,13,1,animation
+528,simayi_2_skill2_1,Tư Mã Ý · simayi_2_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,role/simayi_2/skill2/001,simayi_2_skill2_1.atlas,simayi_2_skill2_1.spine,2.1.27,10,8,1,animation
+529,simayi_2_skill2_2,Tư Mã Ý · simayi_2_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,role/simayi_2/skill2/002,simayi_2_skill2_2.atlas,simayi_2_skill2_2.spine,2.1.27,14,12,1,animation
+530,simayi_2_skill2_3,Tư Mã Ý · simayi_2_skill2_3 #003,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,role/simayi_2/skill2/003,simayi_2_skill2_3.atlas,simayi_2_skill2_3.spine,2.1.27,22,18,1,animation
+531,simayi_2_skill2_4,Tư Mã Ý · simayi_2_skill2_4 #004,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,role/simayi_2/skill2/004,simayi_2_skill2_4.atlas,simayi_2_skill2_4.spine,2.1.27,29,26,1,animation
+532,sunjian_2_phyattack_1,Tôn Kiên · sunjian_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Tôn Kiên,role/sunjian_2/skill0/001,sunjian_2_phyattack_1.atlas,sunjian_2_phyattack_1.spine,2.1.27,25,21,1,animation
+533,sunjian_2_phyattack_2,Tôn Kiên · sunjian_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Tôn Kiên,role/sunjian_2/skill0/002,sunjian_2_phyattack_2.atlas,sunjian_2_phyattack_2.spine,2.1.27,9,7,1,animation
+534,sunjian_2_skill1_1,Tôn Kiên · sunjian_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tôn Kiên,role/sunjian_2/skill1/001,sunjian_2_skill1_1.atlas,sunjian_2_skill1_1.spine,2.1.27,18,15,1,animation
+535,sunjian_2_skill1_2,Tôn Kiên · sunjian_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tôn Kiên,role/sunjian_2/skill1/002,sunjian_2_skill1_2.atlas,sunjian_2_skill1_2.spine,2.1.27,20,16,1,animation
+536,sunjian_2_skill2,Tôn Kiên · sunjian_2_skill2,,effect,Hiệu ứng,Kỹ năng,Tôn Kiên,role/sunjian_2/skill2,sunjian_2_skill2.atlas,sunjian_2_skill2.spine,2.1.27,14,10,1,animation
+537,taishici_2_phyattack_1,Thái Sử Từ · taishici_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Thái Sử Từ,role/taishici_2/skill0/001,taishici_2_phyattack_1.atlas,taishici_2_phyattack_1.spine,2.1.27,10,9,1,animation
+538,taishici_2_phyattack_2,Thái Sử Từ · taishici_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Thái Sử Từ,role/taishici_2/skill0/002,taishici_2_phyattack_2.atlas,taishici_2_phyattack_2.spine,2.1.27,5,3,1,animation
+539,taishici_2_phyattack_3,Thái Sử Từ · taishici_2_phyattack_3 #003,,effect,Hiệu ứng,Đòn đánh,Thái Sử Từ,role/taishici_2/skill0/003,taishici_2_phyattack_3.atlas,taishici_2_phyattack_3.spine,2.1.27,12,10,1,animation
+540,taishici_2_skill1,Thái Sử Từ · taishici_2_skill1,,effect,Hiệu ứng,Kỹ năng,Thái Sử Từ,role/taishici_2/skill1,taishici_2_skill1.atlas,taishici_2_skill1.spine,2.1.27,31,30,1,animation
+541,taishici_2_skill2,Thái Sử Từ · taishici_2_skill2,,effect,Hiệu ứng,Kỹ năng,Thái Sử Từ,role/taishici_2/skill2,taishici_2_skill2.atlas,taishici_2_skill2.spine,2.1.27,31,27,1,animation
+542,taishici_2_skill4,Thái Sử Từ · taishici_2_skill4,,effect,Hiệu ứng,Kỹ năng,Thái Sử Từ,role/taishici_2/skill4,taishici_2_skill4.atlas,taishici_2_skill4.spine,2.1.27,20,17,1,animation
+543,xiahouchun_2_phyattack_1,Hạ Hầu Đôn · xiahouchun_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Hạ Hầu Đôn,role/xiahouchun_2/skill0/001,xiahouchun_2_phyattack_1.atlas,xiahouchun_2_phyattack_1.spine,2.1.27,10,9,1,animation
+544,xiahouchun_2_phyattack_2,Hạ Hầu Đôn · xiahouchun_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Hạ Hầu Đôn,role/xiahouchun_2/skill0/002,xiahouchun_2_phyattack_2.atlas,xiahouchun_2_phyattack_2.spine,2.1.27,10,9,1,animation
+545,xiahouchun_2_skill1,Hạ Hầu Đôn · xiahouchun_2_skill1,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Đôn,role/xiahouchun_2/skill1,xiahouchun_2_skill1.atlas,xiahouchun_2_skill1.spine,2.1.27,24,21,1,animation
+546,xiahouchun_2_skill2,Hạ Hầu Đôn · xiahouchun_2_skill2,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Đôn,role/xiahouchun_2/skill2,xiahouchun_2_skill2.atlas,xiahouchun_2_skill2.spine,2.1.27,13,11,1,animation
+547,xiahouchun_2_skill3,Hạ Hầu Đôn · xiahouchun_2_skill3,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Đôn,role/xiahouchun_2/skill3,xiahouchun_2_skill3.atlas,xiahouchun_2_skill3.spine,2.1.27,13,11,1,animation
+548,xiahouchun_2_skill5,Hạ Hầu Đôn · xiahouchun_2_skill5,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Đôn,role/xiahouchun_2/skill5,xiahouchun_2_skill5.atlas,xiahouchun_2_skill5.spine,2.1.27,16,14,3,enter|exit|loop
+549,xuchu_2_phyattack_1,Hứa Chử · xuchu_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Hứa Chử,role/xuchu_2/skill0/001,xuchu_2_phyattack_1.atlas,xuchu_2_phyattack_1.spine,2.1.27,13,12,1,animation
+550,xuchu_2_phyattack_2,Hứa Chử · xuchu_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Hứa Chử,role/xuchu_2/skill0/002,xuchu_2_phyattack_2.atlas,xuchu_2_phyattack_2.spine,2.1.27,7,6,1,animation
+551,xuchu_2_skill1,Hứa Chử · xuchu_2_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Hứa Chử,role/xuchu_2/skill1/001,xuchu_2_skill1.atlas,xuchu_2_skill1.spine,2.1.27,28,25,1,animation
+552,xuchu_2_skill2,Hứa Chử · xuchu_2_skill2,,effect,Hiệu ứng,Kỹ năng,Hứa Chử,role/xuchu_2/skill2,xuchu_2_skill2.atlas,xuchu_2_skill2.spine,2.1.27,15,14,1,animation
+553,xuchu_2_skill4,Hứa Chử · xuchu_2_skill4,,effect,Hiệu ứng,Kỹ năng,Hứa Chử,role/xuchu_2/skill4,xuchu_2_skill4.atlas,xuchu_2_skill4.spine,2.1.27,14,12,1,animation
+554,yuji_2_phyattack_1,Vu Cát · yuji_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Vu Cát,role/yuji_2/skill0/001,yuji_2_phyattack_1.atlas,yuji_2_phyattack_1.spine,2.1.27,13,9,1,animation
+555,yuji_2_phyattack_2,Vu Cát · yuji_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Vu Cát,role/yuji_2/skill0/002,yuji_2_phyattack_2.atlas,yuji_2_phyattack_2.spine,2.1.27,5,3,1,animation
+556,yuji_2_phyattack_3,Vu Cát · yuji_2_phyattack_3 #003,,effect,Hiệu ứng,Đòn đánh,Vu Cát,role/yuji_2/skill0/003,yuji_2_phyattack_3.atlas,yuji_2_phyattack_3.spine,2.1.27,14,11,1,animation
+557,yuji_2_skill1_1,Vu Cát · yuji_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Vu Cát,role/yuji_2/skill1/001,yuji_2_skill1_1.atlas,yuji_2_skill1_1.spine,2.1.27,22,19,1,animation
+558,yuji_2_skill1_2,Vu Cát · yuji_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Vu Cát,role/yuji_2/skill1/002,yuji_2_skill1_2.atlas,yuji_2_skill1_2.spine,2.1.27,35,31,1,animation
+559,yuji_2_skill2_1,Vu Cát · yuji_2_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Vu Cát,role/yuji_2/skill2/001,yuji_2_skill2_1.atlas,yuji_2_skill2_1.spine,2.1.27,22,19,1,animation
+560,yuji_2_skill2_2,Vu Cát · yuji_2_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Vu Cát,role/yuji_2/skill2/002,yuji_2_skill2_2.atlas,yuji_2_skill2_2.spine,2.1.27,35,30,1,animation
+561,yuji_2_skill3_1,Vu Cát · yuji_2_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,Vu Cát,role/yuji_2/skill3/001,yuji_2_skill3_1.atlas,yuji_2_skill3_1.spine,2.1.27,19,15,1,animation
+562,yuji_2_skill4,Vu Cát · yuji_2_skill4,,effect,Hiệu ứng,Kỹ năng,Vu Cát,role/yuji_2/skill4,yuji_2_skill4.atlas,yuji_2_skill4.spine,2.1.27,13,11,1,animation
+563,zhangfei_2_phyattack_1,Trương Phi · zhangfei_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Trương Phi,role/zhangfei_2/skill0/001,zhangfei_2_phyattack_1.atlas,zhangfei_2_phyattack_1.spine,2.1.27,12,9,1,animation
+564,zhangfei_2_phyattack_2,Trương Phi · zhangfei_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Trương Phi,role/zhangfei_2/skill0/002,zhangfei_2_phyattack_2.atlas,zhangfei_2_phyattack_2.spine,2.1.27,4,4,1,animation
+565,zhangfei_2_phyattack_3,Trương Phi · zhangfei_2_phyattack_3 #003,,effect,Hiệu ứng,Đòn đánh,Trương Phi,role/zhangfei_2/skill0/003,zhangfei_2_phyattack_3.atlas,zhangfei_2_phyattack_3.spine,2.1.27,11,10,1,animation
+566,zhangfei_2_skill1_1,Trương Phi · zhangfei_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Phi,role/zhangfei_2/skill1/001,zhangfei_2_skill1_1.atlas,zhangfei_2_skill1_1.spine,2.1.27,23,21,1,animation
+567,zhangfei_2_skill1_2,Trương Phi · zhangfei_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Phi,role/zhangfei_2/skill1/002,zhangfei_2_skill1_2.atlas,zhangfei_2_skill1_2.spine,2.1.27,27,25,1,animation
+568,zhangfei_2_skill2,Trương Phi · zhangfei_2_skill2,,effect,Hiệu ứng,Kỹ năng,Trương Phi,role/zhangfei_2/skill2,zhangfei_2_skill2.atlas,zhangfei_2_skill2.spine,2.1.27,17,14,1,animation
+569,zhangfei_2_skill4,Trương Phi · zhangfei_2_skill4,,effect,Hiệu ứng,Kỹ năng,Trương Phi,role/zhangfei_2/skill4,zhangfei_2_skill4.atlas,zhangfei_2_skill4.spine,2.1.27,13,11,1,animation
+570,zhangliao_sp_effect1_1,Trương Liêu · zhangliao_sp_effect1_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/idle/001,zhangliao_sp_effect1_1.atlas,zhangliao_sp_effect1_1.spine,2.1.27,9,8,1,animation
+571,zhangliao_sp_effect2_1,Trương Liêu · zhangliao_sp_effect2_1 #002,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/idle/002,zhangliao_sp_effect2_1.atlas,zhangliao_sp_effect2_1.spine,2.1.27,8,6,1,animation
+572,zhangliao_sp_skill0_1,Trương Liêu · zhangliao_sp_skill0_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/skill0/001,zhangliao_sp_skill0_1.atlas,zhangliao_sp_skill0_1.spine,2.1.27,20,18,1,animation
+573,zhangliao_sp_skill0_2,Trương Liêu · zhangliao_sp_skill0_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/skill0/002,zhangliao_sp_skill0_2.atlas,zhangliao_sp_skill0_2.spine,2.1.27,10,9,1,animation
+574,zhangliao_sp_skill1_1,Trương Liêu · zhangliao_sp_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/skill1/001,zhangliao_sp_skill1_1.atlas,zhangliao_sp_skill1_1.spine,2.1.27,29,26,1,animation
+575,zhangliao_sp_skill1_2,Trương Liêu · zhangliao_sp_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/skill1/002,zhangliao_sp_skill1_2.atlas,zhangliao_sp_skill1_2.spine,2.1.27,23,20,1,animation
+576,zhangliao_sp_skill1_3,Trương Liêu · zhangliao_sp_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/skill1/003,zhangliao_sp_skill1_3.atlas,zhangliao_sp_skill1_3.spine,2.1.27,3,2,1,animation
+577,zhangliao_sp_skill1_4,Trương Liêu · zhangliao_sp_skill1_4 #004,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/skill1/004,zhangliao_sp_skill1_4.atlas,zhangliao_sp_skill1_4.spine,2.1.27,14,12,1,animation
+578,zhangliao_sp_skill2,Trương Liêu · zhangliao_sp_skill2,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/skill2,zhangliao_sp_skill2.atlas,zhangliao_sp_skill2.spine,2.1.27,22,20,1,animation
+579,zhangliao_sp_skill3,Trương Liêu · zhangliao_sp_skill3,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/skill3,zhangliao_sp_skill3.atlas,zhangliao_sp_skill3.spine,2.1.27,11,10,1,animation
+580,zhangliao_sp_skill4,Trương Liêu · zhangliao_sp_skill4,,effect,Hiệu ứng,Kỹ năng,Trương Liêu,role/zhangliao_sp/skill4,zhangliao_sp_skill4.atlas,zhangliao_sp_skill4.spine,2.1.27,19,18,1,animation
+581,zhaoyun_phyattack,Triệu Vân · zhaoyun_phyattack,,effect,Hiệu ứng,Đòn đánh,Triệu Vân,role/zhaoyun/skill0,zhaoyun_phyattack.atlas,zhaoyun_phyattack.spine,2.1.27,16,15,1,animation
+582,zhaoyun_skill1_1,Triệu Vân · zhaoyun_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Triệu Vân,role/zhaoyun/skill1/001,zhaoyun_skill1_1.atlas,zhaoyun_skill1_1.spine,2.1.27,18,16,1,animation
+583,zhaoyun_skill1_3,Triệu Vân · zhaoyun_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Triệu Vân,role/zhaoyun/skill1/003,zhaoyun_skill1_3.atlas,zhaoyun_skill1_3.spine,2.1.27,31,30,1,animation
+584,zhaoyun_skill2,Triệu Vân · zhaoyun_skill2,,effect,Hiệu ứng,Kỹ năng,Triệu Vân,role/zhaoyun/skill2,zhaoyun_skill2.atlas,zhaoyun_skill2.spine,2.1.27,13,11,1,animation
+585,zhaoyun_skill3_1,Triệu Vân · zhaoyun_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,Triệu Vân,role/zhaoyun/skill3/001,zhaoyun_skill3_1.atlas,zhaoyun_skill3_1.spine,2.1.27,21,20,1,animation
+586,zhaoyun_2_phyattack,Triệu Vân · zhaoyun_2_phyattack,,effect,Hiệu ứng,Đòn đánh,Triệu Vân,role/zhaoyun_2/skill0,zhaoyun_2_phyattack.atlas,zhaoyun_2_phyattack.spine,2.1.27,10,8,1,animation
+587,zhaoyun_2_skill1_1,Triệu Vân · zhaoyun_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Triệu Vân,role/zhaoyun_2/skill1/001,zhaoyun_2_skill1_1.atlas,zhaoyun_2_skill1_1.spine,2.1.27,22,21,1,animation
+588,zhaoyun_2_skill1_3,Triệu Vân · zhaoyun_2_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Triệu Vân,role/zhaoyun_2/skill1/003,zhaoyun_2_skill1_3.atlas,zhaoyun_2_skill1_3.spine,2.1.27,115,114,1,animation
+589,zhaoyun_2_skill2,Triệu Vân · zhaoyun_2_skill2,,effect,Hiệu ứng,Kỹ năng,Triệu Vân,role/zhaoyun_2/skill2,zhaoyun_2_skill2.atlas,zhaoyun_2_skill2.spine,2.1.27,15,13,1,animation
+590,zhaoyun_2_skill3_1,Triệu Vân · zhaoyun_2_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,Triệu Vân,role/zhaoyun_2/skill3/001,zhaoyun_2_skill3_1.atlas,zhaoyun_2_skill3_1.spine,2.1.27,21,19,1,animation
+591,zhouyu_phyattack_01,Chu Du · zhouyu_phyattack_01 #001,,effect,Hiệu ứng,Đòn đánh,Chu Du,role/zhouyu/skill0/001,zhouyu_phyattack_01.atlas,zhouyu_phyattack_01.spine,2.1.27,4,3,1,animation
+592,zhouyu_phyattack_02,Chu Du · zhouyu_phyattack_02 #002,,effect,Hiệu ứng,Đòn đánh,Chu Du,role/zhouyu/skill0/002,zhouyu_phyattack_02.atlas,zhouyu_phyattack_02.spine,3.6.53,5,3,1,animation
+593,zhouyu_phyattack_03,Chu Du · zhouyu_phyattack_03 #003,,effect,Hiệu ứng,Đòn đánh,Chu Du,role/zhouyu/skill0/003,zhouyu_phyattack_03.atlas,zhouyu_phyattack_03.spine,2.1.27,5,4,1,animation
+594,zhouyu_skill1_1,Chu Du · zhouyu_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu/skill1/001,zhouyu_skill1_1.atlas,zhouyu_skill1_1.spine,2.1.27,17,15,1,animation
+595,zhouyu_skill1_2,Chu Du · zhouyu_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu/skill1/002,zhouyu_skill1_2.atlas,zhouyu_skill1_2.spine,2.1.27,50,48,1,animation
+596,zhouyu_skill2_1,Chu Du · zhouyu_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu/skill2/001,zhouyu_skill2_1.atlas,zhouyu_skill2_1.spine,2.1.27,2,1,1,animation
+597,zhouyu_skill2_2,Chu Du · zhouyu_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu/skill2/002,zhouyu_skill2_2.atlas,zhouyu_skill2_2.spine,3.6.53,22,20,1,animation
+598,zhouyu_skill3,Chu Du · zhouyu_skill3,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu/skill3,zhouyu_skill3.atlas,zhouyu_skill3.spine,2.1.27,3,2,1,animation
+599,zhouyu_skill4,Chu Du · zhouyu_skill4,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu/skill4,zhouyu_skill4.atlas,zhouyu_skill4.spine,2.1.27,10,9,1,animation
+600,zhouyu_phyattack_01,Chu Du · zhouyu_phyattack_01 #001,,effect,Hiệu ứng,Đòn đánh,Chu Du,role/zhouyu2/skill0/001,zhouyu_phyattack_01.atlas,zhouyu_phyattack_01.spine,2.1.27,4,3,1,animation
+601,zhouyu_phyattack_02,Chu Du · zhouyu_phyattack_02 #002,,effect,Hiệu ứng,Đòn đánh,Chu Du,role/zhouyu2/skill0/002,zhouyu_phyattack_02.atlas,zhouyu_phyattack_02.spine,3.6.53,5,3,1,animation
+602,zhouyu_phyattack_03,Chu Du · zhouyu_phyattack_03 #003,,effect,Hiệu ứng,Đòn đánh,Chu Du,role/zhouyu2/skill0/003,zhouyu_phyattack_03.atlas,zhouyu_phyattack_03.spine,2.1.27,5,4,1,animation
+603,zhouyu_skill1_1,Chu Du · zhouyu_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu2/skill1/001,zhouyu_skill1_1.atlas,zhouyu_skill1_1.spine,2.1.27,17,15,1,animation
+604,zhouyu_skill1_2,Chu Du · zhouyu_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu2/skill1/002,zhouyu_skill1_2.atlas,zhouyu_skill1_2.spine,2.1.27,50,48,1,animation
+605,zhouyu_skill2_1,Chu Du · zhouyu_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu2/skill2/001,zhouyu_skill2_1.atlas,zhouyu_skill2_1.spine,2.1.27,2,1,1,animation
+606,zhouyu_skill2_2,Chu Du · zhouyu_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu2/skill2/002,zhouyu_skill2_2.atlas,zhouyu_skill2_2.spine,3.6.53,22,20,1,animation
+607,zhouyu_skill3,Chu Du · zhouyu_skill3,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu2/skill3,zhouyu_skill3.atlas,zhouyu_skill3.spine,2.1.27,3,2,1,animation
+608,zhouyu_skill4,Chu Du · zhouyu_skill4,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu2/skill4,zhouyu_skill4.atlas,zhouyu_skill4.spine,2.1.27,10,9,1,animation
+609,zhouyu_sp_effect1_1,Chu Du · zhouyu_sp_effect1_1 #001,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/idle/001,zhouyu_sp_effect1_1.atlas,zhouyu_sp_effect1_1.spine,2.1.27,9,7,1,animation
+610,zhouyu_sp_effect2_1,Chu Du · zhouyu_sp_effect2_1 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/idle/002,zhouyu_sp_effect2_1.atlas,zhouyu_sp_effect2_1.spine,2.1.27,4,3,1,animation
+611,zhouyu_sp_skill0_1,Chu Du · zhouyu_sp_skill0_1 #001,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill0/001,zhouyu_sp_skill0_1.atlas,zhouyu_sp_skill0_1.spine,2.1.27,19,17,1,animation
+612,zhouyu_sp_skill0_2,Chu Du · zhouyu_sp_skill0_2 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill0/002,zhouyu_sp_skill0_2.atlas,zhouyu_sp_skill0_2.spine,2.1.27,60,53,1,animation
+613,zhouyu_sp_skill1_1,Chu Du · zhouyu_sp_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill1/001,zhouyu_sp_skill1_1.atlas,zhouyu_sp_skill1_1.spine,2.1.27,20,17,1,animation
+614,zhouyu_sp_skill1_2,Chu Du · zhouyu_sp_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill1/002,zhouyu_sp_skill1_2.atlas,zhouyu_sp_skill1_2.spine,2.1.27,9,7,1,animation
+615,zhouyu_sp_skill1_3,Chu Du · zhouyu_sp_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill1/003,zhouyu_sp_skill1_3.atlas,zhouyu_sp_skill1_3.spine,2.1.27,21,20,1,animation
+616,zhouyu_sp_skill1_4,Chu Du · zhouyu_sp_skill1_4 #004,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill1/004,zhouyu_sp_skill1_4.atlas,zhouyu_sp_skill1_4.spine,2.1.27,23,20,1,animation
+617,zhouyu_sp_skill1_5,Chu Du · zhouyu_sp_skill1_5 #005,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill1/005,zhouyu_sp_skill1_5.atlas,zhouyu_sp_skill1_5.spine,2.1.27,39,36,1,animation
+618,zhouyu_sp_skill2_1,Chu Du · zhouyu_sp_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill2/001,zhouyu_sp_skill2_1.atlas,zhouyu_sp_skill2_1.spine,2.1.27,29,27,1,animation
+619,zhouyu_sp_skill2_2,Chu Du · zhouyu_sp_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill2/002,zhouyu_sp_skill2_2.atlas,zhouyu_sp_skill2_2.spine,2.1.27,14,12,1,animation
+620,zhouyu_sp_skill3,Chu Du · zhouyu_sp_skill3,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill3,zhouyu_sp_skill3.atlas,zhouyu_sp_skill3.spine,2.1.27,15,14,1,animation
+621,zhouyu_sp_skill4,Chu Du · zhouyu_sp_skill4,,effect,Hiệu ứng,Kỹ năng,Chu Du,role/zhouyu_sp/skill4,zhouyu_sp_skill4.atlas,zhouyu_sp_skill4.spine,2.1.27,13,11,1,animation
+622,zuoci_2_phyattack_1,Tả Từ · zuoci_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Tả Từ,role/zuoci_2/skill0/001,zuoci_2_phyattack_1.atlas,zuoci_2_phyattack_1.spine,2.1.27,14,12,1,animation
+623,zuoci_2_phyattack_2,Tả Từ · zuoci_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Tả Từ,role/zuoci_2/skill0/002,zuoci_2_phyattack_2.atlas,zuoci_2_phyattack_2.spine,2.1.27,3,2,1,animation
+624,zuoci_2_phyattack_3,Tả Từ · zuoci_2_phyattack_3 #003,,effect,Hiệu ứng,Đòn đánh,Tả Từ,role/zuoci_2/skill0/003,zuoci_2_phyattack_3.atlas,zuoci_2_phyattack_3.spine,2.1.27,14,12,1,animation
+625,zuoci_2_skill1_1,Tả Từ · zuoci_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tả Từ,role/zuoci_2/skill1/001,zuoci_2_skill1_1.atlas,zuoci_2_skill1_1.spine,2.1.27,36,33,1,animation
+626,zuoci_2_skill1_2,Tả Từ · zuoci_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tả Từ,role/zuoci_2/skill1/002,zuoci_2_skill1_2.atlas,zuoci_2_skill1_2.spine,2.1.27,27,23,1,animation
+627,zuoci_2_skill2_1,Tả Từ · zuoci_2_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Tả Từ,role/zuoci_2/skill2/001,zuoci_2_skill2_1.atlas,zuoci_2_skill2_1.spine,2.1.27,19,16,1,animation
+628,zuoci_2_skill2_2,Tả Từ · zuoci_2_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Tả Từ,role/zuoci_2/skill2/002,zuoci_2_skill2_2.atlas,zuoci_2_skill2_2.spine,2.1.27,21,20,1,animation
+629,zuoci_2_skill3,Tả Từ · zuoci_2_skill3,,effect,Hiệu ứng,Kỹ năng,Tả Từ,role/zuoci_2/skill3,zuoci_2_skill3.atlas,zuoci_2_skill3.spine,2.1.27,20,17,1,animation
+630,shandianzi1,shandianzi1,,effect,Hiệu ứng,Hiệu ứng khác,-,shandianzi1,shandianzi1.atlas,shandianzi1.spine,2.1.27,153,1,1,animation
+631,baise,baise,,effect,Hiệu ứng,Hiệu ứng khác,-,shanguang/baise,baise.atlas,baise.spine,2.1.27,8,7,1,animation
+632,heise,heise,,effect,Hiệu ứng,Hiệu ứng khác,-,shanguang/heise,heise.atlas,heise.spine,2.1.27,8,7,1,animation
+633,hongse,hongse,,effect,Hiệu ứng,Hiệu ứng khác,-,shanguang/hongse,hongse.atlas,hongse.spine,2.1.27,8,7,1,animation
+634,huangse,huangse,,effect,Hiệu ứng,Hiệu ứng khác,-,shanguang/huangse,huangse.atlas,huangse.spine,2.1.27,8,7,1,animation
+635,lvse,lvse,,effect,Hiệu ứng,Hiệu ứng khác,-,shanguang/lvse,lvse.atlas,lvse.spine,2.1.27,8,7,1,animation
+636,zise,zise,,effect,Hiệu ứng,Hiệu ứng khác,-,shanguang/zise,zise.atlas,zise.spine,2.1.27,8,7,1,animation
+637,chuanguoyuxi_1,chuanguoyuxi_1 #001,,effect,Hiệu ứng,Hiệu ứng khác,-,shenbing/chuanguoyuxi/001,chuanguoyuxi_1.atlas,chuanguoyuxi_1.spine,2.1.27,18,15,1,animation
+638,chuanguoyuxi_2,chuanguoyuxi_2 #002,,effect,Hiệu ứng,Hiệu ứng khác,-,shenbing/chuanguoyuxi/002,chuanguoyuxi_2.atlas,chuanguoyuxi_2.spine,2.1.27,36,34,1,animation
+639,huangjinhufu_1,huangjinhufu_1 #001,,effect,Hiệu ứng,Hiệu ứng khác,-,shenbing/huangjinhufu/001,huangjinhufu_1.atlas,huangjinhufu_1.spine,2.1.27,15,13,1,animation
+640,huangjinhufu_2,huangjinhufu_2 #002,,effect,Hiệu ứng,Hiệu ứng khác,-,shenbing/huangjinhufu/002,huangjinhufu_2.atlas,huangjinhufu_2.spine,2.1.27,107,99,1,animation
+641,taipingyaoshu_1,taipingyaoshu_1 #001,,effect,Hiệu ứng,Hiệu ứng khác,-,shenbing/taipingyaoshu/001,taipingyaoshu_1.atlas,taipingyaoshu_1.spine,2.1.27,15,14,1,animation
+642,taipingyaoshu_2,taipingyaoshu_2 #002,,effect,Hiệu ứng,Hiệu ứng khác,-,shenbing/taipingyaoshu/002,taipingyaoshu_2.atlas,taipingyaoshu_2.spine,2.1.27,76,69,1,animation
+643,xuanwupifeng_1,xuanwupifeng_1 #001,,effect,Hiệu ứng,Hiệu ứng khác,-,shenbing/xuanwupifeng/001,xuanwupifeng_1.atlas,xuanwupifeng_1.spine,2.1.27,24,21,1,animation
+644,yaowangjinzhen_1,yaowangjinzhen_1 #001,,effect,Hiệu ứng,Hiệu ứng khác,-,shenbing/yaowangjinzhen/001,yaowangjinzhen_1.atlas,yaowangjinzhen_1.spine,2.1.27,24,21,1,animation
+645,yaowangjinzhen_2,yaowangjinzhen_2 #002,,effect,Hiệu ứng,Hiệu ứng khác,-,shenbing/yaowangjinzhen/002,yaowangjinzhen_2.atlas,yaowangjinzhen_2.spine,2.1.27,10,9,1,animation
+646,shouji_01,shouji_01,,effect,Hiệu ứng,Hiệu ứng khác,-,shouji_01,shouji_01.atlas,shouji_01.spine,2.1.27,5,3,1,animation
+647,shouji_02,shouji_02,,effect,Hiệu ứng,Hiệu ứng khác,-,shouji_02,shouji_02.atlas,shouji_02.spine,2.1.27,5,3,1,animation
+648,shuangdaobing_phyattack,Song Đao Binh · shuangdaobing_phyattack,,effect,Hiệu ứng,Đòn đánh,Song Đao Binh,shuangdaobing_phyattack,shuangdaobing_phyattack.atlas,shuangdaobing_phyattack.spine,2.1.27,4,3,1,animation
+649,shuangdaobing_skill1,Song Đao Binh · shuangdaobing_skill1,,effect,Hiệu ứng,Kỹ năng,Song Đao Binh,shuangdaobing_skill1,shuangdaobing_skill1.atlas,shuangdaobing_skill1.spine,2.1.27,18,16,1,animation
+650,simayi_phyattack,Tư Mã Ý · simayi_phyattack #000,,effect,Hiệu ứng,Đòn đánh,Tư Mã Ý,simayi_phyattack/000,simayi_phyattack.atlas,simayi_phyattack.spine,2.1.27,6,4,1,animation
+651,simayi_phyattack_1,Tư Mã Ý · simayi_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Tư Mã Ý,simayi_phyattack/001,simayi_phyattack_1.atlas,simayi_phyattack_1.spine,2.1.27,5,4,1,animation
+652,simayi_skill1,Tư Mã Ý · simayi_skill1 #000,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,simayi_skill1/000,simayi_skill1.atlas,simayi_skill1.spine,2.1.27,29,16,1,animation
+653,simayi_skill1_1,Tư Mã Ý · simayi_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,simayi_skill1/001,simayi_skill1_1.atlas,simayi_skill1_1.spine,2.1.27,9,8,1,animation
+654,simayi_skill2,Tư Mã Ý · simayi_skill2 #001,,effect,Hiệu ứng,Kỹ năng,Tư Mã Ý,simayi_skill2/001,simayi_skill2.atlas,simayi_skill2.spine,2.1.27,28,25,1,animation
+655,sunce_phyattack,Tôn Sách · sunce_phyattack #000,,effect,Hiệu ứng,Đòn đánh,Tôn Sách,sunce_phyattack/000,sunce_phyattack.atlas,sunce_phyattack.spine,2.1.27,2,1,1,animation
+656,sunce_skill1_01,Tôn Sách · sunce_skill1_01 #001,,effect,Hiệu ứng,Kỹ năng,Tôn Sách,sunce_skill1/001,sunce_skill1_01.atlas,sunce_skill1_01.spine,2.1.27,4,1,1,animation
+657,sunce_skill1_02,Tôn Sách · sunce_skill1_02 #002,,effect,Hiệu ứng,Kỹ năng,Tôn Sách,sunce_skill1/002,sunce_skill1_02.atlas,sunce_skill1_02.spine,2.1.27,11,8,1,animation
+658,sunce_skill1_03,Tôn Sách · sunce_skill1_03 #003,,effect,Hiệu ứng,Kỹ năng,Tôn Sách,sunce_skill1/003,sunce_skill1_03.atlas,sunce_skill1_03.spine,2.1.27,17,14,1,animation
+659,sunce_skill2_01,Tôn Sách · sunce_skill2_01 #001,,effect,Hiệu ứng,Kỹ năng,Tôn Sách,sunce_skill2/001,sunce_skill2_01.atlas,sunce_skill2_01.spine,2.1.27,14,11,1,animation
+660,sunce_skill2_02,Tôn Sách · sunce_skill2_02 #002,,effect,Hiệu ứng,Kỹ năng,Tôn Sách,sunce_skill2/002,sunce_skill2_02.atlas,sunce_skill2_02.spine,2.1.27,9,6,1,animation
+661,sunce_skill3_01,Tôn Sách · sunce_skill3_01 #001,,effect,Hiệu ứng,Kỹ năng,Tôn Sách,sunce_skill3/001,sunce_skill3_01.atlas,sunce_skill3_01.spine,2.1.27,10,7,1,animation
+662,sunce_skill3_02,Tôn Sách · sunce_skill3_02 #002,,effect,Hiệu ứng,Kỹ năng,Tôn Sách,sunce_skill3/002,sunce_skill3_02.atlas,sunce_skill3_02.spine,2.1.27,14,11,1,animation
+663,sunjian_phyattack,Tôn Kiên · sunjian_phyattack,,effect,Hiệu ứng,Đòn đánh,Tôn Kiên,sunjian_phyattack,sunjian_phyattack.atlas,sunjian_phyattack.spine,2.1.27,12,11,1,animation
+664,sunjian_skill1,Tôn Kiên · sunjian_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Tôn Kiên,sunjian_skill1/001,sunjian_skill1.atlas,sunjian_skill1.spine,2.1.27,13,11,1,animation
+665,sunjian_skill1_2,Tôn Kiên · sunjian_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tôn Kiên,sunjian_skill1/002,sunjian_skill1_2.atlas,sunjian_skill1_2.spine,2.1.27,18,16,1,animation
+666,sunjian_skill4,Tôn Kiên · sunjian_skill4,,effect,Hiệu ứng,Kỹ năng,Tôn Kiên,sunjian_skill4,sunjian_skill4.atlas,sunjian_skill4.spine,2.1.27,27,23,1,animation
+667,sunquan_attack_01,Tôn Quyền · sunquan_attack_01 #001,,effect,Hiệu ứng,Đòn đánh,Tôn Quyền,sunquan_attack/001,sunquan_attack_01.atlas,sunquan_attack_01.spine,2.1.27,6,4,1,animation
+668,sunquan_attack_02,Tôn Quyền · sunquan_attack_02 #002,,effect,Hiệu ứng,Đòn đánh,Tôn Quyền,sunquan_attack/002,sunquan_attack_02.atlas,sunquan_attack_02.spine,2.1.27,8,7,1,animation
+669,sunquan_skill1_01,Tôn Quyền · sunquan_skill1_01,,effect,Hiệu ứng,Kỹ năng,Tôn Quyền,sunquan_skill1,sunquan_skill1_01.atlas,sunquan_skill1_01.spine,2.1.27,38,36,1,animation
+670,sunquan_skill2,Tôn Quyền · sunquan_skill2 #001,,effect,Hiệu ứng,Kỹ năng,Tôn Quyền,sunquan_skill2/001,sunquan_skill2.atlas,sunquan_skill2.spine,2.1.27,7,6,1,animation
+671,sunquan_skill2_2,Tôn Quyền · sunquan_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Tôn Quyền,sunquan_skill2/002,sunquan_skill2_2.atlas,sunquan_skill2_2.spine,2.1.27,43,24,1,animatiom
+672,sunshangxiang_phyattack,Tôn Thượng Hương · sunshangxiang_phyattack,,effect,Hiệu ứng,Đòn đánh,Tôn Thượng Hương,sunshangxiang_phyattack,sunshangxiang_phyattack.atlas,sunshangxiang_phyattack.spine,2.1.27,25,13,1,animation
+673,sunshangxiang_skill1,Tôn Thượng Hương · sunshangxiang_skill1,,effect,Hiệu ứng,Kỹ năng,Tôn Thượng Hương,sunshangxiang_skill1_moon,sunshangxiang_skill1.atlas,sunshangxiang_skill1.spine,2.1.27,10,35,1,animation
+674,sunshangxiang_skill1_2,Tôn Thượng Hương · sunshangxiang_skill1_2,,effect,Hiệu ứng,Kỹ năng,Tôn Thượng Hương,sunshangxiang_skill1_sun,sunshangxiang_skill1_2.atlas,sunshangxiang_skill1_2.spine,2.1.27,9,32,1,animation
+675,sunshangxiang_skill2,Tôn Thượng Hương · sunshangxiang_skill2 #001,,effect,Hiệu ứng,Kỹ năng,Tôn Thượng Hương,sunshangxiang_skill2/001,sunshangxiang_skill2.atlas,sunshangxiang_skill2.spine,2.1.27,18,31,1,animation
+676,sunshangxiang_skill2_2,Tôn Thượng Hương · sunshangxiang_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Tôn Thượng Hương,sunshangxiang_skill2/002,sunshangxiang_skill2_2.atlas,sunshangxiang_skill2_2.spine,2.1.27,27,96,1,animation
+677,taishici_phyattack,Thái Sử Từ · taishici_phyattack,,effect,Hiệu ứng,Đòn đánh,Thái Sử Từ,taishici_phyattack,taishici_phyattack.atlas,taishici_phyattack.spine,2.1.27,6,5,1,animation
+678,taishici_skill1,Thái Sử Từ · taishici_skill1 #000,,effect,Hiệu ứng,Kỹ năng,Thái Sử Từ,taishici_skill1/000,taishici_skill1.atlas,taishici_skill1.spine,2.1.27,20,18,1,animation
+679,taishici_skill1_1,Thái Sử Từ · taishici_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Thái Sử Từ,taishici_skill1/001,taishici_skill1_1.atlas,taishici_skill1_1.spine,2.1.27,2,1,1,animation
+680,taishici_skill1_2,Thái Sử Từ · taishici_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Thái Sử Từ,taishici_skill1/002,taishici_skill1_2.atlas,taishici_skill1_2.spine,2.1.27,4,3,1,animation
+681,taishici_skill2,Thái Sử Từ · taishici_skill2,,effect,Hiệu ứng,Kỹ năng,Thái Sử Từ,taishici_skill2,taishici_skill2.atlas,taishici_skill2.spine,2.1.27,9,8,1,animation
+682,tengjiabing_skill1,Đằng Giáp Binh · tengjiabing_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Đằng Giáp Binh,tengjiabing_skill1/001,tengjiabing_skill1.atlas,tengjiabing_skill1.spine,2.1.27,28,27,1,animation
+683,tengjiabing_skill1_1,Đằng Giáp Binh · tengjiabing_skill1_1 #002,,effect,Hiệu ứng,Kỹ năng,Đằng Giáp Binh,tengjiabing_skill1/002,tengjiabing_skill1_1.atlas,tengjiabing_skill1_1.spine,2.1.27,6,5,1,animation
+684,tiefutu_phyattack,Thiết Phù Đồ · tiefutu_phyattack,,effect,Hiệu ứng,Đòn đánh,Thiết Phù Đồ,tiefutu_phyattack,tiefutu_phyattack.atlas,tiefutu_phyattack.spine,2.1.27,2,1,1,animation
+685,tiefutu_skill1,Thiết Phù Đồ · tiefutu_skill1,,effect,Hiệu ứng,Kỹ năng,Thiết Phù Đồ,tiefutu_skill1,tiefutu_skill1.atlas,tiefutu_skill1.spine,2.1.27,10,9,1,animation
+686,toubi,toubi,,effect,Hiệu ứng,Hiệu ứng khác,-,toubi,toubi.atlas,toubi.spine,2.1.27,3,2,2,animation|animation2
+687,toumaobing_skill1,Đầu Mâu Binh · toumaobing_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Đầu Mâu Binh,toumaobing_skill1/001,toumaobing_skill1.atlas,toumaobing_skill1.spine,2.1.27,8,7,1,animation
+688,toumaobing_skill1,Đầu Mâu Binh · toumaobing_skill1 #002,,effect,Hiệu ứng,Kỹ năng,Đầu Mâu Binh,toumaobing_skill1/002,toumaobing_skill1.atlas,toumaobing_skill1.spine,2.1.27,4,3,1,skill1
+689,toushiche_skill1,Đầu Thạch Xa · toushiche_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Đầu Thạch Xa,toushiche_skill1/001,toushiche_skill1.atlas,toushiche_skill1.spine,2.1.27,4,3,1,animation
+690,toushiche_skill1_2,Đầu Thạch Xa · toushiche_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Đầu Thạch Xa,toushiche_skill1/002,toushiche_skill1_2.atlas,toushiche_skill1_2.spine,2.1.27,2,2,1,animation
+691,toushiche_skill1_3,Đầu Thạch Xa · toushiche_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Đầu Thạch Xa,toushiche_skill1/003,toushiche_skill1_3.atlas,toushiche_skill1_3.spine,2.1.27,6,5,1,animation
+692,ui_7rimubiao,ui_7rimubiao,,effect,Hiệu ứng,Giao diện UI,-,ui_7rimubiao,ui_7rimubiao.atlas,ui_7rimubiao.spine,2.1.27,23,23,1,animation
+693,ui_zhuangbeishengji_1,ui_zhuangbeishengji_1,,effect,Hiệu ứng,Giao diện UI,-,ui_artifact/ui_zhuangbeishengji_1,ui_zhuangbeishengji_1.atlas,ui_zhuangbeishengji_1.spine,2.1.27,2,1,1,animation
+694,ui_zhuangbeishengji_2,ui_zhuangbeishengji_2,,effect,Hiệu ứng,Giao diện UI,-,ui_artifact/ui_zhuangbeishengji_2,ui_zhuangbeishengji_2.atlas,ui_zhuangbeishengji_2.spine,2.1.27,3,2,1,animation
+695,ui_bosscome,ui_bosscome,,effect,Hiệu ứng,Giao diện UI,-,ui_bosscome,ui_bosscome.atlas,ui_bosscome.spine,2.1.27,15,15,1,animation
+696,ui_chenggong,ui_chenggong,,effect,Hiệu ứng,Giao diện UI,-,ui_chenggong,ui_chenggong.atlas,ui_chenggong.spine,2.1.27,21,14,1,animation
+697,ui_chonglian,ui_chonglian,,effect,Hiệu ứng,Giao diện UI,-,ui_chonglian,ui_chonglian.atlas,ui_chonglian.spine,2.1.27,31,24,1,animation
+698,chouka_03,chouka_03,,effect,Hiệu ứng,Giao diện UI,-,ui_chouka/chouka_03,chouka_03.atlas,chouka_03.spine,2.1.27,39,31,2,animation_01|animation_02
+699,chouka_06_1,chouka_06_1,,effect,Hiệu ứng,Giao diện UI,-,ui_chouka/chouka_06_1,chouka_06_1.atlas,chouka_06_1.spine,2.1.27,44,33,6,animation_01|animation_02|animation_03|animation_04|animation_05|animation_06
+700,chouka_06_1,chouka_06_1,,effect,Hiệu ứng,Giao diện UI,-,ui_chouka/chouka_06_1_english,chouka_06_1.atlas,chouka_06_1.spine,2.1.27,44,33,6,animation_01|animation_02|animation_03|animation_04|animation_05|animation_06
+701,chouka_06_2,chouka_06_2,,effect,Hiệu ứng,Giao diện UI,-,ui_chouka/chouka_06_2,chouka_06_2.atlas,chouka_06_2.spine,2.1.27,47,36,2,animation_01|animation_02
+702,ui_chuzhengzhimen,ui_chuzhengzhimen,,effect,Hiệu ứng,Giao diện UI,-,ui_chuzhengzhimen,ui_chuzhengzhimen.atlas,ui_chuzhengzhimen.spine,2.1.27,6,4,1,animation
+703,ui_denglu_jingdutiao1,ui_denglu_jingdutiao1,,effect,Hiệu ứng,Giao diện UI,-,ui_denglu_jingdutiao1,ui_denglu_jingdutiao1.atlas,ui_denglu_jingdutiao1.spine,2.1.27,13,14,1,animation
+704,ui_fight,ui_fight,,effect,Hiệu ứng,Giao diện UI,-,ui_fight,ui_fight.atlas,ui_fight.spine,2.1.27,7,8,1,animation
+705,ui_gaojizhuangbei,ui_gaojizhuangbei,,effect,Hiệu ứng,Giao diện UI,-,ui_gaojizhuangbei,ui_gaojizhuangbei.atlas,ui_gaojizhuangbei.spine,2.1.27,7,6,1,animation
+706,ui_gaojizhuangbei2,ui_gaojizhuangbei2,,effect,Hiệu ứng,Giao diện UI,-,ui_gaojizhuangbei2,ui_gaojizhuangbei2.atlas,ui_gaojizhuangbei2.spine,2.1.27,7,6,1,animation
+707,ui_huobiguangxiao,ui_huobiguangxiao,,effect,Hiệu ứng,Giao diện UI,-,ui_huobiguangxiao,ui_huobiguangxiao.atlas,ui_huobiguangxiao.spine,2.1.27,3,2,1,animation
+708,ui_huodongtubiao2,ui_huodongtubiao2,,effect,Hiệu ứng,Giao diện UI,-,ui_huodongtubiao2,ui_huodongtubiao2.atlas,ui_huodongtubiao2.spine,2.1.27,9,9,1,animation
+709,ui_jihuoguangquan,ui_jihuoguangquan,,effect,Hiệu ứng,Giao diện UI,-,ui_jihuoguangquan,ui_jihuoguangquan.atlas,ui_jihuoguangquan.spine,2.1.27,4,3,1,animation
+710,ui_jinengshifang,ui_jinengshifang,,effect,Hiệu ứng,Giao diện UI,-,ui_jinengshifang,ui_jinengshifang.atlas,ui_jinengshifang.spine,2.1.27,3,2,1,animation
+711,ui_jusedazhao2,ui_jusedazhao2,,effect,Hiệu ứng,Giao diện UI,-,ui_jusedazhao2,ui_jusedazhao2.atlas,ui_jusedazhao2.spine,2.1.27,24,22,1,animation
+712,ui_keji_01,ui_keji_01,,effect,Hiệu ứng,Giao diện UI,-,ui_keji1,ui_keji_01.atlas,ui_keji_01.spine,2.1.27,30,23,1,animation
+713,ui_mainsign,ui_mainsign,,effect,Hiệu ứng,Giao diện UI,-,ui_mainsign,ui_mainsign.atlas,ui_mainsign.spine,2.1.27,2,3,1,animation
+714,ui_nuqizhiman,ui_nuqizhiman,,effect,Hiệu ứng,Giao diện UI,-,ui_nuqizhiman,ui_nuqizhiman.atlas,ui_nuqizhiman.spine,2.1.27,7,6,1,animation
+715,pingjia1,pingjia1,,effect,Hiệu ứng,Giao diện UI,-,ui_pingjia,pingjia1.atlas,pingjia1.spine,2.1.27,13,16,4,bad|good|great|perfect
+716,qte1,qte1,,effect,Hiệu ứng,Giao diện UI,-,ui_qte,qte1.atlas,qte1.spine,2.1.27,5,6,1,animation
+717,ui_readgo,ui_readgo,,effect,Hiệu ứng,Giao diện UI,-,ui_readgo,ui_readgo.atlas,ui_readgo.spine,2.1.27,35,34,1,animation
+718,ui_shenbing1,ui_shenbing1,,effect,Hiệu ứng,Giao diện UI,-,ui_shenbing1,ui_shenbing1.atlas,ui_shenbing1.spine,2.1.27,4,3,1,animation
+719,ui_shenbing2_1,ui_shenbing2_1 #001,,effect,Hiệu ứng,Giao diện UI,-,ui_shenbing2/001,ui_shenbing2_1.atlas,ui_shenbing2_1.spine,2.1.27,21,10,1,animation
+720,ui_shenbing2_2,ui_shenbing2_2 #002,,effect,Hiệu ứng,Giao diện UI,-,ui_shenbing2/002,ui_shenbing2_2.atlas,ui_shenbing2_2.spine,2.1.27,6,5,1,animation
+721,ui_shenbing2_3,ui_shenbing2_3 #003,,effect,Hiệu ứng,Giao diện UI,-,ui_shenbing2/003,ui_shenbing2_3.atlas,ui_shenbing2_3.spine,2.1.27,25,13,1,animation
+722,ui_shengbingjineng1,ui_shengbingjineng1,,effect,Hiệu ứng,Giao diện UI,-,ui_shenbingtubiao/ui_shengbingjineng1,ui_shengbingjineng1.atlas,ui_shengbingjineng1.spine,2.1.27,5,4,1,animation
+723,ui_shengbingjineng2,ui_shengbingjineng2,,effect,Hiệu ứng,Giao diện UI,-,ui_shenbingtubiao/ui_shengbingjineng2,ui_shengbingjineng2.atlas,ui_shengbingjineng2.spine,2.1.27,5,3,1,animation
+724,ui_shengbingnengliang,ui_shengbingnengliang,,effect,Hiệu ứng,Giao diện UI,-,ui_shenbingtubiao/ui_shengbingnengliang,ui_shengbingnengliang.atlas,ui_shengbingnengliang.spine,2.1.27,3,2,1,animation
+725,ui_shijielihua,ui_shijielihua,,effect,Hiệu ứng,Giao diện UI,-,ui_shijielihua,ui_shijielihua.atlas,ui_shijielihua.spine,2.1.27,72,66,1,animation
+726,ui_shouzhan11,ui_shouzhan11,,effect,Hiệu ứng,Giao diện UI,-,ui_shouzhan11,ui_shouzhan11.atlas,ui_shouzhan11.spine,2.1.27,62,57,1,animation
+727,ui_tequandingyue,ui_tequandingyue,,effect,Hiệu ứng,Giao diện UI,-,ui_tequandingyue,ui_tequandingyue.atlas,ui_tequandingyue.spine,2.1.27,8,7,1,animation
+728,ui_tishiguangquan,ui_tishiguangquan,,effect,Hiệu ứng,Giao diện UI,-,ui_tishiguangquan,ui_tishiguangquan.atlas,ui_tishiguangquan.spine,2.1.27,5,4,1,animation
+729,ui_tubiaokuang_03,ui_tubiaokuang_03,,effect,Hiệu ứng,Giao diện UI,-,ui_tubiaokuang_03,ui_tubiaokuang_03.atlas,ui_tubiaokuang_03.spine,2.1.27,2,1,1,animation
+730,ui_wupinhuoqu1,ui_wupinhuoqu1,,effect,Hiệu ứng,Giao diện UI,-,ui_wupinhuoqu1,ui_wupinhuoqu1.atlas,ui_wupinhuoqu1.spine,2.1.27,8,8,1,animation
+731,ui_xinzhangjie,ui_xinzhangjie,,effect,Hiệu ứng,Giao diện UI,-,ui_xinzhangjie,ui_xinzhangjie.atlas,ui_xinzhangjie.spine,2.1.27,32,29,3,enter|exit|loop
+732,ui_yanjing,ui_yanjing,,effect,Hiệu ứng,Giao diện UI,-,ui_yanjing,ui_yanjing.atlas,ui_yanjing.spine,2.1.27,4,2,2,animation_1|animation_2
+733,ui_yanwu,ui_yanwu,,effect,Hiệu ứng,Giao diện UI,-,ui_yanwu,ui_yanwu.atlas,ui_yanwu.spine,2.1.27,6,4,1,animation
+734,ui_yindaodianji_finger,ui_yindaodianji_finger,,effect,Hiệu ứng,Giao diện UI,-,ui_yindaodianji_finger,ui_yindaodianji_finger.atlas,ui_yindaodianji_finger.spine,2.1.27,16,12,1,animation
+735,ui_zhuanpan,ui_zhuanpan,,effect,Hiệu ứng,Giao diện UI,-,ui_zhuanpan,ui_zhuanpan.atlas,ui_zhuanpan.spine,2.1.27,2,1,1,animation
+736,ui_zhujiemiantishi1,ui_zhujiemiantishi1,,effect,Hiệu ứng,Giao diện UI,-,ui_zhujiemiantishi1,ui_zhujiemiantishi1.atlas,ui_zhujiemiantishi1.spine,2.1.27,11,7,3,enter|exit|loop
+737,ui_zhuling,ui_zhuling,,effect,Hiệu ứng,Giao diện UI,-,ui_zhuling,ui_zhuling.atlas,ui_zhuling.spine,2.1.27,36,34,5,chiyou|shennong1|shennong2|shennong3|xuanyuan
+738,weiyan_phyattack,Ngụy Diên · weiyan_phyattack,,effect,Hiệu ứng,Đòn đánh,Ngụy Diên,weiyan_phyattack,weiyan_phyattack.atlas,weiyan_phyattack.spine,2.1.27,2,2,1,animation
+739,weiyan_skill1_1,Ngụy Diên · weiyan_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Ngụy Diên,weiyan_skill1/001,weiyan_skill1_1.atlas,weiyan_skill1_1.spine,2.1.27,35,31,1,animation
+740,weiyan_skill1_2,Ngụy Diên · weiyan_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Ngụy Diên,weiyan_skill1/002,weiyan_skill1_2.atlas,weiyan_skill1_2.spine,2.1.27,14,9,1,animation
+741,weiyan_skill2_1,Ngụy Diên · weiyan_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Ngụy Diên,weiyan_skill2/001,weiyan_skill2_1.atlas,weiyan_skill2_1.spine,2.1.27,24,21,1,animation
+742,weiyan_skill2_2,Ngụy Diên · weiyan_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Ngụy Diên,weiyan_skill2/002,weiyan_skill2_2.atlas,weiyan_skill2_2.spine,2.1.27,3,2,1,animation
+743,wudangfeijun_skill1,Vô Đương Phi Quân · wudangfeijun_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Vô Đương Phi Quân,wudangfeijun_skill1/001,wudangfeijun_skill1.atlas,wudangfeijun_skill1.spine,2.1.27,5,4,1,Animation
+744,wudangfeijun_skill1_2,Vô Đương Phi Quân · wudangfeijun_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Vô Đương Phi Quân,wudangfeijun_skill1/002,wudangfeijun_skill1_2.atlas,wudangfeijun_skill1_2.spine,2.1.27,22,14,1,Animation
+745,character_wudangfeijun_weapon,character_wudangfeijun_weapon,,effect,Hiệu ứng,Hiệu ứng khác,-,wudangfeijun_weapon,character_wudangfeijun_weapon.atlas,character_wudangfeijun_weapon.spine,2.1.27,2,1,1,animation
+746,wuji_phyattack,Vũ Cơ · wuji_phyattack,,effect,Hiệu ứng,Đòn đánh,Vũ Cơ,wuji_phyattack,wuji_phyattack.atlas,wuji_phyattack.spine,2.1.27,3,1,1,animation
+747,wuji_skill1,Vũ Cơ · wuji_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Vũ Cơ,wuji_skill1/001,wuji_skill1.atlas,wuji_skill1.spine,2.1.27,48,31,1,animation
+748,wuji_skill1_3,Vũ Cơ · wuji_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Vũ Cơ,wuji_skill1/003,wuji_skill1_3.atlas,wuji_skill1_3.spine,2.1.27,10,9,1,animation
+749,wuji_skill3,Vũ Cơ · wuji_skill3,,effect,Hiệu ứng,Kỹ năng,Vũ Cơ,wuji_skill3,wuji_skill3.atlas,wuji_skill3.spine,2.1.27,3,1,1,animation
+750,wushi_skill1,Vũ Sĩ · wushi_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Vũ Sĩ,wushi_skill1/001,wushi_skill1.atlas,wushi_skill1.spine,2.1.27,31,31,1,animation
+751,wushi_skill1_1,Vũ Sĩ · wushi_skill1_1 #002,,effect,Hiệu ứng,Kỹ năng,Vũ Sĩ,wushi_skill1/002,wushi_skill1_1.atlas,wushi_skill1_1.spine,2.1.27,11,10,1,animation
+752,wushi_skill2,Vũ Sĩ · wushi_skill2 #001,,effect,Hiệu ứng,Kỹ năng,Vũ Sĩ,wushi_skill2/001,wushi_skill2.atlas,wushi_skill2.spine,2.1.27,14,14,1,animation
+753,wushi_skill2_1,Vũ Sĩ · wushi_skill2_1 #002,,effect,Hiệu ứng,Kỹ năng,Vũ Sĩ,wushi_skill2/002,wushi_skill2_1.atlas,wushi_skill2_1.spine,2.1.27,4,3,1,skill2
+754,wushi_skill2_2,Vũ Sĩ · wushi_skill2_2 #003,,effect,Hiệu ứng,Kỹ năng,Vũ Sĩ,wushi_skill2/003,wushi_skill2_2.atlas,wushi_skill2_2.spine,2.1.27,5,4,1,animation
+755,xiahouchun_skill1_01,Hạ Hầu Đôn · xiahouchun_skill1_01 #001,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Đôn,xiahouchun_skill1/001,xiahouchun_skill1_01.atlas,xiahouchun_skill1_01.spine,2.1.27,39,35,1,animation
+756,xiahouyuan_skill1_1,Hạ Hầu Uyên · xiahouyuan_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Uyên,xiahouyuan_skill1/001,xiahouyuan_skill1_1.atlas,xiahouyuan_skill1_1.spine,2.1.27,63,43,1,animation
+757,xiahouyuan_skill1_2,Hạ Hầu Uyên · xiahouyuan_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Uyên,xiahouyuan_skill1/002,xiahouyuan_skill1_2.atlas,xiahouyuan_skill1_2.spine,2.1.27,15,20,1,animation
+758,xiahouyuan_skill1_3,Hạ Hầu Uyên · xiahouyuan_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Uyên,xiahouyuan_skill1/003,xiahouyuan_skill1_3.atlas,xiahouyuan_skill1_3.spine,2.1.27,10,16,1,animation
+759,xiahouyuan_skill2_1,Hạ Hầu Uyên · xiahouyuan_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Uyên,xiahouyuan_skill2/001,xiahouyuan_skill2_1.atlas,xiahouyuan_skill2_1.spine,2.1.27,47,35,1,animation
+760,xiahouyuan_skill2_2,Hạ Hầu Uyên · xiahouyuan_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Hạ Hầu Uyên,xiahouyuan_skill2/002,xiahouyuan_skill2_2.atlas,xiahouyuan_skill2_2.spine,2.1.27,8,14,1,animation
+761,xiandengsishi_phyattack,Tiên Đăng Tử Sĩ · xiandengsishi_phyattack,,effect,Hiệu ứng,Đòn đánh,Tiên Đăng Tử Sĩ,xiandengsishi_phyattack,xiandengsishi_phyattack.atlas,xiandengsishi_phyattack.spine,2.1.27,4,3,1,animation
+762,xiandengsishi_skill1,Tiên Đăng Tử Sĩ · xiandengsishi_skill1 #000,,effect,Hiệu ứng,Kỹ năng,Tiên Đăng Tử Sĩ,xiandengsishi_skill1/000,xiandengsishi_skill1.atlas,xiandengsishi_skill1.spine,2.1.27,22,20,1,animation
+763,xiandengsishi_skill1_1,Tiên Đăng Tử Sĩ · xiandengsishi_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tiên Đăng Tử Sĩ,xiandengsishi_skill1/001,xiandengsishi_skill1_1.atlas,xiandengsishi_skill1_1.spine,2.1.27,2,1,1,animation
+764,xiandengsishi_skill4,Tiên Đăng Tử Sĩ · xiandengsishi_skill4 #000,,effect,Hiệu ứng,Kỹ năng,Tiên Đăng Tử Sĩ,xiandengsishi_skill4/000,xiandengsishi_skill4.atlas,xiandengsishi_skill4.spine,2.1.27,6,5,1,animation
+765,xiandengsishi_skill4_1,Tiên Đăng Tử Sĩ · xiandengsishi_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Tiên Đăng Tử Sĩ,xiandengsishi_skill4/001,xiandengsishi_skill4_1.atlas,xiandengsishi_skill4_1.spine,2.1.27,5,4,1,animation
+766,xiangbing_phyattack,Tượng Binh · xiangbing_phyattack #000,,effect,Hiệu ứng,Đòn đánh,Tượng Binh,xiangbing_phyattack/000,xiangbing_phyattack.atlas,xiangbing_phyattack.spine,2.1.27,3,2,1,animation
+767,xiangbing_phyattack_1,Tượng Binh · xiangbing_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Tượng Binh,xiangbing_phyattack/001,xiangbing_phyattack_1.atlas,xiangbing_phyattack_1.spine,2.1.27,2,1,1,animation
+768,xiangbing_skill1,Tượng Binh · xiangbing_skill1 #000,,effect,Hiệu ứng,Kỹ năng,Tượng Binh,xiangbing_skill1/000,xiangbing_skill1.atlas,xiangbing_skill1.spine,2.1.27,24,22,1,animation
+769,xiangbing_skill1_1,Tượng Binh · xiangbing_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tượng Binh,xiangbing_skill1/001,xiangbing_skill1_1.atlas,xiangbing_skill1_1.spine,2.1.27,3,2,1,animation
+770,xiangbing_skill2,Tượng Binh · xiangbing_skill2,,effect,Hiệu ứng,Kỹ năng,Tượng Binh,xiangbing_skill2,xiangbing_skill2.atlas,xiangbing_skill2.spine,2.1.27,5,4,1,animation
+771,xiaoqiao_phyattack_1,Tiểu Kiều · xiaoqiao_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Tiểu Kiều,xiaoqiao_phyattack/001,xiaoqiao_phyattack_1.atlas,xiaoqiao_phyattack_1.spine,2.1.27,6,5,1,animation
+772,xiaoqiao_phyattack_2,Tiểu Kiều · xiaoqiao_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Tiểu Kiều,xiaoqiao_phyattack/002,xiaoqiao_phyattack_2.atlas,xiaoqiao_phyattack_2.spine,2.1.27,5,4,1,animation
+773,xiaoqiao_skill1_1,Tiểu Kiều · xiaoqiao_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tiểu Kiều,xiaoqiao_skill1/001,xiaoqiao_skill1_1.atlas,xiaoqiao_skill1_1.spine,2.1.27,24,23,1,animation
+774,xiaoqiao_skill1_2,Tiểu Kiều · xiaoqiao_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tiểu Kiều,xiaoqiao_skill1/002,xiaoqiao_skill1_2.atlas,xiaoqiao_skill1_2.spine,2.1.27,20,19,1,animation
+775,xiaoqiao_skill2,Tiểu Kiều · xiaoqiao_skill2,,effect,Hiệu ứng,Kỹ năng,Tiểu Kiều,xiaoqiao_skill2,xiaoqiao_skill2.atlas,xiaoqiao_skill2.spine,2.1.27,17,16,1,animation
+776,xiapqiao_skill4,xiapqiao_skill4,,effect,Hiệu ứng,Kỹ năng,-,xiaoqiao_skill4,xiapqiao_skill4.atlas,xiapqiao_skill4.spine,2.1.27,29,28,1,animation
+777,xingcai_phyattack,Tinh Thái · xingcai_phyattack,,effect,Hiệu ứng,Đòn đánh,Tinh Thái,xingcai_phyattack,xingcai_phyattack.atlas,xingcai_phyattack.spine,2.1.27,5,3,1,animation
+778,xingcai_skill1_1,Tinh Thái · xingcai_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tinh Thái,xingcai_skill1/001,xingcai_skill1_1.atlas,xingcai_skill1_1.spine,2.1.27,54,45,1,anination
+779,xingcai_skill1_2,Tinh Thái · xingcai_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tinh Thái,xingcai_skill1/002,xingcai_skill1_2.atlas,xingcai_skill1_2.spine,2.1.27,40,31,1,animation
+780,xingcai_skill2_1,Tinh Thái · xingcai_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Tinh Thái,xingcai_skill2/001,xingcai_skill2_1.atlas,xingcai_skill2_1.spine,2.1.27,29,24,1,animation
+781,xingcai_skill2_2,Tinh Thái · xingcai_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Tinh Thái,xingcai_skill2/002,xingcai_skill2_2.atlas,xingcai_skill2_2.spine,2.1.27,30,21,1,animation
+782,xiongmaoguai_skill11_2,xiongmaoguai_skill11_2 #002,,effect,Hiệu ứng,Kỹ năng,-,xiongmao_bin_skill3/002,xiongmaoguai_skill11_2.atlas,xiongmaoguai_skill11_2.spine,2.1.27,31,25,1,animation
+783,xuchu_skill1,Hứa Chử · xuchu_skill1,,effect,Hiệu ứng,Kỹ năng,Hứa Chử,xuchu_skill1,xuchu_skill1.atlas,xuchu_skill1.spine,2.1.27,158,135,1,animation
+784,xuchu_skill2,Hứa Chử · xuchu_skill2,,effect,Hiệu ứng,Kỹ năng,Hứa Chử,xuchu_skill2,xuchu_skill2.atlas,xuchu_skill2.spine,2.1.27,76,76,1,animation
+785,xuchu_kill4_1,Hứa Chử · xuchu_kill4_1 #001,,effect,Hiệu ứng,Hiệu ứng khác,Hứa Chử,xuchu_skill4/001,xuchu_kill4_1.atlas,xuchu_kill4_1.spine,2.1.27,41,39,1,animation
+786,xuchu_skill4_2,Hứa Chử · xuchu_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Hứa Chử,xuchu_skill4/002,xuchu_skill4_2.atlas,xuchu_skill4_2.spine,2.1.27,21,25,1,animation
+787,xuhuang_skill1_1,Từ Hoảng · xuhuang_skill1_1,,effect,Hiệu ứng,Kỹ năng,Từ Hoảng,xuhuang_skill1,xuhuang_skill1_1.atlas,xuhuang_skill1_1.spine,2.1.27,94,90,1,animation
+788,xuhuang_skill2_1,Từ Hoảng · xuhuang_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Từ Hoảng,xuhuang_skill2/001,xuhuang_skill2_1.atlas,xuhuang_skill2_1.spine,2.1.27,13,24,1,animation
+789,xuhuang_skill2_2,Từ Hoảng · xuhuang_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Từ Hoảng,xuhuang_skill2/002,xuhuang_skill2_2.atlas,xuhuang_skill2_2.spine,2.1.27,6,14,1,animation
+790,xunyou_phyattack_1,Tuân Du · xunyou_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Tuân Du,xunyou_phyattack/001,xunyou_phyattack_1.atlas,xunyou_phyattack_1.spine,2.1.27,2,2,1,animation
+791,xunyou_phyattack_2,Tuân Du · xunyou_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Tuân Du,xunyou_phyattack/002,xunyou_phyattack_2.atlas,xunyou_phyattack_2.spine,2.1.27,6,4,1,animation
+792,xunyou_skill1_1,Tuân Du · xunyou_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tuân Du,xunyou_skill1/001,xunyou_skill1_1.atlas,xunyou_skill1_1.spine,2.1.27,33,29,1,animation
+793,xunyou_skill1_2,Tuân Du · xunyou_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tuân Du,xunyou_skill1/002,xunyou_skill1_2.atlas,xunyou_skill1_2.spine,2.1.27,21,16,1,animation
+794,xunyou_skill2_1,Tuân Du · xunyou_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Tuân Du,xunyou_skill2/001,xunyou_skill2_1.atlas,xunyou_skill2_1.spine,2.1.27,25,22,1,animation
+795,xunyou_skill2_2,Tuân Du · xunyou_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Tuân Du,xunyou_skill2/002,xunyou_skill2_2.atlas,xunyou_skill2_2.spine,2.1.27,8,6,1,animation
+796,xunyou_skill4_1,Tuân Du · xunyou_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Tuân Du,xunyou_skill4/001,xunyou_skill4_1.atlas,xunyou_skill4_1.spine,2.1.27,23,19,1,animation
+797,xunyou_skill4_2,Tuân Du · xunyou_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Tuân Du,xunyou_skill4/002,xunyou_skill4_2.atlas,xunyou_skill4_2.spine,2.1.27,25,21,1,animation
+798,xunyu_phyattack,Tuân Úc · xunyu_phyattack #000,,effect,Hiệu ứng,Đòn đánh,Tuân Úc,xunyu_phyattack/000,xunyu_phyattack.atlas,xunyu_phyattack.spine,2.1.27,5,4,1,anination
+799,xunyu_phyattack_1,Tuân Úc · xunyu_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Tuân Úc,xunyu_phyattack/001,xunyu_phyattack_1.atlas,xunyu_phyattack_1.spine,2.1.27,4,2,1,anination
+800,xunyu_phyattack_2,Tuân Úc · xunyu_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Tuân Úc,xunyu_phyattack/002,xunyu_phyattack_2.atlas,xunyu_phyattack_2.spine,2.1.27,7,5,1,anination
+801,xunyu_skill1_1,Tuân Úc · xunyu_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tuân Úc,xunyu_skill1/001,xunyu_skill1_1.atlas,xunyu_skill1_1.spine,2.1.27,21,15,1,anination
+802,xunyu_skill1_2,Tuân Úc · xunyu_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tuân Úc,xunyu_skill1/002,xunyu_skill1_2.atlas,xunyu_skill1_2.spine,2.1.27,11,8,1,anination
+803,xunyu_skill2_1,Tuân Úc · xunyu_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Tuân Úc,xunyu_skill2/001,xunyu_skill2_1.atlas,xunyu_skill2_1.spine,2.1.27,22,19,1,anination
+804,xunyu_skill2_2,Tuân Úc · xunyu_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Tuân Úc,xunyu_skill2/002,xunyu_skill2_2.atlas,xunyu_skill2_2.spine,2.1.27,36,30,1,anination
+805,xunyu_skill4_1,Tuân Úc · xunyu_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Tuân Úc,xunyu_skill4/001,xunyu_skill4_1.atlas,xunyu_skill4_1.spine,2.1.27,30,24,1,anination
+806,xunyu_skill4_2,Tuân Úc · xunyu_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Tuân Úc,xunyu_skill4/002,xunyu_skill4_2.atlas,xunyu_skill4_2.spine,2.1.27,5,3,1,anination
+807,xusheng_phyattack,Từ Thịnh · xusheng_phyattack,,effect,Hiệu ứng,Đòn đánh,Từ Thịnh,xusheng_phyattack,xusheng_phyattack.atlas,xusheng_phyattack.spine,2.1.27,2,2,1,animation
+808,xusheng_skill1_1,Từ Thịnh · xusheng_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Từ Thịnh,xusheng_skill1/001,xusheng_skill1_1.atlas,xusheng_skill1_1.spine,2.1.27,55,47,1,animation
+809,xusheng_skill1_2,Từ Thịnh · xusheng_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Từ Thịnh,xusheng_skill1/002,xusheng_skill1_2.atlas,xusheng_skill1_2.spine,2.1.27,14,10,1,animation
+810,xusheng_skill1_3,Từ Thịnh · xusheng_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Từ Thịnh,xusheng_skill1/003,xusheng_skill1_3.atlas,xusheng_skill1_3.spine,2.1.27,14,10,1,animation
+811,xusheng_skill2_1,Từ Thịnh · xusheng_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Từ Thịnh,xusheng_skill2/001,xusheng_skill2_1.atlas,xusheng_skill2_1.spine,2.1.27,29,24,1,animation
+812,xusheng_skill2_2,Từ Thịnh · xusheng_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Từ Thịnh,xusheng_skill2/002,xusheng_skill2_2.atlas,xusheng_skill2_2.spine,2.1.27,51,44,1,animation
+813,xusheng_skill4,Từ Thịnh · xusheng_skill4,,effect,Hiệu ứng,Kỹ năng,Từ Thịnh,xusheng_skill4,xusheng_skill4.atlas,xusheng_skill4.spine,2.1.27,25,20,1,animation
+814,yaogan,yaogan,,effect,Hiệu ứng,Hiệu ứng khác,-,yaogan,yaogan.atlas,yaogan.spine,2.1.27,3,3,3,animation|animation2|animation3
+815,yishi_skill1,Y Sĩ · yishi_skill1,,effect,Hiệu ứng,Kỹ năng,Y Sĩ,yishi_skill1,yishi_skill1.atlas,yishi_skill1.spine,2.1.27,4,2,1,animation
+816,yishi_skill2_001,Y Sĩ · yishi_skill2_001 #001,,effect,Hiệu ứng,Kỹ năng,Y Sĩ,yishi_skill2/001,yishi_skill2_001.atlas,yishi_skill2_001.spine,2.1.27,3,1,1,animation
+817,yishi_skill2_002,Y Sĩ · yishi_skill2_002 #002,,effect,Hiệu ứng,Kỹ năng,Y Sĩ,yishi_skill2/002,yishi_skill2_002.atlas,yishi_skill2_002.spine,2.1.27,3,1,1,animation
+818,yuanshao_skill1_1,Viên Thiệu · yuanshao_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Viên Thiệu,yuanshao_skill1/001,yuanshao_skill1_1.atlas,yuanshao_skill1_1.spine,2.1.27,32,31,1,animation
+819,yuanshao_skill1_2,Viên Thiệu · yuanshao_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Viên Thiệu,yuanshao_skill1/002,yuanshao_skill1_2.atlas,yuanshao_skill1_2.spine,2.1.27,12,11,1,animation
+820,yuanshao_skill1_3,Viên Thiệu · yuanshao_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Viên Thiệu,yuanshao_skill1/003,yuanshao_skill1_3.atlas,yuanshao_skill1_3.spine,2.1.27,12,11,1,animation
+821,yuanshao_skill2_1,Viên Thiệu · yuanshao_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Viên Thiệu,yuanshao_skill2/001,yuanshao_skill2_1.atlas,yuanshao_skill2_1.spine,2.1.27,7,6,1,animation
+822,yuanshao_skill2_2,Viên Thiệu · yuanshao_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Viên Thiệu,yuanshao_skill2/002,yuanshao_skill2_2.atlas,yuanshao_skill2_2.spine,2.1.27,43,35,1,animation
+823,yuanshao_skill3_1,Viên Thiệu · yuanshao_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,Viên Thiệu,yuanshao_skill3/001,yuanshao_skill3_1.atlas,yuanshao_skill3_1.spine,2.1.27,14,13,1,animation
+824,yuanshao_skill3_2,Viên Thiệu · yuanshao_skill3_2 #002,,effect,Hiệu ứng,Kỹ năng,Viên Thiệu,yuanshao_skill3/002,yuanshao_skill3_2.atlas,yuanshao_skill3_2.spine,2.1.27,20,19,1,animation
+825,yuanshu_phyattack,Viên Thuật · yuanshu_phyattack #000,,effect,Hiệu ứng,Đòn đánh,Viên Thuật,yuanshu_phyattack/000,yuanshu_phyattack.atlas,yuanshu_phyattack.spine,2.1.27,6,5,1,animation
+826,yuanshu_phyattack_1,Viên Thuật · yuanshu_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Viên Thuật,yuanshu_phyattack/001,yuanshu_phyattack_1.atlas,yuanshu_phyattack_1.spine,2.1.27,2,1,1,animation
+827,yuanshu_phyattack_2,Viên Thuật · yuanshu_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Viên Thuật,yuanshu_phyattack/002,yuanshu_phyattack_2.atlas,yuanshu_phyattack_2.spine,2.1.27,4,3,1,animation
+828,yuanshu_skill1_1,Viên Thuật · yuanshu_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Viên Thuật,yuanshu_skill1/001,yuanshu_skill1_1.atlas,yuanshu_skill1_1.spine,2.1.27,22,21,1,animation
+829,yuanshu_skill1_2,Viên Thuật · yuanshu_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Viên Thuật,yuanshu_skill1/002,yuanshu_skill1_2.atlas,yuanshu_skill1_2.spine,2.1.27,8,7,1,animation
+830,yuanshu_skill2_1,Viên Thuật · yuanshu_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Viên Thuật,yuanshu_skill2/001,yuanshu_skill2_1.atlas,yuanshu_skill2_1.spine,2.1.27,16,15,1,animation
+831,yuanshu_skill2_2,Viên Thuật · yuanshu_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Viên Thuật,yuanshu_skill2/002,yuanshu_skill2_2.atlas,yuanshu_skill2_2.spine,2.1.27,10,9,1,animation
+832,yuanshu_skill3_1,Viên Thuật · yuanshu_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,Viên Thuật,yuanshu_skill3/001,yuanshu_skill3_1.atlas,yuanshu_skill3_1.spine,2.1.27,6,5,1,animation
+833,yuanshu_skill3_2,Viên Thuật · yuanshu_skill3_2 #002,,effect,Hiệu ứng,Kỹ năng,Viên Thuật,yuanshu_skill3/002,yuanshu_skill3_2.atlas,yuanshu_skill3_2.spine,2.1.27,9,8,1,animation
+834,yuji_phyattack,Vu Cát · yuji_phyattack #001,,effect,Hiệu ứng,Đòn đánh,Vu Cát,yuji_phyattack/001,yuji_phyattack.atlas,yuji_phyattack.spine,3.6.53,10,9,1,animation
+835,yuji_phyattack_1,Vu Cát · yuji_phyattack_1 #002,,effect,Hiệu ứng,Đòn đánh,Vu Cát,yuji_phyattack/002,yuji_phyattack_1.atlas,yuji_phyattack_1.spine,3.6.53,9,7,1,animation
+836,yuji_phyattack_2,Vu Cát · yuji_phyattack_2 #003,,effect,Hiệu ứng,Đòn đánh,Vu Cát,yuji_phyattack/003,yuji_phyattack_2.atlas,yuji_phyattack_2.spine,3.6.53,5,3,1,animation
+837,yuji_skill1,Vu Cát · yuji_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Vu Cát,yuji_skill1/001,yuji_skill1.atlas,yuji_skill1.spine,3.6.53,18,16,1,animation
+838,yuji_skill1_2,Vu Cát · yuji_skill1_2 #003,,effect,Hiệu ứng,Kỹ năng,Vu Cát,yuji_skill1/003,yuji_skill1_2.atlas,yuji_skill1_2.spine,3.6.53,10,9,1,animation
+839,yuji_skill2,Vu Cát · yuji_skill2 #001,,effect,Hiệu ứng,Kỹ năng,Vu Cát,yuji_skill2/001,yuji_skill2.atlas,yuji_skill2.spine,3.6.53,22,20,1,animation
+840,yuji_skill2_1,Vu Cát · yuji_skill2_1 #002,,effect,Hiệu ứng,Kỹ năng,Vu Cát,yuji_skill2/002,yuji_skill2_1.atlas,yuji_skill2_1.spine,3.6.53,20,19,1,animation
+841,yujin_skill1_1,Vu Cấm · yujin_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Vu Cấm,yujin_skill1/001,yujin_skill1_1.atlas,yujin_skill1_1.spine,2.1.27,137,108,1,animation
+842,yujin_skill1_2,Vu Cấm · yujin_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Vu Cấm,yujin_skill1/002,yujin_skill1_2.atlas,yujin_skill1_2.spine,2.1.27,19,13,1,animation
+843,yujin_skill4_1,Vu Cấm · yujin_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Vu Cấm,yujin_skill4/001,yujin_skill4_1.atlas,yujin_skill4_1.spine,2.1.27,24,30,1,animation
+844,yujin_skill4_2,Vu Cấm · yujin_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Vu Cấm,yujin_skill4/002,yujin_skill4_2.atlas,yujin_skill4_2.spine,2.1.27,19,15,1,animation
+845,zhangchunhua_phyattack,Trương Xuân Hoa · zhangchunhua_phyattack,,effect,Hiệu ứng,Đòn đánh,Trương Xuân Hoa,zhangchunhua_phyattack,zhangchunhua_phyattack.atlas,zhangchunhua_phyattack.spine,2.1.27,10,6,1,animation
+846,zhangchunhua_skill1_1,Trương Xuân Hoa · zhangchunhua_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Xuân Hoa,zhangchunhua_skill1/001,zhangchunhua_skill1_1.atlas,zhangchunhua_skill1_1.spine,2.1.27,72,65,1,animation
+847,zhangchunhua_skill1_2,Trương Xuân Hoa · zhangchunhua_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Xuân Hoa,zhangchunhua_skill1/002,zhangchunhua_skill1_2.atlas,zhangchunhua_skill1_2.spine,2.1.27,3,5,1,animation
+848,zhangchunhua_skill1_3,Trương Xuân Hoa · zhangchunhua_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Trương Xuân Hoa,zhangchunhua_skill1/003,zhangchunhua_skill1_3.atlas,zhangchunhua_skill1_3.spine,2.1.27,17,12,1,animation
+849,zhangchunhua_skill2_1,Trương Xuân Hoa · zhangchunhua_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Xuân Hoa,zhangchunhua_skill2/001,zhangchunhua_skill2_1.atlas,zhangchunhua_skill2_1.spine,2.1.27,17,17,1,animation
+850,zhangchunhua_skill2_2,Trương Xuân Hoa · zhangchunhua_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Xuân Hoa,zhangchunhua_skill2/002,zhangchunhua_skill2_2.atlas,zhangchunhua_skill2_2.spine,2.1.27,10,5,1,animation
+851,zhangchunhua_skill2_3,Trương Xuân Hoa · zhangchunhua_skill2_3 #003,,effect,Hiệu ứng,Kỹ năng,Trương Xuân Hoa,zhangchunhua_skill2/003,zhangchunhua_skill2_3.atlas,zhangchunhua_skill2_3.spine,2.1.27,10,19,1,animation
+852,zhangchunhua_skill3_1,Trương Xuân Hoa · zhangchunhua_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Xuân Hoa,zhangchunhua_skill3/001,zhangchunhua_skill3_1.atlas,zhangchunhua_skill3_1.spine,2.1.27,15,18,1,animation
+853,zhangchunhua_skill3_3,Trương Xuân Hoa · zhangchunhua_skill3_3 #003,,effect,Hiệu ứng,Kỹ năng,Trương Xuân Hoa,zhangchunhua_skill3/003,zhangchunhua_skill3_3.atlas,zhangchunhua_skill3_3.spine,2.1.27,14,9,1,animation
+854,zhangfei_skill1_01,Trương Phi · zhangfei_skill1_01 #001,,effect,Hiệu ứng,Kỹ năng,Trương Phi,zhangfei_skill1/001,zhangfei_skill1_01.atlas,zhangfei_skill1_01.spine,2.1.27,13,10,1,animation
+855,zhangfei_skill1_02,Trương Phi · zhangfei_skill1_02 #002,,effect,Hiệu ứng,Kỹ năng,Trương Phi,zhangfei_skill1/002,zhangfei_skill1_02.atlas,zhangfei_skill1_02.spine,2.1.27,5,2,1,animation
+856,zhangfei_skill1_03,Trương Phi · zhangfei_skill1_03 #003,,effect,Hiệu ứng,Kỹ năng,Trương Phi,zhangfei_skill1/003,zhangfei_skill1_03.atlas,zhangfei_skill1_03.spine,2.1.27,21,20,1,animation
+857,zhangfei_skill2_01,Trương Phi · zhangfei_skill2_01 #001,,effect,Hiệu ứng,Kỹ năng,Trương Phi,zhangfei_skill2/001,zhangfei_skill2_01.atlas,zhangfei_skill2_01.spine,2.1.27,12,9,1,animation
+858,zhangfei_skill2_02,Trương Phi · zhangfei_skill2_02 #002,,effect,Hiệu ứng,Kỹ năng,Trương Phi,zhangfei_skill2/002,zhangfei_skill2_02.atlas,zhangfei_skill2_02.spine,2.1.27,4,1,1,animation
+859,zhangfei_skill2_03,Trương Phi · zhangfei_skill2_03 #003,,effect,Hiệu ứng,Kỹ năng,Trương Phi,zhangfei_skill2/003,zhangfei_skill2_03.atlas,zhangfei_skill2_03.spine,2.1.27,14,11,1,animation
+860,zhangfei_skill4_01,Trương Phi · zhangfei_skill4_01,,effect,Hiệu ứng,Kỹ năng,Trương Phi,zhangfei_skill4,zhangfei_skill4_01.atlas,zhangfei_skill4_01.spine,2.1.27,23,20,1,animation
+861,zhanghe_phyattack,Trương Cáp · zhanghe_phyattack,,effect,Hiệu ứng,Đòn đánh,Trương Cáp,zhanghe_phyattack,zhanghe_phyattack.atlas,zhanghe_phyattack.spine,2.1.27,5,9,1,animation
+862,zhanghe_skill1_1,Trương Cáp · zhanghe_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Cáp,zhanghe_skill1/001,zhanghe_skill1_1.atlas,zhanghe_skill1_1.spine,2.1.27,159,131,1,animation
+863,zhanghe_skill1_2,Trương Cáp · zhanghe_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Cáp,zhanghe_skill1/002,zhanghe_skill1_2.atlas,zhanghe_skill1_2.spine,2.1.27,29,20,1,animation
+864,zhanghe_skill2,Trương Cáp · zhanghe_skill2,,effect,Hiệu ứng,Kỹ năng,Trương Cáp,zhanghe_skill2,zhanghe_skill2.atlas,zhanghe_skill2.spine,2.1.27,51,43,1,animation
+865,zhanghe_skill4_1,Trương Cáp · zhanghe_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Cáp,zhanghe_skill4/001,zhanghe_skill4_1.atlas,zhanghe_skill4_1.spine,2.1.27,27,20,1,animation
+866,zhanghe_skill4_2,Trương Cáp · zhanghe_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Cáp,zhanghe_skill4/002,zhanghe_skill4_2.atlas,zhanghe_skill4_2.spine,2.1.27,15,11,1,animation
+867,zhangjiao_die,Trương Giác · zhangjiao_die,,effect,Hiệu ứng,Hiệu ứng khác,Trương Giác,zhangjiao_die,zhangjiao_die.atlas,zhangjiao_die.spine,2.1.27,2,1,1,die
+868,zhangjiao_skill1,Trương Giác · zhangjiao_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Giác,zhangjiao_skill1/001,zhangjiao_skill1.atlas,zhangjiao_skill1.spine,2.1.27,36,21,1,animation
+869,zhangjiao_skill1_2,Trương Giác · zhangjiao_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Giác,zhangjiao_skill1/002,zhangjiao_skill1_2.atlas,zhangjiao_skill1_2.spine,2.1.27,2,1,1,animation
+870,zhangjiao_skill1_3,Trương Giác · zhangjiao_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Trương Giác,zhangjiao_skill1/003,zhangjiao_skill1_3.atlas,zhangjiao_skill1_3.spine,2.1.27,6,5,1,animation
+871,zhangjiao_skill1_4,Trương Giác · zhangjiao_skill1_4 #004,,effect,Hiệu ứng,Kỹ năng,Trương Giác,zhangjiao_skill1/004,zhangjiao_skill1_4.atlas,zhangjiao_skill1_4.spine,2.1.27,31,25,1,animation
+872,zhangjiao_skill02_01,Trương Giác · zhangjiao_skill02_01 #001,,effect,Hiệu ứng,Kỹ năng,Trương Giác,zhangjiao_skill2/001,zhangjiao_skill02_01.atlas,zhangjiao_skill02_01.spine,2.1.27,2,1,1,skill2
+873,zhangjiao_skill02_02,Trương Giác · zhangjiao_skill02_02 #002,,effect,Hiệu ứng,Kỹ năng,Trương Giác,zhangjiao_skill2/002,zhangjiao_skill02_02.atlas,zhangjiao_skill02_02.spine,2.1.27,2,1,1,skill2
+874,zhangjiao_skill03,Trương Giác · zhangjiao_skill03,,effect,Hiệu ứng,Kỹ năng,Trương Giác,zhangjiao_skill3,zhangjiao_skill03.atlas,zhangjiao_skill03.spine,2.1.27,2,1,1,skill3
+875,zhangjiao_skill04,Trương Giác · zhangjiao_skill04,,effect,Hiệu ứng,Kỹ năng,Trương Giác,zhangjiao_skill4,zhangjiao_skill04.atlas,zhangjiao_skill04.spine,2.1.27,2,1,1,animation
+876,zhangzhao_phyattack_1,Trương Chiêu · zhangzhao_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Trương Chiêu,zhangzhao_phyattack/001,zhangzhao_phyattack_1.atlas,zhangzhao_phyattack_1.spine,2.1.27,2,1,1,animation
+877,zhangzhao_phyattack_2,Trương Chiêu · zhangzhao_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Trương Chiêu,zhangzhao_phyattack/002,zhangzhao_phyattack_2.atlas,zhangzhao_phyattack_2.spine,2.1.27,2,1,1,animation
+878,zhangzhao_skill1_1,Trương Chiêu · zhangzhao_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Chiêu,zhangzhao_skill1/001,zhangzhao_skill1_1.atlas,zhangzhao_skill1_1.spine,2.1.27,57,49,1,animation
+879,zhangzhao_skill1_2,Trương Chiêu · zhangzhao_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Chiêu,zhangzhao_skill1/002,zhangzhao_skill1_2.atlas,zhangzhao_skill1_2.spine,2.1.27,7,4,1,animation
+880,zhangzhao_skill2_1,Trương Chiêu · zhangzhao_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Chiêu,zhangzhao_skill2/001,zhangzhao_skill2_1.atlas,zhangzhao_skill2_1.spine,2.1.27,38,31,1,animation
+881,zhangzhao_skill2_2,Trương Chiêu · zhangzhao_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Trương Chiêu,zhangzhao_skill2/002,zhangzhao_skill2_2.atlas,zhangzhao_skill2_2.spine,2.1.27,9,6,1,animation
+882,zhangzhongjing_phyattack_1,zhangzhongjing_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,-,zhangzhongjing_phyattack/001,zhangzhongjing_phyattack_1.atlas,zhangzhongjing_phyattack_1.spine,2.1.27,27,22,1,animation
+883,zhangzhongjing_phyattack_2,zhangzhongjing_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,-,zhangzhongjing_phyattack/002,zhangzhongjing_phyattack_2.atlas,zhangzhongjing_phyattack_2.spine,2.1.27,29,24,1,animation
+884,zhangzhao_skill1_1,Trương Chiêu · zhangzhao_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Trương Chiêu,zhangzhongjing_skill1/001,zhangzhao_skill1_1.atlas,zhangzhao_skill1_1.spine,2.1.27,58,50,1,animation
+885,zhangzhongjing_skill1_2,zhangzhongjing_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,-,zhangzhongjing_skill1/002,zhangzhongjing_skill1_2.atlas,zhangzhongjing_skill1_2.spine,2.1.27,38,32,1,animation
+886,zhangzhongjing_skill2_1,zhangzhongjing_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,-,zhangzhongjing_skill2/001,zhangzhongjing_skill2_1.atlas,zhangzhongjing_skill2_1.spine,2.1.27,2,1,1,animation
+887,zhangzhongjing_skill2_2,zhangzhongjing_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,-,zhangzhongjing_skill2/002,zhangzhongjing_skill2_2.atlas,zhangzhongjing_skill2_2.spine,2.1.27,2,2,1,animation
+888,zhangzhongjing_skill3_1,zhangzhongjing_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,-,zhangzhongjing_skill3/001,zhangzhongjing_skill3_1.atlas,zhangzhongjing_skill3_1.spine,2.1.27,26,21,1,animation
+889,zhangzhongjing_skill4,zhangzhongjing_skill4,,effect,Hiệu ứng,Kỹ năng,-,zhangzhongjing_skill4,zhangzhongjing_skill4.atlas,zhangzhongjing_skill4.spine,2.1.27,36,30,1,animation
+890,zhanshi,zhanshi,,effect,Hiệu ứng,Hiệu ứng khác,-,zhanshi,zhanshi.atlas,zhanshi.spine,2.1.27,85,65,2,newfunc_1|newfunc_2
+891,zhayaobing_skill1,Tạc Dược Binh · zhayaobing_skill1 #001,,effect,Hiệu ứng,Kỹ năng,Tạc Dược Binh,zhayaobing_skill1/001,zhayaobing_skill1.atlas,zhayaobing_skill1.spine,2.1.27,18,16,1,animation
+892,zhayaobing_skill1_2,Tạc Dược Binh · zhayaobing_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tạc Dược Binh,zhayaobing_skill1/002,zhayaobing_skill1_2.atlas,zhayaobing_skill1_2.spine,2.1.27,4,3,1,animation
+893,zhayaobing_skill1_3,Tạc Dược Binh · zhayaobing_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Tạc Dược Binh,zhayaobing_skill1/003,zhayaobing_skill1_3.atlas,zhayaobing_skill1_3.spine,2.1.27,4,3,1,animation
+894,zhayaobing_skill2,Tạc Dược Binh · zhayaobing_skill2 #001,,effect,Hiệu ứng,Kỹ năng,Tạc Dược Binh,zhayaobing_skill2/001,zhayaobing_skill2.atlas,zhayaobing_skill2.spine,2.1.27,3,2,1,animation
+895,zhayaobing_skill2_1,Tạc Dược Binh · zhayaobing_skill2_1 #002,,effect,Hiệu ứng,Kỹ năng,Tạc Dược Binh,zhayaobing_skill2/002,zhayaobing_skill2_1.atlas,zhayaobing_skill2_1.spine,2.1.27,2,2,1,animation
+896,zhayaobing_skill3,Tạc Dược Binh · zhayaobing_skill3,,effect,Hiệu ứng,Kỹ năng,Tạc Dược Binh,zhayaobing_skill3,zhayaobing_skill3.atlas,zhayaobing_skill3.spine,2.1.27,3,2,1,animation
+897,zhenfashi_phyattack,Trận Pháp Sư · zhenfashi_phyattack,,effect,Hiệu ứng,Đòn đánh,Trận Pháp Sư,zhenfashi_phyattack,zhenfashi_phyattack.atlas,zhenfashi_phyattack.spine,2.1.27,4,2,1,animation
+898,zhenfashi_skill1_1,Trận Pháp Sư · zhenfashi_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Trận Pháp Sư,zhenfashi_skill1/001,zhenfashi_skill1_1.atlas,zhenfashi_skill1_1.spine,2.1.27,59,50,1,animation
+899,zhenfashi_skill1_2,Trận Pháp Sư · zhenfashi_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Trận Pháp Sư,zhenfashi_skill1/002,zhenfashi_skill1_2.atlas,zhenfashi_skill1_2.spine,2.1.27,41,33,1,animation
+900,zhenfashi_skill2,Trận Pháp Sư · zhenfashi_skill2,,effect,Hiệu ứng,Kỹ năng,Trận Pháp Sư,zhenfashi_skill2,zhenfashi_skill2.atlas,zhenfashi_skill2.spine,2.1.27,18,10,1,animation
+901,zhengji_phyattack_1,Chân Cơ · zhengji_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Chân Cơ,zhengji_phyattack/001,zhengji_phyattack_1.atlas,zhengji_phyattack_1.spine,2.1.27,24,23,1,animation
+902,zhengji_phyattack_2,Chân Cơ · zhengji_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Chân Cơ,zhengji_phyattack/002,zhengji_phyattack_2.atlas,zhengji_phyattack_2.spine,2.1.27,24,23,1,animation
+903,zhengji_skill1_1,Chân Cơ · zhengji_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Chân Cơ,zhengji_skill1/001,zhengji_skill1_1.atlas,zhengji_skill1_1.spine,2.1.27,45,44,1,animation
+904,zhengji_skill1_2,Chân Cơ · zhengji_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Chân Cơ,zhengji_skill1/002,zhengji_skill1_2.atlas,zhengji_skill1_2.spine,2.1.27,18,17,1,animation
+905,zhengji_skill2_1,Chân Cơ · zhengji_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Chân Cơ,zhengji_skill2/001,zhengji_skill2_1.atlas,zhengji_skill2_1.spine,2.1.27,34,32,1,animation
+906,zhengji_skill2_2,Chân Cơ · zhengji_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Chân Cơ,zhengji_skill2/002,zhengji_skill2_2.atlas,zhengji_skill2_2.spine,2.1.27,16,15,1,animation
+907,zhengji_skill3_1,Chân Cơ · zhengji_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,Chân Cơ,zhengji_skill3/001,zhengji_skill3_1.atlas,zhengji_skill3_1.spine,2.1.27,24,23,1,animation
+908,zhengji_skill3_2,Chân Cơ · zhengji_skill3_2 #002,,effect,Hiệu ứng,Kỹ năng,Chân Cơ,zhengji_skill3/002,zhengji_skill3_2.atlas,zhengji_skill3_2.spine,2.1.27,26,25,1,animation
+909,zhengji_skill4_1,Chân Cơ · zhengji_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Chân Cơ,zhengji_skill4/001,zhengji_skill4_1.atlas,zhengji_skill4_1.spine,2.1.27,38,37,1,animation
+910,zhengji_skill4_2,Chân Cơ · zhengji_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Chân Cơ,zhengji_skill4/002,zhengji_skill4_2.atlas,zhengji_skill4_2.spine,2.1.27,5,4,1,animation
+911,zhoutai_skill_01,Chu Thái · zhoutai_skill_01,,effect,Hiệu ứng,Kỹ năng,Chu Thái,zhoutai_skill1,zhoutai_skill_01.atlas,zhoutai_skill_01.spine,2.1.27,22,21,1,animation
+912,zhoutai_skill2,Chu Thái · zhoutai_skill2,,effect,Hiệu ứng,Kỹ năng,Chu Thái,zhoutai_skill2,zhoutai_skill2.atlas,zhoutai_skill2.spine,2.1.27,8,7,1,animation
+913,zhoutai_skill3,Chu Thái · zhoutai_skill3 #000,,effect,Hiệu ứng,Kỹ năng,Chu Thái,zhoutai_skill3/000,zhoutai_skill3.atlas,zhoutai_skill3.spine,2.1.27,5,4,1,animation
+914,zhoutai_skill4_0,Chu Thái · zhoutai_skill4_0 #000,,effect,Hiệu ứng,Kỹ năng,Chu Thái,zhoutai_skill4/000,zhoutai_skill4_0.atlas,zhoutai_skill4_0.spine,2.1.27,3,2,1,animation
+915,zhouyu_skill1,Chu Du · zhouyu_skill1,,effect,Hiệu ứng,Kỹ năng,Chu Du,zhouyu_skill1,zhouyu_skill1.atlas,zhouyu_skill1.spine,2.1.27,111,96,1,animation
+916,zhouyu_skill2_2,Chu Du · zhouyu_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,zhouyu_skill2/002,zhouyu_skill2_2.atlas,zhouyu_skill2_2.spine,2.1.27,18,12,1,animation
+917,zhouyu_skill2_3,Chu Du · zhouyu_skill2_3 #003,,effect,Hiệu ứng,Kỹ năng,Chu Du,zhouyu_skill2/003,zhouyu_skill2_3.atlas,zhouyu_skill2_3.spine,2.1.27,10,9,1,animation
+918,zhouyu_skill4_1,Chu Du · zhouyu_skill4_1 #001,,effect,Hiệu ứng,Kỹ năng,Chu Du,zhouyu_skill4/001,zhouyu_skill4_1.atlas,zhouyu_skill4_1.spine,2.1.27,42,41,1,animation
+919,zhouyu_skill4_2,Chu Du · zhouyu_skill4_2 #002,,effect,Hiệu ứng,Kỹ năng,Chu Du,zhouyu_skill4/002,zhouyu_skill4_2.atlas,zhouyu_skill4_2.spine,2.1.27,4,7,1,animation
+920,zhua,zhua,,effect,Hiệu ứng,Hiệu ứng khác,-,zhua,zhua.atlas,zhua.spine,2.1.27,6,5,4,animation|animation2|animation3|animation4
+921,zhuanchang,zhuanchang,,effect,Hiệu ứng,Hiệu ứng khác,-,zhuanchang,zhuanchang.atlas,zhuanchang.spine,2.1.27,7,6,1,animation
+922,zhugeliang_2_phyattack_1,Gia Cát Lượng · zhugeliang_2_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Gia Cát Lượng,zhugeliang_2phyattack/001,zhugeliang_2_phyattack_1.atlas,zhugeliang_2_phyattack_1.spine,2.1.27,15,13,1,animation
+923,zhugeliang_2_phyattack_2,Gia Cát Lượng · zhugeliang_2_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Gia Cát Lượng,zhugeliang_2phyattack/002,zhugeliang_2_phyattack_2.atlas,zhugeliang_2_phyattack_2.spine,2.1.27,19,17,1,animation
+924,zhugeliang_2_phyattack_3,Gia Cát Lượng · zhugeliang_2_phyattack_3 #003,,effect,Hiệu ứng,Đòn đánh,Gia Cát Lượng,zhugeliang_2phyattack/003,zhugeliang_2_phyattack_3.atlas,zhugeliang_2_phyattack_3.spine,2.1.27,10,9,1,animation
+925,zhugeliang_2_skill1_1,Gia Cát Lượng · zhugeliang_2_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_2skill1/001,zhugeliang_2_skill1_1.atlas,zhugeliang_2_skill1_1.spine,2.1.27,21,18,1,animation
+926,zhugeliang_2_skill1_2,Gia Cát Lượng · zhugeliang_2_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_2skill1/002,zhugeliang_2_skill1_2.atlas,zhugeliang_2_skill1_2.spine,2.1.27,25,22,1,animation
+927,zhugeliang_2_skill2_1,Gia Cát Lượng · zhugeliang_2_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_2skill2/001,zhugeliang_2_skill2_1.atlas,zhugeliang_2_skill2_1.spine,2.1.27,26,23,1,animation
+928,zhugeliang_2_skill2_2,Gia Cát Lượng · zhugeliang_2_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_2skill2/002,zhugeliang_2_skill2_2.atlas,zhugeliang_2_skill2_2.spine,2.1.27,116,107,1,animation
+929,zhugeliang_2_skill3_1,Gia Cát Lượng · zhugeliang_2_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_2skill3/001,zhugeliang_2_skill3_1.atlas,zhugeliang_2_skill3_1.spine,2.1.27,24,21,1,animation
+930,zhugeliang_2_skill3_2,Gia Cát Lượng · zhugeliang_2_skill3_2 #002,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_2skill3/002,zhugeliang_2_skill3_2.atlas,zhugeliang_2_skill3_2.spine,2.1.27,59,52,1,animation
+931,zhugeliang_2_skill4,Gia Cát Lượng · zhugeliang_2_skill4,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_2skill4,zhugeliang_2_skill4.atlas,zhugeliang_2_skill4.spine,2.1.27,20,18,1,animation
+932,zhugeliang-phyattack_1,zhugeliang-phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,-,zhugeliang_phyattack/001,zhugeliang-phyattack_1.atlas,zhugeliang-phyattack_1.spine,2.1.27,31,23,1,animation
+933,zhugeliang-phyattack_2,zhugeliang-phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,-,zhugeliang_phyattack/002,zhugeliang-phyattack_2.atlas,zhugeliang-phyattack_2.spine,2.1.27,2,2,1,animation
+934,zhugeliang_skill1_1,Gia Cát Lượng · zhugeliang_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_skill1/001,zhugeliang_skill1_1.atlas,zhugeliang_skill1_1.spine,2.1.27,55,46,1,animation
+935,zhugeliang_skill1_2,Gia Cát Lượng · zhugeliang_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_skill1/002,zhugeliang_skill1_2.atlas,zhugeliang_skill1_2.spine,2.1.27,34,27,1,animation
+936,zhugeliang_skill1_3,Gia Cát Lượng · zhugeliang_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_skill1/003,zhugeliang_skill1_3.atlas,zhugeliang_skill1_3.spine,2.1.27,55,46,1,animation
+937,zhugeliang_skill1_4,Gia Cát Lượng · zhugeliang_skill1_4 #004,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_skill1/004,zhugeliang_skill1_4.atlas,zhugeliang_skill1_4.spine,2.1.27,34,27,1,animation
+938,zhugeliang_skill1_5,Gia Cát Lượng · zhugeliang_skill1_5 #005,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_skill1/005,zhugeliang_skill1_5.atlas,zhugeliang_skill1_5.spine,2.1.27,9,6,1,animation
+939,zhugeliang_skill2_1,Gia Cát Lượng · zhugeliang_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_skill2/001,zhugeliang_skill2_1.atlas,zhugeliang_skill2_1.spine,2.1.27,35,30,1,animation
+940,zhugeliang_skill2_2,Gia Cát Lượng · zhugeliang_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_skill2/002,zhugeliang_skill2_2.atlas,zhugeliang_skill2_2.spine,2.1.27,47,30,1,animation
+941,zhugeliang_skill3_1,Gia Cát Lượng · zhugeliang_skill3_1 #001,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_skill3/001,zhugeliang_skill3_1.atlas,zhugeliang_skill3_1.spine,2.1.27,6,4,1,animation
+942,zhugeliang_skill3_2,Gia Cát Lượng · zhugeliang_skill3_2 #002,,effect,Hiệu ứng,Kỹ năng,Gia Cát Lượng,zhugeliang_skill3/002,zhugeliang_skill3_2.atlas,zhugeliang_skill3_2.spine,2.1.27,35,22,1,animation
+943,zhurong_phyattack,Chúc Dung · zhurong_phyattack,,effect,Hiệu ứng,Đòn đánh,Chúc Dung,zhurong_phyattack,zhurong_phyattack.atlas,zhurong_phyattack.spine,2.1.27,8,9,1,animation
+944,zhurong_skill1_1,Chúc Dung · zhurong_skill1_1,,effect,Hiệu ứng,Kỹ năng,Chúc Dung,zhurong_skill1,zhurong_skill1_1.atlas,zhurong_skill1_1.spine,2.1.27,142,66,1,animation
+945,zhurong_skill2,Chúc Dung · zhurong_skill2,,effect,Hiệu ứng,Kỹ năng,Chúc Dung,zhurong_skill2,zhurong_skill2.atlas,zhurong_skill2.spine,2.1.27,42,48,1,animation
+946,zuoci_phyattack_1,Tả Từ · zuoci_phyattack_1 #001,,effect,Hiệu ứng,Đòn đánh,Tả Từ,zuoci_phyattack/001,zuoci_phyattack_1.atlas,zuoci_phyattack_1.spine,2.1.27,2,1,1,animation
+947,zuoci_phyattack_2,Tả Từ · zuoci_phyattack_2 #002,,effect,Hiệu ứng,Đòn đánh,Tả Từ,zuoci_phyattack/002,zuoci_phyattack_2.atlas,zuoci_phyattack_2.spine,2.1.27,4,2,1,animation
+948,zuoci_phyattack_3,Tả Từ · zuoci_phyattack_3 #003,,effect,Hiệu ứng,Đòn đánh,Tả Từ,zuoci_phyattack/003,zuoci_phyattack_3.atlas,zuoci_phyattack_3.spine,2.1.27,4,2,1,animation
+949,zuoci_skill1_1,Tả Từ · zuoci_skill1_1 #001,,effect,Hiệu ứng,Kỹ năng,Tả Từ,zuoci_skill1/001,zuoci_skill1_1.atlas,zuoci_skill1_1.spine,2.1.27,56,48,1,animation
+950,zuoci_skill1_2,Tả Từ · zuoci_skill1_2 #002,,effect,Hiệu ứng,Kỹ năng,Tả Từ,zuoci_skill1/002,zuoci_skill1_2.atlas,zuoci_skill1_2.spine,2.1.27,62,40,1,animation
+951,zuoci_skill1_3,Tả Từ · zuoci_skill1_3 #003,,effect,Hiệu ứng,Kỹ năng,Tả Từ,zuoci_skill1/003,zuoci_skill1_3.atlas,zuoci_skill1_3.spine,2.1.27,29,18,1,animation
+952,zuoci_skill2_1,Tả Từ · zuoci_skill2_1 #001,,effect,Hiệu ứng,Kỹ năng,Tả Từ,zuoci_skill2/001,zuoci_skill2_1.atlas,zuoci_skill2_1.spine,2.1.27,4,2,1,animation
+953,zuoci_skill2_2,Tả Từ · zuoci_skill2_2 #002,,effect,Hiệu ứng,Kỹ năng,Tả Từ,zuoci_skill2/002,zuoci_skill2_2.atlas,zuoci_skill2_2.spine,2.1.27,34,21,1,animation
+954,zuoci_skill4,Tả Từ · zuoci_skill4,,effect,Hiệu ứng,Kỹ năng,Tả Từ,zuoci_skill4,zuoci_skill4.atlas,zuoci_skill4.spine,2.1.27,39,33,1,animation
+955,scence_dizuo,Đế tạo nhân vật (rolecreate_dizuo),,misc,Khác,Sân khấu tạo tướng,-,rolecreate_dizuo,scence_dizuo.atlas,scence_dizuo.spine,2.1.27,9,7,1,animation

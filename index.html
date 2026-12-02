@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>955 Tam Quốc Chibi — Danh Sách &amp; Trình Xem Spine 3.8</title>
+  <meta name="description" content="Lưu trữ và phát trực tiếp 955 animation Spine 2D Tam Quốc Chibi (131 Tướng &amp; Binh, 14 Cảnh Thành Trì, 809 Hiệu Ứng, 1 Sân Khấu) qua WebGL." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2L20 6v6.5c0 4.8-3.4 8.4-8 9.5-4.6-1.1-8-4.7-8-9.5V6l8-4z' fill='%23dc2626'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5L20 6.5V12.5C20 17.2 16.6 20.8 12 22C7.4 20.8 4 17.2 4 12.5V6.5L12 2.5Z" fill="#dc2626" fill-opacity="0.12" stroke="#dc2626" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M12 7V17M8.5 10.5H15.5M9.5 14.5L12 12L14.5 14.5" stroke="#191815" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <div>
+          <h1 class="brand-title">955 Tam Quốc Chibi — Spine Archive</h1>
+          <p class="brand-sub">131 Tướng &amp; Binh · 14 Cảnh Thành Trì · 809 Hiệu Ứng · 1 Khác · Spine WebGL 3.8</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a class="btn btn-secondary" href="tamquoc_list.csv" download="tamquoc_list.csv">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Tải CSV
+        </a>
+        <a class="btn btn-secondary" href="tamquoc_list.json" download="tamquoc_list.json">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Tải JSON
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="toolbar" aria-label="Bộ lọc và tìm kiếm">
+      <div class="search-row">
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Tìm theo tên Việt (Tào Tháo, Triệu Vân), mã (caocao, skill1), tên Trung (曹操), hoặc #ID..."
+            autocomplete="off"
+          />
+          <button id="clear-search" class="clear-btn" type="button" title="Xóa tìm kiếm" hidden>&times;</button>
+        </div>
+
+        <div class="controls-right">
+          <select id="subtype-filter" class="select-control" aria-label="Lọc theo phân loại">
+            <option value="all">Tất cả phân loại</option>
+          </select>
+
+          <select id="sort-select" class="select-control" aria-label="Sắp xếp">
+            <option value="index">Mặc định (#ID)</option>
+            <option value="name">Tên A–Z</option>
+            <option value="anims">Nhiều animation nhất</option>
+          </select>
+
+          <div class="view-toggle" role="group" aria-label="Chế độ hiển thị">
+            <button id="view-grid-btn" class="view-btn active" type="button" title="Dạng lưới">Lưới</button>
+            <button id="view-table-btn" class="view-btn" type="button" title="Dạng bảng">Bảng</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cat-strip-wrap">
+        <div id="cat-tabs" class="cat-strip" role="tablist" aria-label="Nhóm tài nguyên Spine"></div>
+        <span id="result-count" class="result-count">Đang tải...</span>
+      </div>
+    </section>
+
+    <section id="grid-container" class="spine-grid" aria-live="polite"></section>
+
+    <section id="table-container" class="table-wrap" hidden>
+      <table class="spine-table">
+        <thead>
+          <tr>
+            <th>Ảnh</th>
+            <th>ID</th>
+            <th>Tên hiển thị</th>
+            <th>Mã gốc</th>
+            <th>Nhóm / Phân loại</th>
+            <th>Animations</th>
+            <th>Spine gốc</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </section>
+
+    <div id="pagination-bar" class="pagination-bar" hidden>
+      <button id="prev-page-btn" class="btn btn-secondary btn-sm" type="button">← Trang trước</button>
+      <span id="page-info" class="page-info mono">Trang 1 / 1</span>
+      <button id="next-page-btn" class="btn btn-secondary btn-sm" type="button">Trang sau →</button>
+      <button id="show-all-btn" class="btn btn-secondary btn-sm" type="button">Hiện tất cả</button>
+    </div>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p class="empty-title">Không tìm thấy animation phù hợp</p>
+      <p class="empty-desc">Thử từ khóa khác hoặc đặt lại bộ lọc nhóm / phân loại.</p>
+      <button id="reset-filters-btn" class="btn btn-primary" type="button">Đặt lại bộ lọc</button>
+    </div>
+  </main>
+
+  <div id="inspector-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span id="modal-id-badge" class="id-badge">#001</span>
+          <div>
+            <h2 id="modal-title" class="modal-title">Tào Tháo</h2>
+            <p id="modal-subtitle" class="modal-subtitle">曹操 · Tướng &amp; Binh · Ngụy</p>
+          </div>
+        </div>
+        <div class="modal-nav">
+          <button id="prev-btn" class="icon-btn" type="button" title="Model trước (←)">←</button>
+          <button id="next-btn" class="icon-btn" type="button" title="Model tiếp theo (→)">→</button>
+          <button id="close-modal-btn" class="icon-btn" type="button" title="Đóng (Esc)">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="stage-column">
+          <div id="stage-box" class="stage-box bg-light">
+            <canvas id="spine-canvas"></canvas>
+            <img id="fallback-thumb" class="fallback-thumb" alt="" hidden />
+            <div id="stage-status" class="stage-status" hidden>Đang tải Spine 3.8...</div>
+
+            <div class="stage-overlay-top">
+              <div class="bg-switcher" role="group" aria-label="Nền sân khấu">
+                <button class="bg-dot active" data-bg="bg-light" type="button" title="Nền sáng">Sáng</button>
+                <button class="bg-dot" data-bg="bg-checker" type="button" title="Nền caro">Caro</button>
+                <button class="bg-dot" data-bg="bg-dark" type="button" title="Nền tối">Tối</button>
+              </div>
+              <button id="fit-view-btn" class="mini-btn" type="button" title="Căn giữa lại">Căn giữa</button>
+            </div>
+          </div>
+
+          <div class="playback-bar">
+            <button id="play-pause-btn" class="btn btn-primary btn-sm" type="button">Tạm dừng</button>
+            <button id="restart-anim-btn" class="btn btn-secondary btn-sm" type="button">Phát lại</button>
+            <label class="speed-control">
+              <span>Tốc độ</span>
+              <input id="speed-range" type="range" min="0.25" max="2" step="0.25" value="1" />
+              <span id="speed-readout" class="mono">1.00x</span>
+            </label>
+            <label class="checkbox-control">
+              <input id="debug-bones-toggle" type="checkbox" />
+              <span>Khung xương</span>
+            </label>
+            <label class="checkbox-control">
+              <input id="pma-toggle" type="checkbox" />
+              <span>PMA</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="info-column">
+          <div class="info-section">
+            <h3 class="section-label">Animations (<span id="anim-count">0</span>)</h3>
+            <div id="anim-list" class="anim-pills"></div>
+          </div>
+
+          <div class="info-section">
+            <h3 class="section-label">Thông tin tài nguyên</h3>
+            <dl class="meta-list">
+              <div class="meta-row">
+                <dt>Phân loại</dt>
+                <dd id="meta-category">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Chi tiết</dt>
+                <dd id="meta-variant">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Mã model</dt>
+                <dd id="meta-code" class="mono wrap-anywhere">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Thư mục</dt>
+                <dd id="meta-folder" class="mono wrap-anywhere">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>File .atlas</dt>
+                <dd id="meta-atlas" class="mono wrap-anywhere">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>File .spine</dt>
+                <dd id="meta-spine" class="mono wrap-anywhere">-</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Xương / Slot</dt>
+                <dd id="meta-stats" class="mono">-</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="info-section preview-thumb-row">
+            <img id="modal-static-thumb" src="" alt="" />
+            <div class="preview-thumb-note">
+              <strong>Ảnh xem trước</strong>
+              <span id="meta-thumb-name" class="mono wrap-anywhere"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/spine-webgl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
