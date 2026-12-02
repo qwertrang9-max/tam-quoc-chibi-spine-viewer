@@ -1,0 +1,20 @@
+
+daqiao_skill1_2.png
+size: 106,73
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_7
+  rotate: true
+  xy: 2, 2
+  size: 69, 80
+  orig: 70, 80
+  offset: 0, 0
+  index: -1
+tx_8
+  rotate: false
+  xy: 84, 54
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1

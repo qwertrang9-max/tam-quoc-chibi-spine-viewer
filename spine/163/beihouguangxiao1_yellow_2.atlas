@@ -1,0 +1,83 @@
+
+beihouguangxiao1_yellow_2.png
+size: 745,290
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_guangyun_0001
+  rotate: false
+  xy: 117, 61
+  size: 43, 46
+  orig: 53, 53
+  offset: 5, 3
+  index: -1
+TX_xingguang_0001
+  rotate: true
+  xy: 2, 2
+  size: 105, 113
+  orig: 211, 180
+  offset: 35, 30
+  index: -1
+TX_xingguang_0003
+  rotate: false
+  xy: 162, 11
+  size: 109, 114
+  orig: 211, 180
+  offset: 39, 38
+  index: -1
+TX_xingguang_0005
+  rotate: false
+  xy: 273, 12
+  size: 125, 113
+  orig: 211, 180
+  offset: 37, 28
+  index: -1
+TX_xingguang_0007
+  rotate: false
+  xy: 442, 5
+  size: 151, 129
+  orig: 211, 180
+  offset: 24, 20
+  index: -1
+TX_xingguang_0009
+  rotate: true
+  xy: 2, 109
+  size: 179, 152
+  orig: 211, 180
+  offset: 11, 10
+  index: -1
+TX_xingguang_0011
+  rotate: true
+  xy: 156, 127
+  size: 161, 148
+  orig: 211, 180
+  offset: 43, 25
+  index: -1
+TX_xingguang_0013
+  rotate: false
+  xy: 595, 147
+  size: 148, 141
+  orig: 211, 180
+  offset: 35, 14
+  index: -1
+TX_xingguang_0015
+  rotate: false
+  xy: 442, 136
+  size: 142, 152
+  orig: 211, 180
+  offset: 40, 3
+  index: -1
+TX_xingguang_0017
+  rotate: false
+  xy: 595, 5
+  size: 140, 140
+  orig: 211, 180
+  offset: 43, 21
+  index: -1
+TX_xingguang_0019
+  rotate: true
+  xy: 306, 129
+  size: 159, 134
+  orig: 211, 180
+  offset: 36, 37
+  index: -1

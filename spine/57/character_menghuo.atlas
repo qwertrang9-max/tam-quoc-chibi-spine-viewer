@@ -1,0 +1,398 @@
+
+character_menghuo.png
+size: 966,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 635, 8
+  size: 27, 40
+  orig: 153, 84
+  offset: 126, 19
+  index: -1
+2
+  rotate: false
+  xy: 590, 50
+  size: 72, 39
+  orig: 153, 84
+  offset: 75, 37
+  index: -1
+3
+  rotate: false
+  xy: 166, 3
+  size: 97, 67
+  orig: 153, 84
+  offset: 56, 10
+  index: -1
+4
+  rotate: false
+  xy: 425, 70
+  size: 129, 70
+  orig: 153, 84
+  offset: 20, 1
+  index: -1
+5
+  rotate: false
+  xy: 144, 72
+  size: 140, 68
+  orig: 153, 84
+  offset: 6, 1
+  index: -1
+6
+  rotate: false
+  xy: 2, 66
+  size: 140, 74
+  orig: 153, 84
+  offset: 4, 1
+  index: -1
+7
+  rotate: false
+  xy: 705, 66
+  size: 106, 74
+  orig: 153, 84
+  offset: 0, 6
+  index: -1
+8
+  rotate: false
+  xy: 813, 70
+  size: 90, 70
+  orig: 153, 84
+  offset: 0, 8
+  index: -1
+9
+  rotate: false
+  xy: 511, 5
+  size: 77, 63
+  orig: 153, 84
+  offset: 0, 13
+  index: -1
+_0000_humanskeleton
+  rotate: true
+  xy: 830, 12
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+_0001_beard2
+  rotate: false
+  xy: 829, 2
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+_0002_beard3
+  rotate: true
+  xy: 802, 40
+  size: 24, 9
+  orig: 24, 9
+  offset: 0, 0
+  index: -1
+_0003_beard4
+  rotate: false
+  xy: 759, 2
+  size: 16, 5
+  orig: 16, 5
+  offset: 0, 0
+  index: -1
+_0004_face_weak
+  rotate: false
+  xy: 2, 2
+  size: 80, 62
+  orig: 80, 62
+  offset: 0, 0
+  index: -1
+_0005_face_anger
+  rotate: false
+  xy: 84, 2
+  size: 80, 62
+  orig: 80, 62
+  offset: 0, 0
+  index: -1
+_0006_face_smile
+  rotate: false
+  xy: 265, 2
+  size: 80, 62
+  orig: 80, 62
+  offset: 0, 0
+  index: -1
+_0007_face_sadness
+  rotate: false
+  xy: 347, 2
+  size: 80, 62
+  orig: 80, 62
+  offset: 0, 0
+  index: -1
+_0008_face
+  rotate: false
+  xy: 429, 2
+  size: 80, 62
+  orig: 80, 62
+  offset: 0, 0
+  index: -1
+_0009_beard1
+  rotate: false
+  xy: 915, 30
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+_0010_-feather1
+  rotate: true
+  xy: 664, 11
+  size: 40, 30
+  orig: 40, 30
+  offset: 0, 0
+  index: -1
+_0011_-feather2
+  rotate: false
+  xy: 704, 43
+  size: 54, 21
+  orig: 54, 21
+  offset: 0, 0
+  index: -1
+_0012_-feather3
+  rotate: true
+  xy: 813, 29
+  size: 12, 20
+  orig: 12, 20
+  offset: 0, 0
+  index: -1
+_0013_-feather4
+  rotate: true
+  xy: 792, 4
+  size: 34, 17
+  orig: 34, 17
+  offset: 0, 0
+  index: -1
+_0014_necklace1
+  rotate: true
+  xy: 869, 4
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+_0015_necklace3
+  rotate: false
+  xy: 813, 43
+  size: 32, 25
+  orig: 32, 25
+  offset: 0, 0
+  index: -1
+_0016_necklace4
+  rotate: false
+  xy: 939, 48
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+_0017_necklace5
+  rotate: false
+  xy: 902, 15
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+_0018_necklace6
+  rotate: false
+  xy: 872, 31
+  size: 9, 12
+  orig: 9, 12
+  offset: 0, 0
+  index: -1
+_0019_l_forearm
+  rotate: true
+  xy: 729, 2
+  size: 36, 28
+  orig: 36, 28
+  offset: 0, 0
+  index: -1
+_0020_l_upperarm
+  rotate: false
+  xy: 590, 14
+  size: 43, 34
+  orig: 43, 34
+  offset: 0, 0
+  index: -1
+_0021_l_hand
+  rotate: false
+  xy: 939, 28
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+_0022_l_upperarm2
+  rotate: false
+  xy: 590, 2
+  size: 21, 10
+  orig: 21, 10
+  offset: 0, 0
+  index: -1
+_0023_l_upperarm3
+  rotate: true
+  xy: 845, 8
+  size: 19, 9
+  orig: 19, 9
+  offset: 0, 0
+  index: -1
+_0024_ribbon1
+  rotate: false
+  xy: 917, 15
+  size: 10, 13
+  orig: 10, 13
+  offset: 0, 0
+  index: -1
+_0025_ribbon2
+  rotate: false
+  xy: 902, 27
+  size: 11, 14
+  orig: 11, 14
+  offset: 0, 0
+  index: -1
+_0026_belt
+  rotate: false
+  xy: 905, 70
+  size: 57, 14
+  orig: 57, 14
+  offset: 0, 0
+  index: -1
+_0027_ribbon3
+  rotate: true
+  xy: 835, 29
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+_0028_crotch
+  rotate: false
+  xy: 556, 73
+  size: 31, 16
+  orig: 31, 16
+  offset: 0, 0
+  index: -1
+_0029_ribbon4
+  rotate: false
+  xy: 887, 14
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+_0030_body
+  rotate: false
+  xy: 905, 86
+  size: 59, 54
+  orig: 59, 54
+  offset: 0, 0
+  index: -1
+_0031_necklace2
+  rotate: false
+  xy: 613, 2
+  size: 18, 10
+  orig: 18, 10
+  offset: 0, 0
+  index: -1
+_0032_l_foot
+  rotate: false
+  xy: 883, 31
+  size: 17, 10
+  orig: 17, 10
+  offset: 0, 0
+  index: -1
+_0033_l_crus
+  rotate: false
+  xy: 915, 48
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+_0034_l_thigh
+  rotate: false
+  xy: 759, 9
+  size: 31, 29
+  orig: 31, 29
+  offset: 0, 0
+  index: -1
+_0035_r_crus
+  rotate: false
+  xy: 851, 32
+  size: 19, 11
+  orig: 19, 11
+  offset: 0, 0
+  index: -1
+_0036_r_thigh
+  rotate: true
+  xy: 883, 43
+  size: 25, 30
+  orig: 25, 30
+  offset: 0, 0
+  index: -1
+_0037_r_foot
+  rotate: false
+  xy: 811, 2
+  size: 16, 8
+  orig: 16, 8
+  offset: 0, 0
+  index: -1
+_0038_r_finger
+  rotate: true
+  xy: 856, 11
+  size: 19, 11
+  orig: 19, 11
+  offset: 0, 0
+  index: -1
+_0039_wood
+  rotate: false
+  xy: 286, 70
+  size: 137, 70
+  orig: 137, 70
+  offset: 0, 0
+  index: -1
+_0040_r_forearm
+  rotate: true
+  xy: 847, 45
+  size: 23, 34
+  orig: 23, 34
+  offset: 0, 0
+  index: -1
+_0041_r_hand
+  rotate: false
+  xy: 811, 12
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+_0042_r_upperarm
+  rotate: true
+  xy: 696, 2
+  size: 36, 31
+  orig: 36, 31
+  offset: 0, 0
+  index: -1
+_0043_ribbon5
+  rotate: false
+  xy: 869, 15
+  size: 16, 14
+  orig: 16, 14
+  offset: 0, 0
+  index: -1
+_0044_cape1
+  rotate: true
+  xy: 760, 40
+  size: 24, 40
+  orig: 24, 40
+  offset: 0, 0
+  index: -1
+_0045_cape2
+  rotate: false
+  xy: 664, 53
+  size: 38, 36
+  orig: 38, 36
+  offset: 0, 0
+  index: -1
+lp
+  rotate: false
+  xy: 556, 91
+  size: 147, 49
+  orig: 149, 55
+  offset: 1, 4
+  index: -1

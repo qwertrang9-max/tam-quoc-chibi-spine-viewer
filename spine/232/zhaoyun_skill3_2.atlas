@@ -1,0 +1,62 @@
+
+zhaoyun_skill3_2.png
+size: 368,119
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_long1
+  rotate: true
+  xy: 2, 32
+  size: 85, 120
+  orig: 85, 120
+  offset: 0, 0
+  index: -1
+TX_long2
+  rotate: true
+  xy: 124, 33
+  size: 84, 120
+  orig: 85, 120
+  offset: 0, 0
+  index: -1
+effect_03_2_0003
+  rotate: false
+  xy: 2, 3
+  size: 82, 27
+  orig: 120, 34
+  offset: 17, 0
+  index: -1
+effect_03_2_0004
+  rotate: false
+  xy: 124, 2
+  size: 94, 29
+  orig: 120, 34
+  offset: 11, 0
+  index: -1
+effect_03_2_0005
+  rotate: false
+  xy: 246, 2
+  size: 105, 30
+  orig: 120, 34
+  offset: 7, 0
+  index: -1
+effect_03_2_0006
+  rotate: false
+  xy: 246, 34
+  size: 114, 27
+  orig: 120, 34
+  offset: 3, 0
+  index: -1
+effect_03_2_0007
+  rotate: false
+  xy: 246, 63
+  size: 119, 27
+  orig: 120, 34
+  offset: 1, 0
+  index: -1
+effect_03_2_0008
+  rotate: false
+  xy: 246, 92
+  size: 120, 25
+  orig: 120, 34
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,237 @@
+
+character_gushi.png
+size: 249,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_finger
+  rotate: false
+  xy: 218, 109
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+_0001_fazhang
+  rotate: true
+  xy: 2, 18
+  size: 44, 78
+  orig: 44, 78
+  offset: 0, 0
+  index: -1
+_0002_hat
+  rotate: true
+  xy: 2, 64
+  size: 76, 52
+  orig: 76, 52
+  offset: 0, 0
+  index: -1
+_0003_hat1
+  rotate: true
+  xy: 191, 100
+  size: 40, 25
+  orig: 40, 25
+  offset: 0, 0
+  index: -1
+_0004_hat2
+  rotate: false
+  xy: 192, 75
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+_0005_r_earrings
+  rotate: false
+  xy: 233, 109
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+_0006_hair1
+  rotate: true
+  xy: 90, 2
+  size: 15, 36
+  orig: 15, 36
+  offset: 0, 0
+  index: -1
+_0007_face
+  rotate: true
+  xy: 56, 88
+  size: 52, 43
+  orig: 52, 43
+  offset: 0, 0
+  index: -1
+_0008_face_sadness-
+  rotate: false
+  xy: 82, 19
+  size: 52, 43
+  orig: 52, 43
+  offset: 0, 0
+  index: -1
+_0009_face_weak
+  rotate: true
+  xy: 101, 88
+  size: 52, 43
+  orig: 52, 43
+  offset: 0, 0
+  index: -1
+_0010_face_smile
+  rotate: false
+  xy: 136, 21
+  size: 52, 43
+  orig: 52, 43
+  offset: 0, 0
+  index: -1
+_0011_face_anger
+  rotate: true
+  xy: 146, 88
+  size: 52, 43
+  orig: 52, 43
+  offset: 0, 0
+  index: -1
+_0012_l_earrings
+  rotate: false
+  xy: 218, 126
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+_0013_hair4
+  rotate: true
+  xy: 2, 2
+  size: 14, 40
+  orig: 14, 40
+  offset: 0, 0
+  index: -1
+_0014_r_hand
+  rotate: false
+  xy: 231, 8
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+_0015_r_forearm
+  rotate: true
+  xy: 56, 64
+  size: 22, 29
+  orig: 22, 29
+  offset: 0, 0
+  index: -1
+_0016_r_upperarm
+  rotate: true
+  xy: 235, 94
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+_0017_chest
+  rotate: false
+  xy: 168, 67
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+_0018_ribbon2
+  rotate: false
+  xy: 71, 2
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+_0019_clothes1
+  rotate: true
+  xy: 115, 66
+  size: 20, 25
+  orig: 20, 25
+  offset: 0, 0
+  index: -1
+_0020_clothes2
+  rotate: true
+  xy: 193, 3
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+_0021_ribbon1
+  rotate: true
+  xy: 87, 65
+  size: 21, 26
+  orig: 21, 26
+  offset: 0, 0
+  index: -1
+_0022_l_upperarm
+  rotate: true
+  xy: 214, 6
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+_0023_l_forearm
+  rotate: true
+  xy: 142, 68
+  size: 18, 24
+  orig: 18, 24
+  offset: 0, 0
+  index: -1
+_0024_l_hand
+  rotate: false
+  xy: 234, 127
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+_0025_r_thigh
+  rotate: true
+  xy: 128, 2
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+_0026_r_foot
+  rotate: false
+  xy: 191, 92
+  size: 11, 6
+  orig: 11, 6
+  offset: 0, 0
+  index: -1
+_0027_r_crus
+  rotate: true
+  xy: 149, 2
+  size: 17, 22
+  orig: 17, 22
+  offset: 0, 0
+  index: -1
+_0028_l_foot
+  rotate: false
+  xy: 218, 100
+  size: 8, 7
+  orig: 8, 7
+  offset: 0, 0
+  index: -1
+_0029_l_crus
+  rotate: true
+  xy: 173, 3
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+_0030_l_thigh
+  rotate: false
+  xy: 44, 2
+  size: 25, 14
+  orig: 25, 14
+  offset: 0, 0
+  index: -1
+_0031_hair2
+  rotate: false
+  xy: 190, 25
+  size: 46, 40
+  orig: 49, 40
+  offset: 0, 0
+  index: -1
+_0032_hair3
+  rotate: false
+  xy: 208, 73
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1

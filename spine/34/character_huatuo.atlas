@@ -1,0 +1,279 @@
+
+character_huatuo.png
+size: 475,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_l-hair
+  rotate: true
+  xy: 373, 22
+  size: 8, 32
+  orig: 8, 32
+  offset: 0, 0
+  index: -1
+_0001_ku
+  rotate: false
+  xy: 2, 56
+  size: 63, 83
+  orig: 63, 83
+  offset: 0, 0
+  index: -1
+_0002_bei
+  rotate: false
+  xy: 67, 56
+  size: 63, 83
+  orig: 63, 83
+  offset: 0, 0
+  index: -1
+_0003_xi
+  rotate: false
+  xy: 132, 56
+  size: 63, 83
+  orig: 63, 83
+  offset: 0, 0
+  index: -1
+_0004_nu
+  rotate: false
+  xy: 197, 56
+  size: 63, 83
+  orig: 63, 83
+  offset: 0, 0
+  index: -1
+_0005_face
+  rotate: false
+  xy: 262, 56
+  size: 63, 83
+  orig: 63, 83
+  offset: 0, 0
+  index: -1
+_0006_r-hair-2
+  rotate: true
+  xy: 337, 4
+  size: 15, 36
+  orig: 15, 36
+  offset: 0, 0
+  index: -1
+_0007_r-hair-1
+  rotate: true
+  xy: 407, 22
+  size: 13, 31
+  orig: 13, 31
+  offset: 0, 0
+  index: -1
+_0008_l-pinzh
+  rotate: true
+  xy: 440, 67
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+_0009_jiandai
+  rotate: true
+  xy: 295, 6
+  size: 48, 40
+  orig: 49, 42
+  offset: 0, 0
+  index: -1
+_0010_l_hand
+  rotate: false
+  xy: 457, 49
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+_0011_l_arm
+  rotate: false
+  xy: 417, 2
+  size: 25, 18
+  orig: 26, 18
+  offset: 1, 0
+  index: -1
+_0012_l_upperaarm
+  rotate: true
+  xy: 372, 66
+  size: 31, 30
+  orig: 31, 30
+  offset: 0, 0
+  index: -1
+_0013_yaodai
+  rotate: false
+  xy: 375, 9
+  size: 40, 11
+  orig: 40, 13
+  offset: 0, 1
+  index: -1
+_0014_yaodai2
+  rotate: true
+  xy: 411, 101
+  size: 8, 15
+  orig: 8, 15
+  offset: 0, 0
+  index: -1
+_0015_torso
+  rotate: true
+  xy: 250, 9
+  size: 45, 43
+  orig: 45, 43
+  offset: 0, 0
+  index: -1
+_0016_crotch
+  rotate: false
+  xy: 440, 26
+  size: 22, 16
+  orig: 22, 17
+  offset: 0, 0
+  index: -1
+_0017_l_upperleg
+  rotate: true
+  xy: 404, 68
+  size: 29, 22
+  orig: 29, 22
+  offset: 0, 0
+  index: -1
+_0018_l_lowerleg
+  rotate: false
+  xy: 454, 103
+  size: 18, 17
+  orig: 18, 17
+  offset: 0, 0
+  index: -1
+_0019_l_foot
+  rotate: true
+  xy: 428, 74
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+_0020_r_upperleg
+  rotate: true
+  xy: 444, 5
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+_0021_r_lowerleg
+  rotate: true
+  xy: 454, 122
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+_0022_r_foot
+  rotate: true
+  xy: 428, 61
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+_0023_r_hand
+  rotate: true
+  xy: 454, 87
+  size: 14, 16
+  orig: 14, 16
+  offset: 0, 0
+  index: -1
+_0024_r_arm
+  rotate: true
+  xy: 438, 44
+  size: 21, 17
+  orig: 21, 17
+  offset: 0, 0
+  index: -1
+_0025_r_upperarm
+  rotate: false
+  xy: 402, 37
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1
+_0026_r-pingzhi
+  rotate: false
+  xy: 411, 111
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+_0027_l-daizi
+  rotate: false
+  xy: 433, 116
+  size: 19, 23
+  orig: 19, 23
+  offset: 0, 0
+  index: -1
+_0028_l-beikuang
+  rotate: false
+  xy: 205, 5
+  size: 43, 49
+  orig: 43, 49
+  offset: 0, 0
+  index: -1
+_0029_hair1
+  rotate: true
+  xy: 428, 87
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+_0030_hair2
+  rotate: true
+  xy: 327, 58
+  size: 35, 43
+  orig: 35, 43
+  offset: 0, 0
+  index: -1
+h_1
+  rotate: false
+  xy: 337, 21
+  size: 34, 35
+  orig: 63, 60
+  offset: 12, 11
+  index: -1
+h_2
+  rotate: false
+  xy: 370, 99
+  size: 39, 40
+  orig: 63, 60
+  offset: 10, 8
+  index: -1
+h_3
+  rotate: false
+  xy: 327, 95
+  size: 41, 44
+  orig: 63, 60
+  offset: 9, 6
+  index: -1
+h_4
+  rotate: false
+  xy: 158, 7
+  size: 45, 47
+  orig: 63, 60
+  offset: 7, 5
+  index: -1
+h_5
+  rotate: false
+  xy: 109, 5
+  size: 47, 49
+  orig: 63, 60
+  offset: 6, 4
+  index: -1
+h_6
+  rotate: false
+  xy: 58, 3
+  size: 49, 51
+  orig: 63, 60
+  offset: 5, 3
+  index: -1
+h_7
+  rotate: true
+  xy: 2, 2
+  size: 52, 54
+  orig: 63, 60
+  offset: 4, 2
+  index: -1
+ppp_3
+  rotate: false
+  xy: 373, 32
+  size: 27, 32
+  orig: 53, 51
+  offset: 12, 10
+  index: -1

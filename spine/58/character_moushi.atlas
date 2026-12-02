@@ -1,0 +1,251 @@
+
+character_moushi.png
+size: 312,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_cap
+  rotate: false
+  xy: 47, 92
+  size: 66, 48
+  orig: 68, 48
+  offset: 2, 0
+  index: -1
+_0001_hair5
+  rotate: true
+  xy: 225, 52
+  size: 16, 39
+  orig: 18, 39
+  offset: 2, 0
+  index: -1
+_0002_face_anger
+  rotate: false
+  xy: 2, 2
+  size: 51, 54
+  orig: 51, 57
+  offset: 0, 3
+  index: -1
+_0003_face_sadness
+  rotate: true
+  xy: 115, 89
+  size: 51, 53
+  orig: 51, 57
+  offset: 0, 4
+  index: -1
+_0004_face_weak
+  rotate: true
+  xy: 170, 91
+  size: 49, 53
+  orig: 51, 57
+  offset: 2, 4
+  index: -1
+_0005_r_brow
+  rotate: false
+  xy: 293, 2
+  size: 8, 11
+  orig: 8, 11
+  offset: 0, 0
+  index: -1
+_0006_l_brow
+  rotate: true
+  xy: 300, 37
+  size: 19, 9
+  orig: 19, 9
+  offset: 0, 0
+  index: -1
+_0007_face_smile
+  rotate: true
+  xy: 225, 92
+  size: 48, 53
+  orig: 51, 57
+  offset: 3, 4
+  index: -1
+_0008_face
+  rotate: false
+  xy: 55, 10
+  size: 48, 53
+  orig: 51, 57
+  offset: 3, 4
+  index: -1
+_0009_beard
+  rotate: true
+  xy: 272, 67
+  size: 23, 12
+  orig: 23, 12
+  offset: 0, 0
+  index: -1
+_0010_r_finger
+  rotate: false
+  xy: 281, 15
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+_0011_reel
+  rotate: false
+  xy: 164, 23
+  size: 32, 21
+  orig: 32, 21
+  offset: 0, 0
+  index: -1
+_0012_r_hand
+  rotate: false
+  xy: 193, 2
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+_0013_ribbon
+  rotate: true
+  xy: 55, 2
+  size: 6, 21
+  orig: 6, 21
+  offset: 0, 0
+  index: -1
+_0014_belt
+  rotate: true
+  xy: 149, 2
+  size: 35, 10
+  orig: 35, 10
+  offset: 0, 0
+  index: -1
+_0015_jade
+  rotate: true
+  xy: 286, 58
+  size: 9, 23
+  orig: 9, 23
+  offset: 0, 0
+  index: -1
+_0016_clothes1
+  rotate: false
+  xy: 198, 18
+  size: 30, 26
+  orig: 30, 26
+  offset: 0, 0
+  index: -1
+_0017_clothes2
+  rotate: true
+  xy: 230, 8
+  size: 10, 22
+  orig: 10, 22
+  offset: 0, 0
+  index: -1
+_0018_clothes3
+  rotate: true
+  xy: 203, 46
+  size: 23, 20
+  orig: 23, 20
+  offset: 0, 0
+  index: -1
+_0019_l_upperarm
+  rotate: false
+  xy: 230, 20
+  size: 22, 30
+  orig: 22, 30
+  offset: 0, 0
+  index: -1
+_0020_chest
+  rotate: true
+  xy: 105, 2
+  size: 35, 42
+  orig: 35, 42
+  offset: 0, 0
+  index: -1
+_0021_clothes4
+  rotate: false
+  xy: 225, 70
+  size: 45, 20
+  orig: 45, 20
+  offset: 0, 0
+  index: -1
+_0022_l_forearm
+  rotate: false
+  xy: 286, 69
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+_0023_l_hand
+  rotate: false
+  xy: 281, 2
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+_0024_r_sleeves1
+  rotate: false
+  xy: 281, 32
+  size: 17, 24
+  orig: 17, 24
+  offset: 0, 0
+  index: -1
+_0025_r_forearm
+  rotate: false
+  xy: 207, 2
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+_0026_r_sleeves2
+  rotate: true
+  xy: 254, 4
+  size: 18, 25
+  orig: 18, 25
+  offset: 0, 0
+  index: -1
+_0027_r_upperarm
+  rotate: true
+  xy: 161, 4
+  size: 17, 30
+  orig: 17, 30
+  offset: 0, 0
+  index: -1
+_0028_hair1
+  rotate: true
+  xy: 164, 46
+  size: 23, 37
+  orig: 23, 37
+  offset: 0, 0
+  index: -1
+_0029_hair2
+  rotate: false
+  xy: 280, 94
+  size: 30, 46
+  orig: 30, 46
+  offset: 0, 0
+  index: -1
+_0030_hair3
+  rotate: false
+  xy: 2, 58
+  size: 43, 82
+  orig: 43, 82
+  offset: 0, 0
+  index: -1
+_0031_hair4
+  rotate: true
+  xy: 254, 24
+  size: 26, 25
+  orig: 26, 25
+  offset: 0, 0
+  index: -1
+_0032_hair6
+  rotate: true
+  xy: 47, 65
+  size: 25, 60
+  orig: 25, 60
+  offset: 0, 0
+  index: -1
+face_speak
+  rotate: true
+  xy: 109, 39
+  size: 48, 53
+  orig: 51, 57
+  offset: 3, 4
+  index: -1
+fu
+  rotate: true
+  xy: 170, 71
+  size: 18, 53
+  orig: 18, 53
+  offset: 0, 0
+  index: -1

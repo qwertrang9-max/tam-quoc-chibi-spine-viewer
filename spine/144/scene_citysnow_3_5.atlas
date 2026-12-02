@@ -1,0 +1,132 @@
+
+scene_citysnow_3_5.png
+size: 1732,312
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3_3/TX/TX_huoyan_0000
+  rotate: false
+  xy: 1501, 155
+  size: 75, 107
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+3_3/TX/TX_huoyan_0001
+  rotate: false
+  xy: 1572, 46
+  size: 75, 107
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+3_3/TX/TX_huoyan_0002
+  rotate: false
+  xy: 1578, 155
+  size: 75, 107
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+3_3/TX/TX_huoyan_0003
+  rotate: false
+  xy: 1347, 154
+  size: 75, 108
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+3_3/TX/TX_huoyan_0004
+  rotate: false
+  xy: 1424, 154
+  size: 75, 108
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+3_3/TX/TX_huoyan_0005
+  rotate: false
+  xy: 1495, 44
+  size: 75, 108
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+3_3/TX/TX_huoyan_0006
+  rotate: false
+  xy: 1270, 153
+  size: 75, 109
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+3_3/TX/TX_huoyan_0007
+  rotate: false
+  xy: 1193, 152
+  size: 75, 110
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+3_3/TX/TX_huoyan_0008
+  rotate: false
+  xy: 1655, 155
+  size: 75, 107
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+3_3/TX/TX_huoyan_0009
+  rotate: false
+  xy: 1649, 46
+  size: 75, 107
+  orig: 75, 110
+  offset: 0, 0
+  index: -1
+layer_rail1
+  rotate: false
+  xy: 1193, 264
+  size: 484, 46
+  orig: 484, 46
+  offset: 0, 0
+  index: -1
+layer_rail2
+  rotate: false
+  xy: 1145, 50
+  size: 348, 82
+  orig: 348, 82
+  offset: 0, 0
+  index: -1
+layer_rail3
+  rotate: false
+  xy: 2, 2
+  size: 513, 308
+  orig: 513, 308
+  offset: 0, 0
+  index: -1
+layer_rail4
+  rotate: false
+  xy: 1089, 8
+  size: 374, 32
+  orig: 374, 32
+  offset: 0, 0
+  index: -1
+layer_rail5
+  rotate: true
+  xy: 1145, 134
+  size: 176, 46
+  orig: 176, 46
+  offset: 0, 0
+  index: -1
+layer_rail6
+  rotate: true
+  xy: 1053, 26
+  size: 284, 34
+  orig: 284, 34
+  offset: 0, 0
+  index: -1
+layer_rail7
+  rotate: true
+  xy: 1089, 42
+  size: 268, 54
+  orig: 268, 54
+  offset: 0, 0
+  index: -1
+layer_rail8
+  rotate: false
+  xy: 517, 7
+  size: 534, 303
+  orig: 534, 303
+  offset: 0, 0
+  index: -1

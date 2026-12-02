@@ -1,0 +1,83 @@
+
+sunce_phyattack_2.png
+size: 904,99
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx104_0001
+  rotate: true
+  xy: 2, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0002
+  rotate: true
+  xy: 84, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0003
+  rotate: true
+  xy: 166, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0004
+  rotate: true
+  xy: 248, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0005
+  rotate: true
+  xy: 330, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0006
+  rotate: true
+  xy: 412, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0007
+  rotate: true
+  xy: 494, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0008
+  rotate: true
+  xy: 576, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0009
+  rotate: true
+  xy: 658, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0010
+  rotate: true
+  xy: 740, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1
+fx104_0011
+  rotate: true
+  xy: 822, 2
+  size: 95, 80
+  orig: 95, 80
+  offset: 0, 0
+  index: -1

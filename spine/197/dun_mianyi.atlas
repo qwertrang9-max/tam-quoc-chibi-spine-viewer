@@ -1,0 +1,20 @@
+
+dun_mianyi.png
+size: 162,85
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff_my_mizongbu
+  rotate: false
+  xy: 2, 2
+  size: 78, 81
+  orig: 78, 81
+  offset: 0, 0
+  index: -1
+buff_my_tiejia
+  rotate: false
+  xy: 82, 2
+  size: 78, 81
+  orig: 78, 81
+  offset: 0, 0
+  index: -1

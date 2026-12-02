@@ -1,0 +1,97 @@
+
+buff_zhongdu.png
+size: 148,295
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhongdu20001
+  rotate: true
+  xy: 87, 253
+  size: 40, 59
+  orig: 80, 90
+  offset: 22, 2
+  index: -1
+zhongdu20002
+  rotate: false
+  xy: 52, 2
+  size: 40, 65
+  orig: 80, 90
+  offset: 20, 1
+  index: -1
+zhongdu20003
+  rotate: true
+  xy: 2, 116
+  size: 43, 71
+  orig: 80, 90
+  offset: 17, 2
+  index: -1
+zhongdu20004
+  rotate: true
+  xy: 2, 204
+  size: 46, 78
+  orig: 80, 90
+  offset: 17, 2
+  index: -1
+zhongdu20005
+  rotate: true
+  xy: 2, 161
+  size: 41, 78
+  orig: 80, 90
+  offset: 22, 3
+  index: -1
+zhongdu20006
+  rotate: true
+  xy: 2, 252
+  size: 41, 83
+  orig: 80, 90
+  offset: 22, 2
+  index: -1
+zhongdu20007
+  rotate: true
+  xy: 87, 208
+  size: 43, 58
+  orig: 80, 90
+  offset: 21, 2
+  index: -1
+zhongdu20008
+  rotate: true
+  xy: 82, 166
+  size: 40, 61
+  orig: 80, 90
+  offset: 18, 3
+  index: -1
+zhongdu20009
+  rotate: true
+  xy: 2, 71
+  size: 43, 65
+  orig: 80, 90
+  offset: 14, 3
+  index: -1
+zhongdu20010
+  rotate: false
+  xy: 2, 2
+  size: 48, 65
+  orig: 80, 90
+  offset: 10, 3
+  index: -1
+zhongdu20011
+  rotate: true
+  xy: 75, 69
+  size: 52, 67
+  orig: 80, 90
+  offset: 9, 2
+  index: -1
+zhongdu20012
+  rotate: false
+  xy: 94, 12
+  size: 40, 55
+  orig: 80, 90
+  offset: 23, 2
+  index: -1
+zhongdu20013
+  rotate: true
+  xy: 82, 123
+  size: 41, 57
+  orig: 80, 90
+  offset: 22, 2
+  index: -1

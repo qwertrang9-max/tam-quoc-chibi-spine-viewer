@@ -1,0 +1,90 @@
+
+buff_sh_gudu.png
+size: 134,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff_sh_gudu/00
+  rotate: false
+  xy: 2, 120
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/01
+  rotate: false
+  xy: 52, 120
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/02
+  rotate: true
+  xy: 102, 102
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/03
+  rotate: false
+  xy: 2, 88
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/04
+  rotate: false
+  xy: 52, 88
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/05
+  rotate: true
+  xy: 102, 52
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/06
+  rotate: true
+  xy: 2, 2
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/07
+  rotate: false
+  xy: 2, 56
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/08
+  rotate: true
+  xy: 34, 6
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/09
+  rotate: false
+  xy: 52, 56
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/10
+  rotate: true
+  xy: 66, 6
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+buff_sh_gudu/11
+  rotate: true
+  xy: 98, 2
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1

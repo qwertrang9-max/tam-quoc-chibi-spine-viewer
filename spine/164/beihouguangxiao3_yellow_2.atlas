@@ -1,0 +1,27 @@
+
+beihouguangxiao3_yellow_2.png
+size: 692,250
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_xuqi_0001
+  rotate: false
+  xy: 2, 2
+  size: 234, 246
+  orig: 250, 280
+  offset: 6, 16
+  index: -1
+TX_xuqi_0002
+  rotate: false
+  xy: 238, 3
+  size: 224, 245
+  orig: 250, 280
+  offset: 14, 18
+  index: -1
+TX_xuqi_0003
+  rotate: false
+  xy: 464, 6
+  size: 226, 242
+  orig: 250, 280
+  offset: 12, 19
+  index: -1

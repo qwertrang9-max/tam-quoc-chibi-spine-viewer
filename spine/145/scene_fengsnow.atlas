@@ -1,0 +1,27 @@
+
+scene_fengsnow.png
+size: 186,46
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_1/TX_lizi_0001
+  rotate: true
+  xy: 104, 2
+  size: 42, 46
+  orig: 42, 46
+  offset: 0, 0
+  index: -1
+1_1/TX_yezi_0001
+  rotate: false
+  xy: 152, 12
+  size: 32, 32
+  orig: 33, 32
+  offset: 1, 0
+  index: -1
+1_1/f
+  rotate: false
+  xy: 2, 14
+  size: 100, 30
+  orig: 100, 36
+  offset: 0, 2
+  index: -1

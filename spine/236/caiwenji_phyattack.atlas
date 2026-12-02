@@ -1,0 +1,41 @@
+
+caiwenji_phyattack.png
+size: 300,206
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx101
+  rotate: false
+  xy: 211, 139
+  size: 82, 65
+  orig: 82, 65
+  offset: 0, 0
+  index: -1
+fx102
+  rotate: false
+  xy: 211, 67
+  size: 38, 70
+  orig: 38, 70
+  offset: 0, 0
+  index: -1
+fx103
+  rotate: true
+  xy: 2, 2
+  size: 202, 207
+  orig: 202, 207
+  offset: 0, 0
+  index: -1
+fx104
+  rotate: false
+  xy: 251, 90
+  size: 47, 47
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+fx205
+  rotate: false
+  xy: 211, 26
+  size: 38, 39
+  orig: 45, 45
+  offset: 2, 3
+  index: -1

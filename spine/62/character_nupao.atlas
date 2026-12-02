@@ -1,0 +1,125 @@
+
+character_nupao.png
+size: 322,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_wheel5
+  rotate: false
+  xy: 158, 2
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+_0001_wheel4
+  rotate: false
+  xy: 193, 8
+  size: 45, 45
+  orig: 45, 45
+  offset: 0, 0
+  index: -1
+_0002_wheel1
+  rotate: true
+  xy: 190, 55
+  size: 49, 45
+  orig: 50, 45
+  offset: 0, 0
+  index: -1
+_0003_wheel2
+  rotate: false
+  xy: 121, 2
+  size: 35, 32
+  orig: 35, 32
+  offset: 0, 0
+  index: -1
+_0004_head
+  rotate: true
+  xy: 2, 24
+  size: 116, 57
+  orig: 116, 57
+  offset: 0, 0
+  index: -1
+_0005_wood1
+  rotate: true
+  xy: 126, 37
+  size: 64, 62
+  orig: 64, 63
+  offset: 0, 1
+  index: -1
+_0006_pedestal
+  rotate: false
+  xy: 61, 103
+  size: 119, 37
+  orig: 119, 38
+  offset: 0, 1
+  index: -1
+_0007_quive1
+  rotate: false
+  xy: 240, 9
+  size: 42, 45
+  orig: 42, 45
+  offset: 0, 0
+  index: -1
+_0008_arrow1v
+  rotate: true
+  xy: 182, 106
+  size: 34, 56
+  orig: 34, 56
+  offset: 0, 0
+  index: -1
+_0009_quive2
+  rotate: false
+  xy: 2, 2
+  size: 29, 20
+  orig: 29, 20
+  offset: 0, 0
+  index: -1
+_0010_quive3
+  rotate: false
+  xy: 237, 56
+  size: 40, 48
+  orig: 40, 48
+  offset: 0, 0
+  index: -1
+_0011_arrow2v
+  rotate: true
+  xy: 64, 7
+  size: 27, 55
+  orig: 27, 55
+  offset: 0, 0
+  index: -1
+_0012_quive4
+  rotate: false
+  xy: 33, 5
+  size: 29, 17
+  orig: 29, 17
+  offset: 0, 0
+  index: -1
+_0013_quive5
+  rotate: false
+  xy: 279, 93
+  size: 39, 47
+  orig: 39, 47
+  offset: 0, 0
+  index: -1
+_0014_arrow3
+  rotate: false
+  xy: 284, 5
+  size: 36, 49
+  orig: 36, 51
+  offset: 0, 0
+  index: -1
+_0015_wheel3
+  rotate: false
+  xy: 279, 56
+  size: 37, 35
+  orig: 37, 35
+  offset: 0, 0
+  index: -1
+_0016_wood2
+  rotate: true
+  xy: 61, 36
+  size: 65, 63
+  orig: 65, 63
+  offset: 0, 0
+  index: -1

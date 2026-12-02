@@ -1,0 +1,27 @@
+
+buff_fangzhu.png
+size: 176,123
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_4
+  rotate: false
+  xy: 124, 78
+  size: 50, 43
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/qb2
+  rotate: false
+  xy: 2, 2
+  size: 120, 119
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+ef/yun3 (2)
+  rotate: false
+  xy: 124, 37
+  size: 50, 39
+  orig: 50, 40
+  offset: 0, 0
+  index: -1

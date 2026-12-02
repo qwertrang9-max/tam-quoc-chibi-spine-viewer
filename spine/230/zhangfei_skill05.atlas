@@ -1,0 +1,48 @@
+
+zhangfei_skill05.png
+size: 376,65
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhangfei_skill5_01
+  rotate: false
+  xy: 128, 4
+  size: 59, 59
+  orig: 100, 100
+  offset: 21, 19
+  index: -1
+zhangfei_skill5_02
+  rotate: false
+  xy: 189, 4
+  size: 60, 59
+  orig: 100, 100
+  offset: 21, 19
+  index: -1
+zhangfei_skill5_03
+  rotate: false
+  xy: 251, 4
+  size: 62, 59
+  orig: 100, 100
+  offset: 19, 19
+  index: -1
+zhangfei_skill5_04
+  rotate: false
+  xy: 2, 5
+  size: 61, 58
+  orig: 100, 100
+  offset: 20, 20
+  index: -1
+zhangfei_skill5_05
+  rotate: true
+  xy: 315, 2
+  size: 61, 59
+  orig: 100, 100
+  offset: 20, 19
+  index: -1
+zhangfei_skill5_06
+  rotate: false
+  xy: 65, 5
+  size: 61, 58
+  orig: 100, 100
+  offset: 20, 20
+  index: -1

@@ -1,0 +1,111 @@
+
+buff_shalu.png
+size: 1337,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bf_00
+  rotate: true
+  xy: 1204, 11
+  size: 159, 79
+  orig: 171, 105
+  offset: 5, 5
+  index: -1
+ef/bf_01
+  rotate: true
+  xy: 949, 9
+  size: 161, 85
+  orig: 171, 105
+  offset: 3, 4
+  index: -1
+ef/bf_02
+  rotate: true
+  xy: 684, 5
+  size: 165, 87
+  orig: 171, 105
+  offset: 3, 5
+  index: -1
+ef/bf_03
+  rotate: true
+  xy: 401, 2
+  size: 168, 93
+  orig: 171, 105
+  offset: 3, 3
+  index: -1
+ef/bf_04
+  rotate: true
+  xy: 301, 5
+  size: 165, 98
+  orig: 171, 105
+  offset: 3, 3
+  index: -1
+ef/bf_05
+  rotate: true
+  xy: 2, 3
+  size: 167, 98
+  orig: 171, 105
+  offset: 3, 3
+  index: -1
+ef/bf_06
+  rotate: true
+  xy: 591, 8
+  size: 162, 91
+  orig: 171, 105
+  offset: 8, 7
+  index: -1
+ef/bf_07
+  rotate: true
+  xy: 1122, 9
+  size: 161, 80
+  orig: 171, 105
+  offset: 6, 7
+  index: -1
+ef/bf_08
+  rotate: true
+  xy: 1036, 9
+  size: 161, 84
+  orig: 171, 105
+  offset: 6, 7
+  index: -1
+ef/bf_09
+  rotate: true
+  xy: 863, 5
+  size: 165, 84
+  orig: 171, 105
+  offset: 3, 7
+  index: -1
+ef/bf_10
+  rotate: true
+  xy: 773, 7
+  size: 163, 88
+  orig: 171, 105
+  offset: 5, 3
+  index: -1
+ef/bf_11
+  rotate: true
+  xy: 496, 4
+  size: 166, 93
+  orig: 171, 105
+  offset: 5, 3
+  index: -1
+ef/bf_12
+  rotate: true
+  xy: 102, 3
+  size: 167, 98
+  orig: 171, 105
+  offset: 3, 3
+  index: -1
+ef/bf_13
+  rotate: true
+  xy: 202, 3
+  size: 167, 97
+  orig: 171, 105
+  offset: 4, 4
+  index: -1
+ef/dd2 (2)
+  rotate: false
+  xy: 1285, 120
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

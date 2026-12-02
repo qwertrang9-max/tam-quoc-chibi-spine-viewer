@@ -1,0 +1,48 @@
+
+buff_zd_jiuqi.png
+size: 140,74
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff_zd_jiuqi/00
+  rotate: true
+  xy: 2, 38
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+buff_zd_jiuqi/01
+  rotate: true
+  xy: 48, 38
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+buff_zd_jiuqi/02
+  rotate: true
+  xy: 94, 38
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+buff_zd_jiuqi/03
+  rotate: true
+  xy: 2, 2
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+buff_zd_jiuqi/04
+  rotate: true
+  xy: 48, 2
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+buff_zd_jiuqi/05
+  rotate: true
+  xy: 94, 2
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,265 @@
+
+character_xuchu.png
+size: 474,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_hair
+  rotate: true
+  xy: 392, 166
+  size: 45, 11
+  orig: 45, 11
+  offset: 0, 0
+  index: -1
+_0001_tire
+  rotate: true
+  xy: 421, 5
+  size: 29, 20
+  orig: 29, 20
+  offset: 0, 0
+  index: -1
+_0002_face-weak
+  rotate: false
+  xy: 234, 106
+  size: 73, 57
+  orig: 73, 57
+  offset: 0, 0
+  index: -1
+_0003_face-cry
+  rotate: true
+  xy: 293, 31
+  size: 73, 57
+  orig: 73, 57
+  offset: 0, 0
+  index: -1
+_0004_smile
+  rotate: false
+  xy: 309, 106
+  size: 73, 57
+  orig: 73, 57
+  offset: 0, 0
+  index: -1
+_0005_face-angry
+  rotate: true
+  xy: 352, 31
+  size: 73, 57
+  orig: 73, 57
+  offset: 0, 0
+  index: -1
+_0006_face
+  rotate: false
+  xy: 384, 107
+  size: 73, 57
+  orig: 73, 57
+  offset: 0, 0
+  index: -1
+_0007_hair2
+  rotate: true
+  xy: 405, 169
+  size: 39, 29
+  orig: 39, 29
+  offset: 0, 0
+  index: -1
+_0008_armor
+  rotate: true
+  xy: 353, 213
+  size: 32, 19
+  orig: 32, 19
+  offset: 0, 0
+  index: -1
+_0009_hand1
+  rotate: true
+  xy: 192, 92
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+_0010_hand
+  rotate: false
+  xy: 386, 247
+  size: 23, 20
+  orig: 23, 20
+  offset: 0, 0
+  index: -1
+_0011_forearm
+  rotate: false
+  xy: 396, 5
+  size: 23, 24
+  orig: 23, 24
+  offset: 0, 0
+  index: -1
+_0012_arm
+  rotate: false
+  xy: 384, 213
+  size: 34, 32
+  orig: 34, 32
+  offset: 0, 0
+  index: -1
+_0013_belt
+  rotate: true
+  xy: 411, 36
+  size: 69, 18
+  orig: 69, 18
+  offset: 0, 0
+  index: -1
+_0014_towel
+  rotate: false
+  xy: 348, 3
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+_0015_body
+  rotate: false
+  xy: 320, 166
+  size: 70, 45
+  orig: 70, 45
+  offset: 0, 0
+  index: -1
+_0016_hand2
+  rotate: true
+  xy: 431, 37
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+_0017_weapons
+  rotate: true
+  xy: 128, 102
+  size: 165, 104
+  orig: 166, 104
+  offset: 0, 0
+  index: -1
+_0018_hand3
+  rotate: false
+  xy: 450, 39
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+_0019_forearm2
+  rotate: false
+  xy: 443, 59
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+_0020_armor2
+  rotate: false
+  xy: 150, 88
+  size: 17, 12
+  orig: 17, 12
+  offset: 0, 0
+  index: -1
+_0021_arm2
+  rotate: true
+  xy: 374, 4
+  size: 25, 20
+  orig: 25, 20
+  offset: 0, 0
+  index: -1
+_0022_does
+  rotate: false
+  xy: 320, 247
+  size: 64, 20
+  orig: 64, 20
+  offset: 0, 0
+  index: -1
+_0023_foot
+  rotate: true
+  xy: 411, 247
+  size: 20, 8
+  orig: 20, 8
+  offset: 0, 0
+  index: -1
+_0024_leg
+  rotate: false
+  xy: 128, 88
+  size: 20, 12
+  orig: 20, 12
+  offset: 0, 0
+  index: -1
+_0025_thigh
+  rotate: false
+  xy: 443, 82
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+_0026_leg2
+  rotate: false
+  xy: 169, 91
+  size: 21, 9
+  orig: 21, 9
+  offset: 0, 0
+  index: -1
+_0027_leg3
+  rotate: true
+  xy: 327, 2
+  size: 27, 19
+  orig: 27, 19
+  offset: 0, 0
+  index: -1
+_0028_thigh2
+  rotate: true
+  xy: 436, 170
+  size: 38, 31
+  orig: 38, 31
+  offset: 0, 0
+  index: -1
+_0029_ribbon
+  rotate: false
+  xy: 293, 2
+  size: 32, 27
+  orig: 32, 27
+  offset: 0, 0
+  index: -1
+le_0
+  rotate: true
+  xy: 320, 213
+  size: 32, 31
+  orig: 108, 109
+  offset: 10, 22
+  index: -1
+le_1
+  rotate: false
+  xy: 421, 210
+  size: 51, 57
+  orig: 108, 109
+  offset: 13, 17
+  index: -1
+le_2
+  rotate: false
+  xy: 206, 2
+  size: 85, 98
+  orig: 108, 109
+  offset: 16, 7
+  index: -1
+le_3
+  rotate: true
+  xy: 105, 3
+  size: 82, 99
+  orig: 108, 109
+  offset: 17, 7
+  index: -1
+le_4
+  rotate: false
+  xy: 234, 165
+  size: 84, 102
+  orig: 108, 109
+  offset: 16, 5
+  index: -1
+le_5
+  rotate: true
+  xy: 2, 3
+  size: 82, 101
+  orig: 108, 109
+  offset: 17, 6
+  index: -1
+lp_0
+  rotate: true
+  xy: 2, 87
+  size: 180, 124
+  orig: 180, 124
+  offset: 0, 0
+  index: -1

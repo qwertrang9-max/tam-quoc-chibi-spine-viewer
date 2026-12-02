@@ -1,0 +1,258 @@
+
+character_xiandengsishi.png
+size: 745,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_pella
+  rotate: false
+  xy: 287, 7
+  size: 89, 53
+  orig: 89, 53
+  offset: 0, 0
+  index: -1
+_0001_face_weak
+  rotate: true
+  xy: 2, 3
+  size: 57, 55
+  orig: 57, 55
+  offset: 0, 0
+  index: -1
+_0002_face_smile
+  rotate: true
+  xy: 59, 3
+  size: 57, 55
+  orig: 57, 55
+  offset: 0, 0
+  index: -1
+_0003_face_anger
+  rotate: true
+  xy: 116, 3
+  size: 57, 55
+  orig: 57, 55
+  offset: 0, 0
+  index: -1
+_0004_face_sadness
+  rotate: true
+  xy: 173, 3
+  size: 57, 55
+  orig: 57, 55
+  offset: 0, 0
+  index: -1
+_0005_face
+  rotate: true
+  xy: 230, 3
+  size: 57, 55
+  orig: 57, 55
+  offset: 0, 0
+  index: -1
+_0006_cape
+  rotate: true
+  xy: 422, 18
+  size: 42, 39
+  orig: 42, 39
+  offset: 0, 0
+  index: -1
+_0007_l_forearm
+  rotate: true
+  xy: 707, 3
+  size: 19, 23
+  orig: 19, 23
+  offset: 0, 0
+  index: -1
+_0008_l_upperarm
+  rotate: false
+  xy: 649, 2
+  size: 27, 25
+  orig: 27, 25
+  offset: 0, 0
+  index: -1
+_0009_l_hand
+  rotate: true
+  xy: 600, 2
+  size: 20, 23
+  orig: 20, 23
+  offset: 0, 0
+  index: -1
+_0010_bow1
+  rotate: true
+  xy: 560, 24
+  size: 36, 30
+  orig: 36, 30
+  offset: 0, 0
+  index: -1
+_0011_bow2
+  rotate: false
+  xy: 616, 28
+  size: 29, 32
+  orig: 29, 32
+  offset: 0, 0
+  index: -1
+_0012_bow3
+  rotate: false
+  xy: 647, 29
+  size: 30, 31
+  orig: 30, 31
+  offset: 0, 0
+  index: -1
+_0013_bow4
+  rotate: true
+  xy: 592, 24
+  size: 36, 22
+  orig: 36, 22
+  offset: 0, 0
+  index: -1
+_0014_banger
+  rotate: false
+  xy: 678, 4
+  size: 27, 23
+  orig: 27, 23
+  offset: 0, 0
+  index: -1
+_0015_belt
+  rotate: true
+  xy: 540, 20
+  size: 40, 18
+  orig: 40, 18
+  offset: 0, 0
+  index: -1
+_0016_body
+  rotate: false
+  xy: 463, 19
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+_0017_clothes1
+  rotate: true
+  xy: 505, 19
+  size: 41, 33
+  orig: 41, 33
+  offset: 0, 0
+  index: -1
+_0018_clothes2
+  rotate: true
+  xy: 732, 17
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+_0019_clothes3
+  rotate: false
+  xy: 727, 44
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+_0020_l_crus
+  rotate: false
+  xy: 727, 31
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+_0021_l_thigh
+  rotate: true
+  xy: 512, 2
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+_0022_l_foot
+  rotate: false
+  xy: 392, 4
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+_0023_r_thigh
+  rotate: true
+  xy: 703, 37
+  size: 23, 22
+  orig: 23, 22
+  offset: 0, 0
+  index: -1
+_0024_r_crus
+  rotate: true
+  xy: 707, 24
+  size: 11, 17
+  orig: 11, 17
+  offset: 0, 0
+  index: -1
+_0025_r_foot
+  rotate: false
+  xy: 378, 4
+  size: 12, 7
+  orig: 12, 7
+  offset: 0, 0
+  index: -1
+_0026_r_sword1
+  rotate: false
+  xy: 625, 2
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+_0027_r_upperarm
+  rotate: true
+  xy: 489, 2
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+_0028_r_forearm
+  rotate: true
+  xy: 422, 2
+  size: 14, 17
+  orig: 14, 17
+  offset: 0, 0
+  index: -1
+_0029_r_hand
+  rotate: true
+  xy: 533, 4
+  size: 13, 18
+  orig: 13, 18
+  offset: 0, 0
+  index: -1
+_0030_r_sword2
+  rotate: true
+  xy: 441, 2
+  size: 14, 15
+  orig: 14, 15
+  offset: 0, 0
+  index: -1
+_0031_nail1
+  rotate: true
+  xy: 553, 2
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+_0032_nail2
+  rotate: false
+  xy: 573, 2
+  size: 25, 20
+  orig: 25, 20
+  offset: 0, 0
+  index: -1
+_0033_nail3
+  rotate: false
+  xy: 458, 3
+  size: 29, 13
+  orig: 29, 13
+  offset: 0, 0
+  index: -1
+_0034_cape1
+  rotate: false
+  xy: 679, 33
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+_0035_cape2
+  rotate: false
+  xy: 378, 13
+  size: 42, 47
+  orig: 42, 47
+  offset: 0, 0
+  index: -1

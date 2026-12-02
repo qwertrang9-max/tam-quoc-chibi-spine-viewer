@@ -1,0 +1,20 @@
+
+jiuqi.png
+size: 134,85
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx210
+  rotate: false
+  xy: 84, 34
+  size: 48, 49
+  orig: 98, 109
+  offset: 24, 31
+  index: -1
+fx211
+  rotate: false
+  xy: 2, 2
+  size: 80, 81
+  orig: 98, 109
+  offset: 8, 15
+  index: -1

@@ -1,0 +1,90 @@
+
+dun_gudingzhi.png
+size: 921,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dun_gudingzhi
+  rotate: false
+  xy: 2, 35
+  size: 104, 135
+  orig: 140, 140
+  offset: 2, 3
+  index: -1
+x_dun01
+  rotate: true
+  xy: 108, 5
+  size: 80, 144
+  orig: 90, 150
+  offset: 5, 3
+  index: -1
+x_dun02
+  rotate: true
+  xy: 254, 3
+  size: 82, 144
+  orig: 90, 150
+  offset: 4, 3
+  index: -1
+x_dun03
+  rotate: false
+  xy: 838, 26
+  size: 81, 144
+  orig: 90, 150
+  offset: 4, 3
+  index: -1
+x_dun04
+  rotate: true
+  xy: 692, 4
+  size: 81, 144
+  orig: 90, 150
+  offset: 4, 3
+  index: -1
+x_dun05
+  rotate: true
+  xy: 400, 3
+  size: 82, 144
+  orig: 90, 150
+  offset: 4, 3
+  index: -1
+x_dun06
+  rotate: true
+  xy: 108, 87
+  size: 83, 144
+  orig: 90, 150
+  offset: 3, 3
+  index: -1
+x_dun07
+  rotate: true
+  xy: 254, 87
+  size: 83, 144
+  orig: 90, 150
+  offset: 3, 3
+  index: -1
+x_dun08
+  rotate: true
+  xy: 400, 87
+  size: 83, 144
+  orig: 90, 150
+  offset: 3, 3
+  index: -1
+x_dun09
+  rotate: true
+  xy: 546, 87
+  size: 83, 144
+  orig: 90, 150
+  offset: 3, 3
+  index: -1
+x_dun10
+  rotate: true
+  xy: 692, 87
+  size: 83, 144
+  orig: 90, 150
+  offset: 3, 3
+  index: -1
+x_dun11
+  rotate: true
+  xy: 546, 2
+  size: 83, 144
+  orig: 90, 150
+  offset: 3, 3
+  index: -1

@@ -1,0 +1,27 @@
+
+liuchan_skill1_04.png
+size: 548,175
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect1_1
+  rotate: false
+  xy: 2, 2
+  size: 176, 171
+  orig: 200, 192
+  offset: 14, 8
+  index: -1
+sk1_d2
+  rotate: false
+  xy: 180, 26
+  size: 183, 147
+  orig: 200, 160
+  offset: 11, 9
+  index: -1
+sk1_d2_1
+  rotate: false
+  xy: 365, 26
+  size: 181, 147
+  orig: 200, 163
+  offset: 9, 9
+  index: -1

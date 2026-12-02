@@ -1,0 +1,20 @@
+
+dun_mianyiwuli.png
+size: 232,150
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff_huangjinshouhu/dun
+  rotate: false
+  xy: 117, 4
+  size: 113, 144
+  orig: 120, 150
+  offset: 4, 2
+  index: -1
+buff_huangjinshouhu/dunguang
+  rotate: false
+  xy: 2, 2
+  size: 113, 146
+  orig: 120, 160
+  offset: 3, 12
+  index: -1

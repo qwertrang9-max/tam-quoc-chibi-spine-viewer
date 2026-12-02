@@ -1,0 +1,27 @@
+
+buff_arrow.png
+size: 847,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 2, 2
+  size: 286, 90
+  orig: 286, 90
+  offset: 0, 0
+  index: -1
+001
+  rotate: false
+  xy: 290, 6
+  size: 275, 86
+  orig: 275, 86
+  offset: 0, 0
+  index: -1
+002
+  rotate: false
+  xy: 567, 11
+  size: 278, 81
+  orig: 278, 81
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,118 @@
+
+fangcunhe_03.png
+size: 818,247
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: false
+  xy: 181, 99
+  size: 139, 67
+  orig: 160, 79
+  offset: 11, 5
+  index: -1
+fazhen02
+  rotate: false
+  xy: 2, 91
+  size: 156, 72
+  orig: 160, 80
+  offset: 2, 4
+  index: -1
+fazhen03
+  rotate: false
+  xy: 2, 165
+  size: 177, 80
+  orig: 180, 87
+  offset: 2, 3
+  index: -1
+x_dun01
+  rotate: false
+  xy: 322, 90
+  size: 135, 76
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun02
+  rotate: false
+  xy: 459, 90
+  size: 135, 76
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun03
+  rotate: false
+  xy: 160, 21
+  size: 135, 76
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun04
+  rotate: false
+  xy: 297, 12
+  size: 135, 76
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun05
+  rotate: false
+  xy: 434, 12
+  size: 135, 76
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun06
+  rotate: false
+  xy: 181, 168
+  size: 135, 77
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun07
+  rotate: false
+  xy: 2, 12
+  size: 135, 77
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun08
+  rotate: false
+  xy: 318, 168
+  size: 135, 77
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun09
+  rotate: false
+  xy: 455, 168
+  size: 135, 77
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun10
+  rotate: false
+  xy: 592, 168
+  size: 135, 77
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun11
+  rotate: true
+  xy: 729, 110
+  size: 135, 77
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_guangdian
+  rotate: true
+  xy: 709, 2
+  size: 106, 107
+  orig: 120, 120
+  offset: 7, 6
+  index: -1
+x_guangdian02
+  rotate: false
+  xy: 596, 57
+  size: 111, 109
+  orig: 120, 120
+  offset: 4, 6
+  index: -1

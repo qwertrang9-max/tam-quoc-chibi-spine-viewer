@@ -1,0 +1,41 @@
+
+attack_daoguang4.png
+size: 224,185
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang/1
+  rotate: false
+  xy: 104, 14
+  size: 68, 71
+  orig: 68, 72
+  offset: 0, 0
+  index: -1
+daoguang/2
+  rotate: true
+  xy: 104, 87
+  size: 96, 112
+  orig: 96, 112
+  offset: 0, 0
+  index: -1
+daoguang/3
+  rotate: false
+  xy: 2, 55
+  size: 94, 128
+  orig: 94, 128
+  offset: 0, 0
+  index: -1
+daoguang/4
+  rotate: true
+  xy: 2, 2
+  size: 51, 100
+  orig: 51, 100
+  offset: 0, 0
+  index: -1
+daoguang/5
+  rotate: false
+  xy: 174, 20
+  size: 48, 65
+  orig: 48, 67
+  offset: 0, 1
+  index: -1

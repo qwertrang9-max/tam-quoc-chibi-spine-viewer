@@ -1,0 +1,48 @@
+
+buff_dianran.png
+size: 238,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+weishe1
+  rotate: true
+  xy: 2, 8
+  size: 56, 87
+  orig: 56, 87
+  offset: 0, 0
+  index: -1
+weishe11
+  rotate: false
+  xy: 2, 66
+  size: 76, 108
+  orig: 76, 108
+  offset: 0, 0
+  index: -1
+weishe2
+  rotate: true
+  xy: 91, 20
+  size: 57, 75
+  orig: 57, 75
+  offset: 0, 0
+  index: -1
+weishe21
+  rotate: false
+  xy: 80, 79
+  size: 77, 95
+  orig: 77, 95
+  offset: 0, 0
+  index: -1
+weishe3
+  rotate: false
+  xy: 168, 2
+  size: 57, 75
+  orig: 57, 75
+  offset: 0, 0
+  index: -1
+weishe31
+  rotate: false
+  xy: 159, 79
+  size: 77, 95
+  orig: 77, 95
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,41 @@
+
+buff_poison.png
+size: 553,206
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 290, 105
+  size: 261, 99
+  orig: 261, 99
+  offset: 0, 0
+  index: -1
+001
+  rotate: true
+  xy: 2, 2
+  size: 202, 99
+  orig: 202, 99
+  offset: 0, 0
+  index: -1
+002
+  rotate: true
+  xy: 197, 9
+  size: 195, 91
+  orig: 195, 91
+  offset: 0, 0
+  index: -1
+003
+  rotate: true
+  xy: 103, 7
+  size: 197, 92
+  orig: 197, 92
+  offset: 0, 0
+  index: -1
+004
+  rotate: false
+  xy: 290, 7
+  size: 226, 96
+  orig: 226, 96
+  offset: 0, 0
+  index: -1

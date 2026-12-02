@@ -1,0 +1,230 @@
+
+character_wuji.png
+size: 173,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_hair1
+  rotate: true
+  xy: 144, 179
+  size: 43, 20
+  orig: 43, 20
+  offset: 0, 0
+  index: -1
+_0001_hair2
+  rotate: true
+  xy: 144, 153
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+_0002_cry
+  rotate: false
+  xy: 2, 208
+  size: 69, 59
+  orig: 69, 59
+  offset: 0, 0
+  index: -1
+_0003_weak
+  rotate: false
+  xy: 2, 147
+  size: 69, 59
+  orig: 69, 59
+  offset: 0, 0
+  index: -1
+_0004_angry
+  rotate: false
+  xy: 73, 208
+  size: 69, 59
+  orig: 69, 59
+  offset: 0, 0
+  index: -1
+_0005_smile
+  rotate: false
+  xy: 2, 86
+  size: 69, 59
+  orig: 69, 59
+  offset: 0, 0
+  index: -1
+_0006_face
+  rotate: false
+  xy: 73, 147
+  size: 69, 59
+  orig: 69, 59
+  offset: 0, 0
+  index: -1
+_0007_hair3
+  rotate: true
+  xy: 2, 2
+  size: 21, 26
+  orig: 21, 26
+  offset: 0, 0
+  index: -1
+_0008_hair4
+  rotate: false
+  xy: 73, 2
+  size: 28, 30
+  orig: 28, 30
+  offset: 0, 0
+  index: -1
+_0009_hair5
+  rotate: false
+  xy: 103, 9
+  size: 26, 23
+  orig: 26, 23
+  offset: 0, 0
+  index: -1
+_0010_hair6
+  rotate: true
+  xy: 138, 104
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+_0011_hair7
+  rotate: false
+  xy: 141, 63
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+_0012_hair8
+  rotate: false
+  xy: 138, 86
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+_0013_leftforearm
+  rotate: false
+  xy: 153, 69
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+_0014_lefthand
+  rotate: false
+  xy: 141, 74
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+_0015_leftarm
+  rotate: true
+  xy: 138, 126
+  size: 19, 16
+  orig: 19, 16
+  offset: 0, 0
+  index: -1
+_0019_part1
+  rotate: false
+  xy: 156, 134
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+_0020_spine
+  rotate: false
+  xy: 131, 9
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+_0021_part2
+  rotate: false
+  xy: 30, 6
+  size: 28, 17
+  orig: 28, 17
+  offset: 0, 0
+  index: -1
+_0022_part3
+  rotate: true
+  xy: 144, 224
+  size: 43, 25
+  orig: 43, 25
+  offset: 0, 0
+  index: -1
+_0023_rightarm
+  rotate: true
+  xy: 158, 120
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+_0024_rightforearm
+  rotate: false
+  xy: 156, 85
+  size: 15, 9
+  orig: 15, 9
+  offset: 0, 0
+  index: -1
+_0025_rightarm
+  rotate: false
+  xy: 141, 42
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+_0029_leftupleg
+  rotate: false
+  xy: 60, 8
+  size: 11, 15
+  orig: 11, 15
+  offset: 0, 0
+  index: -1
+_0030_leftleg
+  rotate: true
+  xy: 158, 108
+  size: 10, 13
+  orig: 10, 13
+  offset: 0, 0
+  index: -1
+_0031_leftfoot
+  rotate: false
+  xy: 151, 59
+  size: 7, 8
+  orig: 7, 8
+  offset: 0, 0
+  index: -1
+_0032_rightupleg
+  rotate: true
+  xy: 158, 96
+  size: 10, 13
+  orig: 10, 13
+  offset: 0, 0
+  index: -1
+_0033_rightleg
+  rotate: false
+  xy: 141, 52
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+_0034_rightfoot
+  rotate: true
+  xy: 144, 147
+  size: 4, 8
+  orig: 4, 8
+  offset: 0, 0
+  index: -1
+spray
+  rotate: false
+  xy: 2, 25
+  size: 69, 59
+  orig: 69, 59
+  offset: 0, 0
+  index: -1
+weapon1
+  rotate: false
+  xy: 73, 80
+  size: 63, 65
+  orig: 63, 65
+  offset: 0, 0
+  index: -1
+weapon2
+  rotate: true
+  xy: 73, 34
+  size: 44, 66
+  orig: 44, 66
+  offset: 0, 0
+  index: -1

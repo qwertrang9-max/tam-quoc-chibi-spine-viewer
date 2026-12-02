@@ -1,0 +1,97 @@
+
+character_toushiche.png
+size: 337,161
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_wheel2_2
+  rotate: false
+  xy: 287, 63
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+_0001_wheel2_1
+  rotate: true
+  xy: 99, 7
+  size: 54, 53
+  orig: 54, 53
+  offset: 0, 0
+  index: -1
+_0011_wheel2_4
+  rotate: false
+  xy: 245, 36
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+_0012_wheel2_3
+  rotate: false
+  xy: 287, 111
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+lou1
+  rotate: true
+  xy: 2, 2
+  size: 59, 47
+  orig: 59, 47
+  offset: 0, 0
+  index: -1
+lou2
+  rotate: true
+  xy: 51, 4
+  size: 57, 46
+  orig: 57, 47
+  offset: 0, 0
+  index: -1
+pedestal
+  rotate: false
+  xy: 2, 63
+  size: 161, 96
+  orig: 161, 111
+  offset: 0, 15
+  index: -1
+shaft
+  rotate: true
+  xy: 200, 3
+  size: 74, 43
+  orig: 74, 43
+  offset: 0, 0
+  index: -1
+stone1
+  rotate: false
+  xy: 154, 10
+  size: 44, 51
+  orig: 44, 51
+  offset: 0, 0
+  index: -1
+stone2
+  rotate: true
+  xy: 165, 79
+  size: 80, 69
+  orig: 81, 69
+  offset: 1, 0
+  index: -1
+wood1
+  rotate: true
+  xy: 236, 109
+  size: 50, 49
+  orig: 50, 49
+  offset: 0, 0
+  index: -1
+wood2
+  rotate: true
+  xy: 236, 79
+  size: 28, 47
+  orig: 28, 47
+  offset: 0, 0
+  index: -1
+wood3
+  rotate: false
+  xy: 287, 24
+  size: 39, 37
+  orig: 39, 37
+  offset: 0, 0
+  index: -1

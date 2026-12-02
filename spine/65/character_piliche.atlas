@@ -1,0 +1,188 @@
+
+character_piliche.png
+size: 525,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_00000
+  rotate: false
+  xy: 178, 3
+  size: 19, 59
+  orig: 50, 76
+  offset: 7, 15
+  index: -1
+1_00001
+  rotate: false
+  xy: 204, 66
+  size: 35, 74
+  orig: 50, 76
+  offset: 7, 0
+  index: -1
+1_00002
+  rotate: true
+  xy: 345, 27
+  size: 40, 70
+  orig: 50, 76
+  offset: 7, 6
+  index: -1
+1_00003
+  rotate: false
+  xy: 161, 64
+  size: 41, 76
+  orig: 50, 76
+  offset: 6, 0
+  index: -1
+1_00005
+  rotate: false
+  xy: 199, 4
+  size: 45, 58
+  orig: 50, 76
+  offset: 5, 18
+  index: -1
+1_00007
+  rotate: false
+  xy: 241, 68
+  size: 41, 72
+  orig: 50, 76
+  offset: 5, 4
+  index: -1
+1_00008
+  rotate: false
+  xy: 479, 69
+  size: 34, 71
+  orig: 50, 76
+  offset: 7, 5
+  index: -1
+1_00010
+  rotate: false
+  xy: 246, 8
+  size: 40, 58
+  orig: 50, 76
+  offset: 6, 18
+  index: -1
+1_00011
+  rotate: true
+  xy: 330, 2
+  size: 20, 41
+  orig: 50, 76
+  offset: 4, 34
+  index: -1
+_0000_wheel5
+  rotate: false
+  xy: 75, 3
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+_0001_wheel6
+  rotate: true
+  xy: 2, 5
+  size: 36, 35
+  orig: 36, 35
+  offset: 0, 0
+  index: -1
+_0002_wheel7
+  rotate: false
+  xy: 417, 32
+  size: 34, 35
+  orig: 34, 35
+  offset: 0, 0
+  index: -1
+_0003_wheel
+  rotate: true
+  xy: 127, 5
+  size: 50, 49
+  orig: 50, 49
+  offset: 0, 0
+  index: -1
+_0004_wheel2
+  rotate: false
+  xy: 489, 33
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+_0005_wheel3
+  rotate: true
+  xy: 39, 5
+  size: 36, 34
+  orig: 36, 34
+  offset: 0, 0
+  index: -1
+_0006_head1
+  rotate: true
+  xy: 288, 19
+  size: 48, 31
+  orig: 48, 31
+  offset: 0, 0
+  index: -1
+_0007_head2
+  rotate: false
+  xy: 86, 57
+  size: 73, 83
+  orig: 73, 83
+  offset: 0, 0
+  index: -1
+_0008_pedestal
+  rotate: false
+  xy: 284, 69
+  size: 193, 71
+  orig: 193, 71
+  offset: 0, 0
+  index: -1
+_0009_bead1
+  rotate: false
+  xy: 373, 2
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+_0010_thunderbolt1
+  rotate: false
+  xy: 50, 55
+  size: 34, 85
+  orig: 34, 85
+  offset: 0, 0
+  index: -1
+_0011_bead2
+  rotate: true
+  xy: 399, 13
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+_0012_thunderbolt2
+  rotate: false
+  xy: 321, 24
+  size: 22, 43
+  orig: 22, 46
+  offset: 0, 0
+  index: -1
+_0013_bead3
+  rotate: true
+  xy: 50, 44
+  size: 9, 8
+  orig: 9, 8
+  offset: 0, 0
+  index: -1
+_0014_thunderbolt3
+  rotate: true
+  xy: 288, 2
+  size: 15, 40
+  orig: 15, 40
+  offset: 0, 0
+  index: -1
+_0015_wheel4
+  rotate: true
+  xy: 453, 32
+  size: 35, 34
+  orig: 35, 34
+  offset: 0, 0
+  index: -1
+lp2
+  rotate: false
+  xy: 2, 43
+  size: 46, 97
+  orig: 49, 98
+  offset: 3, 1
+  index: -1

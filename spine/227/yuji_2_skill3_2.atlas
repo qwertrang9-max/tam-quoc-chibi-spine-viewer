@@ -1,0 +1,55 @@
+
+yuji_2_skill3_2.png
+size: 251,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_2 (2)
+  rotate: false
+  xy: 148, 29
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/gq
+  rotate: false
+  xy: 2, 75
+  size: 100, 95
+  orig: 104, 104
+  offset: 2, 2
+  index: -1
+ef/juanxin (2)
+  rotate: false
+  xy: 104, 81
+  size: 94, 89
+  orig: 100, 93
+  offset: 6, 0
+  index: -1
+ef/tx_sd102
+  rotate: false
+  xy: 200, 98
+  size: 49, 72
+  orig: 66, 80
+  offset: 2, 7
+  index: -1
+ef/tx_sd104
+  rotate: true
+  xy: 2, 11
+  size: 62, 78
+  orig: 66, 80
+  offset: 0, 2
+  index: -1
+ef/tx_sd106
+  rotate: false
+  xy: 82, 2
+  size: 64, 71
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/tx_sd108
+  rotate: true
+  xy: 200, 33
+  size: 63, 49
+  orig: 66, 80
+  offset: 2, 0
+  index: -1

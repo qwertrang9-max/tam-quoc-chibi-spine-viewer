@@ -1,0 +1,13 @@
+
+buff_zhongzi.png
+size: 64,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chaofeng
+  rotate: false
+  xy: 2, 2
+  size: 60, 58
+  orig: 60, 60
+  offset: 0, 0
+  index: -1

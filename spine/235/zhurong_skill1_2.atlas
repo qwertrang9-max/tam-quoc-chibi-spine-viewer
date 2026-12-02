@@ -1,0 +1,20 @@
+
+zhurong_skill1_2.png
+size: 177,111
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+nanmanxuedun/dun
+  rotate: true
+  xy: 2, 2
+  size: 107, 150
+  orig: 107, 150
+  offset: 0, 0
+  index: -1
+nanmanxuedun/xingshanguang
+  rotate: false
+  xy: 154, 68
+  size: 21, 41
+  orig: 21, 41
+  offset: 0, 0
+  index: -1

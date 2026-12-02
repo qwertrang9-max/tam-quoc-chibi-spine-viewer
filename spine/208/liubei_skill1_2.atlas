@@ -1,0 +1,20 @@
+
+liubei_skill1_2.png
+size: 161,85
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lb_fx_01
+  rotate: true
+  xy: 87, 2
+  size: 81, 72
+  orig: 81, 72
+  offset: 0, 0
+  index: -1
+lb_fx_02
+  rotate: false
+  xy: 2, 6
+  size: 83, 77
+  orig: 83, 77
+  offset: 0, 0
+  index: -1

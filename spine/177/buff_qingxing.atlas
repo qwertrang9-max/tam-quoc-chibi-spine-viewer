@@ -1,0 +1,13 @@
+
+buff_qingxing.png
+size: 104,77
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3
+  rotate: false
+  xy: 2, 2
+  size: 100, 73
+  orig: 100, 93
+  offset: 0, 10
+  index: -1

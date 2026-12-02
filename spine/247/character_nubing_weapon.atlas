@@ -1,0 +1,13 @@
+
+character_nubing_weapon.png
+size: 92,17
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+arrow
+  rotate: false
+  xy: 2, 2
+  size: 88, 13
+  orig: 88, 13
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+buff_zd_qinshi.png
+size: 431,58
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+feng (1)
+  rotate: false
+  xy: 2, 2
+  size: 54, 54
+  orig: 54, 66
+  offset: 0, 6
+  index: -1
+feng (11)
+  rotate: false
+  xy: 58, 2
+  size: 54, 54
+  orig: 54, 66
+  offset: 0, 6
+  index: -1
+feng (13)
+  rotate: false
+  xy: 223, 4
+  size: 50, 52
+  orig: 50, 64
+  offset: 0, 6
+  index: -1
+feng (15)
+  rotate: false
+  xy: 275, 4
+  size: 50, 52
+  orig: 50, 63
+  offset: 0, 6
+  index: -1
+feng (3)
+  rotate: false
+  xy: 327, 4
+  size: 50, 52
+  orig: 50, 64
+  offset: 0, 6
+  index: -1
+feng (5)
+  rotate: false
+  xy: 170, 4
+  size: 51, 52
+  orig: 51, 64
+  offset: 0, 6
+  index: -1
+feng (7)
+  rotate: false
+  xy: 114, 4
+  size: 54, 52
+  orig: 54, 64
+  offset: 0, 6
+  index: -1
+feng (9)
+  rotate: false
+  xy: 379, 9
+  size: 50, 47
+  orig: 50, 59
+  offset: 0, 6
+  index: -1

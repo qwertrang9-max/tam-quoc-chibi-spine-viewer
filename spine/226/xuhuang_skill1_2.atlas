@@ -1,0 +1,104 @@
+
+xuhuang_skill1_2.png
+size: 722,235
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qijinghuti/baiqi0001
+  rotate: true
+  xy: 2, 2
+  size: 103, 109
+  orig: 103, 109
+  offset: 0, 0
+  index: -1
+qijinghuti/baiqi0002
+  rotate: true
+  xy: 113, 2
+  size: 103, 109
+  orig: 103, 109
+  offset: 0, 0
+  index: -1
+qijinghuti/baiqi0003
+  rotate: true
+  xy: 224, 2
+  size: 103, 109
+  orig: 103, 109
+  offset: 0, 0
+  index: -1
+qijinghuti/baiqi0004
+  rotate: true
+  xy: 335, 2
+  size: 103, 109
+  orig: 103, 109
+  offset: 0, 0
+  index: -1
+qijinghuti/baiqi0005
+  rotate: true
+  xy: 446, 2
+  size: 103, 109
+  orig: 103, 109
+  offset: 0, 0
+  index: -1
+qijinghuti/baiqi0006
+  rotate: false
+  xy: 502, 124
+  size: 103, 109
+  orig: 103, 109
+  offset: 0, 0
+  index: -1
+qijinghuti/baiqi0007
+  rotate: false
+  xy: 557, 13
+  size: 103, 109
+  orig: 103, 109
+  offset: 0, 0
+  index: -1
+qijinghuti/baiqi0008
+  rotate: false
+  xy: 607, 124
+  size: 103, 109
+  orig: 103, 109
+  offset: 0, 0
+  index: -1
+qijinghuti/baozha0001
+  rotate: true
+  xy: 2, 107
+  size: 126, 98
+  orig: 126, 98
+  offset: 0, 0
+  index: -1
+qijinghuti/baozha0002
+  rotate: true
+  xy: 102, 107
+  size: 126, 98
+  orig: 126, 98
+  offset: 0, 0
+  index: -1
+qijinghuti/baozha0003
+  rotate: true
+  xy: 202, 107
+  size: 126, 98
+  orig: 126, 98
+  offset: 0, 0
+  index: -1
+qijinghuti/baozha0004
+  rotate: true
+  xy: 302, 107
+  size: 126, 98
+  orig: 126, 98
+  offset: 0, 0
+  index: -1
+qijinghuti/baozha0005
+  rotate: true
+  xy: 402, 107
+  size: 126, 98
+  orig: 126, 98
+  offset: 0, 0
+  index: -1
+qijinghuti/huahzo
+  rotate: false
+  xy: 662, 64
+  size: 58, 58
+  orig: 58, 58
+  offset: 0, 0
+  index: -1

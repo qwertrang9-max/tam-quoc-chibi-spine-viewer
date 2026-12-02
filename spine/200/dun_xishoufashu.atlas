@@ -1,0 +1,83 @@
+
+dun_xishoufashu.png
+size: 130,533
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dun01
+  rotate: true
+  xy: 2, 2
+  size: 59, 97
+  orig: 100, 100
+  offset: 1, 1
+  index: -1
+dun_xishoufashu (1)
+  rotate: false
+  xy: 2, 431
+  size: 85, 100
+  orig: 85, 100
+  offset: 0, 0
+  index: -1
+dun_xishoufashu (10)
+  rotate: false
+  xy: 2, 247
+  size: 73, 90
+  orig: 80, 90
+  offset: 5, 0
+  index: -1
+dun_xishoufashu (2)
+  rotate: false
+  xy: 77, 251
+  size: 51, 86
+  orig: 80, 90
+  offset: 0, 2
+  index: -1
+dun_xishoufashu (3)
+  rotate: false
+  xy: 71, 155
+  size: 55, 90
+  orig: 80, 90
+  offset: 4, 0
+  index: -1
+dun_xishoufashu (4)
+  rotate: false
+  xy: 2, 155
+  size: 67, 90
+  orig: 80, 90
+  offset: 2, 0
+  index: -1
+dun_xishoufashu (5)
+  rotate: false
+  xy: 2, 339
+  size: 74, 90
+  orig: 80, 90
+  offset: 4, 0
+  index: -1
+dun_xishoufashu (6)
+  rotate: false
+  xy: 89, 453
+  size: 39, 78
+  orig: 80, 90
+  offset: 5, 6
+  index: -1
+dun_xishoufashu (7)
+  rotate: false
+  xy: 78, 343
+  size: 47, 86
+  orig: 80, 90
+  offset: 4, 2
+  index: -1
+dun_xishoufashu (8)
+  rotate: false
+  xy: 69, 63
+  size: 57, 90
+  orig: 80, 90
+  offset: 2, 0
+  index: -1
+dun_xishoufashu (9)
+  rotate: false
+  xy: 2, 63
+  size: 65, 90
+  orig: 80, 90
+  offset: 4, 0
+  index: -1

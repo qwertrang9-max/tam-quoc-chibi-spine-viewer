@@ -1,0 +1,48 @@
+
+scene_city_1_2.png
+size: 862,298
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_2/_0098_whiteclouds1
+  rotate: false
+  xy: 2, 3
+  size: 394, 74
+  orig: 394, 74
+  offset: 0, 0
+  index: -1
+1_2/_0099_whiteclouds2
+  rotate: false
+  xy: 2, 188
+  size: 489, 108
+  orig: 489, 108
+  offset: 0, 0
+  index: -1
+1_2/_0100_whiteclouds3
+  rotate: false
+  xy: 493, 142
+  size: 363, 73
+  orig: 363, 73
+  offset: 0, 0
+  index: -1
+1_2/_0101_whiteclouds4
+  rotate: false
+  xy: 493, 217
+  size: 367, 79
+  orig: 367, 79
+  offset: 0, 0
+  index: -1
+1_2/_0102_whiteclouds5
+  rotate: false
+  xy: 2, 79
+  size: 489, 107
+  orig: 489, 107
+  offset: 0, 0
+  index: -1
+1_2/_0103_whiteclouds6
+  rotate: false
+  xy: 398, 2
+  size: 393, 75
+  orig: 393, 75
+  offset: 0, 0
+  index: -1

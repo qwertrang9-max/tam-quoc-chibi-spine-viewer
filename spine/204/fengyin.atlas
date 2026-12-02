@@ -1,0 +1,13 @@
+
+fengyin.png
+size: 71,68
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx210
+  rotate: false
+  xy: 2, 2
+  size: 67, 64
+  orig: 75, 75
+  offset: 4, 5
+  index: -1

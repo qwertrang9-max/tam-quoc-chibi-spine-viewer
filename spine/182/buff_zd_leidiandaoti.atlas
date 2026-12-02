@@ -1,0 +1,41 @@
+
+buff_zd_leidiandaoti.png
+size: 184,39
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff_zd_leidiandaoti/00
+  rotate: false
+  xy: 148, 4
+  size: 34, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+buff_zd_leidiandaoti/01
+  rotate: false
+  xy: 76, 3
+  size: 34, 34
+  orig: 37, 37
+  offset: 3, 1
+  index: -1
+buff_zd_leidiandaoti/02
+  rotate: false
+  xy: 2, 2
+  size: 35, 35
+  orig: 37, 37
+  offset: 2, 0
+  index: -1
+buff_zd_leidiandaoti/03
+  rotate: false
+  xy: 39, 2
+  size: 35, 35
+  orig: 37, 37
+  offset: 2, 0
+  index: -1
+buff_zd_leidiandaoti/04
+  rotate: false
+  xy: 112, 3
+  size: 34, 34
+  orig: 37, 37
+  offset: 2, 1
+  index: -1

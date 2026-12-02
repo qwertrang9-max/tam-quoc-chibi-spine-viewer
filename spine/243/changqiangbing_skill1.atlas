@@ -1,0 +1,118 @@
+
+changqiangbing_skill1.png
+size: 408,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongchi/1
+  rotate: false
+  xy: 122, 30
+  size: 100, 54
+  orig: 101, 54
+  offset: 0, 0
+  index: -1
+chongchi/2
+  rotate: false
+  xy: 122, 86
+  size: 101, 54
+  orig: 101, 54
+  offset: 0, 0
+  index: -1
+chongchi/chenfei0001
+  rotate: false
+  xy: 2, 5
+  size: 59, 18
+  orig: 79, 31
+  offset: 3, 4
+  index: -1
+chongchi/chenfei0002
+  rotate: false
+  xy: 225, 69
+  size: 66, 24
+  orig: 79, 31
+  offset: 5, 4
+  index: -1
+chongchi/chenfei0003
+  rotate: false
+  xy: 122, 2
+  size: 73, 26
+  orig: 79, 31
+  offset: 1, 4
+  index: -1
+chongchi/chenfei0004
+  rotate: false
+  xy: 197, 2
+  size: 71, 26
+  orig: 79, 31
+  offset: 4, 5
+  index: -1
+chongchi/chongchi0001
+  rotate: false
+  xy: 356, 55
+  size: 46, 28
+  orig: 46, 29
+  offset: 0, 0
+  index: -1
+chongchi/chongchi0002
+  rotate: false
+  xy: 348, 10
+  size: 55, 42
+  orig: 55, 42
+  offset: 0, 0
+  index: -1
+chongchi/chongchi0003
+  rotate: false
+  xy: 293, 54
+  size: 61, 45
+  orig: 62, 45
+  offset: 1, 0
+  index: -1
+chongchi/chongchi0004
+  rotate: false
+  xy: 288, 7
+  size: 58, 45
+  orig: 61, 47
+  offset: 0, 0
+  index: -1
+chongchi/chongchibaokai0001
+  rotate: true
+  xy: 360, 85
+  size: 55, 46
+  orig: 55, 46
+  offset: 0, 0
+  index: -1
+chongchi/chongchibaokai0002
+  rotate: false
+  xy: 225, 95
+  size: 63, 45
+  orig: 63, 45
+  offset: 0, 0
+  index: -1
+chongchi/guangdian
+  rotate: false
+  xy: 63, 8
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+chongchi/huijuguangquan
+  rotate: false
+  xy: 2, 25
+  size: 118, 115
+  orig: 133, 130
+  offset: 5, 7
+  index: -1
+chongchi/qiangjian
+  rotate: false
+  xy: 290, 101
+  size: 68, 39
+  orig: 68, 39
+  offset: 0, 0
+  index: -1
+chongchi/tuowei
+  rotate: false
+  xy: 224, 31
+  size: 62, 36
+  orig: 62, 36
+  offset: 0, 0
+  index: -1

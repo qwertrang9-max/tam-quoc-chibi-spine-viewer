@@ -1,0 +1,202 @@
+
+character_judunbing.png
+size: 110,401
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chest
+  rotate: false
+  xy: 2, 125
+  size: 51, 44
+  orig: 51, 44
+  offset: 0, 0
+  index: -1
+clother1
+  rotate: true
+  xy: 62, 46
+  size: 33, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+clother2
+  rotate: false
+  xy: 39, 61
+  size: 21, 19
+  orig: 21, 19
+  offset: 0, 0
+  index: -1
+clother3
+  rotate: false
+  xy: 48, 89
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+face
+  rotate: true
+  xy: 65, 241
+  size: 44, 42
+  orig: 44, 42
+  offset: 0, 0
+  index: -1
+face_anger
+  rotate: true
+  xy: 65, 195
+  size: 44, 41
+  orig: 44, 42
+  offset: 0, 0
+  index: -1
+face_sadness
+  rotate: true
+  xy: 65, 149
+  size: 44, 41
+  orig: 44, 42
+  offset: 0, 1
+  index: -1
+face_smile
+  rotate: false
+  xy: 63, 106
+  size: 44, 41
+  orig: 44, 42
+  offset: 0, 1
+  index: -1
+face_weak
+  rotate: false
+  xy: 2, 82
+  size: 44, 41
+  orig: 44, 42
+  offset: 0, 0
+  index: -1
+hair
+  rotate: false
+  xy: 39, 42
+  size: 21, 17
+  orig: 24, 17
+  offset: 0, 0
+  index: -1
+hat1
+  rotate: false
+  xy: 2, 297
+  size: 73, 64
+  orig: 73, 64
+  offset: 0, 0
+  index: -1
+hat2
+  rotate: true
+  xy: 62, 81
+  size: 23, 39
+  orig: 23, 39
+  offset: 0, 0
+  index: -1
+hat3
+  rotate: true
+  xy: 78, 311
+  size: 54, 29
+  orig: 55, 29
+  offset: 0, 0
+  index: -1
+jian
+  rotate: false
+  xy: 2, 363
+  size: 74, 36
+  orig: 74, 36
+  offset: 0, 0
+  index: -1
+l_crus
+  rotate: false
+  xy: 55, 2
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+l_foot
+  rotate: true
+  xy: 55, 154
+  size: 15, 7
+  orig: 15, 7
+  offset: 0, 0
+  index: -1
+l_forearm
+  rotate: false
+  xy: 77, 287
+  size: 29, 22
+  orig: 29, 22
+  offset: 0, 0
+  index: -1
+l_hand
+  rotate: true
+  xy: 2, 2
+  size: 18, 24
+  orig: 18, 24
+  offset: 0, 0
+  index: -1
+l_should
+  rotate: false
+  xy: 2, 47
+  size: 35, 33
+  orig: 35, 33
+  offset: 0, 0
+  index: -1
+l_thigh
+  rotate: true
+  xy: 2, 22
+  size: 23, 25
+  orig: 23, 25
+  offset: 0, 0
+  index: -1
+l_upperarm
+  rotate: false
+  xy: 78, 367
+  size: 30, 32
+  orig: 30, 32
+  offset: 0, 0
+  index: -1
+r_crus
+  rotate: true
+  xy: 89, 27
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+r_foot
+  rotate: true
+  xy: 55, 138
+  size: 14, 6
+  orig: 14, 6
+  offset: 0, 0
+  index: -1
+r_forearm
+  rotate: true
+  xy: 89, 10
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+r_hand
+  rotate: false
+  xy: 48, 110
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+r_thigh
+  rotate: false
+  xy: 29, 17
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+r_upperarm
+  rotate: true
+  xy: 62, 24
+  size: 20, 25
+  orig: 20, 25
+  offset: 0, 0
+  index: -1
+shield
+  rotate: false
+  xy: 2, 171
+  size: 61, 124
+  orig: 61, 124
+  offset: 0, 0
+  index: -1

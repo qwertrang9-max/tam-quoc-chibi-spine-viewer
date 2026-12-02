@@ -1,0 +1,111 @@
+
+buff_duijue.png
+size: 248,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd_4
+  rotate: false
+  xy: 2, 56
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+hqz_00
+  rotate: false
+  xy: 2, 240
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_01
+  rotate: false
+  xy: 84, 240
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_02
+  rotate: false
+  xy: 166, 240
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_03
+  rotate: false
+  xy: 2, 196
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_04
+  rotate: false
+  xy: 84, 196
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_05
+  rotate: false
+  xy: 166, 196
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_06
+  rotate: false
+  xy: 2, 152
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_07
+  rotate: false
+  xy: 84, 152
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_08
+  rotate: false
+  xy: 166, 152
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_09
+  rotate: false
+  xy: 2, 108
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_10
+  rotate: false
+  xy: 84, 108
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+hqz_11
+  rotate: false
+  xy: 166, 108
+  size: 80, 42
+  orig: 80, 42
+  offset: 0, 0
+  index: -1
+qizhi
+  rotate: false
+  xy: 54, 32
+  size: 79, 74
+  orig: 79, 74
+  offset: 0, 0
+  index: -1
+qizhiguang
+  rotate: false
+  xy: 135, 2
+  size: 110, 104
+  orig: 110, 104
+  offset: 0, 0
+  index: -1

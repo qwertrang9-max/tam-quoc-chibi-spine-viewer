@@ -1,0 +1,13 @@
+
+judunbing_skill1_2.png
+size: 65,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+judunbing_skill1_2
+  rotate: false
+  xy: 2, 2
+  size: 61, 100
+  orig: 65, 100
+  offset: 0, 0
+  index: -1

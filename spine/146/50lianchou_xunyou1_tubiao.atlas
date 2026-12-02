@@ -1,0 +1,160 @@
+
+50lianchou_xunyou1_tubiao.png
+size: 477,333
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoju_00
+  rotate: false
+  xy: 81, 87
+  size: 78, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_20
+  rotate: false
+  xy: 81, 87
+  size: 78, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_01
+  rotate: false
+  xy: 2, 2
+  size: 77, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_02
+  rotate: false
+  xy: 161, 87
+  size: 76, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_03
+  rotate: false
+  xy: 165, 169
+  size: 75, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_04
+  rotate: false
+  xy: 2, 251
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_05
+  rotate: false
+  xy: 2, 169
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_06
+  rotate: false
+  xy: 248, 252
+  size: 79, 79
+  orig: 80, 80
+  offset: 1, 1
+  index: -1
+daoju_07
+  rotate: true
+  xy: 81, 6
+  size: 79, 78
+  orig: 80, 80
+  offset: 1, 2
+  index: -1
+daoju_08
+  rotate: true
+  xy: 241, 8
+  size: 78, 77
+  orig: 80, 80
+  offset: 2, 3
+  index: -1
+daoju_09
+  rotate: false
+  xy: 161, 6
+  size: 78, 79
+  orig: 80, 80
+  offset: 2, 1
+  index: -1
+daoju_10
+  rotate: true
+  xy: 329, 253
+  size: 78, 80
+  orig: 80, 80
+  offset: 2, 0
+  index: -1
+daoju_11
+  rotate: false
+  xy: 242, 170
+  size: 77, 80
+  orig: 80, 80
+  offset: 3, 0
+  index: -1
+daoju_12
+  rotate: false
+  xy: 321, 170
+  size: 76, 80
+  orig: 80, 80
+  offset: 4, 0
+  index: -1
+daoju_13
+  rotate: false
+  xy: 399, 171
+  size: 75, 80
+  orig: 80, 80
+  offset: 5, 0
+  index: -1
+daoju_14
+  rotate: false
+  xy: 84, 169
+  size: 79, 80
+  orig: 80, 80
+  offset: 1, 0
+  index: -1
+daoju_15
+  rotate: false
+  xy: 84, 251
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_16
+  rotate: false
+  xy: 166, 252
+  size: 80, 79
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_17
+  rotate: true
+  xy: 239, 88
+  size: 79, 78
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_18
+  rotate: true
+  xy: 399, 90
+  size: 79, 76
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+daoju_19
+  rotate: false
+  xy: 319, 90
+  size: 78, 78
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+dj3
+  rotate: false
+  xy: 2, 84
+  size: 77, 83
+  orig: 77, 83
+  offset: 0, 0
+  index: -1

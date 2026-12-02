@@ -1,0 +1,167 @@
+
+character_changqiangbing.png
+size: 583,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_leftforearm
+  rotate: true
+  xy: 490, 2
+  size: 24, 17
+  orig: 24, 17
+  offset: 0, 0
+  index: -1
+_0001_leftarm
+  rotate: false
+  xy: 475, 28
+  size: 22, 32
+  orig: 22, 32
+  offset: 0, 0
+  index: -1
+_0002_lefthand
+  rotate: true
+  xy: 556, 12
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+_0003_righthand
+  rotate: true
+  xy: 414, 2
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+_0004_weapon
+  rotate: false
+  xy: 284, 16
+  size: 128, 44
+  orig: 128, 44
+  offset: 0, 0
+  index: -1
+_0005_hat1
+  rotate: false
+  xy: 2, 2
+  size: 60, 58
+  orig: 60, 58
+  offset: 0, 0
+  index: -1
+_0006_face_smile
+  rotate: true
+  xy: 64, 5
+  size: 55, 42
+  orig: 55, 42
+  offset: 0, 0
+  index: -1
+_0007_face_cry
+  rotate: true
+  xy: 108, 5
+  size: 55, 42
+  orig: 55, 42
+  offset: 0, 0
+  index: -1
+_0008_face_weak
+  rotate: true
+  xy: 152, 5
+  size: 55, 42
+  orig: 55, 42
+  offset: 0, 0
+  index: -1
+_0009_face_angry
+  rotate: true
+  xy: 196, 5
+  size: 55, 42
+  orig: 55, 42
+  offset: 0, 0
+  index: -1
+_0010_face
+  rotate: true
+  xy: 240, 5
+  size: 55, 42
+  orig: 55, 42
+  offset: 0, 0
+  index: -1
+_0011_hat2
+  rotate: false
+  xy: 499, 31
+  size: 67, 29
+  orig: 67, 29
+  offset: 0, 0
+  index: -1
+_0012_head1
+  rotate: true
+  xy: 509, 4
+  size: 25, 22
+  orig: 25, 22
+  offset: 0, 0
+  index: -1
+_0013_hips
+  rotate: true
+  xy: 453, 20
+  size: 40, 20
+  orig: 40, 20
+  offset: 0, 0
+  index: -1
+_0014_spine
+  rotate: false
+  xy: 414, 19
+  size: 37, 41
+  orig: 37, 41
+  offset: 0, 0
+  index: -1
+_0015_rightforearm
+  rotate: false
+  xy: 434, 2
+  size: 18, 15
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+_0016_rightarm
+  rotate: false
+  xy: 533, 7
+  size: 21, 22
+  orig: 21, 22
+  offset: 0, 0
+  index: -1
+_0017_leftupleg
+  rotate: false
+  xy: 454, 2
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+_0018_leftfoot
+  rotate: true
+  xy: 305, 4
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+_0019_leftleg
+  rotate: false
+  xy: 568, 46
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+_0020_rightupleg
+  rotate: true
+  xy: 473, 2
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+_0021_rightleg
+  rotate: true
+  xy: 284, 3
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+_0022_rightfoot
+  rotate: true
+  xy: 296, 3
+  size: 11, 7
+  orig: 11, 7
+  offset: 0, 0
+  index: -1

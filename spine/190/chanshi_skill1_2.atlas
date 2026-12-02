@@ -1,0 +1,27 @@
+
+chanshi_skill1_2.png
+size: 254,87
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chanshi_skill1_2/lb_fx_01
+  rotate: false
+  xy: 92, 13
+  size: 81, 72
+  orig: 81, 72
+  offset: 0, 0
+  index: -1
+chanshi_skill1_2/lb_fx_02
+  rotate: true
+  xy: 175, 2
+  size: 83, 77
+  orig: 83, 77
+  offset: 0, 0
+  index: -1
+chanshi_skill1_2/tx_4
+  rotate: true
+  xy: 2, 27
+  size: 58, 88
+  orig: 60, 90
+  offset: 1, 1
+  index: -1

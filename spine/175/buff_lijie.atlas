@@ -1,0 +1,20 @@
+
+buff_lijie.png
+size: 122,67
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lijei1
+  rotate: false
+  xy: 2, 2
+  size: 63, 63
+  orig: 63, 64
+  offset: 0, 1
+  index: -1
+lijie2
+  rotate: false
+  xy: 67, 6
+  size: 53, 59
+  orig: 63, 64
+  offset: 4, 0
+  index: -1

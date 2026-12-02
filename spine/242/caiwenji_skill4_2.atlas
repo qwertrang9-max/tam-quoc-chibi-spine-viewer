@@ -1,0 +1,20 @@
+
+caiwenji_skill4_2.png
+size: 215,113
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx411
+  rotate: true
+  xy: 2, 2
+  size: 109, 158
+  orig: 109, 158
+  offset: 0, 0
+  index: -1
+fx412
+  rotate: false
+  xy: 162, 60
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1

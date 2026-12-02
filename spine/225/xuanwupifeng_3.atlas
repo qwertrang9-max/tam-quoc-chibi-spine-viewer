@@ -1,0 +1,27 @@
+
+xuanwupifeng_3.png
+size: 368,199
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd_4
+  rotate: false
+  xy: 201, 3
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+qqq
+  rotate: false
+  xy: 2, 2
+  size: 197, 195
+  orig: 200, 200
+  offset: 2, 1
+  index: -1
+quan18
+  rotate: false
+  xy: 201, 55
+  size: 165, 142
+  orig: 200, 200
+  offset: 18, 40
+  index: -1

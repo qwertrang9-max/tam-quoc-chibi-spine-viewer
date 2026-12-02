@@ -1,0 +1,118 @@
+
+chanshi_skill1.png
+size: 154,521
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_2_0001
+  rotate: false
+  xy: 28, 357
+  size: 39, 162
+  orig: 45, 165
+  offset: 3, 1
+  index: -1
+tx_2_0002
+  rotate: false
+  xy: 69, 357
+  size: 37, 162
+  orig: 45, 165
+  offset: 4, 1
+  index: -1
+tx_2_0003
+  rotate: false
+  xy: 108, 358
+  size: 29, 161
+  orig: 45, 165
+  offset: 8, 2
+  index: -1
+tx_2_0004
+  rotate: false
+  xy: 2, 21
+  size: 21, 153
+  orig: 45, 165
+  offset: 12, 6
+  index: -1
+tx_2_0005
+  rotate: false
+  xy: 122, 82
+  size: 22, 73
+  orig: 45, 165
+  offset: 11, 22
+  index: -1
+tx_2_0006
+  rotate: false
+  xy: 127, 157
+  size: 23, 75
+  orig: 45, 165
+  offset: 11, 23
+  index: -1
+tx_2_0007
+  rotate: false
+  xy: 125, 14
+  size: 20, 66
+  orig: 45, 165
+  offset: 13, 23
+  index: -1
+tx_3_
+  rotate: false
+  xy: 29, 259
+  size: 96, 96
+  orig: 100, 100
+  offset: 2, 2
+  index: -1
+tx_4_
+  rotate: true
+  xy: 29, 162
+  size: 95, 96
+  orig: 100, 100
+  offset: 3, 2
+  index: -1
+tx_5_
+  rotate: false
+  xy: 25, 65
+  size: 95, 95
+  orig: 100, 100
+  offset: 3, 2
+  index: -1
+tx_6_0001
+  rotate: true
+  xy: 25, 13
+  size: 25, 89
+  orig: 30, 200
+  offset: 3, 108
+  index: -1
+tx_6_0002
+  rotate: false
+  xy: 127, 234
+  size: 25, 122
+  orig: 30, 200
+  offset: 3, 73
+  index: -1
+tx_6_0003
+  rotate: false
+  xy: 2, 176
+  size: 25, 154
+  orig: 30, 200
+  offset: 3, 39
+  index: -1
+tx_6_0004
+  rotate: false
+  xy: 2, 332
+  size: 24, 187
+  orig: 30, 200
+  offset: 4, 4
+  index: -1
+tx_6_0005
+  rotate: true
+  xy: 25, 40
+  size: 23, 98
+  orig: 30, 200
+  offset: 4, 3
+  index: -1
+tx_6_0006
+  rotate: false
+  xy: 2, 2
+  size: 15, 17
+  orig: 30, 200
+  offset: 8, 0
+  index: -1

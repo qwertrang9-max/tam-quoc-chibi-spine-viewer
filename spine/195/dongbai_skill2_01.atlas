@@ -1,0 +1,41 @@
+
+dongbai_skill2_01.png
+size: 757,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sk2_dun1_00000
+  rotate: true
+  xy: 2, 2
+  size: 200, 149
+  orig: 200, 149
+  offset: 0, 0
+  index: -1
+sk2_dun1_00001
+  rotate: true
+  xy: 606, 3
+  size: 199, 149
+  orig: 200, 149
+  offset: 0, 0
+  index: -1
+sk2_dun1_00002
+  rotate: true
+  xy: 153, 2
+  size: 200, 149
+  orig: 200, 149
+  offset: 0, 0
+  index: -1
+sk2_dun1_00003
+  rotate: true
+  xy: 304, 2
+  size: 200, 149
+  orig: 200, 149
+  offset: 0, 0
+  index: -1
+sk2_dun1_00004
+  rotate: true
+  xy: 455, 2
+  size: 200, 149
+  orig: 200, 149
+  offset: 0, 0
+  index: -1

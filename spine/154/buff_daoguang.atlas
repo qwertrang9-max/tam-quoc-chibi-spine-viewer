@@ -1,0 +1,27 @@
+
+buff_daoguang.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 660, 166
+  size: 267, 181
+  orig: 267, 181
+  offset: 0, 0
+  index: -1
+001
+  rotate: false
+  xy: 2, 2
+  size: 433, 345
+  orig: 433, 345
+  offset: 0, 0
+  index: -1
+002
+  rotate: false
+  xy: 437, 15
+  size: 221, 332
+  orig: 221, 332
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,328 @@
+
+character_xiahouyuan.png
+size: 675,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_-hand-
+  rotate: true
+  xy: 605, 36
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+_0001_arrow
+  rotate: false
+  xy: 52, 2
+  size: 111, 17
+  orig: 111, 17
+  offset: 0, 0
+  index: -1
+_0002_-forearm
+  rotate: true
+  xy: 590, 101
+  size: 39, 23
+  orig: 39, 23
+  offset: 0, 0
+  index: -1
+_0003_shoulder
+  rotate: false
+  xy: 473, 3
+  size: 34, 13
+  orig: 37, 15
+  offset: 0, 2
+  index: -1
+_0004_-earm
+  rotate: true
+  xy: 643, 94
+  size: 24, 29
+  orig: 24, 29
+  offset: 0, 0
+  index: -1
+_0005_-shoulder2
+  rotate: false
+  xy: 547, 3
+  size: 29, 27
+  orig: 38, 27
+  offset: 5, 0
+  index: -1
+_0006_-collar
+  rotate: true
+  xy: 215, 3
+  size: 46, 37
+  orig: 46, 37
+  offset: 0, 0
+  index: -1
+_0007_helmet1
+  rotate: true
+  xy: 310, 60
+  size: 80, 65
+  orig: 80, 65
+  offset: 0, 0
+  index: -1
+_0008_hair1
+  rotate: false
+  xy: 559, 50
+  size: 41, 42
+  orig: 41, 42
+  offset: 0, 0
+  index: -1
+_0009_face-cry
+  rotate: false
+  xy: 347, 5
+  size: 41, 53
+  orig: 41, 53
+  offset: 0, 0
+  index: -1
+_0010_face-weak
+  rotate: false
+  xy: 430, 11
+  size: 41, 53
+  orig: 41, 53
+  offset: 0, 0
+  index: -1
+_0011_smile
+  rotate: false
+  xy: 473, 18
+  size: 41, 53
+  orig: 41, 53
+  offset: 0, 0
+  index: -1
+_0012_face-angry
+  rotate: false
+  xy: 486, 87
+  size: 41, 53
+  orig: 41, 53
+  offset: 0, 0
+  index: -1
+_0013_face
+  rotate: false
+  xy: 516, 32
+  size: 41, 53
+  orig: 41, 53
+  offset: 0, 0
+  index: -1
+_0014_helmet3
+  rotate: false
+  xy: 529, 92
+  size: 21, 48
+  orig: 24, 51
+  offset: 3, 0
+  index: -1
+_0015_helmet2
+  rotate: false
+  xy: 377, 66
+  size: 62, 74
+  orig: 62, 74
+  offset: 0, 0
+  index: -1
+_0016_hair2
+  rotate: true
+  xy: 602, 64
+  size: 35, 19
+  orig: 35, 19
+  offset: 0, 0
+  index: -1
+_0017_-waista
+  rotate: true
+  xy: 322, 4
+  size: 54, 23
+  orig: 54, 23
+  offset: 0, 0
+  index: -1
+_0018_-armor
+  rotate: true
+  xy: 19, 5
+  size: 8, 12
+  orig: 8, 12
+  offset: 0, 0
+  index: -1
+_0019_-armor2
+  rotate: false
+  xy: 134, 22
+  size: 29, 14
+  orig: 29, 14
+  offset: 0, 0
+  index: -1
+_0020_spine
+  rotate: false
+  xy: 165, 2
+  size: 48, 36
+  orig: 48, 36
+  offset: 0, 0
+  index: -1
+_0021_-armor3
+  rotate: false
+  xy: 628, 12
+  size: 21, 22
+  orig: 21, 22
+  offset: 0, 0
+  index: -1
+_0022_-armor4
+  rotate: true
+  xy: 578, 10
+  size: 38, 25
+  orig: 38, 25
+  offset: 0, 0
+  index: -1
+_0023_hips
+  rotate: false
+  xy: 516, 2
+  size: 29, 28
+  orig: 29, 28
+  offset: 0, 0
+  index: -1
+_0024_-shoulder2
+  rotate: false
+  xy: 642, 47
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1
+_0025_-arm
+  rotate: true
+  xy: 605, 10
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+_0026_-hand2
+  rotate: true
+  xy: 623, 85
+  size: 21, 18
+  orig: 21, 18
+  offset: 0, 0
+  index: -1
+_0027_bow
+  rotate: false
+  xy: 134, 38
+  size: 27, 102
+  orig: 27, 102
+  offset: 0, 0
+  index: -1
+_0028_-hand3
+  rotate: true
+  xy: 623, 60
+  size: 23, 17
+  orig: 23, 17
+  offset: 0, 0
+  index: -1
+_0029_-forearm2
+  rotate: false
+  xy: 643, 120
+  size: 30, 20
+  orig: 30, 20
+  offset: 0, 0
+  index: -1
+_0030_-foot-
+  rotate: false
+  xy: 33, 7
+  size: 17, 6
+  orig: 17, 6
+  offset: 0, 0
+  index: -1
+_0031_-leg
+  rotate: true
+  xy: 559, 32
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+_0032_-leg2
+  rotate: true
+  xy: 643, 69
+  size: 23, 26
+  orig: 23, 26
+  offset: 0, 0
+  index: -1
+_0033_foot2
+  rotate: false
+  xy: 2, 2
+  size: 15, 11
+  orig: 15, 11
+  offset: 0, 0
+  index: -1
+_0034_-leg3
+  rotate: false
+  xy: 651, 24
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+_0035_leg4
+  rotate: true
+  xy: 615, 108
+  size: 32, 26
+  orig: 32, 26
+  offset: 0, 0
+  index: -1
+_0036_kloak1
+  rotate: true
+  xy: 254, 2
+  size: 52, 66
+  orig: 52, 68
+  offset: 0, 0
+  index: -1
+_0037_kloak2
+  rotate: true
+  xy: 390, 6
+  size: 58, 38
+  orig: 58, 38
+  offset: 0, 0
+  index: -1
+_0038_kloak3
+  rotate: true
+  xy: 249, 56
+  size: 84, 59
+  orig: 84, 59
+  offset: 0, 0
+  index: -1
+lp_0
+  rotate: false
+  xy: 92, 26
+  size: 40, 114
+  orig: 40, 115
+  offset: 0, 1
+  index: -1
+t_0
+  rotate: false
+  xy: 552, 94
+  size: 36, 46
+  orig: 65, 138
+  offset: 12, 48
+  index: -1
+t_1
+  rotate: false
+  xy: 441, 73
+  size: 43, 67
+  orig: 65, 138
+  offset: 9, 38
+  index: -1
+t_2
+  rotate: false
+  xy: 205, 51
+  size: 42, 89
+  orig: 65, 138
+  offset: 10, 27
+  index: -1
+t_3
+  rotate: false
+  xy: 163, 40
+  size: 40, 100
+  orig: 65, 138
+  offset: 12, 21
+  index: -1
+t_4
+  rotate: false
+  xy: 47, 21
+  size: 43, 119
+  orig: 65, 138
+  offset: 11, 11
+  index: -1
+t_5
+  rotate: false
+  xy: 2, 15
+  size: 43, 125
+  orig: 65, 138
+  offset: 11, 8
+  index: -1

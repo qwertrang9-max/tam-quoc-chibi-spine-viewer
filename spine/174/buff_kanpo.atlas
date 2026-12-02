@@ -1,0 +1,13 @@
+
+buff_kanpo.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff/bag12
+  rotate: false
+  xy: 2, 8
+  size: 64, 58
+  orig: 64, 58
+  offset: 0, 0
+  index: -1

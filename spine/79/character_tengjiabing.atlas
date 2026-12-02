@@ -1,0 +1,230 @@
+
+character_tengjiabing.png
+size: 696,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_shield
+  rotate: true
+  xy: 2, 5
+  size: 71, 112
+  orig: 71, 112
+  offset: 0, 0
+  index: -1
+_0001_hat1
+  rotate: false
+  xy: 501, 11
+  size: 32, 65
+  orig: 32, 65
+  offset: 0, 0
+  index: -1
+_0002_hair1
+  rotate: true
+  xy: 535, 21
+  size: 55, 31
+  orig: 55, 31
+  offset: 0, 0
+  index: -1
+_0003_face_anger
+  rotate: true
+  xy: 263, 32
+  size: 44, 51
+  orig: 46, 51
+  offset: 2, 0
+  index: -1
+_0004_face_asdeness
+  rotate: false
+  xy: 316, 25
+  size: 46, 51
+  orig: 46, 51
+  offset: 0, 0
+  index: -1
+_0005_face_weak
+  rotate: false
+  xy: 456, 25
+  size: 43, 51
+  orig: 46, 51
+  offset: 3, 0
+  index: -1
+_0006_face_smile
+  rotate: false
+  xy: 364, 25
+  size: 44, 51
+  orig: 46, 51
+  offset: 2, 0
+  index: -1
+_0007_face
+  rotate: false
+  xy: 410, 25
+  size: 44, 51
+  orig: 46, 51
+  offset: 2, 0
+  index: -1
+_0008_hat2
+  rotate: true
+  xy: 213, 4
+  size: 26, 60
+  orig: 26, 60
+  offset: 0, 0
+  index: -1
+_0009_hair2
+  rotate: true
+  xy: 568, 2
+  size: 31, 36
+  orig: 31, 36
+  offset: 0, 0
+  index: -1
+_0010_hat3
+  rotate: false
+  xy: 116, 8
+  size: 39, 18
+  orig: 39, 18
+  offset: 0, 0
+  index: -1
+_0011_l_-forearm-
+  rotate: false
+  xy: 668, 19
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
+_0012_l_hand
+  rotate: false
+  xy: 383, 2
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+_0013_shoulder1
+  rotate: false
+  xy: 568, 35
+  size: 36, 41
+  orig: 36, 41
+  offset: 0, 0
+  index: -1
+_0014_l_upperarm
+  rotate: false
+  xy: 606, 2
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+_0015_shoulder2
+  rotate: true
+  xy: 157, 2
+  size: 24, 27
+  orig: 24, 27
+  offset: 0, 0
+  index: -1
+_0016_hammer
+  rotate: false
+  xy: 116, 28
+  size: 89, 48
+  orig: 89, 48
+  offset: 0, 0
+  index: -1
+_0017_body1
+  rotate: true
+  xy: 606, 36
+  size: 40, 26
+  orig: 40, 26
+  offset: 0, 0
+  index: -1
+_0018_body2
+  rotate: true
+  xy: 474, 6
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1
+_0019_body3
+  rotate: false
+  xy: 406, 5
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+_0020_body4
+  rotate: false
+  xy: 207, 32
+  size: 54, 44
+  orig: 54, 44
+  offset: 0, 0
+  index: -1
+_0021_body5
+  rotate: true
+  xy: 341, 12
+  size: 11, 40
+  orig: 11, 40
+  offset: 0, 0
+  index: -1
+_0022_clothes
+  rotate: false
+  xy: 275, 2
+  size: 39, 28
+  orig: 39, 28
+  offset: 0, 0
+  index: -1
+_0023_l_thigh
+  rotate: true
+  xy: 665, 48
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1
+_0024_l_foot
+  rotate: false
+  xy: 341, 2
+  size: 12, 8
+  orig: 12, 8
+  offset: 0, 0
+  index: -1
+_0025_l_crus
+  rotate: false
+  xy: 432, 2
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+_0026_r_thigh
+  rotate: true
+  xy: 186, 3
+  size: 23, 25
+  orig: 23, 25
+  offset: 0, 0
+  index: -1
+_0027_r_crus
+  rotate: true
+  xy: 454, 4
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+_0028_r_foot
+  rotate: true
+  xy: 489, 9
+  size: 14, 9
+  orig: 14, 9
+  offset: 0, 0
+  index: -1
+_0029_r_forearm
+  rotate: true
+  xy: 634, 46
+  size: 30, 29
+  orig: 30, 29
+  offset: 0, 0
+  index: -1
+_0030_r_hand
+  rotate: true
+  xy: 316, 2
+  size: 21, 23
+  orig: 21, 23
+  offset: 0, 0
+  index: -1
+_0031_r_upperarm
+  rotate: true
+  xy: 640, 11
+  size: 33, 26
+  orig: 33, 26
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,20 @@
+
+buff_dongyao.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff/dy
+  rotate: true
+  xy: 2, 2
+  size: 38, 50
+  orig: 38, 50
+  offset: 0, 0
+  index: -1
+buff/qq
+  rotate: false
+  xy: 2, 42
+  size: 76, 79
+  orig: 80, 80
+  offset: 3, 0
+  index: -1

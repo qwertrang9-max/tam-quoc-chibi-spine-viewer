@@ -1,0 +1,125 @@
+
+zhoutai_skill3_1.png
+size: 720,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhoutai_skill3_1/lb_fx_01
+  rotate: true
+  xy: 81, 10
+  size: 81, 72
+  orig: 81, 72
+  offset: 0, 0
+  index: -1
+zhoutai_skill3_1/lb_fx_02
+  rotate: true
+  xy: 2, 8
+  size: 83, 77
+  orig: 83, 77
+  offset: 0, 0
+  index: -1
+zhoutai_skill3_1/tx_110001
+  rotate: false
+  xy: 523, 14
+  size: 92, 79
+  orig: 120, 120
+  offset: 12, 21
+  index: -1
+zhoutai_skill3_1/tx_1100010
+  rotate: false
+  xy: 155, 12
+  size: 95, 79
+  orig: 120, 120
+  offset: 14, 21
+  index: -1
+zhoutai_skill3_1/tx_1100011
+  rotate: true
+  xy: 82, 93
+  size: 97, 78
+  orig: 120, 120
+  offset: 12, 21
+  index: -1
+zhoutai_skill3_1/tx_1100012
+  rotate: true
+  xy: 241, 94
+  size: 96, 77
+  orig: 120, 120
+  offset: 12, 21
+  index: -1
+zhoutai_skill3_1/tx_1100013
+  rotate: true
+  xy: 480, 95
+  size: 95, 77
+  orig: 120, 120
+  offset: 12, 21
+  index: -1
+zhoutai_skill3_1/tx_1100014
+  rotate: true
+  xy: 617, 2
+  size: 93, 78
+  orig: 120, 120
+  offset: 12, 21
+  index: -1
+zhoutai_skill3_1/tx_1100015
+  rotate: true
+  xy: 639, 98
+  size: 92, 79
+  orig: 120, 120
+  offset: 12, 21
+  index: -1
+zhoutai_skill3_1/tx_110002
+  rotate: false
+  xy: 252, 13
+  size: 93, 79
+  orig: 120, 120
+  offset: 12, 21
+  index: -1
+zhoutai_skill3_1/tx_110003
+  rotate: true
+  xy: 320, 95
+  size: 95, 78
+  orig: 120, 120
+  offset: 12, 22
+  index: -1
+zhoutai_skill3_1/tx_110004
+  rotate: true
+  xy: 2, 93
+  size: 97, 78
+  orig: 120, 120
+  offset: 12, 22
+  index: -1
+zhoutai_skill3_1/tx_110005
+  rotate: true
+  xy: 162, 93
+  size: 97, 77
+  orig: 120, 120
+  offset: 12, 23
+  index: -1
+zhoutai_skill3_1/tx_110006
+  rotate: true
+  xy: 400, 95
+  size: 95, 78
+  orig: 120, 120
+  offset: 14, 22
+  index: -1
+zhoutai_skill3_1/tx_110007
+  rotate: true
+  xy: 559, 97
+  size: 93, 78
+  orig: 120, 120
+  offset: 16, 22
+  index: -1
+zhoutai_skill3_1/tx_110008
+  rotate: true
+  xy: 347, 2
+  size: 91, 79
+  orig: 120, 120
+  offset: 18, 21
+  index: -1
+zhoutai_skill3_1/tx_110009
+  rotate: false
+  xy: 428, 14
+  size: 93, 79
+  orig: 120, 120
+  offset: 16, 21
+  index: -1

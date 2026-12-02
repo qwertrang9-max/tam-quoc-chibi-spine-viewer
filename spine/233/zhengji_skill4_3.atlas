@@ -1,0 +1,132 @@
+
+zhengji_skill4_3.png
+size: 515,146
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhengji_skill4_3/2
+  rotate: false
+  xy: 2, 59
+  size: 100, 85
+  orig: 100, 85
+  offset: 0, 0
+  index: -1
+zhengji_skill4_3/3-0001
+  rotate: false
+  xy: 288, 34
+  size: 86, 51
+  orig: 90, 80
+  offset: 2, 29
+  index: -1
+zhengji_skill4_3/3-0002
+  rotate: false
+  xy: 2, 2
+  size: 90, 55
+  orig: 90, 80
+  offset: 0, 21
+  index: -1
+zhengji_skill4_3/3-0003
+  rotate: false
+  xy: 196, 2
+  size: 90, 67
+  orig: 90, 80
+  offset: 0, 11
+  index: -1
+zhengji_skill4_3/3-0004
+  rotate: false
+  xy: 104, 70
+  size: 90, 74
+  orig: 90, 80
+  offset: 0, 2
+  index: -1
+zhengji_skill4_3/3-0005
+  rotate: false
+  xy: 380, 56
+  size: 78, 39
+  orig: 90, 80
+  offset: 6, 36
+  index: -1
+zhengji_skill4_3/3-0006
+  rotate: false
+  xy: 380, 97
+  size: 86, 47
+  orig: 90, 80
+  offset: 2, 29
+  index: -1
+zhengji_skill4_3/3-0007
+  rotate: false
+  xy: 288, 87
+  size: 90, 57
+  orig: 90, 80
+  offset: 0, 21
+  index: -1
+zhengji_skill4_3/3-0008
+  rotate: false
+  xy: 104, 3
+  size: 90, 65
+  orig: 90, 80
+  offset: 0, 11
+  index: -1
+zhengji_skill4_3/3-0009
+  rotate: false
+  xy: 196, 71
+  size: 90, 73
+  orig: 90, 80
+  offset: 0, 2
+  index: -1
+zhengji_skill4_3/4-0001
+  rotate: false
+  xy: 460, 69
+  size: 51, 21
+  orig: 60, 25
+  offset: 6, 2
+  index: -1
+zhengji_skill4_3/4-0002
+  rotate: false
+  xy: 288, 9
+  size: 55, 23
+  orig: 60, 25
+  offset: 1, 2
+  index: -1
+zhengji_skill4_3/4-0003
+  rotate: false
+  xy: 460, 42
+  size: 37, 25
+  orig: 60, 25
+  offset: 7, 0
+  index: -1
+zhengji_skill4_3/4-0004
+  rotate: true
+  xy: 433, 2
+  size: 52, 22
+  orig: 60, 25
+  offset: 6, 1
+  index: -1
+zhengji_skill4_3/4-0005
+  rotate: true
+  xy: 493, 92
+  size: 52, 20
+  orig: 60, 25
+  offset: 5, 3
+  index: -1
+zhengji_skill4_3/4-0006
+  rotate: false
+  xy: 376, 32
+  size: 55, 22
+  orig: 60, 25
+  offset: 1, 2
+  index: -1
+zhengji_skill4_3/4-0007
+  rotate: false
+  xy: 457, 15
+  size: 37, 25
+  orig: 60, 25
+  offset: 7, 0
+  index: -1
+zhengji_skill4_3/4-0008
+  rotate: true
+  xy: 468, 92
+  size: 52, 23
+  orig: 60, 25
+  offset: 6, 0
+  index: -1

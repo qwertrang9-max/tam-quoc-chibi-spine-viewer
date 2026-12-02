@@ -1,0 +1,34 @@
+
+buff_jiaoxie.png
+size: 291,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd
+  rotate: true
+  xy: 2, 2
+  size: 84, 94
+  orig: 118, 123
+  offset: 17, 15
+  index: -1
+j1
+  rotate: true
+  xy: 180, 11
+  size: 75, 59
+  orig: 75, 59
+  offset: 0, 0
+  index: -1
+j2
+  rotate: true
+  xy: 241, 31
+  size: 55, 48
+  orig: 55, 48
+  offset: 0, 0
+  index: -1
+tx_baoz
+  rotate: false
+  xy: 98, 6
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,118 @@
+
+taishici_skill2_1.png
+size: 332,312
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx306_0001
+  rotate: false
+  xy: 2, 84
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0002
+  rotate: false
+  xy: 2, 2
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0003
+  rotate: false
+  xy: 64, 84
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0004
+  rotate: false
+  xy: 64, 2
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0005
+  rotate: false
+  xy: 108, 230
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0006
+  rotate: true
+  xy: 108, 168
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0007
+  rotate: false
+  xy: 170, 230
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0008
+  rotate: true
+  xy: 232, 250
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0009
+  rotate: true
+  xy: 232, 188
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0010
+  rotate: true
+  xy: 190, 126
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0011
+  rotate: false
+  xy: 126, 86
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0012
+  rotate: false
+  xy: 126, 4
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0013
+  rotate: false
+  xy: 188, 44
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0014
+  rotate: true
+  xy: 250, 64
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fx306_0015
+  rotate: true
+  xy: 250, 2
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+fxsk302
+  rotate: true
+  xy: 2, 166
+  size: 144, 104
+  orig: 144, 104
+  offset: 0, 0
+  index: -1

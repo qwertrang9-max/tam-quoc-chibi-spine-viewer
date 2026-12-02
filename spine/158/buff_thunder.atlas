@@ -1,0 +1,41 @@
+
+buff_thunder.png
+size: 419,265
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+000
+  rotate: false
+  xy: 2, 89
+  size: 240, 86
+  orig: 240, 86
+  offset: 0, 0
+  index: -1
+001
+  rotate: true
+  xy: 246, 25
+  size: 238, 85
+  orig: 238, 85
+  offset: 0, 0
+  index: -1
+002
+  rotate: true
+  xy: 333, 24
+  size: 239, 84
+  orig: 239, 84
+  offset: 0, 0
+  index: -1
+003
+  rotate: false
+  xy: 2, 2
+  size: 239, 85
+  orig: 239, 85
+  offset: 0, 0
+  index: -1
+004
+  rotate: false
+  xy: 2, 177
+  size: 242, 86
+  orig: 242, 86
+  offset: 0, 0
+  index: -1

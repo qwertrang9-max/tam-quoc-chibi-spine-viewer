@@ -1,0 +1,20 @@
+
+mabi.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0005_mabi1
+  rotate: false
+  xy: 37, 24
+  size: 22, 35
+  orig: 22, 35
+  offset: 0, 0
+  index: -1
+_0006_mabi2
+  rotate: false
+  xy: 2, 2
+  size: 33, 57
+  orig: 33, 57
+  offset: 0, 0
+  index: -1

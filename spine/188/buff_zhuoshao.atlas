@@ -1,0 +1,104 @@
+
+buff_zhuoshao.png
+size: 256,155
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buf/11_473
+  rotate: false
+  xy: 223, 122
+  size: 31, 31
+  orig: 50, 50
+  offset: 10, 9
+  index: -1
+buf/11_481
+  rotate: false
+  xy: 174, 13
+  size: 45, 45
+  orig: 50, 50
+  offset: 2, 1
+  index: -1
+buf/11_483
+  rotate: true
+  xy: 174, 60
+  size: 41, 46
+  orig: 50, 50
+  offset: 2, 0
+  index: -1
+buf/11_489
+  rotate: false
+  xy: 222, 48
+  size: 29, 40
+  orig: 50, 50
+  offset: 1, 7
+  index: -1
+buf/dd
+  rotate: false
+  xy: 223, 90
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+buf/f19_000
+  rotate: false
+  xy: 89, 2
+  size: 40, 74
+  orig: 50, 87
+  offset: 5, 5
+  index: -1
+buf/f19_003
+  rotate: false
+  xy: 131, 21
+  size: 41, 63
+  orig: 50, 87
+  offset: 4, 5
+  index: -1
+buf/f19_006
+  rotate: false
+  xy: 128, 86
+  size: 42, 67
+  orig: 50, 87
+  offset: 3, 5
+  index: -1
+buf/f19_009
+  rotate: false
+  xy: 2, 3
+  size: 42, 70
+  orig: 50, 87
+  offset: 3, 5
+  index: -1
+buf/f19_012
+  rotate: false
+  xy: 46, 2
+  size: 41, 72
+  orig: 50, 87
+  offset: 3, 6
+  index: -1
+buf/f19_015
+  rotate: false
+  xy: 85, 78
+  size: 41, 75
+  orig: 50, 87
+  offset: 4, 6
+  index: -1
+buf/f19_018
+  rotate: false
+  xy: 42, 76
+  size: 41, 77
+  orig: 50, 87
+  offset: 4, 5
+  index: -1
+buf/f19_021
+  rotate: false
+  xy: 2, 75
+  size: 38, 78
+  orig: 50, 87
+  offset: 6, 5
+  index: -1
+buf/gq2
+  rotate: true
+  xy: 172, 103
+  size: 50, 49
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

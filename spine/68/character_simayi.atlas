@@ -1,0 +1,363 @@
+
+character_simayi.png
+size: 772,110
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 171, 2
+  size: 35, 26
+  orig: 85, 111
+  offset: 16, 84
+  index: -1
+2
+  rotate: false
+  xy: 498, 53
+  size: 55, 55
+  orig: 85, 111
+  offset: 30, 56
+  index: -1
+3
+  rotate: false
+  xy: 143, 30
+  size: 67, 78
+  orig: 85, 111
+  offset: 18, 32
+  index: -1
+4
+  rotate: false
+  xy: 2, 10
+  size: 76, 98
+  orig: 85, 111
+  offset: 0, 0
+  index: -1
+5
+  rotate: true
+  xy: 320, 40
+  size: 68, 62
+  orig: 85, 111
+  offset: 0, 0
+  index: -1
+6
+  rotate: true
+  xy: 450, 51
+  size: 57, 46
+  orig: 85, 111
+  offset: 9, 0
+  index: -1
+7
+  rotate: false
+  xy: 80, 2
+  size: 57, 21
+  orig: 85, 111
+  offset: 10, 2
+  index: -1
+_0000_hat
+  rotate: true
+  xy: 264, 39
+  size: 69, 54
+  orig: 69, 54
+  offset: 0, 0
+  index: -1
+_0001_l_forearm
+  rotate: true
+  xy: 552, 21
+  size: 30, 19
+  orig: 33, 19
+  offset: 3, 0
+  index: -1
+_0002_l_hand
+  rotate: false
+  xy: 752, 70
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+_0003_l_upperarm
+  rotate: true
+  xy: 710, 25
+  size: 29, 28
+  orig: 29, 28
+  offset: 0, 0
+  index: -1
+_0004_clothes_1
+  rotate: false
+  xy: 507, 19
+  size: 23, 32
+  orig: 23, 32
+  offset: 0, 0
+  index: -1
+_0005_clothes20
+  rotate: true
+  xy: 208, 3
+  size: 25, 56
+  orig: 25, 58
+  offset: 0, 2
+  index: -1
+_0006_clothes_3
+  rotate: true
+  xy: 395, 3
+  size: 41, 38
+  orig: 41, 38
+  offset: 0, 0
+  index: -1
+_0007_belt
+  rotate: false
+  xy: 731, 4
+  size: 29, 19
+  orig: 29, 19
+  offset: 0, 0
+  index: -1
+_0008_clothes11
+  rotate: true
+  xy: 573, 45
+  size: 9, 12
+  orig: 9, 12
+  offset: 0, 0
+  index: -1
+_0009_clothes_6
+  rotate: false
+  xy: 737, 69
+  size: 13, 18
+  orig: 13, 18
+  offset: 0, 0
+  index: -1
+_0010_crotch
+  rotate: true
+  xy: 717, 81
+  size: 27, 16
+  orig: 27, 16
+  offset: 0, 0
+  index: -1
+_0011_l_thigh
+  rotate: false
+  xy: 561, 2
+  size: 24, 17
+  orig: 24, 17
+  offset: 0, 0
+  index: -1
+_0012_l_crus
+  rotate: false
+  xy: 717, 60
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+_0013_l_foot
+  rotate: false
+  xy: 573, 33
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+_0014_r_thigh
+  rotate: false
+  xy: 573, 21
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+_0015_r_crus
+  rotate: false
+  xy: 755, 52
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+_0016_r_foot
+  rotate: false
+  xy: 751, 27
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+_0017_cape3
+  rotate: true
+  xy: 426, 49
+  size: 59, 22
+  orig: 59, 22
+  offset: 0, 0
+  index: -1
+_0018_cape1
+  rotate: true
+  xy: 532, 20
+  size: 31, 18
+  orig: 31, 18
+  offset: 0, 0
+  index: -1
+_0019_r_upperarm
+  rotate: true
+  xy: 710, 3
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+_0020_r_forearm
+  rotate: false
+  xy: 735, 89
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+_0021_r_finger
+  rotate: true
+  xy: 491, 2
+  size: 8, 9
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+_0022_HandFans
+  rotate: false
+  xy: 435, 4
+  size: 28, 43
+  orig: 28, 43
+  offset: 0, 0
+  index: -1
+_0023_r_hand
+  rotate: false
+  xy: 740, 26
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+_0024_hair_6
+  rotate: true
+  xy: 2, 3
+  size: 5, 28
+  orig: 5, 28
+  offset: 0, 0
+  index: -1
+_0025_hair_7
+  rotate: false
+  xy: 695, 2
+  size: 13, 52
+  orig: 15, 52
+  offset: 0, 0
+  index: -1
+_0026_ear
+  rotate: true
+  xy: 737, 57
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+_0027_hair_8
+  rotate: false
+  xy: 465, 9
+  size: 24, 40
+  orig: 24, 40
+  offset: 0, 0
+  index: -1
+_0028_hair_9
+  rotate: false
+  xy: 384, 46
+  size: 40, 62
+  orig: 40, 62
+  offset: 0, 0
+  index: -1
+_0029_hair_1
+  rotate: true
+  xy: 740, 38
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1
+_0030_haiR_2
+  rotate: false
+  xy: 754, 91
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+_0031_face_sadness
+  rotate: false
+  xy: 555, 56
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+_0032_face_weak
+  rotate: false
+  xy: 587, 2
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+_0033_face_smile
+  rotate: false
+  xy: 609, 56
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+_0034_face_anger
+  rotate: false
+  xy: 641, 2
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+_0035_face
+  rotate: false
+  xy: 663, 56
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+_0036_cape4
+  rotate: false
+  xy: 139, 2
+  size: 30, 21
+  orig: 30, 21
+  offset: 0, 0
+  index: -1
+_0037_body
+  rotate: false
+  xy: 335, 2
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+_0038_hair_10
+  rotate: true
+  xy: 266, 5
+  size: 32, 67
+  orig: 32, 67
+  offset: 0, 0
+  index: -1
+_0039_clothes5
+  rotate: false
+  xy: 366, 2
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+_0040_hair_5
+  rotate: true
+  xy: 507, 3
+  size: 14, 52
+  orig: 14, 52
+  offset: 0, 0
+  index: -1
+_0041_hair_3
+  rotate: false
+  xy: 491, 12
+  size: 14, 37
+  orig: 14, 37
+  offset: 0, 0
+  index: -1
+lp
+  rotate: false
+  xy: 80, 25
+  size: 61, 83
+  orig: 61, 83
+  offset: 0, 0
+  index: -1
+shanzi
+  rotate: false
+  xy: 212, 31
+  size: 50, 77
+  orig: 50, 79
+  offset: 0, 0
+  index: -1

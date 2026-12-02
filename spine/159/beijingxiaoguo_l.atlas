@@ -1,0 +1,20 @@
+
+beijingxiaoguo_l.png
+size: 306,194
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 2, 91
+  size: 302, 101
+  orig: 302, 101
+  offset: 0, 0
+  index: -1
+02
+  rotate: false
+  xy: 2, 2
+  size: 268, 87
+  orig: 268, 87
+  offset: 0, 0
+  index: -1

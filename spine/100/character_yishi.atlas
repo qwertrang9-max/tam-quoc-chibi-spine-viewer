@@ -1,0 +1,251 @@
+
+character_yishi.png
+size: 237,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_hat1
+  rotate: false
+  xy: 2, 74
+  size: 57, 66
+  orig: 57, 66
+  offset: 0, 0
+  index: -1
+_0001_hair
+  rotate: false
+  xy: 61, 91
+  size: 52, 49
+  orig: 52, 49
+  offset: 0, 0
+  index: -1
+_0001_l_finger_2
+  rotate: false
+  xy: 179, 2
+  size: 6, 7
+  orig: 6, 7
+  offset: 0, 0
+  index: -1
+_0002_face_smile-
+  rotate: false
+  xy: 162, 96
+  size: 45, 44
+  orig: 45, 44
+  offset: 0, 0
+  index: -1
+_0003_bottle2_2
+  rotate: false
+  xy: 222, 21
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+_0003_face_sadness
+  rotate: false
+  xy: 61, 45
+  size: 45, 44
+  orig: 45, 44
+  offset: 0, 0
+  index: -1
+_0004_face_anger
+  rotate: false
+  xy: 115, 95
+  size: 45, 45
+  orig: 45, 45
+  offset: 0, 0
+  index: -1
+_0005_face_weak
+  rotate: false
+  xy: 108, 45
+  size: 45, 44
+  orig: 45, 44
+  offset: 0, 0
+  index: -1
+_0006_face
+  rotate: true
+  xy: 155, 48
+  size: 45, 44
+  orig: 45, 44
+  offset: 0, 0
+  index: -1
+_0007_hat2
+  rotate: false
+  xy: 2, 8
+  size: 55, 64
+  orig: 55, 64
+  offset: 0, 0
+  index: -1
+_0008_bady
+  rotate: false
+  xy: 209, 116
+  size: 26, 24
+  orig: 26, 24
+  offset: 0, 0
+  index: -1
+_0009_r_finger
+  rotate: true
+  xy: 97, 2
+  size: 11, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+_0010_bottle1
+  rotate: false
+  xy: 201, 67
+  size: 18, 27
+  orig: 18, 27
+  offset: 0, 0
+  index: -1
+_0011_r_hand
+  rotate: true
+  xy: 221, 62
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+_0012_r_forearm
+  rotate: false
+  xy: 205, 9
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+_0013_r_upperarm
+  rotate: true
+  xy: 59, 2
+  size: 11, 18
+  orig: 11, 18
+  offset: 0, 0
+  index: -1
+_0014_l_finger
+  rotate: false
+  xy: 221, 47
+  size: 14, 13
+  orig: 19, 13
+  offset: 5, 0
+  index: -1
+_0015_bottle2
+  rotate: true
+  xy: 153, 7
+  size: 20, 24
+  orig: 20, 24
+  offset: 0, 0
+  index: -1
+_0015_r_finger_1
+  rotate: false
+  xy: 187, 2
+  size: 6, 7
+  orig: 7, 7
+  offset: 1, 0
+  index: -1
+_0016_l_hand
+  rotate: true
+  xy: 203, 32
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+_0017_l_forearm
+  rotate: true
+  xy: 201, 49
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+_0018_bottle1_2
+  rotate: true
+  xy: 143, 4
+  size: 9, 8
+  orig: 9, 8
+  offset: 0, 0
+  index: -1
+_0018_l_upperarm
+  rotate: false
+  xy: 182, 29
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+_0019_ribbon
+  rotate: true
+  xy: 209, 105
+  size: 9, 26
+  orig: 9, 26
+  offset: 0, 0
+  index: -1
+_0020_belt
+  rotate: true
+  xy: 221, 79
+  size: 24, 14
+  orig: 24, 14
+  offset: 0, 0
+  index: -1
+_0021_l_ribbon
+  rotate: false
+  xy: 179, 11
+  size: 24, 16
+  orig: 24, 16
+  offset: 0, 0
+  index: -1
+_0022_r_ribbon
+  rotate: true
+  xy: 79, 2
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+_0023_r_skirt
+  rotate: false
+  xy: 129, 15
+  size: 22, 28
+  orig: 22, 28
+  offset: 0, 0
+  index: -1
+_0024_r_crus
+  rotate: true
+  xy: 114, 2
+  size: 11, 15
+  orig: 11, 15
+  offset: 0, 0
+  index: -1
+_0025_r_foot
+  rotate: false
+  xy: 209, 96
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+_0026_l_skirt
+  rotate: false
+  xy: 59, 15
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+_0027_l_crus
+  rotate: false
+  xy: 221, 32
+  size: 10, 13
+  orig: 10, 13
+  offset: 0, 0
+  index: -1
+_0028_l_foot
+  rotate: false
+  xy: 131, 4
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+_0029_herb
+  rotate: false
+  xy: 155, 29
+  size: 25, 17
+  orig: 25, 17
+  offset: 0, 0
+  index: -1
+_0030_basket
+  rotate: true
+  xy: 96, 15
+  size: 28, 31
+  orig: 28, 31
+  offset: 0, 0
+  index: -1

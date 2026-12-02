@@ -1,0 +1,27 @@
+
+dun_xixue.png
+size: 196,166
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sb_xwpf_2/dun
+  rotate: false
+  xy: 2, 2
+  size: 161, 162
+  orig: 161, 162
+  offset: 0, 0
+  index: -1
+sb_xwpf_2/fxdian03
+  rotate: true
+  xy: 165, 102
+  size: 31, 10
+  orig: 31, 10
+  offset: 0, 0
+  index: -1
+sb_xwpf_2/fxxing01
+  rotate: false
+  xy: 165, 135
+  size: 29, 29
+  orig: 44, 44
+  offset: 7, 8
+  index: -1

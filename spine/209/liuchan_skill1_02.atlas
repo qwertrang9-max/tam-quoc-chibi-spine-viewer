@@ -1,0 +1,13 @@
+
+liuchan_skill1_02.png
+size: 203,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sk1_d1
+  rotate: false
+  xy: 2, 2
+  size: 199, 184
+  orig: 200, 184
+  offset: 1, 0
+  index: -1

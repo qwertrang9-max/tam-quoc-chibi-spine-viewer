@@ -1,0 +1,20 @@
+
+buff_chenmo.png
+size: 47,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0001_chenmo1
+  rotate: true
+  xy: 2, 2
+  size: 17, 30
+  orig: 17, 30
+  offset: 0, 0
+  index: -1
+_0002_chenmo2
+  rotate: false
+  xy: 2, 21
+  size: 43, 39
+  orig: 43, 39
+  offset: 0, 0
+  index: -1

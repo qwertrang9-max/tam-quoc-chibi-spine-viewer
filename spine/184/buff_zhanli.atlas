@@ -1,0 +1,48 @@
+
+buff_zhanli.png
+size: 133,98
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sd01
+  rotate: false
+  xy: 107, 51
+  size: 24, 45
+  orig: 32, 45
+  offset: 1, 0
+  index: -1
+sd02
+  rotate: true
+  xy: 2, 3
+  size: 30, 44
+  orig: 32, 45
+  offset: 0, 0
+  index: -1
+sd03
+  rotate: false
+  xy: 73, 56
+  size: 32, 40
+  orig: 32, 45
+  offset: 0, 5
+  index: -1
+sd04
+  rotate: true
+  xy: 48, 2
+  size: 31, 41
+  orig: 32, 45
+  offset: 1, 4
+  index: -1
+zanli2
+  rotate: false
+  xy: 91, 11
+  size: 31, 38
+  orig: 31, 38
+  offset: 0, 0
+  index: -1
+zhanli
+  rotate: false
+  xy: 2, 35
+  size: 69, 61
+  orig: 70, 70
+  offset: 0, 3
+  index: -1

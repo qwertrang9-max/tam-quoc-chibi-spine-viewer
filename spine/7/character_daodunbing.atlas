@@ -1,0 +1,202 @@
+
+character_daodunbing.png
+size: 251,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_shield
+  rotate: false
+  xy: 2, 74
+  size: 62, 65
+  orig: 62, 65
+  offset: 0, 0
+  index: -1
+_0001_hat1
+  rotate: false
+  xy: 66, 99
+  size: 59, 40
+  orig: 59, 40
+  offset: 0, 0
+  index: -1
+_0002_face_smile
+  rotate: false
+  xy: 187, 98
+  size: 56, 41
+  orig: 56, 41
+  offset: 0, 0
+  index: -1
+_0003_face_sadness
+  rotate: false
+  xy: 127, 98
+  size: 58, 41
+  orig: 58, 41
+  offset: 0, 0
+  index: -1
+_0004_face_angry
+  rotate: false
+  xy: 66, 56
+  size: 56, 41
+  orig: 56, 41
+  offset: 0, 0
+  index: -1
+_0005_face_weak
+  rotate: false
+  xy: 124, 55
+  size: 56, 41
+  orig: 56, 41
+  offset: 0, 0
+  index: -1
+_0006_face
+  rotate: false
+  xy: 182, 55
+  size: 56, 41
+  orig: 56, 41
+  offset: 0, 0
+  index: -1
+_0007_hat2
+  rotate: true
+  xy: 223, 35
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+_0008_hat3
+  rotate: false
+  xy: 2, 12
+  size: 47, 60
+  orig: 47, 60
+  offset: 0, 0
+  index: -1
+_0009_l_hand
+  rotate: false
+  xy: 51, 57
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+_0010_l_forearm
+  rotate: false
+  xy: 96, 2
+  size: 18, 20
+  orig: 18, 20
+  offset: 0, 0
+  index: -1
+_0011_l_upperarm
+  rotate: true
+  xy: 75, 2
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+_0012_collar
+  rotate: false
+  xy: 152, 32
+  size: 33, 21
+  orig: 33, 21
+  offset: 0, 0
+  index: -1
+_0013_bady
+  rotate: false
+  xy: 116, 19
+  size: 34, 34
+  orig: 34, 34
+  offset: 0, 0
+  index: -1
+_0014_belt
+  rotate: false
+  xy: 187, 35
+  size: 34, 18
+  orig: 34, 18
+  offset: 0, 0
+  index: -1
+_0015_clothes3
+  rotate: false
+  xy: 51, 2
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+_0016_l_clothes
+  rotate: false
+  xy: 131, 3
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+_0017_l_thigh
+  rotate: false
+  xy: 152, 14
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+_0018_l_foot
+  rotate: true
+  xy: 2, 2
+  size: 8, 5
+  orig: 8, 5
+  offset: 0, 0
+  index: -1
+_0019_l_crus
+  rotate: false
+  xy: 208, 22
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+_0020_r_clothes
+  rotate: false
+  xy: 116, 2
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+_0021_r_thigh
+  rotate: false
+  xy: 171, 14
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+_0022_r_crus
+  rotate: false
+  xy: 146, 2
+  size: 12, 10
+  orig: 12, 10
+  offset: 0, 0
+  index: -1
+_0023_r_foot
+  rotate: false
+  xy: 240, 89
+  size: 9, 7
+  orig: 9, 7
+  offset: 0, 0
+  index: -1
+_0024_r_upperarm
+  rotate: false
+  xy: 190, 16
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+_0025_r_forearm
+  rotate: false
+  xy: 190, 2
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+_0026_r_hand
+  rotate: false
+  xy: 204, 2
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+_0027_sword
+  rotate: false
+  xy: 51, 24
+  size: 63, 30
+  orig: 63, 30
+  offset: 0, 0
+  index: -1

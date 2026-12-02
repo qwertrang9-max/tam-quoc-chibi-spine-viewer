@@ -1,0 +1,300 @@
+
+character_wushi.png
+size: 394,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_hair1
+  rotate: false
+  xy: 109, 31
+  size: 28, 45
+  orig: 28, 45
+  offset: 0, 0
+  index: -1
+_0001_hair2
+  rotate: false
+  xy: 179, 36
+  size: 31, 40
+  orig: 31, 40
+  offset: 0, 0
+  index: -1
+_0002_hair3
+  rotate: true
+  xy: 154, 34
+  size: 42, 23
+  orig: 43, 23
+  offset: 1, 0
+  index: -1
+_0003_hair4
+  rotate: true
+  xy: 139, 33
+  size: 43, 13
+  orig: 43, 13
+  offset: 0, 0
+  index: -1
+_0004_hair5
+  rotate: false
+  xy: 2, 2
+  size: 52, 17
+  orig: 52, 17
+  offset: 0, 0
+  index: -1
+_0005_hair6
+  rotate: true
+  xy: 306, 13
+  size: 26, 21
+  orig: 26, 21
+  offset: 0, 0
+  index: -1
+_0006_hair7
+  rotate: true
+  xy: 212, 37
+  size: 39, 17
+  orig: 39, 17
+  offset: 0, 0
+  index: -1
+_0007_hair8
+  rotate: false
+  xy: 198, 2
+  size: 22, 32
+  orig: 22, 34
+  offset: 0, 0
+  index: -1
+_0008_hair9
+  rotate: false
+  xy: 293, 49
+  size: 27, 27
+  orig: 27, 28
+  offset: 0, 1
+  index: -1
+_0009_hair10
+  rotate: false
+  xy: 126, 2
+  size: 32, 27
+  orig: 32, 27
+  offset: 0, 0
+  index: -1
+_0010_pigtail1
+  rotate: false
+  xy: 46, 24
+  size: 13, 52
+  orig: 13, 52
+  offset: 0, 0
+  index: -1
+_0011_face_sadness
+  rotate: true
+  xy: 160, 3
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+_0012_face_smile-
+  rotate: true
+  xy: 222, 6
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+_0013_face_weak
+  rotate: false
+  xy: 231, 40
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+_0014_face_anger
+  rotate: false
+  xy: 260, 2
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+_0015_face
+  rotate: false
+  xy: 262, 40
+  size: 29, 36
+  orig: 29, 36
+  offset: 0, 0
+  index: -1
+_0016_pigtail2
+  rotate: false
+  xy: 291, 10
+  size: 13, 28
+  orig: 13, 28
+  offset: 0, 0
+  index: -1
+_0017_l_forearm
+  rotate: false
+  xy: 329, 16
+  size: 16, 23
+  orig: 16, 23
+  offset: 0, 0
+  index: -1
+_0018_l_upperarm
+  rotate: false
+  xy: 345, 57
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+_0019_l_hand-
+  rotate: true
+  xy: 379, 46
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+_0020_belt
+  rotate: false
+  xy: 314, 2
+  size: 22, 9
+  orig: 22, 9
+  offset: 0, 0
+  index: -1
+_0021_belt1
+  rotate: true
+  xy: 351, 41
+  size: 14, 16
+  orig: 14, 16
+  offset: 0, 0
+  index: -1
+_0022_belt2
+  rotate: true
+  xy: 376, 2
+  size: 17, 8
+  orig: 17, 8
+  offset: 0, 0
+  index: -1
+_0023_body
+  rotate: true
+  xy: 87, 2
+  size: 24, 37
+  orig: 24, 37
+  offset: 0, 0
+  index: -1
+_0024_l_thigh
+  rotate: false
+  xy: 347, 19
+  size: 14, 20
+  orig: 14, 20
+  offset: 0, 0
+  index: -1
+_0025_l_crus
+  rotate: false
+  xy: 378, 60
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+_0026_l_foot
+  rotate: true
+  xy: 383, 32
+  size: 12, 9
+  orig: 12, 9
+  offset: 0, 0
+  index: -1
+_0027_ribbon1
+  rotate: false
+  xy: 363, 21
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+_0028_ribbon2
+  rotate: false
+  xy: 56, 2
+  size: 29, 20
+  orig: 29, 20
+  offset: 0, 0
+  index: -1
+_0029_r_thigh
+  rotate: true
+  xy: 338, 2
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+_0030_r_crus
+  rotate: false
+  xy: 359, 2
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+_0031_r_foot
+  rotate: true
+  xy: 291, 2
+  size: 6, 10
+  orig: 6, 10
+  offset: 0, 0
+  index: -1
+_0032_r_upperarm
+  rotate: false
+  xy: 364, 57
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+_0033_r_forearm
+  rotate: false
+  xy: 322, 41
+  size: 16, 10
+  orig: 16, 10
+  offset: 0, 0
+  index: -1
+_0034_r_hand
+  rotate: true
+  xy: 340, 41
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+_0035_ribbon3
+  rotate: false
+  xy: 369, 41
+  size: 8, 14
+  orig: 8, 14
+  offset: 0, 0
+  index: -1
+_0036_hair2
+  rotate: true
+  xy: 61, 28
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+_0037_wand1
+  rotate: false
+  xy: 293, 40
+  size: 7, 7
+  orig: 7, 7
+  offset: 0, 0
+  index: -1
+_0038_wand2
+  rotate: true
+  xy: 303, 2
+  size: 6, 9
+  orig: 6, 9
+  offset: 0, 0
+  index: -1
+_0039_wand3
+  rotate: false
+  xy: 302, 41
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+_0040_wand4
+  rotate: false
+  xy: 322, 53
+  size: 21, 23
+  orig: 21, 23
+  offset: 0, 0
+  index: -1
+_0041_wand5
+  rotate: false
+  xy: 2, 21
+  size: 42, 55
+  orig: 42, 55
+  offset: 0, 0
+  index: -1

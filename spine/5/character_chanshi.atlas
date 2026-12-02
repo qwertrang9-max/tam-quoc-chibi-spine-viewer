@@ -1,0 +1,251 @@
+
+character_chanshi.png
+size: 795,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_l_hand
+  rotate: true
+  xy: 88, 3
+  size: 13, 24
+  orig: 13, 24
+  offset: 0, 0
+  index: -1
+_0001_l_forearm2
+  rotate: true
+  xy: 342, 32
+  size: 28, 45
+  orig: 28, 45
+  offset: 0, 0
+  index: -1
+_0002_l_forearm1
+  rotate: false
+  xy: 133, 4
+  size: 16, 12
+  orig: 16, 12
+  offset: 0, 0
+  index: -1
+_0003_l_yixiu
+  rotate: true
+  xy: 2, 3
+  size: 13, 44
+  orig: 13, 44
+  offset: 0, 0
+  index: -1
+_0004_l_upperarm
+  rotate: true
+  xy: 389, 33
+  size: 27, 39
+  orig: 27, 39
+  offset: 0, 0
+  index: -1
+_0005_face_weak
+  rotate: true
+  xy: 475, 4
+  size: 56, 62
+  orig: 56, 62
+  offset: 0, 0
+  index: -1
+_0006_face_smile
+  rotate: true
+  xy: 539, 4
+  size: 56, 62
+  orig: 56, 62
+  offset: 0, 0
+  index: -1
+_0007_face_sadness
+  rotate: true
+  xy: 603, 4
+  size: 56, 62
+  orig: 56, 62
+  offset: 0, 0
+  index: -1
+_0008_face_anger
+  rotate: true
+  xy: 667, 4
+  size: 56, 62
+  orig: 56, 62
+  offset: 0, 0
+  index: -1
+_0009_face
+  rotate: true
+  xy: 731, 4
+  size: 56, 62
+  orig: 56, 62
+  offset: 0, 0
+  index: -1
+_0010_clothes1
+  rotate: false
+  xy: 234, 5
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+_0011_clothes2
+  rotate: true
+  xy: 253, 4
+  size: 21, 37
+  orig: 21, 37
+  offset: 0, 0
+  index: -1
+_0012_clothes3
+  rotate: false
+  xy: 430, 35
+  size: 32, 25
+  orig: 32, 25
+  offset: 0, 0
+  index: -1
+_0013_body
+  rotate: false
+  xy: 297, 27
+  size: 43, 33
+  orig: 43, 33
+  offset: 0, 0
+  index: -1
+_0014_skirt-5
+  rotate: true
+  xy: 145, 20
+  size: 40, 52
+  orig: 40, 52
+  offset: 0, 0
+  index: -1
+_0015_skirt1
+  rotate: true
+  xy: 249, 27
+  size: 33, 46
+  orig: 33, 46
+  offset: 0, 0
+  index: -1
+_0016_skirt2
+  rotate: true
+  xy: 199, 24
+  size: 36, 48
+  orig: 36, 48
+  offset: 0, 0
+  index: -1
+_0017_skirt3
+  rotate: true
+  xy: 292, 3
+  size: 22, 35
+  orig: 22, 35
+  offset: 0, 0
+  index: -1
+_0018_r_finger
+  rotate: true
+  xy: 114, 2
+  size: 14, 17
+  orig: 14, 17
+  offset: 0, 0
+  index: -1
+_0019_ring1
+  rotate: false
+  xy: 329, 6
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+_0020_ring2
+  rotate: true
+  xy: 432, 4
+  size: 9, 17
+  orig: 9, 17
+  offset: 0, 0
+  index: -1
+_0021_ring3
+  rotate: true
+  xy: 193, 2
+  size: 16, 20
+  orig: 16, 20
+  offset: 0, 0
+  index: -1
+_0022_ring4
+  rotate: true
+  xy: 451, 4
+  size: 9, 17
+  orig: 9, 17
+  offset: 0, 0
+  index: -1
+_0023_ring7
+  rotate: false
+  xy: 466, 15
+  size: 6, 9
+  orig: 6, 9
+  offset: 0, 0
+  index: -1
+_0024_ring9
+  rotate: false
+  xy: 464, 37
+  size: 6, 11
+  orig: 6, 11
+  offset: 0, 0
+  index: -1
+_0025_fazhuang
+  rotate: true
+  xy: 2, 18
+  size: 42, 141
+  orig: 42, 141
+  offset: 0, 0
+  index: -1
+_0026_ring5
+  rotate: false
+  xy: 432, 15
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+_0027_ring6
+  rotate: false
+  xy: 449, 15
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+_0028_ring8
+  rotate: false
+  xy: 466, 26
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+_0029_ring10
+  rotate: false
+  xy: 464, 50
+  size: 7, 10
+  orig: 7, 10
+  offset: 0, 0
+  index: -1
+_0030_r_forearm
+  rotate: true
+  xy: 346, 3
+  size: 27, 42
+  orig: 27, 42
+  offset: 0, 0
+  index: -1
+_0031_r_upperarm
+  rotate: true
+  xy: 390, 6
+  size: 25, 40
+  orig: 25, 40
+  offset: 0, 0
+  index: -1
+_0032_r_hand
+  rotate: true
+  xy: 215, 2
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+_0033_r_yixiu
+  rotate: true
+  xy: 151, 3
+  size: 15, 40
+  orig: 15, 40
+  offset: 0, 0
+  index: -1
+_0034_ribbon
+  rotate: true
+  xy: 48, 5
+  size: 11, 38
+  orig: 11, 38
+  offset: 0, 0
+  index: -1

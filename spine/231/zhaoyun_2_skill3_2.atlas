@@ -1,0 +1,76 @@
+
+zhaoyun_2_skill3_2.png
+size: 551,262
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_2
+  rotate: false
+  xy: 487, 127
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/huoq_02
+  rotate: false
+  xy: 246, 2
+  size: 118, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ef/huoq_04
+  rotate: false
+  xy: 2, 132
+  size: 120, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ef/huoq_06
+  rotate: false
+  xy: 2, 2
+  size: 120, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ef/huoq_08
+  rotate: false
+  xy: 124, 132
+  size: 120, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ef/huoq_10
+  rotate: false
+  xy: 124, 2
+  size: 120, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ef/huoq_12
+  rotate: false
+  xy: 246, 132
+  size: 119, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ef/huoq_14
+  rotate: false
+  xy: 367, 132
+  size: 118, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ef/huoq_16
+  rotate: false
+  xy: 366, 2
+  size: 118, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+ef/quan20
+  rotate: false
+  xy: 487, 179
+  size: 62, 81
+  orig: 100, 100
+  offset: 9, 9
+  index: -1

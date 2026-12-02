@@ -1,0 +1,41 @@
+
+caiwenji_skill2_2.png
+size: 119,293
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx307_1
+  rotate: true
+  xy: 61, 76
+  size: 42, 56
+  orig: 56, 69
+  offset: 5, 8
+  index: -1
+fx307_2
+  rotate: false
+  xy: 61, 15
+  size: 49, 59
+  orig: 115, 115
+  offset: 33, 34
+  index: -1
+fx307_4
+  rotate: false
+  xy: 2, 2
+  size: 49, 48
+  orig: 115, 116
+  offset: 30, 41
+  index: -1
+fx307_5
+  rotate: false
+  xy: 2, 52
+  size: 57, 66
+  orig: 140, 140
+  offset: 34, 38
+  index: -1
+fx312
+  rotate: true
+  xy: 2, 120
+  size: 171, 96
+  orig: 171, 96
+  offset: 0, 0
+  index: -1

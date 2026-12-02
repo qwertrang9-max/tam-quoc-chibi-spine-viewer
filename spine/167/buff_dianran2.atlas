@@ -1,0 +1,62 @@
+
+buff_dianran2.png
+size: 172,106
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+friexq_01
+  rotate: true
+  xy: 115, 38
+  size: 32, 51
+  orig: 40, 64
+  offset: 4, 1
+  index: -1
+friexq_02
+  rotate: true
+  xy: 115, 72
+  size: 32, 55
+  orig: 40, 64
+  offset: 4, 1
+  index: -1
+friexq_03
+  rotate: false
+  xy: 81, 45
+  size: 32, 59
+  orig: 40, 64
+  offset: 4, 1
+  index: -1
+friexq_04
+  rotate: false
+  xy: 44, 45
+  size: 35, 59
+  orig: 40, 64
+  offset: 1, 1
+  index: -1
+friexq_05
+  rotate: false
+  xy: 2, 41
+  size: 40, 63
+  orig: 40, 64
+  offset: 0, 1
+  index: -1
+friexq_06
+  rotate: true
+  xy: 2, 3
+  size: 36, 56
+  orig: 40, 64
+  offset: 0, 0
+  index: -1
+friexq_07
+  rotate: true
+  xy: 60, 9
+  size: 34, 48
+  orig: 40, 64
+  offset: 2, 0
+  index: -1
+friexq_08
+  rotate: true
+  xy: 110, 2
+  size: 34, 47
+  orig: 40, 64
+  offset: 2, 1
+  index: -1
