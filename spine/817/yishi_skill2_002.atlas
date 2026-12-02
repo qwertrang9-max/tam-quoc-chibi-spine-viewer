@@ -1,0 +1,34 @@
+
+yishi_skill2_002.png
+size: 43,163
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yishi_skill2_qishou_01
+  rotate: false
+  xy: 2, 121
+  size: 35, 40
+  orig: 60, 60
+  offset: 14, 14
+  index: -1
+yishi_skill2_qishou_02
+  rotate: false
+  xy: 2, 37
+  size: 34, 40
+  orig: 60, 60
+  offset: 14, 14
+  index: -1
+yishi_skill2_qishou_03
+  rotate: true
+  xy: 2, 2
+  size: 33, 39
+  orig: 60, 60
+  offset: 15, 14
+  index: -1
+yishi_skill2_qishou_04
+  rotate: false
+  xy: 2, 79
+  size: 35, 40
+  orig: 60, 60
+  offset: 14, 14
+  index: -1

@@ -1,0 +1,167 @@
+
+xiahouchun_skill1_01.png
+size: 990,591
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_xw2_00004
+  rotate: true
+  xy: 2, 374
+  size: 215, 205
+  orig: 230, 225
+  offset: 9, 7
+  index: -1
+sg_00000
+  rotate: false
+  xy: 73, 182
+  size: 185, 190
+  orig: 200, 199
+  offset: 7, 5
+  index: -1
+shanguang_00000
+  rotate: false
+  xy: 757, 6
+  size: 95, 102
+  orig: 108, 106
+  offset: 6, 2
+  index: -1
+shouji1_00001
+  rotate: false
+  xy: 2, 3
+  size: 162, 160
+  orig: 200, 200
+  offset: 19, 21
+  index: -1
+shouji1_00002
+  rotate: false
+  xy: 609, 244
+  size: 169, 169
+  orig: 200, 200
+  offset: 15, 16
+  index: -1
+shouji1_00003
+  rotate: true
+  xy: 521, 415
+  size: 174, 171
+  orig: 200, 200
+  offset: 13, 15
+  index: -1
+shouji1_00004
+  rotate: true
+  xy: 472, 55
+  size: 172, 171
+  orig: 200, 200
+  offset: 13, 15
+  index: -1
+shouji1_00006
+  rotate: true
+  xy: 836, 440
+  size: 149, 152
+  orig: 200, 200
+  offset: 33, 21
+  index: -1
+shoujilizi_00000
+  rotate: true
+  xy: 694, 426
+  size: 163, 140
+  orig: 200, 147
+  offset: 20, 2
+  index: -1
+shoujilizi_00001
+  rotate: true
+  xy: 351, 29
+  size: 181, 119
+  orig: 200, 147
+  offset: 8, 24
+  index: -1
+shoujilizi_00002
+  rotate: true
+  xy: 209, 401
+  size: 188, 107
+  orig: 200, 147
+  offset: 5, 23
+  index: -1
+shoujilizi_00003
+  rotate: true
+  xy: 420, 407
+  size: 182, 99
+  orig: 200, 147
+  offset: 3, 34
+  index: -1
+sk1_hquan
+  rotate: true
+  xy: 436, 229
+  size: 176, 171
+  orig: 200, 192
+  offset: 14, 8
+  index: -1
+sk1_shan_00000
+  rotate: true
+  xy: 645, 110
+  size: 132, 133
+  orig: 133, 133
+  offset: 0, 0
+  index: -1
+sk1_shizi
+  rotate: false
+  xy: 836, 318
+  size: 150, 120
+  orig: 150, 120
+  offset: 0, 0
+  index: -1
+sk2_hguang_00000
+  rotate: true
+  xy: 260, 212
+  size: 187, 174
+  orig: 200, 183
+  offset: 8, 3
+  index: -1
+xishou_00000
+  rotate: true
+  xy: 2, 165
+  size: 207, 69
+  orig: 239, 130
+  offset: 4, 24
+  index: -1
+xishou_00002
+  rotate: true
+  xy: 318, 403
+  size: 186, 100
+  orig: 239, 130
+  offset: 29, 28
+  index: -1
+xishou_00004
+  rotate: false
+  xy: 780, 212
+  size: 162, 104
+  orig: 239, 130
+  offset: 61, 22
+  index: -1
+xishou_00006
+  rotate: false
+  xy: 780, 116
+  size: 150, 94
+  orig: 239, 130
+  offset: 72, 24
+  index: -1
+xishou_00008
+  rotate: false
+  xy: 854, 2
+  size: 117, 112
+  orig: 239, 130
+  offset: 85, 1
+  index: -1
+xishou_00010
+  rotate: false
+  xy: 645, 5
+  size: 110, 103
+  orig: 239, 130
+  offset: 100, 4
+  index: -1
+xl_00000
+  rotate: true
+  xy: 166, 3
+  size: 177, 183
+  orig: 186, 186
+  offset: 2, 2
+  index: -1

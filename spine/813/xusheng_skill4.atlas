@@ -1,0 +1,41 @@
+
+xusheng_skill4.png
+size: 146,166
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: true
+  xy: 26, 49
+  size: 115, 60
+  orig: 120, 60
+  offset: 3, 0
+  index: -1
+fazhen02
+  rotate: true
+  xy: 88, 51
+  size: 113, 56
+  orig: 120, 60
+  offset: 4, 1
+  index: -1
+guangdian
+  rotate: false
+  xy: 88, 2
+  size: 47, 47
+  orig: 55, 55
+  offset: 4, 4
+  index: -1
+guangxian
+  rotate: false
+  xy: 2, 38
+  size: 22, 126
+  orig: 30, 135
+  offset: 3, 3
+  index: -1
+xingxing
+  rotate: false
+  xy: 26, 4
+  size: 44, 43
+  orig: 50, 50
+  offset: 3, 4
+  index: -1

@@ -1,0 +1,83 @@
+
+zhangfei_skill1_02.png
+size: 362,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_jh_00000
+  rotate: true
+  xy: 2, 22
+  size: 121, 79
+  orig: 121, 81
+  offset: 0, 1
+  index: -1
+TX_jh_00001
+  rotate: true
+  xy: 2, 145
+  size: 120, 80
+  orig: 121, 81
+  offset: 1, 0
+  index: -1
+TX_jh_00002
+  rotate: true
+  xy: 84, 152
+  size: 113, 79
+  orig: 121, 81
+  offset: 8, 0
+  index: -1
+TX_jh_00003
+  rotate: false
+  xy: 165, 189
+  size: 116, 76
+  orig: 121, 81
+  offset: 5, 1
+  index: -1
+TX_jh_00004
+  rotate: true
+  xy: 83, 30
+  size: 113, 80
+  orig: 121, 81
+  offset: 8, 1
+  index: -1
+yan0001
+  rotate: false
+  xy: 255, 4
+  size: 97, 54
+  orig: 135, 88
+  offset: 4, 3
+  index: -1
+yan0004
+  rotate: true
+  xy: 265, 60
+  size: 106, 64
+  orig: 135, 88
+  offset: 19, 4
+  index: -1
+yan0008
+  rotate: false
+  xy: 165, 111
+  size: 98, 76
+  orig: 135, 88
+  offset: 31, 4
+  index: -1
+yan0012
+  rotate: true
+  xy: 283, 168
+  size: 97, 77
+  orig: 135, 88
+  offset: 34, 8
+  index: -1
+yan0015
+  rotate: false
+  xy: 165, 33
+  size: 88, 76
+  orig: 135, 88
+  offset: 40, 9
+  index: -1
+yan0019
+  rotate: false
+  xy: 2, 2
+  size: 39, 18
+  orig: 135, 88
+  offset: 53, 62
+  index: -1

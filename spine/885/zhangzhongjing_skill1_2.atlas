@@ -1,0 +1,83 @@
+
+zhangzhongjing_skill1_2.png
+size: 675,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: false
+  xy: 501, 3
+  size: 135, 66
+  orig: 160, 80
+  offset: 12, 6
+  index: -1
+fazhen02
+  rotate: false
+  xy: 338, 130
+  size: 170, 96
+  orig: 180, 97
+  offset: 4, 0
+  index: -1
+fazhen03
+  rotate: false
+  xy: 2, 2
+  size: 172, 99
+  orig: 180, 100
+  offset: 4, 0
+  index: -1
+fenghuang01
+  rotate: false
+  xy: 510, 71
+  size: 163, 155
+  orig: 173, 162
+  offset: 3, 3
+  index: -1
+fenghuang02
+  rotate: false
+  xy: 289, 9
+  size: 84, 92
+  orig: 92, 92
+  offset: 4, 0
+  index: -1
+fenghuang03
+  rotate: true
+  xy: 176, 5
+  size: 96, 111
+  orig: 105, 117
+  offset: 4, 4
+  index: -1
+fenghuang04
+  rotate: false
+  xy: 375, 19
+  size: 70, 109
+  orig: 85, 113
+  offset: 3, 4
+  index: -1
+fenghuang05
+  rotate: true
+  xy: 447, 48
+  size: 80, 52
+  orig: 85, 60
+  offset: 2, 4
+  index: -1
+guangzhu
+  rotate: true
+  xy: 2, 115
+  size: 111, 334
+  orig: 160, 336
+  offset: 24, 2
+  index: -1
+guangzhu02
+  rotate: true
+  xy: 2, 103
+  size: 10, 350
+  orig: 30, 400
+  offset: 10, 27
+  index: -1
+xingxing
+  rotate: false
+  xy: 447, 2
+  size: 44, 44
+  orig: 50, 50
+  offset: 3, 3
+  index: -1

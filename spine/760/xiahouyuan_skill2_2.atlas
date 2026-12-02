@@ -1,0 +1,55 @@
+
+xiahouyuan_skill2_2.png
+size: 212,261
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0001_arrow
+  rotate: true
+  xy: 193, 46
+  size: 111, 17
+  orig: 111, 17
+  offset: 0, 0
+  index: -1
+guwusheji/guangdian
+  rotate: false
+  xy: 128, 12
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1
+guwusheji/jiantou
+  rotate: false
+  xy: 2, 2
+  size: 124, 54
+  orig: 210, 54
+  offset: 0, 0
+  index: -1
+guwusheji/jianying0001
+  rotate: false
+  xy: 2, 58
+  size: 187, 49
+  orig: 219, 65
+  offset: 11, 10
+  index: -1
+guwusheji/jianying0002
+  rotate: false
+  xy: 2, 210
+  size: 194, 49
+  orig: 219, 65
+  offset: 8, 10
+  index: -1
+guwusheji/jianying0003
+  rotate: false
+  xy: 2, 159
+  size: 193, 49
+  orig: 219, 65
+  offset: 8, 10
+  index: -1
+guwusheji/jianying0004
+  rotate: false
+  xy: 2, 109
+  size: 189, 48
+  orig: 219, 65
+  offset: 8, 10
+  index: -1

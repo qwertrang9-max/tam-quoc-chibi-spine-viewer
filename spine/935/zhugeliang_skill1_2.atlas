@@ -1,0 +1,97 @@
+
+zhugeliang_skill1_2.png
+size: 454,286
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangxian02
+  rotate: true
+  xy: 2, 25
+  size: 10, 68
+  orig: 20, 70
+  offset: 5, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 375, 121
+  size: 54, 55
+  orig: 60, 60
+  offset: 3, 2
+  index: -1
+z_bao0001
+  rotate: true
+  xy: 385, 178
+  size: 106, 67
+  orig: 133, 135
+  offset: 8, 0
+  index: -1
+z_bao0002
+  rotate: false
+  xy: 133, 166
+  size: 129, 118
+  orig: 133, 135
+  offset: 1, 2
+  index: -1
+z_bao0003
+  rotate: false
+  xy: 2, 37
+  size: 129, 122
+  orig: 133, 135
+  offset: 0, 12
+  index: -1
+z_bao0004
+  rotate: false
+  xy: 2, 161
+  size: 129, 123
+  orig: 133, 135
+  offset: 1, 12
+  index: -1
+z_bao0005
+  rotate: false
+  xy: 133, 43
+  size: 111, 121
+  orig: 133, 135
+  offset: 11, 14
+  index: -1
+z_bao0006
+  rotate: true
+  xy: 264, 185
+  size: 99, 119
+  orig: 133, 135
+  offset: 18, 15
+  index: -1
+z_bao0007
+  rotate: true
+  xy: 264, 103
+  size: 80, 109
+  orig: 133, 135
+  offset: 20, 26
+  index: -1
+z_fazhen01
+  rotate: true
+  xy: 382, 15
+  size: 104, 41
+  orig: 110, 42
+  offset: 3, 0
+  index: -1
+z_fazhen02
+  rotate: false
+  xy: 246, 48
+  size: 134, 53
+  orig: 147, 56
+  offset: 5, 2
+  index: -1
+z_guangquan
+  rotate: false
+  xy: 133, 2
+  size: 142, 39
+  orig: 150, 44
+  offset: 3, 2
+  index: -1
+z_guangzhu
+  rotate: true
+  xy: 277, 2
+  size: 44, 63
+  orig: 50, 65
+  offset: 3, 2
+  index: -1

@@ -1,0 +1,62 @@
+
+wushi_skill2_2.png
+size: 692,124
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 429, 36
+  size: 86, 86
+  orig: 90, 90
+  offset: 2, 2
+  index: -1
+guanghuan
+  rotate: false
+  xy: 429, 4
+  size: 98, 30
+  orig: 100, 30
+  offset: 1, 0
+  index: -1
+zha_10001
+  rotate: true
+  xy: 354, 15
+  size: 107, 73
+  orig: 110, 73
+  offset: 0, 0
+  index: -1
+zha_10002
+  rotate: false
+  xy: 517, 51
+  size: 102, 71
+  orig: 110, 73
+  offset: 0, 0
+  index: -1
+zha_20001
+  rotate: false
+  xy: 621, 56
+  size: 69, 66
+  orig: 73, 69
+  offset: 3, 3
+  index: -1
+zha_20002
+  rotate: true
+  xy: 250, 14
+  size: 108, 102
+  orig: 114, 104
+  offset: 5, 1
+  index: -1
+zha_20003
+  rotate: true
+  xy: 134, 5
+  size: 117, 114
+  orig: 120, 130
+  offset: 3, 13
+  index: -1
+zha_20004
+  rotate: true
+  xy: 2, 2
+  size: 120, 130
+  orig: 120, 130
+  offset: 0, 0
+  index: -1

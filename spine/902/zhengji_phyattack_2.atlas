@@ -1,0 +1,104 @@
+
+zhengji_phyattack_2.png
+size: 317,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2
+  rotate: false
+  xy: 188, 16
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+5-0001
+  rotate: false
+  xy: 2, 69
+  size: 65, 65
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+5-0002
+  rotate: false
+  xy: 69, 4
+  size: 55, 63
+  orig: 65, 65
+  offset: 9, 1
+  index: -1
+5-0003
+  rotate: false
+  xy: 203, 38
+  size: 57, 65
+  orig: 65, 65
+  offset: 8, 0
+  index: -1
+5-0004
+  rotate: true
+  xy: 2, 11
+  size: 56, 65
+  orig: 65, 65
+  offset: 9, 0
+  index: -1
+5-0005
+  rotate: false
+  xy: 136, 39
+  size: 65, 64
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+5-0006
+  rotate: false
+  xy: 69, 69
+  size: 65, 65
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+6-0001
+  rotate: false
+  xy: 2, 2
+  size: 61, 7
+  orig: 150, 40
+  offset: 51, 17
+  index: -1
+6-0002
+  rotate: true
+  xy: 263, 32
+  size: 87, 10
+  orig: 150, 40
+  offset: 38, 15
+  index: -1
+6-0003
+  rotate: true
+  xy: 298, 23
+  size: 111, 17
+  orig: 150, 40
+  offset: 25, 10
+  index: -1
+6-0004
+  rotate: true
+  xy: 279, 4
+  size: 130, 17
+  orig: 150, 40
+  offset: 12, 9
+  index: -1
+6-0005
+  rotate: false
+  xy: 136, 121
+  size: 141, 13
+  orig: 150, 40
+  offset: 5, 13
+  index: -1
+6-0006
+  rotate: false
+  xy: 136, 105
+  size: 125, 14
+  orig: 150, 40
+  offset: 0, 12
+  index: -1
+7
+  rotate: false
+  xy: 126, 7
+  size: 60, 30
+  orig: 60, 30
+  offset: 0, 0
+  index: -1

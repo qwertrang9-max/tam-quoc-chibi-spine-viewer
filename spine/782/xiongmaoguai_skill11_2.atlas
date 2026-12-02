@@ -1,0 +1,167 @@
+
+xiongmaoguai_skill11_2.png
+size: 930,342
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+import/baozha0003
+  rotate: false
+  xy: 747, 65
+  size: 69, 69
+  orig: 180, 180
+  offset: 55, 24
+  index: -1
+import/baozha0005
+  rotate: true
+  xy: 747, 136
+  size: 88, 81
+  orig: 180, 180
+  offset: 46, 18
+  index: -1
+import/baozha0007
+  rotate: true
+  xy: 833, 238
+  size: 102, 95
+  orig: 180, 180
+  offset: 37, 15
+  index: -1
+import/baozha0009
+  rotate: true
+  xy: 833, 67
+  size: 102, 91
+  orig: 180, 180
+  offset: 36, 15
+  index: -1
+import/baozha0011
+  rotate: true
+  xy: 295, 18
+  size: 143, 111
+  orig: 180, 180
+  offset: 17, 16
+  index: -1
+import/baozha0013
+  rotate: true
+  xy: 408, 21
+  size: 141, 130
+  orig: 180, 180
+  offset: 18, 19
+  index: -1
+import/baozha0015
+  rotate: true
+  xy: 540, 2
+  size: 166, 118
+  orig: 180, 180
+  offset: 6, 19
+  index: -1
+import/baozha0017
+  rotate: true
+  xy: 275, 163
+  size: 177, 128
+  orig: 180, 180
+  offset: 1, 27
+  index: -1
+import/baozha0019
+  rotate: true
+  xy: 2, 160
+  size: 180, 137
+  orig: 180, 180
+  offset: 0, 28
+  index: -1
+import/baozha0021
+  rotate: true
+  xy: 141, 160
+  size: 180, 132
+  orig: 180, 180
+  offset: 0, 32
+  index: -1
+import/baozha020001
+  rotate: false
+  xy: 660, 3
+  size: 58, 31
+  orig: 180, 180
+  offset: 65, 67
+  index: -1
+import/baozha020003
+  rotate: false
+  xy: 833, 171
+  size: 95, 65
+  orig: 180, 180
+  offset: 44, 53
+  index: -1
+import/baozha020005
+  rotate: true
+  xy: 153, 9
+  size: 149, 101
+  orig: 180, 180
+  offset: 14, 38
+  index: -1
+import/baozha020008
+  rotate: true
+  xy: 2, 2
+  size: 156, 108
+  orig: 180, 180
+  offset: 11, 35
+  index: -1
+import/baozha020012
+  rotate: true
+  xy: 609, 172
+  size: 168, 108
+  orig: 180, 180
+  offset: 4, 34
+  index: -1
+import/baozha020015
+  rotate: true
+  xy: 405, 164
+  size: 176, 120
+  orig: 180, 180
+  offset: 1, 28
+  index: -1
+import/guangquan01
+  rotate: false
+  xy: 719, 226
+  size: 112, 114
+  orig: 120, 120
+  offset: 5, 2
+  index: -1
+import/guangquan020001
+  rotate: true
+  xy: 527, 170
+  size: 170, 80
+  orig: 180, 80
+  offset: 6, 0
+  index: -1
+import/paodan0001
+  rotate: false
+  xy: 256, 12
+  size: 37, 146
+  orig: 60, 160
+  offset: 12, 4
+  index: -1
+import/paodan0002
+  rotate: true
+  xy: 720, 10
+  size: 39, 111
+  orig: 60, 160
+  offset: 10, 4
+  index: -1
+import/paodan0003
+  rotate: false
+  xy: 702, 51
+  size: 43, 119
+  orig: 60, 160
+  offset: 8, 4
+  index: -1
+import/paodan0004
+  rotate: false
+  xy: 660, 36
+  size: 40, 134
+  orig: 60, 160
+  offset: 9, 4
+  index: -1
+import/paodan0005
+  rotate: false
+  xy: 112, 8
+  size: 39, 150
+  orig: 60, 160
+  offset: 10, 4
+  index: -1

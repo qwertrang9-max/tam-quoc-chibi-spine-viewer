@@ -1,0 +1,62 @@
+
+zhangchunhua_skill1_3.png
+size: 323,145
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anxi/character_zhangchunhua-skill1_3_0
+  rotate: false
+  xy: 55, 16
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+anxi/daoguanga0001
+  rotate: false
+  xy: 2, 50
+  size: 98, 93
+  orig: 98, 93
+  offset: 0, 0
+  index: -1
+anxi/daoguanga0002
+  rotate: true
+  xy: 102, 76
+  size: 67, 175
+  orig: 68, 175
+  offset: 1, 0
+  index: -1
+anxi/daoguanga0003
+  rotate: true
+  xy: 102, 5
+  size: 69, 124
+  orig: 69, 124
+  offset: 0, 0
+  index: -1
+anxi/daoguanga0004
+  rotate: true
+  xy: 228, 11
+  size: 63, 93
+  orig: 63, 93
+  offset: 0, 0
+  index: -1
+anxi/daoguanga0005
+  rotate: false
+  xy: 2, 2
+  size: 51, 46
+  orig: 51, 46
+  offset: 0, 0
+  index: -1
+anxi/daoguanga0006
+  rotate: false
+  xy: 279, 113
+  size: 30, 30
+  orig: 31, 30
+  offset: 0, 0
+  index: -1
+anxi/zhao
+  rotate: false
+  xy: 279, 83
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1

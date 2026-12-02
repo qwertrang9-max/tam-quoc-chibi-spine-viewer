@@ -1,0 +1,48 @@
+
+zuoci_phyattack_3.png
+size: 761,167
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha0001
+  rotate: true
+  xy: 2, 4
+  size: 161, 156
+  orig: 180, 160
+  offset: 7, 3
+  index: -1
+baozha0003
+  rotate: true
+  xy: 160, 4
+  size: 161, 150
+  orig: 180, 160
+  offset: 5, 6
+  index: -1
+baozha0005
+  rotate: true
+  xy: 482, 2
+  size: 163, 141
+  orig: 180, 160
+  offset: 8, 10
+  index: -1
+baozha0007
+  rotate: false
+  xy: 312, 26
+  size: 168, 139
+  orig: 180, 160
+  offset: 8, 7
+  index: -1
+baozha0009
+  rotate: false
+  xy: 625, 54
+  size: 134, 111
+  orig: 180, 160
+  offset: 26, 23
+  index: -1
+guangdian
+  rotate: false
+  xy: 625, 6
+  size: 45, 46
+  orig: 50, 50
+  offset: 3, 2
+  index: -1

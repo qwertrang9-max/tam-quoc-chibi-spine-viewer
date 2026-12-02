@@ -1,0 +1,48 @@
+
+zhayaobing_skill1_2.png
+size: 468,53
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0029_firecracker
+  rotate: false
+  xy: 443, 26
+  size: 23, 25
+  orig: 23, 25
+  offset: 0, 0
+  index: -1
+tx_1_0001
+  rotate: false
+  xy: 342, 2
+  size: 99, 49
+  orig: 120, 55
+  offset: 6, 5
+  index: -1
+tx_1_0003
+  rotate: false
+  xy: 342, 2
+  size: 99, 49
+  orig: 120, 55
+  offset: 6, 5
+  index: -1
+tx_1_0002
+  rotate: false
+  xy: 117, 3
+  size: 113, 48
+  orig: 120, 55
+  offset: 4, 3
+  index: -1
+tx_1_0004
+  rotate: false
+  xy: 232, 4
+  size: 108, 47
+  orig: 120, 55
+  offset: 5, 5
+  index: -1
+tx_1_0005
+  rotate: false
+  xy: 2, 2
+  size: 113, 49
+  orig: 120, 55
+  offset: 5, 3
+  index: -1

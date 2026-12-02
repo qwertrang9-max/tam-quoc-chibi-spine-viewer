@@ -1,0 +1,118 @@
+
+xingcai_skill1_2.png
+size: 581,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: true
+  xy: 424, 222
+  size: 52, 26
+  orig: 60, 30
+  offset: 4, 2
+  index: -1
+fazhen02
+  rotate: false
+  xy: 2, 4
+  size: 162, 88
+  orig: 180, 95
+  offset: 9, 3
+  index: -1
+fazhen03
+  rotate: true
+  xy: 91, 107
+  size: 167, 95
+  orig: 180, 104
+  offset: 7, 4
+  index: -1
+guangzhu
+  rotate: false
+  xy: 166, 22
+  size: 56, 83
+  orig: 80, 83
+  offset: 12, 0
+  index: -1
+guangzhu02
+  rotate: true
+  xy: 166, 6
+  size: 14, 50
+  orig: 30, 50
+  offset: 8, 0
+  index: -1
+x_dun01
+  rotate: true
+  xy: 303, 2
+  size: 135, 76
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun03
+  rotate: true
+  xy: 346, 139
+  size: 135, 76
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun05
+  rotate: true
+  xy: 381, 2
+  size: 135, 76
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun07
+  rotate: true
+  xy: 188, 139
+  size: 135, 77
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun09
+  rotate: true
+  xy: 224, 2
+  size: 135, 77
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_dun11
+  rotate: true
+  xy: 267, 139
+  size: 135, 77
+  orig: 140, 84
+  offset: 2, 4
+  index: -1
+x_guangdian
+  rotate: false
+  xy: 459, 60
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+x_guangdian02
+  rotate: false
+  xy: 459, 158
+  size: 119, 116
+  orig: 120, 120
+  offset: 0, 1
+  index: -1
+x_guangdian03
+  rotate: true
+  xy: 2, 94
+  size: 180, 87
+  orig: 180, 90
+  offset: 0, 0
+  index: -1
+x_guangdian04
+  rotate: false
+  xy: 459, 122
+  size: 70, 34
+  orig: 80, 40
+  offset: 5, 3
+  index: -1
+xingxing
+  rotate: false
+  xy: 521, 62
+  size: 58, 58
+  orig: 60, 60
+  offset: 1, 1
+  index: -1

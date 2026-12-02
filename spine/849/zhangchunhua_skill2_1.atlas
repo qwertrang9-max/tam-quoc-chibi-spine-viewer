@@ -1,0 +1,76 @@
+
+zhangchunhua_skill2_1.png
+size: 443,150
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuaxi/baoza0001
+  rotate: true
+  xy: 390, 29
+  size: 44, 51
+  orig: 66, 85
+  offset: 11, 17
+  index: -1
+zhuaxi/baoza0002
+  rotate: false
+  xy: 256, 2
+  size: 56, 67
+  orig: 66, 85
+  offset: 5, 9
+  index: -1
+zhuaxi/baoza0003
+  rotate: false
+  xy: 378, 75
+  size: 59, 73
+  orig: 66, 85
+  offset: 3, 6
+  index: -1
+zhuaxi/baoza0004
+  rotate: false
+  xy: 256, 71
+  size: 60, 77
+  orig: 66, 85
+  offset: 3, 4
+  index: -1
+zhuaxi/baoza0005
+  rotate: false
+  xy: 318, 73
+  size: 58, 75
+  orig: 66, 85
+  offset: 4, 5
+  index: -1
+zhuaxi/guangbo
+  rotate: false
+  xy: 2, 6
+  size: 142, 142
+  orig: 142, 142
+  offset: 0, 0
+  index: -1
+zhuaxi/qiang
+  rotate: false
+  xy: 146, 14
+  size: 24, 24
+  orig: 27, 27
+  offset: 2, 1
+  index: -1
+zhuaxi/qiu
+  rotate: false
+  xy: 314, 2
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+zhuaxi/quan
+  rotate: false
+  xy: 146, 40
+  size: 108, 108
+  orig: 108, 108
+  offset: 0, 0
+  index: -1
+zhuaxi/shanguang
+  rotate: false
+  xy: 318, 29
+  size: 70, 42
+  orig: 70, 42
+  offset: 0, 0
+  index: -1

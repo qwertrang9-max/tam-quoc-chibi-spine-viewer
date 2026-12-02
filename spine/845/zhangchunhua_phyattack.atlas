@@ -1,0 +1,41 @@
+
+zhangchunhua_phyattack.png
+size: 165,151
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+putonggongji/guangci0001
+  rotate: false
+  xy: 109, 92
+  size: 53, 57
+  orig: 53, 57
+  offset: 0, 0
+  index: -1
+putonggongji/guangci0002
+  rotate: false
+  xy: 2, 63
+  size: 105, 86
+  orig: 105, 86
+  offset: 0, 0
+  index: -1
+putonggongji/guangci0003
+  rotate: true
+  xy: 2, 2
+  size: 59, 91
+  orig: 59, 91
+  offset: 0, 0
+  index: -1
+putonggongji/guangci0004
+  rotate: true
+  xy: 109, 38
+  size: 52, 54
+  orig: 52, 54
+  offset: 0, 0
+  index: -1
+putonggongji/zhao
+  rotate: false
+  xy: 95, 8
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1

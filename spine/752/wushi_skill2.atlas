@@ -1,0 +1,90 @@
+
+wushi_skill2.png
+size: 396,274
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beiguang_1
+  rotate: false
+  xy: 291, 169
+  size: 103, 103
+  orig: 105, 105
+  offset: 1, 1
+  index: -1
+beihouyan0001
+  rotate: true
+  xy: 209, 49
+  size: 51, 74
+  orig: 80, 120
+  offset: 26, 0
+  index: -1
+beihouyan0002
+  rotate: false
+  xy: 72, 4
+  size: 66, 107
+  orig: 80, 120
+  offset: 5, 5
+  index: -1
+beihouyan0003
+  rotate: false
+  xy: 2, 2
+  size: 68, 109
+  orig: 80, 120
+  offset: 3, 8
+  index: -1
+beihouyan0004
+  rotate: false
+  xy: 140, 5
+  size: 67, 106
+  orig: 80, 120
+  offset: 2, 10
+  index: -1
+beihouyan0005
+  rotate: true
+  xy: 291, 101
+  size: 66, 98
+  orig: 80, 120
+  offset: 0, 21
+  index: -1
+beihouyan0006
+  rotate: false
+  xy: 322, 13
+  size: 63, 86
+  orig: 80, 120
+  offset: 0, 33
+  index: -1
+beihouyan0007
+  rotate: false
+  xy: 209, 15
+  size: 23, 32
+  orig: 80, 120
+  offset: 19, 46
+  index: -1
+daoguang0001
+  rotate: true
+  xy: 155, 134
+  size: 138, 134
+  orig: 160, 160
+  offset: 20, 5
+  index: -1
+daoguang0002
+  rotate: false
+  xy: 2, 113
+  size: 151, 159
+  orig: 160, 160
+  offset: 0, 1
+  index: -1
+diquan_1
+  rotate: false
+  xy: 209, 102
+  size: 79, 30
+  orig: 80, 30
+  offset: 0, 0
+  index: -1
+diquan_2
+  rotate: true
+  xy: 285, 7
+  size: 92, 35
+  orig: 95, 35
+  offset: 2, 0
+  index: -1

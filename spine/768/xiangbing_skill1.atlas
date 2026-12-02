@@ -1,0 +1,125 @@
+
+xiangbing_skill1.png
+size: 392,266
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_1
+  rotate: false
+  xy: 261, 166
+  size: 98, 98
+  orig: 100, 100
+  offset: 1, 1
+  index: -1
+tx_2
+  rotate: false
+  xy: 298, 94
+  size: 45, 47
+  orig: 50, 50
+  offset: 2, 0
+  index: -1
+tx_2_0001
+  rotate: false
+  xy: 371, 20
+  size: 14, 59
+  orig: 18, 135
+  offset: 3, 75
+  index: -1
+tx_2_0002
+  rotate: false
+  xy: 376, 81
+  size: 14, 80
+  orig: 18, 135
+  offset: 3, 52
+  index: -1
+tx_2_0003
+  rotate: false
+  xy: 376, 163
+  size: 14, 101
+  orig: 18, 135
+  offset: 3, 30
+  index: -1
+tx_2_0004
+  rotate: false
+  xy: 361, 143
+  size: 13, 121
+  orig: 18, 135
+  offset: 3, 8
+  index: -1
+tx_2_0005
+  rotate: false
+  xy: 345, 101
+  size: 13, 63
+  orig: 18, 135
+  offset: 3, 7
+  index: -1
+tx_2_0006
+  rotate: false
+  xy: 371, 7
+  size: 11, 11
+  orig: 18, 135
+  offset: 4, 3
+  index: -1
+tx_3_0001
+  rotate: true
+  xy: 360, 102
+  size: 39, 11
+  orig: 120, 92
+  offset: 8, 1
+  index: -1
+tx_3_0002
+  rotate: true
+  xy: 183, 177
+  size: 87, 57
+  orig: 120, 92
+  offset: 3, 2
+  index: -1
+tx_3_0003
+  rotate: false
+  xy: 261, 2
+  size: 108, 77
+  orig: 120, 92
+  offset: 5, 2
+  index: -1
+tx_3_0004
+  rotate: true
+  xy: 92, 40
+  size: 115, 80
+  orig: 120, 92
+  offset: 1, 2
+  index: -1
+tx_3_0005
+  rotate: false
+  xy: 183, 81
+  size: 113, 83
+  orig: 120, 92
+  offset: 5, 2
+  index: -1
+tx_3_0006
+  rotate: true
+  xy: 2, 151
+  size: 113, 87
+  orig: 120, 92
+  offset: 7, 2
+  index: -1
+tx_3_0007
+  rotate: true
+  xy: 2, 39
+  size: 110, 88
+  orig: 120, 92
+  offset: 10, 2
+  index: -1
+tx_3_0008
+  rotate: true
+  xy: 91, 157
+  size: 107, 90
+  orig: 120, 92
+  offset: 13, 2
+  index: -1
+tx_5
+  rotate: false
+  xy: 2, 2
+  size: 257, 35
+  orig: 260, 38
+  offset: 2, 2
+  index: -1

@@ -1,0 +1,55 @@
+
+zhouyu_skill2_3.png
+size: 184,305
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bo
+  rotate: false
+  xy: 86, 9
+  size: 66, 65
+  orig: 68, 69
+  offset: 1, 2
+  index: -1
+sui0007
+  rotate: false
+  xy: 2, 174
+  size: 93, 129
+  orig: 185, 177
+  offset: 46, 34
+  index: -1
+sui0008
+  rotate: false
+  xy: 92, 76
+  size: 68, 65
+  orig: 88, 82
+  offset: 10, 9
+  index: -1
+sui0009
+  rotate: false
+  xy: 97, 143
+  size: 83, 78
+  orig: 88, 82
+  offset: 3, 2
+  index: -1
+sui0010
+  rotate: true
+  xy: 2, 2
+  size: 86, 82
+  orig: 88, 82
+  offset: 1, 0
+  index: -1
+sui0011
+  rotate: false
+  xy: 2, 90
+  size: 88, 82
+  orig: 88, 82
+  offset: 0, 0
+  index: -1
+sui0012
+  rotate: false
+  xy: 97, 223
+  size: 85, 80
+  orig: 88, 82
+  offset: 2, 1
+  index: -1

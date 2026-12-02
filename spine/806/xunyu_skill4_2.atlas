@@ -1,0 +1,76 @@
+
+xunyu_skill4_2.png
+size: 588,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangquan
+  rotate: false
+  xy: 428, 3
+  size: 69, 33
+  orig: 70, 35
+  offset: 1, 1
+  index: -1
+guangquan03
+  rotate: true
+  xy: 365, 30
+  size: 124, 61
+  orig: 140, 70
+  offset: 8, 3
+  index: -1
+xuanzhuan0001
+  rotate: false
+  xy: 491, 104
+  size: 95, 50
+  orig: 150, 75
+  offset: 29, 8
+  index: -1
+xuanzhuan0002
+  rotate: true
+  xy: 499, 2
+  size: 100, 54
+  orig: 150, 75
+  offset: 21, 6
+  index: -1
+xuanzhuan0003
+  rotate: true
+  xy: 428, 38
+  size: 116, 61
+  orig: 150, 75
+  offset: 18, 7
+  index: -1
+xuanzhuan0004
+  rotate: true
+  xy: 78, 11
+  size: 143, 73
+  orig: 150, 75
+  offset: 6, 2
+  index: -1
+xuanzhuan0005
+  rotate: true
+  xy: 153, 12
+  size: 142, 69
+  orig: 150, 75
+  offset: 5, 6
+  index: -1
+xuanzhuan0006
+  rotate: true
+  xy: 2, 5
+  size: 149, 74
+  orig: 150, 75
+  offset: 1, 0
+  index: -1
+xuanzhuan0007
+  rotate: true
+  xy: 292, 15
+  size: 139, 71
+  orig: 150, 75
+  offset: 0, 4
+  index: -1
+xuanzhuan0008
+  rotate: true
+  xy: 224, 12
+  size: 142, 66
+  orig: 150, 75
+  offset: 8, 9
+  index: -1

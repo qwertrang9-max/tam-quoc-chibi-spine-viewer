@@ -1,0 +1,27 @@
+
+yaogan.png
+size: 279,75
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_yaogan1
+  rotate: false
+  xy: 2, 2
+  size: 138, 19
+  orig: 138, 19
+  offset: 0, 0
+  index: -1
+_0001_yaogan2
+  rotate: true
+  xy: 177, 2
+  size: 71, 100
+  orig: 71, 100
+  offset: 0, 0
+  index: -1
+_0002_yaogan3
+  rotate: false
+  xy: 2, 23
+  size: 173, 50
+  orig: 173, 50
+  offset: 0, 0
+  index: -1

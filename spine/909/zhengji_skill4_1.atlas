@@ -1,0 +1,48 @@
+
+zhengji_skill4_1.png
+size: 403,191
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 29
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 381, 87
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 316, 109
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+6
+  rotate: false
+  xy: 316, 44
+  size: 63, 63
+  orig: 65, 65
+  offset: 1, 0
+  index: -1
+7
+  rotate: true
+  xy: 2, 2
+  size: 25, 280
+  orig: 25, 290
+  offset: 0, 4
+  index: -1
+8
+  rotate: false
+  xy: 164, 36
+  size: 150, 153
+  orig: 150, 160
+  offset: 0, 2
+  index: -1

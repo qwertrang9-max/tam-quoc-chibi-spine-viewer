@@ -1,0 +1,13 @@
+
+zhuanchang.png
+size: 203,60
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ss
+  rotate: false
+  xy: 2, 2
+  size: 199, 56
+  orig: 200, 56
+  offset: 1, 0
+  index: -1

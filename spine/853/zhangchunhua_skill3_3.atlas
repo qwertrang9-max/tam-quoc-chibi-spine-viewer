@@ -1,0 +1,41 @@
+
+zhangchunhua_skill3_3.png
+size: 400,198
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ciji/shanguang
+  rotate: true
+  xy: 356, 32
+  size: 70, 42
+  orig: 70, 42
+  offset: 0, 0
+  index: -1
+ciji/zhao
+  rotate: false
+  xy: 356, 2
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+ciji/zhao0001
+  rotate: false
+  xy: 2, 12
+  size: 214, 184
+  orig: 214, 184
+  offset: 0, 0
+  index: -1
+ciji/zhao0002
+  rotate: true
+  xy: 218, 104
+  size: 92, 180
+  orig: 92, 180
+  offset: 0, 0
+  index: -1
+ciji/zhao0003
+  rotate: true
+  xy: 218, 24
+  size: 78, 136
+  orig: 78, 136
+  offset: 0, 0
+  index: -1

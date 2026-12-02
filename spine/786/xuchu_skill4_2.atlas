@@ -1,0 +1,118 @@
+
+xuchu_skill4_2.png
+size: 93,263
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kuangxuediesha/bianquan
+  rotate: true
+  xy: 81, 20
+  size: 18, 10
+  orig: 18, 10
+  offset: 0, 0
+  index: -1
+kuangxuediesha/dilie0001
+  rotate: true
+  xy: 81, 40
+  size: 37, 10
+  orig: 41, 12
+  offset: 2, 2
+  index: -1
+kuangxuediesha/dilie0002
+  rotate: false
+  xy: 2, 28
+  size: 41, 12
+  orig: 41, 12
+  offset: 0, 0
+  index: -1
+kuangxuediesha/dun
+  rotate: false
+  xy: 2, 42
+  size: 43, 35
+  orig: 43, 35
+  offset: 0, 0
+  index: -1
+kuangxuediesha/shitou0001
+  rotate: false
+  xy: 2, 79
+  size: 81, 25
+  orig: 93, 47
+  offset: 7, 11
+  index: -1
+kuangxuediesha/shitou0002
+  rotate: false
+  xy: 2, 106
+  size: 85, 30
+  orig: 93, 47
+  offset: 5, 11
+  index: -1
+kuangxuediesha/shitou0003
+  rotate: false
+  xy: 2, 138
+  size: 89, 36
+  orig: 93, 47
+  offset: 3, 10
+  index: -1
+kuangxuediesha/shitou0004
+  rotate: false
+  xy: 2, 176
+  size: 89, 39
+  orig: 93, 47
+  offset: 3, 7
+  index: -1
+kuangxuediesha/shitou0005
+  rotate: false
+  xy: 2, 217
+  size: 89, 44
+  orig: 93, 47
+  offset: 3, 2
+  index: -1
+kuangxuediesha/suishi
+  rotate: false
+  xy: 33, 5
+  size: 19, 21
+  orig: 23, 28
+  offset: 3, 1
+  index: -1
+kuangxuediesha/suishi2
+  rotate: false
+  xy: 75, 2
+  size: 14, 13
+  orig: 19, 19
+  offset: 1, 3
+  index: -1
+kuangxuediesha/suishi3
+  rotate: false
+  xy: 54, 7
+  size: 19, 8
+  orig: 19, 19
+  offset: 0, 6
+  index: -1
+kuangxuediesha/yanwu0001
+  rotate: false
+  xy: 54, 17
+  size: 25, 14
+  orig: 32, 21
+  offset: 3, 4
+  index: -1
+kuangxuediesha/yanwu0002
+  rotate: false
+  xy: 2, 6
+  size: 29, 20
+  orig: 32, 21
+  offset: 1, 0
+  index: -1
+kuangxuediesha/yanwu0003
+  rotate: false
+  xy: 47, 56
+  size: 32, 21
+  orig: 32, 21
+  offset: 0, 0
+  index: -1
+kuangxuediesha/yanwu0004
+  rotate: false
+  xy: 47, 33
+  size: 32, 21
+  orig: 32, 21
+  offset: 0, 0
+  index: -1

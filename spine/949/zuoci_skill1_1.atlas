@@ -1,0 +1,48 @@
+
+zuoci_skill1_1.png
+size: 261,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 153, 77
+  size: 106, 105
+  orig: 120, 120
+  offset: 7, 7
+  index: -1
+juguangdian
+  rotate: false
+  xy: 153, 77
+  size: 106, 105
+  orig: 120, 120
+  offset: 7, 7
+  index: -1
+juguangdian02
+  rotate: false
+  xy: 153, 77
+  size: 106, 105
+  orig: 120, 120
+  offset: 7, 7
+  index: -1
+guangquan
+  rotate: false
+  xy: 2, 33
+  size: 149, 149
+  orig: 160, 160
+  offset: 5, 6
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 2
+  size: 29, 164
+  orig: 40, 200
+  offset: 6, 20
+  index: -1
+xingxing
+  rotate: false
+  xy: 168, 3
+  size: 72, 72
+  orig: 80, 80
+  offset: 4, 4
+  index: -1

@@ -1,0 +1,34 @@
+
+zhengji_skill2_1.png
+size: 185,72
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2, 2
+  size: 68, 96
+  orig: 70, 100
+  offset: 0, 1
+  index: -1
+10
+  rotate: true
+  xy: 163, 27
+  size: 21, 12
+  orig: 25, 20
+  offset: 1, 4
+  index: -1
+2
+  rotate: false
+  xy: 163, 50
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 100, 9
+  size: 61, 61
+  orig: 65, 65
+  offset: 2, 2
+  index: -1

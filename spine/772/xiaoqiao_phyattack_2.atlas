@@ -1,0 +1,55 @@
+
+xiaoqiao_phyattack_2.png
+size: 515,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1-0001
+  rotate: false
+  xy: 477, 26
+  size: 36, 36
+  orig: 60, 80
+  offset: 11, 14
+  index: -1
+1-0002
+  rotate: false
+  xy: 423, 9
+  size: 52, 53
+  orig: 60, 80
+  offset: 5, 8
+  index: -1
+1-0003
+  rotate: false
+  xy: 363, 2
+  size: 58, 60
+  orig: 60, 80
+  offset: 1, 6
+  index: -1
+1-0004
+  rotate: true
+  xy: 217, 2
+  size: 60, 71
+  orig: 60, 80
+  offset: 0, 1
+  index: -1
+1-0005
+  rotate: true
+  xy: 138, 2
+  size: 60, 77
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+1-0006
+  rotate: true
+  xy: 290, 2
+  size: 60, 71
+  orig: 60, 80
+  offset: 0, 4
+  index: -1
+2
+  rotate: false
+  xy: 2, 17
+  size: 134, 45
+  orig: 140, 50
+  offset: 2, 4
+  index: -1

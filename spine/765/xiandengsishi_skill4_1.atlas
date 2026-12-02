@@ -1,0 +1,76 @@
+
+xiandengsishi_skill4_1.png
+size: 729,114
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_2_0001
+  rotate: false
+  xy: 572, 60
+  size: 115, 52
+  orig: 145, 70
+  offset: 0, 3
+  index: -1
+tx_2_0002
+  rotate: false
+  xy: 65, 45
+  size: 119, 67
+  orig: 145, 70
+  offset: 22, 1
+  index: -1
+tx_2_0003
+  rotate: true
+  xy: 2, 34
+  size: 78, 61
+  orig: 145, 70
+  offset: 67, 4
+  index: -1
+tx_2_0004
+  rotate: false
+  xy: 689, 75
+  size: 38, 37
+  orig: 145, 70
+  offset: 93, 8
+  index: -1
+tx_3_0001
+  rotate: false
+  xy: 65, 5
+  size: 128, 38
+  orig: 200, 65
+  offset: 40, 14
+  index: -1
+tx_3_0003
+  rotate: false
+  xy: 359, 8
+  size: 146, 44
+  orig: 200, 65
+  offset: 31, 11
+  index: -1
+tx_3_0005
+  rotate: false
+  xy: 195, 3
+  size: 162, 49
+  orig: 200, 65
+  offset: 21, 9
+  index: -1
+tx_3_0007
+  rotate: false
+  xy: 507, 2
+  size: 176, 53
+  orig: 200, 65
+  offset: 12, 7
+  index: -1
+tx_3_0009
+  rotate: false
+  xy: 383, 57
+  size: 187, 55
+  orig: 200, 65
+  offset: 5, 6
+  index: -1
+tx_3_0011
+  rotate: false
+  xy: 186, 54
+  size: 195, 58
+  orig: 200, 65
+  offset: 2, 5
+  index: -1

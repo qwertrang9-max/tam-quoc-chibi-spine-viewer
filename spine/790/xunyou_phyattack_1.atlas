@@ -1,0 +1,62 @@
+
+xunyou_phyattack_1.png
+size: 715,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang0001
+  rotate: true
+  xy: 596, 7
+  size: 64, 58
+  orig: 140, 140
+  offset: 19, 0
+  index: -1
+daoguang0003
+  rotate: false
+  xy: 123, 2
+  size: 115, 128
+  orig: 140, 140
+  offset: 3, 5
+  index: -1
+daoguang0004
+  rotate: false
+  xy: 2, 2
+  size: 119, 128
+  orig: 140, 140
+  offset: 3, 7
+  index: -1
+daoguang0005
+  rotate: true
+  xy: 478, 12
+  size: 118, 116
+  orig: 140, 140
+  offset: 7, 21
+  index: -1
+daoguang0006
+  rotate: true
+  xy: 240, 7
+  size: 123, 118
+  orig: 140, 140
+  offset: 6, 21
+  index: -1
+daoguang0007
+  rotate: true
+  xy: 360, 8
+  size: 122, 116
+  orig: 140, 140
+  offset: 8, 24
+  index: -1
+daoguang0009
+  rotate: false
+  xy: 596, 73
+  size: 104, 57
+  orig: 140, 140
+  offset: 22, 82
+  index: -1
+daoguang0013
+  rotate: true
+  xy: 656, 18
+  size: 53, 57
+  orig: 140, 140
+  offset: 72, 79
+  index: -1

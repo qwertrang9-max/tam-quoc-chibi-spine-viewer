@@ -1,0 +1,83 @@
+
+zhayaobing_skill2_1.png
+size: 287,514
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_1_0001
+  rotate: false
+  xy: 143, 21
+  size: 70, 33
+  orig: 140, 178
+  offset: 21, 5
+  index: -1
+tx_1_0002
+  rotate: true
+  xy: 236, 136
+  size: 108, 44
+  orig: 140, 178
+  offset: 21, 5
+  index: -1
+tx_1_0003
+  rotate: false
+  xy: 143, 56
+  size: 112, 54
+  orig: 140, 178
+  offset: 28, 5
+  index: -1
+tx_1_0004
+  rotate: true
+  xy: 143, 246
+  size: 128, 142
+  orig: 140, 178
+  offset: 12, 5
+  index: -1
+tx_1_0005
+  rotate: false
+  xy: 2, 21
+  size: 139, 151
+  orig: 140, 178
+  offset: 1, 5
+  index: -1
+tx_1_0006
+  rotate: false
+  xy: 2, 174
+  size: 139, 161
+  orig: 140, 178
+  offset: 1, 7
+  index: -1
+tx_1_0007
+  rotate: false
+  xy: 2, 337
+  size: 139, 175
+  orig: 140, 178
+  offset: 1, 3
+  index: -1
+tx_1_0008
+  rotate: true
+  xy: 143, 376
+  size: 136, 142
+  orig: 140, 178
+  offset: 4, 2
+  index: -1
+tx_1_0009
+  rotate: false
+  xy: 143, 112
+  size: 91, 132
+  orig: 140, 178
+  offset: 21, 1
+  index: -1
+tx_1_0010
+  rotate: false
+  xy: 2, 2
+  size: 62, 17
+  orig: 140, 178
+  offset: 51, 2
+  index: -1
+tx_1_0011
+  rotate: false
+  xy: 66, 4
+  size: 61, 15
+  orig: 140, 178
+  offset: 53, 3
+  index: -1

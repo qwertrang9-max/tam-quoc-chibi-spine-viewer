@@ -1,0 +1,55 @@
+
+scence_dizuo.png
+size: 234,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0000_01
+  rotate: false
+  xy: 176, 89
+  size: 39, 50
+  orig: 39, 50
+  offset: 0, 0
+  index: -1
+_0001_02
+  rotate: false
+  xy: 2, 17
+  size: 172, 122
+  orig: 172, 122
+  offset: 0, 0
+  index: -1
+_0002_03
+  rotate: true
+  xy: 176, 2
+  size: 15, 14
+  orig: 15, 14
+  offset: 0, 0
+  index: -1
+_0003_04
+  rotate: false
+  xy: 176, 19
+  size: 25, 33
+  orig: 25, 33
+  offset: 0, 0
+  index: -1
+_0004_05
+  rotate: false
+  xy: 203, 23
+  size: 29, 29
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+_0005_06
+  rotate: false
+  xy: 176, 54
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+_0006_07
+  rotate: false
+  xy: 203, 2
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1

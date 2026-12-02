@@ -1,0 +1,55 @@
+
+zhugeliang_2_skill4.png
+size: 671,225
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd3
+  rotate: false
+  xy: 220, 26
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/g2 (2)
+  rotate: true
+  xy: 520, 4
+  size: 84, 139
+  orig: 100, 147
+  offset: 8, 8
+  index: -1
+ef/lqq2
+  rotate: false
+  xy: 220, 78
+  size: 150, 145
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+ef/quan8
+  rotate: false
+  xy: 372, 77
+  size: 146, 146
+  orig: 150, 150
+  offset: 2, 2
+  index: -1
+ef/quanxx
+  rotate: false
+  xy: 2, 2
+  size: 216, 221
+  orig: 256, 256
+  offset: 15, 17
+  index: -1
+ef/yezi
+  rotate: false
+  xy: 272, 35
+  size: 41, 41
+  orig: 44, 41
+  offset: 1, 0
+  index: -1
+ef/yeziq
+  rotate: true
+  xy: 520, 90
+  size: 133, 149
+  orig: 133, 149
+  offset: 0, 0
+  index: -1

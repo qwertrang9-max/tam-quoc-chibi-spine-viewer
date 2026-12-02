@@ -1,0 +1,90 @@
+
+xiaoqiao_skill2.png
+size: 359,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1-0001
+  rotate: true
+  xy: 305, 81
+  size: 117, 49
+  orig: 200, 80
+  offset: 68, 18
+  index: -1
+1-0002
+  rotate: false
+  xy: 194, 200
+  size: 163, 66
+  orig: 200, 80
+  offset: 37, 7
+  index: -1
+1-0003
+  rotate: true
+  xy: 63, 13
+  size: 183, 67
+  orig: 200, 80
+  offset: 17, 7
+  index: -1
+1-0004
+  rotate: false
+  xy: 2, 198
+  size: 190, 68
+  orig: 200, 80
+  offset: 10, 6
+  index: -1
+1-0005
+  rotate: true
+  xy: 192, 18
+  size: 178, 66
+  orig: 200, 80
+  offset: 6, 5
+  index: -1
+1-0006
+  rotate: true
+  xy: 132, 6
+  size: 190, 58
+  orig: 200, 80
+  offset: 1, 6
+  index: -1
+1-0007
+  rotate: true
+  xy: 2, 2
+  size: 194, 59
+  orig: 200, 80
+  offset: 0, 5
+  index: -1
+2
+  rotate: true
+  xy: 260, 66
+  size: 132, 43
+  orig: 140, 50
+  offset: 3, 5
+  index: -1
+4
+  rotate: false
+  xy: 313, 59
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 313, 37
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+6
+  rotate: false
+  xy: 313, 15
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+9
+  rotate: false
+  xy: 260, 3
+  size: 51, 61
+  orig: 60, 70
+  offset: 5, 3
+  index: -1

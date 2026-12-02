@@ -1,0 +1,90 @@
+
+xunyu_phyattack_2.png
+size: 198,534
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao (1)
+  rotate: true
+  xy: 106, 54
+  size: 60, 69
+  orig: 100, 113
+  offset: 22, 22
+  index: -1
+bao (2)
+  rotate: false
+  xy: 2, 210
+  size: 96, 108
+  orig: 100, 113
+  offset: 3, 3
+  index: -1
+bao (3)
+  rotate: false
+  xy: 2, 320
+  size: 97, 111
+  orig: 100, 113
+  offset: 2, 1
+  index: -1
+bao (4)
+  rotate: true
+  xy: 2, 433
+  size: 99, 110
+  orig: 100, 113
+  offset: 0, 1
+  index: -1
+baozha (1)
+  rotate: true
+  xy: 114, 422
+  size: 110, 72
+  orig: 110, 110
+  offset: 0, 19
+  index: -1
+baozha (2)
+  rotate: false
+  xy: 2, 23
+  size: 102, 77
+  orig: 110, 110
+  offset: 4, 17
+  index: -1
+baozha (3)
+  rotate: true
+  xy: 2, 102
+  size: 106, 83
+  orig: 110, 110
+  offset: 2, 14
+  index: -1
+baozha (4)
+  rotate: true
+  xy: 101, 310
+  size: 110, 83
+  orig: 110, 110
+  offset: 0, 14
+  index: -1
+baozha (5)
+  rotate: true
+  xy: 100, 202
+  size: 106, 84
+  orig: 110, 110
+  offset: 2, 13
+  index: -1
+baozha (6)
+  rotate: true
+  xy: 87, 116
+  size: 84, 62
+  orig: 110, 110
+  offset: 13, 24
+  index: -1
+guangquan
+  rotate: false
+  xy: 106, 2
+  size: 54, 50
+  orig: 60, 60
+  offset: 3, 5
+  index: -1
+quan
+  rotate: false
+  xy: 151, 155
+  size: 45, 45
+  orig: 45, 45
+  offset: 0, 0
+  index: -1

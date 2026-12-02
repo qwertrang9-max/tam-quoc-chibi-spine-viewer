@@ -1,0 +1,104 @@
+
+xusheng_skill1_2.png
+size: 878,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dun
+  rotate: false
+  xy: 180, 142
+  size: 200, 124
+  orig: 200, 124
+  offset: 0, 0
+  index: -1
+fazhen01
+  rotate: false
+  xy: 382, 94
+  size: 192, 78
+  orig: 200, 80
+  offset: 4, 0
+  index: -1
+fazhen02
+  rotate: false
+  xy: 584, 94
+  size: 192, 81
+  orig: 200, 86
+  offset: 3, 3
+  index: -1
+weirao0001
+  rotate: false
+  xy: 2, 2
+  size: 154, 41
+  orig: 200, 100
+  offset: 27, 13
+  index: -1
+weirao0002
+  rotate: false
+  xy: 180, 6
+  size: 166, 48
+  orig: 200, 100
+  offset: 25, 12
+  index: -1
+weirao0003
+  rotate: false
+  xy: 652, 17
+  size: 173, 61
+  orig: 200, 100
+  offset: 27, 11
+  index: -1
+weirao0004
+  rotate: false
+  xy: 2, 45
+  size: 176, 76
+  orig: 200, 100
+  offset: 24, 10
+  index: -1
+weirao0005
+  rotate: false
+  xy: 469, 12
+  size: 181, 80
+  orig: 200, 100
+  offset: 19, 10
+  index: -1
+weirao0006
+  rotate: false
+  xy: 180, 56
+  size: 190, 84
+  orig: 200, 100
+  offset: 10, 7
+  index: -1
+weirao0007
+  rotate: false
+  xy: 584, 177
+  size: 198, 89
+  orig: 200, 100
+  offset: 2, 4
+  index: -1
+weirao0008
+  rotate: false
+  xy: 382, 174
+  size: 200, 92
+  orig: 200, 100
+  offset: 0, 4
+  index: -1
+weirao0009
+  rotate: true
+  xy: 784, 80
+  size: 186, 92
+  orig: 200, 100
+  offset: 0, 2
+  index: -1
+weirao0010
+  rotate: false
+  xy: 372, 2
+  size: 95, 90
+  orig: 200, 100
+  offset: 92, 2
+  index: -1
+yan
+  rotate: false
+  xy: 2, 123
+  size: 176, 143
+  orig: 180, 143
+  offset: 2, 0
+  index: -1

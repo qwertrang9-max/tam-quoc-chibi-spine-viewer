@@ -1,0 +1,55 @@
+
+zuoci_phyattack_2.png
+size: 563,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dan
+  rotate: true
+  xy: 528, 109
+  size: 41, 33
+  orig: 65, 35
+  offset: 1, 1
+  index: -1
+huojian0001
+  rotate: false
+  xy: 356, 73
+  size: 170, 77
+  orig: 200, 103
+  offset: 0, 14
+  index: -1
+huojian0002
+  rotate: false
+  xy: 2, 2
+  size: 176, 69
+  orig: 200, 103
+  offset: 0, 18
+  index: -1
+huojian0003
+  rotate: false
+  xy: 358, 3
+  size: 174, 68
+  orig: 200, 103
+  offset: 0, 19
+  index: -1
+huojian0004
+  rotate: false
+  xy: 180, 2
+  size: 176, 69
+  orig: 200, 103
+  offset: 0, 18
+  index: -1
+huojian0005
+  rotate: false
+  xy: 180, 73
+  size: 174, 77
+  orig: 200, 103
+  offset: 0, 14
+  index: -1
+huojian0006
+  rotate: false
+  xy: 2, 73
+  size: 176, 77
+  orig: 200, 103
+  offset: 0, 14
+  index: -1

@@ -1,0 +1,111 @@
+
+yishi_skill2_001.png
+size: 220,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yishi_skill2_shouji_01
+  rotate: false
+  xy: 45, 2
+  size: 27, 33
+  orig: 40, 67
+  offset: 7, 0
+  index: -1
+yishi_skill2_shouji_02
+  rotate: false
+  xy: 103, 3
+  size: 27, 37
+  orig: 40, 67
+  offset: 7, 0
+  index: -1
+yishi_skill2_shouji_03
+  rotate: true
+  xy: 177, 55
+  size: 27, 41
+  orig: 40, 67
+  offset: 7, 0
+  index: -1
+yishi_skill2_shouji_04
+  rotate: true
+  xy: 132, 55
+  size: 27, 43
+  orig: 40, 67
+  offset: 7, 0
+  index: -1
+yishi_skill2_shouji_05
+  rotate: false
+  xy: 35, 37
+  size: 28, 45
+  orig: 40, 67
+  offset: 7, 0
+  index: -1
+yishi_skill2_shouji_06
+  rotate: false
+  xy: 2, 36
+  size: 31, 46
+  orig: 40, 67
+  offset: 5, 1
+  index: -1
+yishi_skill2_shouji_07
+  rotate: false
+  xy: 65, 40
+  size: 31, 42
+  orig: 40, 67
+  offset: 4, 7
+  index: -1
+yishi_skill2_shouji_08
+  rotate: true
+  xy: 2, 2
+  size: 32, 41
+  orig: 40, 67
+  offset: 4, 10
+  index: -1
+yishi_skill2_shouji_09
+  rotate: false
+  xy: 98, 42
+  size: 32, 40
+  orig: 40, 67
+  offset: 4, 12
+  index: -1
+yishi_skill2_shouji_10
+  rotate: false
+  xy: 132, 13
+  size: 30, 40
+  orig: 40, 67
+  offset: 6, 14
+  index: -1
+yishi_skill2_shouji_11
+  rotate: false
+  xy: 74, 3
+  size: 27, 35
+  orig: 40, 67
+  offset: 9, 21
+  index: -1
+yishi_skill2_shouji_12
+  rotate: false
+  xy: 164, 23
+  size: 24, 30
+  orig: 40, 67
+  offset: 12, 28
+  index: -1
+yishi_skill2_shouji_13
+  rotate: false
+  xy: 190, 26
+  size: 22, 27
+  orig: 40, 67
+  offset: 12, 32
+  index: -1
+yishi_skill2_shouji_14
+  rotate: true
+  xy: 190, 4
+  size: 20, 24
+  orig: 40, 67
+  offset: 14, 35
+  index: -1
+yishi_skill2_shouji_15
+  rotate: true
+  xy: 164, 3
+  size: 18, 21
+  orig: 40, 67
+  offset: 15, 38
+  index: -1

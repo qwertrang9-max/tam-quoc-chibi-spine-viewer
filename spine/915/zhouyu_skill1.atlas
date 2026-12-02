@@ -1,0 +1,83 @@
+
+zhouyu_skill1.png
+size: 230,163
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bozhongzhiji/guangqiang
+  rotate: true
+  xy: 151, 108
+  size: 10, 75
+  orig: 10, 75
+  offset: 0, 0
+  index: -1
+bozhongzhiji/guangqiu
+  rotate: false
+  xy: 135, 56
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+bozhongzhiji/guangquantou0001
+  rotate: true
+  xy: 187, 64
+  size: 42, 41
+  orig: 110, 63
+  offset: 63, 0
+  index: -1
+bozhongzhiji/guangquantou0002
+  rotate: true
+  xy: 76, 2
+  size: 59, 44
+  orig: 110, 63
+  offset: 50, 2
+  index: -1
+bozhongzhiji/guangquantou0003
+  rotate: false
+  xy: 2, 31
+  size: 72, 53
+  orig: 110, 63
+  offset: 19, 4
+  index: -1
+bozhongzhiji/guangquantou0004
+  rotate: false
+  xy: 76, 114
+  size: 73, 47
+  orig: 110, 63
+  offset: 0, 12
+  index: -1
+bozhongzhiji/guangquantou0005
+  rotate: false
+  xy: 76, 63
+  size: 57, 49
+  orig: 110, 63
+  offset: 2, 12
+  index: -1
+bozhongzhiji/guangquantou0006
+  rotate: true
+  xy: 151, 120
+  size: 41, 61
+  orig: 110, 63
+  offset: 5, 2
+  index: -1
+bozhongzhiji/quan
+  rotate: false
+  xy: 122, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+bozhongzhiji/quantou
+  rotate: false
+  xy: 2, 86
+  size: 72, 75
+  orig: 72, 75
+  offset: 0, 0
+  index: -1
+bozhongzhiji/yingzi
+  rotate: false
+  xy: 174, 15
+  size: 29, 39
+  orig: 29, 39
+  offset: 0, 0
+  index: -1

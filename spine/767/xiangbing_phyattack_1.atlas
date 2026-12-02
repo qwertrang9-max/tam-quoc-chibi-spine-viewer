@@ -1,0 +1,13 @@
+
+xiangbing_phyattack_1.png
+size: 261,39
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_1
+  rotate: false
+  xy: 2, 2
+  size: 257, 35
+  orig: 260, 38
+  offset: 2, 2
+  index: -1

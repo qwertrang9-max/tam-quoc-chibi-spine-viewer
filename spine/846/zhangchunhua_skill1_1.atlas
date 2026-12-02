@@ -1,0 +1,97 @@
+
+zhangchunhua_skill1_1.png
+size: 346,207
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anxi/baoza0001
+  rotate: true
+  xy: 248, 40
+  size: 44, 51
+  orig: 66, 85
+  offset: 11, 17
+  index: -1
+anxi/baoza0002
+  rotate: false
+  xy: 154, 28
+  size: 56, 67
+  orig: 66, 85
+  offset: 5, 9
+  index: -1
+anxi/baoza0003
+  rotate: true
+  xy: 2, 2
+  size: 59, 73
+  orig: 66, 85
+  offset: 3, 6
+  index: -1
+anxi/baoza0004
+  rotate: true
+  xy: 256, 86
+  size: 60, 77
+  orig: 66, 85
+  offset: 3, 4
+  index: -1
+anxi/baoza0005
+  rotate: true
+  xy: 77, 3
+  size: 58, 75
+  orig: 66, 85
+  offset: 4, 5
+  index: -1
+anxi/bianyiqiang
+  rotate: true
+  xy: 301, 63
+  size: 21, 43
+  orig: 21, 43
+  offset: 0, 0
+  index: -1
+anxi/guangbo
+  rotate: false
+  xy: 2, 63
+  size: 142, 142
+  orig: 142, 142
+  offset: 0, 0
+  index: -1
+anxi/heihuo0001
+  rotate: false
+  xy: 301, 43
+  size: 39, 18
+  orig: 98, 132
+  offset: 31, 14
+  index: -1
+anxi/heihuo0002
+  rotate: true
+  xy: 212, 39
+  size: 56, 34
+  orig: 98, 132
+  offset: 22, 16
+  index: -1
+anxi/heihuo0003
+  rotate: false
+  xy: 256, 148
+  size: 82, 57
+  orig: 98, 132
+  offset: 6, 13
+  index: -1
+anxi/qiang
+  rotate: true
+  xy: 154, 11
+  size: 15, 156
+  orig: 16, 162
+  offset: 1, 3
+  index: -1
+anxi/qiu
+  rotate: false
+  xy: 312, 16
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+anxi/quan
+  rotate: false
+  xy: 146, 97
+  size: 108, 108
+  orig: 108, 108
+  offset: 0, 0
+  index: -1

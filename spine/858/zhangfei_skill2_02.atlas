@@ -1,0 +1,27 @@
+
+zhangfei_skill2_02.png
+size: 868,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_qt_00000
+  rotate: false
+  xy: 2, 145
+  size: 431, 141
+  orig: 434, 146
+  offset: 3, 0
+  index: -1
+TX_qt_00002
+  rotate: false
+  xy: 2, 2
+  size: 431, 141
+  orig: 434, 146
+  offset: 3, 0
+  index: -1
+TX_qt_00004
+  rotate: false
+  xy: 435, 145
+  size: 431, 141
+  orig: 434, 146
+  offset: 3, 0
+  index: -1

@@ -1,0 +1,69 @@
+
+xiangbing_phyattack.png
+size: 261,154
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_1
+  rotate: false
+  xy: 2, 117
+  size: 257, 35
+  orig: 260, 38
+  offset: 2, 2
+  index: -1
+tx_2_0001
+  rotate: true
+  xy: 198, 32
+  size: 83, 30
+  orig: 100, 43
+  offset: 9, 4
+  index: -1
+tx_2_0002
+  rotate: false
+  xy: 99, 41
+  size: 94, 34
+  orig: 100, 43
+  offset: 3, 3
+  index: -1
+tx_2_0003
+  rotate: false
+  xy: 2, 78
+  size: 99, 37
+  orig: 100, 43
+  offset: 1, 2
+  index: -1
+tx_2_0004
+  rotate: false
+  xy: 2, 35
+  size: 95, 41
+  orig: 100, 43
+  offset: 3, 2
+  index: -1
+tx_2_0005
+  rotate: false
+  xy: 103, 77
+  size: 93, 38
+  orig: 100, 43
+  offset: 4, 2
+  index: -1
+tx_2_0006
+  rotate: false
+  xy: 2, 2
+  size: 85, 31
+  orig: 100, 43
+  offset: 9, 2
+  index: -1
+tx_2_0007
+  rotate: false
+  xy: 89, 2
+  size: 82, 31
+  orig: 100, 43
+  offset: 10, 1
+  index: -1
+tx_2_0008
+  rotate: true
+  xy: 230, 36
+  size: 79, 29
+  orig: 100, 43
+  offset: 12, 2
+  index: -1

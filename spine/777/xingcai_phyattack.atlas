@@ -1,0 +1,48 @@
+
+xingcai_phyattack.png
+size: 355,317
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dao01
+  rotate: false
+  xy: 283, 63
+  size: 70, 107
+  orig: 90, 115
+  offset: 9, 4
+  index: -1
+dao02
+  rotate: true
+  xy: 244, 172
+  size: 143, 82
+  orig: 160, 93
+  offset: 4, 7
+  index: -1
+daoguang0001
+  rotate: true
+  xy: 2, 131
+  size: 184, 114
+  orig: 200, 137
+  offset: 8, 18
+  index: -1
+daoguang0002
+  rotate: false
+  xy: 2, 2
+  size: 154, 127
+  orig: 200, 137
+  offset: 7, 4
+  index: -1
+daoguang0003
+  rotate: true
+  xy: 118, 168
+  size: 147, 124
+  orig: 200, 137
+  offset: 12, 7
+  index: -1
+daoguang0004
+  rotate: true
+  xy: 158, 22
+  size: 144, 123
+  orig: 200, 137
+  offset: 15, 5
+  index: -1

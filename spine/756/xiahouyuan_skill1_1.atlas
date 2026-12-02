@@ -1,0 +1,188 @@
+
+xiahouyuan_skill1_1.png
+size: 364,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0001_arrow
+  rotate: false
+  xy: 172, 131
+  size: 111, 17
+  orig: 111, 17
+  offset: 0, 0
+  index: -1
+jiangquedaji/guangdian
+  rotate: false
+  xy: 272, 93
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+jiangquedaji/guangquan
+  rotate: false
+  xy: 2, 45
+  size: 74, 74
+  orig: 74, 74
+  offset: 0, 0
+  index: -1
+jiangquedaji/guangxiao
+  rotate: false
+  xy: 107, 67
+  size: 50, 55
+  orig: 50, 55
+  offset: 0, 0
+  index: -1
+jiangquedaji/jiandao
+  rotate: true
+  xy: 172, 150
+  size: 44, 132
+  orig: 44, 132
+  offset: 0, 0
+  index: -1
+jiangquedaji/jianshexiaoguo0001
+  rotate: true
+  xy: 2, 4
+  size: 39, 98
+  orig: 39, 98
+  offset: 0, 0
+  index: -1
+jiangquedaji/jianshexiaoguo0002
+  rotate: true
+  xy: 172, 196
+  size: 70, 146
+  orig: 70, 147
+  offset: 0, 1
+  index: -1
+jiangquedaji/jianshexiaoguo0003
+  rotate: false
+  xy: 89, 124
+  size: 81, 142
+  orig: 81, 142
+  offset: 0, 0
+  index: -1
+jiangquedaji/jianshexiaoguo0004
+  rotate: false
+  xy: 2, 121
+  size: 85, 145
+  orig: 85, 145
+  offset: 0, 0
+  index: -1
+jiangquedaji/jiantou
+  rotate: true
+  xy: 78, 57
+  size: 62, 27
+  orig: 62, 27
+  offset: 0, 0
+  index: -1
+jiangquedaji/jianying0001
+  rotate: false
+  xy: 102, 26
+  size: 94, 24
+  orig: 94, 24
+  offset: 0, 0
+  index: -1
+jiangquedaji/jianying0002
+  rotate: false
+  xy: 172, 104
+  size: 98, 25
+  orig: 98, 25
+  offset: 0, 0
+  index: -1
+jiangquedaji/jianying0003
+  rotate: false
+  xy: 159, 78
+  size: 97, 24
+  orig: 97, 24
+  offset: 0, 0
+  index: -1
+jiangquedaji/jianying0004
+  rotate: false
+  xy: 159, 52
+  size: 95, 24
+  orig: 95, 24
+  offset: 0, 0
+  index: -1
+jiangquedaji/liuhuo0001
+  rotate: false
+  xy: 320, 179
+  size: 40, 46
+  orig: 40, 47
+  offset: 0, 1
+  index: -1
+jiangquedaji/liuhuo0002
+  rotate: true
+  xy: 320, 227
+  size: 39, 42
+  orig: 39, 42
+  offset: 0, 0
+  index: -1
+jiangquedaji/liuhuo0003
+  rotate: true
+  xy: 198, 10
+  size: 40, 43
+  orig: 40, 44
+  offset: 0, 1
+  index: -1
+jiangquedaji/liuhuo0004
+  rotate: false
+  xy: 243, 10
+  size: 36, 40
+  orig: 37, 41
+  offset: 1, 0
+  index: -1
+jiangquedaji/liuhuo0005
+  rotate: false
+  xy: 311, 31
+  size: 34, 34
+  orig: 34, 35
+  offset: 0, 1
+  index: -1
+jiangquedaji/liuhuo0006
+  rotate: false
+  xy: 281, 14
+  size: 28, 37
+  orig: 28, 37
+  offset: 0, 0
+  index: -1
+jiangquedaji/liuhuo0007
+  rotate: true
+  xy: 102, 5
+  size: 19, 32
+  orig: 19, 32
+  offset: 0, 0
+  index: -1
+jiangquedaji/liuhuo0008
+  rotate: true
+  xy: 136, 2
+  size: 22, 31
+  orig: 22, 31
+  offset: 0, 0
+  index: -1
+jiangquedaji/liuhuo0009
+  rotate: true
+  xy: 310, 67
+  size: 34, 40
+  orig: 34, 40
+  offset: 0, 0
+  index: -1
+jiangquedaji/liuhuo0010
+  rotate: false
+  xy: 258, 53
+  size: 38, 38
+  orig: 38, 39
+  offset: 0, 0
+  index: -1
+jiangquedaji/liuhuo0011
+  rotate: false
+  xy: 310, 103
+  size: 40, 38
+  orig: 40, 38
+  offset: 0, 0
+  index: -1
+jiangquedaji/liuhuo0012
+  rotate: true
+  xy: 306, 143
+  size: 34, 44
+  orig: 35, 46
+  offset: 1, 1
+  index: -1

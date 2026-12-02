@@ -1,0 +1,174 @@
+
+xuchu_kill4_1.png
+size: 172,266
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0017_weapons
+  rotate: true
+  xy: 142, 195
+  size: 42, 26
+  orig: 42, 26
+  offset: 0, 0
+  index: -1
+kuangxuediesha/dilie0001
+  rotate: false
+  xy: 108, 15
+  size: 37, 10
+  orig: 41, 12
+  offset: 2, 2
+  index: -1
+kuangxuediesha/dilie0002
+  rotate: true
+  xy: 99, 34
+  size: 41, 12
+  orig: 41, 12
+  offset: 0, 0
+  index: -1
+kuangxuediesha/guangqiu
+  rotate: false
+  xy: 113, 50
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+kuangxuediesha/guangsu
+  rotate: false
+  xy: 166, 251
+  size: 3, 13
+  orig: 3, 13
+  offset: 0, 0
+  index: -1
+kuangxuediesha/hongshen
+  rotate: false
+  xy: 152, 167
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+kuangxuediesha/qiang
+  rotate: false
+  xy: 86, 77
+  size: 15, 114
+  orig: 18, 116
+  offset: 2, 1
+  index: -1
+kuangxuediesha/quan
+  rotate: false
+  xy: 2, 185
+  size: 79, 79
+  orig: 80, 80
+  offset: 1, 0
+  index: -1
+kuangxuediesha/shenci
+  rotate: true
+  xy: 147, 21
+  size: 27, 23
+  orig: 27, 23
+  offset: 0, 0
+  index: -1
+kuangxuediesha/shitou0001
+  rotate: false
+  xy: 83, 239
+  size: 81, 25
+  orig: 93, 47
+  offset: 7, 11
+  index: -1
+kuangxuediesha/shitou0002
+  rotate: true
+  xy: 43, 7
+  size: 85, 30
+  orig: 93, 47
+  offset: 5, 11
+  index: -1
+kuangxuediesha/shitou0003
+  rotate: true
+  xy: 48, 94
+  size: 89, 36
+  orig: 93, 47
+  offset: 3, 10
+  index: -1
+kuangxuediesha/shitou0004
+  rotate: true
+  xy: 2, 3
+  size: 89, 39
+  orig: 93, 47
+  offset: 3, 7
+  index: -1
+kuangxuediesha/shitou0005
+  rotate: true
+  xy: 2, 94
+  size: 89, 44
+  orig: 93, 47
+  offset: 3, 2
+  index: -1
+kuangxuediesha/sui0001
+  rotate: true
+  xy: 141, 97
+  size: 17, 29
+  orig: 17, 29
+  offset: 0, 0
+  index: -1
+kuangxuediesha/sui0002
+  rotate: true
+  xy: 75, 2
+  size: 21, 31
+  orig: 21, 31
+  offset: 0, 0
+  index: -1
+kuangxuediesha/sui0003
+  rotate: false
+  xy: 75, 25
+  size: 22, 50
+  orig: 22, 50
+  offset: 0, 0
+  index: -1
+kuangxuediesha/sui0004
+  rotate: true
+  xy: 103, 85
+  size: 51, 36
+  orig: 51, 36
+  offset: 0, 0
+  index: -1
+kuangxuediesha/sui0005
+  rotate: false
+  xy: 83, 193
+  size: 57, 44
+  orig: 57, 44
+  offset: 0, 0
+  index: -1
+kuangxuediesha/sui0006
+  rotate: true
+  xy: 103, 138
+  size: 53, 47
+  orig: 53, 47
+  offset: 0, 0
+  index: -1
+kuangxuediesha/yanwu0001
+  rotate: true
+  xy: 152, 140
+  size: 25, 14
+  orig: 32, 21
+  offset: 3, 4
+  index: -1
+kuangxuediesha/yanwu0002
+  rotate: false
+  xy: 141, 116
+  size: 29, 20
+  orig: 32, 21
+  offset: 1, 0
+  index: -1
+kuangxuediesha/yanwu0003
+  rotate: false
+  xy: 113, 27
+  size: 32, 21
+  orig: 32, 21
+  offset: 0, 0
+  index: -1
+kuangxuediesha/yanwu0004
+  rotate: true
+  xy: 148, 63
+  size: 32, 21
+  orig: 32, 21
+  offset: 0, 0
+  index: -1

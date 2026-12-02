@@ -1,0 +1,41 @@
+
+zhangchunhua_skill1_2.png
+size: 272,218
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anxi/heihuo0004
+  rotate: false
+  xy: 181, 111
+  size: 89, 105
+  orig: 98, 132
+  offset: 4, 5
+  index: -1
+anxi/heihuo0005
+  rotate: true
+  xy: 2, 2
+  size: 91, 110
+  orig: 98, 132
+  offset: 2, 9
+  index: -1
+anxi/heihuo0006
+  rotate: false
+  xy: 2, 95
+  size: 88, 121
+  orig: 98, 132
+  offset: 3, 7
+  index: -1
+anxi/heihuo0007
+  rotate: false
+  xy: 92, 96
+  size: 87, 120
+  orig: 98, 132
+  offset: 2, 9
+  index: -1
+anxi/heihuo0008
+  rotate: true
+  xy: 114, 2
+  size: 92, 102
+  orig: 98, 132
+  offset: 2, 5
+  index: -1

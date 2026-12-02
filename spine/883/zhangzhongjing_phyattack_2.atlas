@@ -1,0 +1,48 @@
+
+zhangzhongjing_phyattack_2.png
+size: 188,537
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: true
+  xy: 115, 48
+  size: 135, 66
+  orig: 160, 80
+  offset: 12, 6
+  index: -1
+fazhen02
+  rotate: false
+  xy: 2, 338
+  size: 170, 96
+  orig: 180, 97
+  offset: 4, 0
+  index: -1
+fazhen03
+  rotate: false
+  xy: 2, 436
+  size: 172, 99
+  orig: 180, 100
+  offset: 4, 0
+  index: -1
+guangzhu
+  rotate: false
+  xy: 2, 2
+  size: 111, 334
+  orig: 160, 336
+  offset: 24, 2
+  index: -1
+guangzhu02
+  rotate: false
+  xy: 176, 185
+  size: 10, 350
+  orig: 30, 400
+  offset: 10, 27
+  index: -1
+xingxing
+  rotate: true
+  xy: 115, 290
+  size: 46, 51
+  orig: 50, 56
+  offset: 2, 2
+  index: -1

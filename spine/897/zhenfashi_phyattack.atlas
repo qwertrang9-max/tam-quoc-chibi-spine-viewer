@@ -1,0 +1,69 @@
+
+zhenfashi_phyattack.png
+size: 695,133
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao0001
+  rotate: true
+  xy: 640, 17
+  size: 48, 53
+  orig: 148, 124
+  offset: 92, 33
+  index: -1
+bao0003
+  rotate: false
+  xy: 514, 39
+  size: 78, 92
+  orig: 148, 124
+  offset: 69, 16
+  index: -1
+bao0005
+  rotate: true
+  xy: 327, 23
+  size: 108, 106
+  orig: 148, 124
+  offset: 20, 12
+  index: -1
+bao0007
+  rotate: true
+  xy: 2, 7
+  size: 124, 118
+  orig: 148, 124
+  offset: 9, 3
+  index: -1
+bao0009
+  rotate: true
+  xy: 122, 2
+  size: 129, 106
+  orig: 148, 124
+  offset: 5, 12
+  index: -1
+bao0011
+  rotate: true
+  xy: 230, 3
+  size: 128, 95
+  orig: 148, 124
+  offset: 7, 15
+  index: -1
+bao0013
+  rotate: true
+  xy: 435, 23
+  size: 108, 77
+  orig: 148, 124
+  offset: 8, 29
+  index: -1
+bao0015
+  rotate: false
+  xy: 594, 67
+  size: 97, 64
+  orig: 148, 124
+  offset: 9, 30
+  index: -1
+guangzhu
+  rotate: false
+  xy: 514, 12
+  size: 124, 25
+  orig: 130, 33
+  offset: 3, 4
+  index: -1

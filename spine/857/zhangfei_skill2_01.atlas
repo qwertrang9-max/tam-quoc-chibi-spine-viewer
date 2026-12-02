@@ -1,0 +1,125 @@
+
+zhangfei_skill2_01.png
+size: 890,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_gq_00000
+  rotate: true
+  xy: 457, 2
+  size: 95, 96
+  orig: 105, 102
+  offset: 5, 2
+  index: -1
+TX_gx_00000
+  rotate: true
+  xy: 585, 101
+  size: 166, 143
+  orig: 167, 148
+  offset: 0, 5
+  index: -1
+TX_gy_00000
+  rotate: false
+  xy: 80, 15
+  size: 76, 78
+  orig: 76, 78
+  offset: 0, 0
+  index: -1
+TX_hy03_00000
+  rotate: true
+  xy: 287, 98
+  size: 169, 144
+  orig: 182, 150
+  offset: 0, 6
+  index: -1
+TX_hy03_00001
+  rotate: true
+  xy: 433, 99
+  size: 168, 150
+  orig: 182, 150
+  offset: 0, 0
+  index: -1
+TX_hy03_00002
+  rotate: true
+  xy: 139, 98
+  size: 169, 146
+  orig: 182, 150
+  offset: 4, 0
+  index: -1
+TX_hy03_00003
+  rotate: false
+  xy: 730, 127
+  size: 149, 140
+  orig: 182, 150
+  offset: 30, 0
+  index: -1
+TX_hy03_00004
+  rotate: true
+  xy: 730, 7
+  size: 118, 126
+  orig: 182, 150
+  offset: 61, 3
+  index: -1
+TX_lz01
+  rotate: true
+  xy: 2, 95
+  size: 172, 135
+  orig: 172, 135
+  offset: 0, 0
+  index: -1
+yan0001
+  rotate: true
+  xy: 663, 2
+  size: 97, 54
+  orig: 135, 88
+  offset: 4, 3
+  index: -1
+yan0004
+  rotate: false
+  xy: 555, 33
+  size: 106, 64
+  orig: 135, 88
+  offset: 19, 4
+  index: -1
+yan0007
+  rotate: false
+  xy: 359, 22
+  size: 96, 74
+  orig: 135, 88
+  offset: 32, 4
+  index: -1
+yan0009
+  rotate: false
+  xy: 158, 19
+  size: 100, 77
+  orig: 135, 88
+  offset: 31, 5
+  index: -1
+yan0012
+  rotate: false
+  xy: 260, 19
+  size: 97, 77
+  orig: 135, 88
+  offset: 34, 8
+  index: -1
+yan0015
+  rotate: true
+  xy: 2, 5
+  size: 88, 76
+  orig: 135, 88
+  offset: 40, 9
+  index: -1
+yan0017
+  rotate: true
+  xy: 858, 76
+  size: 49, 30
+  orig: 135, 88
+  offset: 47, 54
+  index: -1
+yan0020
+  rotate: false
+  xy: 359, 4
+  size: 36, 16
+  orig: 135, 88
+  offset: 54, 62
+  index: -1

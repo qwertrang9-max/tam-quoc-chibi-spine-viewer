@@ -1,0 +1,34 @@
+
+zhangjiao_skill02_01.png
+size: 95,177
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhangjiao_skill02/001
+  rotate: false
+  xy: 2, 2
+  size: 88, 56
+  orig: 98, 60
+  offset: 7, 2
+  index: -1
+zhangjiao_skill02/002
+  rotate: false
+  xy: 2, 60
+  size: 88, 57
+  orig: 98, 60
+  offset: 6, 2
+  index: -1
+zhangjiao_skill02/004
+  rotate: false
+  xy: 2, 60
+  size: 88, 57
+  orig: 98, 60
+  offset: 6, 2
+  index: -1
+zhangjiao_skill02/003
+  rotate: false
+  xy: 2, 119
+  size: 91, 56
+  orig: 98, 60
+  offset: 4, 2
+  index: -1

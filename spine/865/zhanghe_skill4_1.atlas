@@ -1,0 +1,41 @@
+
+zhanghe_skill4_1.png
+size: 227,131
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+linghuoqianjiang/daziquan
+  rotate: false
+  xy: 2, 2
+  size: 127, 127
+  orig: 127, 127
+  offset: 0, 0
+  index: -1
+linghuoqianjiang/fengsheng
+  rotate: true
+  xy: 131, 70
+  size: 59, 81
+  orig: 59, 81
+  offset: 0, 0
+  index: -1
+linghuoqianjiang/qianqiang
+  rotate: false
+  xy: 214, 11
+  size: 11, 118
+  orig: 13, 119
+  offset: 1, 1
+  index: -1
+linghuoqianjiang/qiu
+  rotate: false
+  xy: 131, 2
+  size: 22, 22
+  orig: 22, 22
+  offset: 0, 0
+  index: -1
+linghuoqianjiang/shanguang
+  rotate: false
+  xy: 131, 26
+  size: 70, 42
+  orig: 70, 42
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,48 @@
+
+xingcai_skill2_1.png
+size: 188,281
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: true
+  xy: 154, 2
+  size: 67, 32
+  orig: 80, 40
+  offset: 6, 4
+  index: -1
+fazhen02
+  rotate: true
+  xy: 2, 16
+  size: 167, 91
+  orig: 180, 98
+  offset: 6, 3
+  index: -1
+fazhen03
+  rotate: false
+  xy: 2, 185
+  size: 166, 94
+  orig: 180, 95
+  offset: 6, 0
+  index: -1
+guangzhu
+  rotate: true
+  xy: 95, 71
+  size: 109, 83
+  orig: 170, 84
+  offset: 29, 1
+  index: -1
+guangzhu02
+  rotate: false
+  xy: 170, 182
+  size: 14, 97
+  orig: 30, 100
+  offset: 8, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 95, 11
+  size: 57, 58
+  orig: 60, 60
+  offset: 0, 1
+  index: -1

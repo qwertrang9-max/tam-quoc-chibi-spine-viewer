@@ -1,0 +1,76 @@
+
+zhouyu_skill4_1.png
+size: 251,145
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cangji/bo
+  rotate: false
+  xy: 135, 19
+  size: 58, 58
+  orig: 60, 60
+  offset: 1, 1
+  index: -1
+cangji/guangqiu
+  rotate: false
+  xy: 195, 40
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+cangji/qiang
+  rotate: true
+  xy: 2, 2
+  size: 3, 81
+  orig: 5, 82
+  offset: 1, 0
+  index: -1
+cangji/quan
+  rotate: false
+  xy: 136, 86
+  size: 57, 57
+  orig: 57, 57
+  offset: 0, 0
+  index: -1
+cangji/sui0001
+  rotate: false
+  xy: 195, 5
+  size: 32, 33
+  orig: 70, 67
+  offset: 19, 17
+  index: -1
+cangji/sui0002
+  rotate: false
+  xy: 195, 92
+  size: 54, 51
+  orig: 70, 67
+  offset: 8, 8
+  index: -1
+cangji/sui0003
+  rotate: true
+  xy: 71, 79
+  size: 64, 63
+  orig: 70, 67
+  offset: 3, 2
+  index: -1
+cangji/sui0004
+  rotate: false
+  xy: 2, 7
+  size: 66, 66
+  orig: 70, 67
+  offset: 2, 1
+  index: -1
+cangji/sui0005
+  rotate: true
+  xy: 2, 75
+  size: 68, 67
+  orig: 70, 67
+  offset: 1, 0
+  index: -1
+cangji/sui0006
+  rotate: true
+  xy: 70, 8
+  size: 65, 63
+  orig: 70, 67
+  offset: 2, 2
+  index: -1

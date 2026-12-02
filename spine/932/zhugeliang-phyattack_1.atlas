@@ -1,0 +1,62 @@
+
+zhugeliang-phyattack_1.png
+size: 427,178
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen
+  rotate: false
+  xy: 162, 99
+  size: 158, 77
+  orig: 160, 80
+  offset: 1, 1
+  index: -1
+fazhen02
+  rotate: false
+  xy: 162, 27
+  size: 147, 70
+  orig: 160, 80
+  offset: 6, 5
+  index: -1
+guangdian
+  rotate: false
+  xy: 322, 73
+  size: 103, 103
+  orig: 120, 120
+  offset: 9, 8
+  index: -1
+juguangdian02
+  rotate: false
+  xy: 322, 73
+  size: 103, 103
+  orig: 120, 120
+  offset: 9, 8
+  index: -1
+juguangdian
+  rotate: false
+  xy: 322, 73
+  size: 103, 103
+  orig: 120, 120
+  offset: 9, 8
+  index: -1
+guangquan
+  rotate: false
+  xy: 2, 18
+  size: 158, 158
+  orig: 160, 160
+  offset: 1, 1
+  index: -1
+guangxian
+  rotate: true
+  xy: 162, 2
+  size: 23, 138
+  orig: 30, 150
+  offset: 3, 6
+  index: -1
+xingxing
+  rotate: false
+  xy: 311, 14
+  size: 57, 57
+  orig: 60, 60
+  offset: 2, 1
+  index: -1

@@ -1,0 +1,48 @@
+
+zhangzhongjing_skill3_1.png
+size: 657,303
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 467, 4
+  size: 106, 105
+  orig: 120, 120
+  offset: 7, 7
+  index: -1
+guangquan02
+  rotate: false
+  xy: 2, 23
+  size: 272, 278
+  orig: 280, 280
+  offset: 4, 0
+  index: -1
+guangxian
+  rotate: true
+  xy: 276, 76
+  size: 29, 164
+  orig: 40, 200
+  offset: 5, 19
+  index: -1
+shizi
+  rotate: false
+  xy: 467, 111
+  size: 188, 190
+  orig: 210, 210
+  offset: 12, 11
+  index: -1
+shizi02
+  rotate: false
+  xy: 276, 107
+  size: 189, 194
+  orig: 210, 210
+  offset: 12, 7
+  index: -1
+xingxing
+  rotate: false
+  xy: 276, 2
+  size: 72, 72
+  orig: 80, 80
+  offset: 4, 3
+  index: -1

@@ -1,0 +1,195 @@
+
+xiaoqiao_skill1_1.png
+size: 771,205
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1-0001
+  rotate: false
+  xy: 509, 2
+  size: 109, 82
+  orig: 110, 100
+  offset: 1, 16
+  index: -1
+1-0002
+  rotate: false
+  xy: 626, 137
+  size: 82, 66
+  orig: 110, 100
+  offset: 15, 18
+  index: -1
+1-0003
+  rotate: false
+  xy: 620, 3
+  size: 89, 82
+  orig: 110, 100
+  offset: 16, 0
+  index: -1
+1-0004
+  rotate: true
+  xy: 383, 5
+  size: 76, 59
+  orig: 110, 100
+  offset: 21, 11
+  index: -1
+1-0005
+  rotate: false
+  xy: 2, 2
+  size: 77, 69
+  orig: 110, 100
+  offset: 21, 9
+  index: -1
+1-0006
+  rotate: true
+  xy: 444, 10
+  size: 71, 63
+  orig: 110, 100
+  offset: 25, 13
+  index: -1
+1-0007
+  rotate: false
+  xy: 190, 5
+  size: 71, 71
+  orig: 110, 100
+  offset: 28, 6
+  index: -1
+2-0001
+  rotate: true
+  xy: 131, 3
+  size: 69, 27
+  orig: 130, 100
+  offset: 29, 1
+  index: -1
+2-0002
+  rotate: true
+  xy: 160, 3
+  size: 73, 28
+  orig: 130, 100
+  offset: 27, 1
+  index: -1
+2-0003
+  rotate: true
+  xy: 711, 7
+  size: 80, 36
+  orig: 130, 100
+  offset: 26, 1
+  index: -1
+2-0004
+  rotate: true
+  xy: 564, 87
+  size: 116, 60
+  orig: 130, 100
+  offset: 14, 0
+  index: -1
+2-0005
+  rotate: true
+  xy: 246, 81
+  size: 122, 78
+  orig: 130, 100
+  offset: 8, 0
+  index: -1
+2-0006
+  rotate: true
+  xy: 79, 74
+  size: 129, 78
+  orig: 130, 100
+  offset: 1, 3
+  index: -1
+2-0007
+  rotate: true
+  xy: 2, 73
+  size: 130, 75
+  orig: 130, 100
+  offset: 0, 9
+  index: -1
+2-0008
+  rotate: true
+  xy: 159, 78
+  size: 125, 85
+  orig: 130, 100
+  offset: 5, 8
+  index: -1
+2-0009
+  rotate: true
+  xy: 412, 83
+  size: 120, 80
+  orig: 130, 100
+  offset: 6, 10
+  index: -1
+2-0010
+  rotate: true
+  xy: 326, 83
+  size: 120, 84
+  orig: 130, 100
+  offset: 8, 14
+  index: -1
+2-0011
+  rotate: false
+  xy: 263, 2
+  size: 118, 77
+  orig: 130, 100
+  offset: 9, 23
+  index: -1
+2-0012
+  rotate: true
+  xy: 494, 86
+  size: 117, 68
+  orig: 130, 100
+  offset: 10, 32
+  index: -1
+2-0013
+  rotate: true
+  xy: 81, 3
+  size: 69, 48
+  orig: 130, 100
+  offset: 28, 51
+  index: -1
+2-0014
+  rotate: false
+  xy: 626, 93
+  size: 68, 42
+  orig: 130, 100
+  offset: 28, 52
+  index: -1
+4
+  rotate: false
+  xy: 749, 120
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 727, 120
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+6
+  rotate: false
+  xy: 749, 98
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+7
+  rotate: false
+  xy: 696, 106
+  size: 29, 29
+  orig: 30, 30
+  offset: 1, 0
+  index: -1
+8
+  rotate: false
+  xy: 696, 89
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+9
+  rotate: false
+  xy: 711, 142
+  size: 51, 61
+  orig: 60, 70
+  offset: 5, 3
+  index: -1

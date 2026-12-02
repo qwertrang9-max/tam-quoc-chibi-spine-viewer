@@ -1,0 +1,174 @@
+
+zhangjiao_die.png
+size: 1008,237
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+die/01
+  rotate: false
+  xy: 691, 49
+  size: 93, 91
+  orig: 200, 172
+  offset: 53, 20
+  index: -1
+die/02
+  rotate: false
+  xy: 511, 2
+  size: 89, 89
+  orig: 200, 172
+  offset: 56, 20
+  index: -1
+die/03
+  rotate: true
+  xy: 602, 2
+  size: 89, 87
+  orig: 200, 172
+  offset: 54, 21
+  index: -1
+die/04
+  rotate: true
+  xy: 133, 151
+  size: 84, 140
+  orig: 200, 172
+  offset: 57, 22
+  index: -1
+die/05
+  rotate: true
+  xy: 275, 154
+  size: 81, 143
+  orig: 200, 172
+  offset: 59, 23
+  index: -1
+die/06
+  rotate: false
+  xy: 926, 125
+  size: 80, 110
+  orig: 200, 172
+  offset: 58, 24
+  index: -1
+die/07
+  rotate: false
+  xy: 678, 142
+  size: 125, 93
+  orig: 200, 172
+  offset: 11, 25
+  index: -1
+die/08
+  rotate: false
+  xy: 2, 119
+  size: 129, 116
+  orig: 200, 172
+  offset: 6, 26
+  index: -1
+die/09
+  rotate: true
+  xy: 805, 140
+  size: 95, 119
+  orig: 200, 172
+  offset: 38, 27
+  index: -1
+die/10
+  rotate: true
+  xy: 245, 6
+  size: 76, 98
+  orig: 200, 172
+  offset: 55, 28
+  index: -1
+die/11
+  rotate: false
+  xy: 345, 3
+  size: 64, 79
+  orig: 200, 172
+  offset: 66, 30
+  index: -1
+die/12
+  rotate: true
+  xy: 113, 9
+  size: 75, 130
+  orig: 200, 172
+  offset: 66, 30
+  index: -1
+die/13
+  rotate: true
+  xy: 133, 86
+  size: 63, 133
+  orig: 200, 172
+  offset: 68, 32
+  index: -1
+die/14
+  rotate: true
+  xy: 786, 75
+  size: 63, 98
+  orig: 200, 172
+  offset: 70, 32
+  index: -1
+die/15
+  rotate: false
+  xy: 420, 153
+  size: 128, 82
+  orig: 200, 172
+  offset: 69, 33
+  index: -1
+die/16
+  rotate: false
+  xy: 275, 84
+  size: 128, 68
+  orig: 200, 172
+  offset: 72, 35
+  index: -1
+die/17
+  rotate: false
+  xy: 535, 93
+  size: 100, 57
+  orig: 200, 172
+  offset: 74, 36
+  index: -1
+die/18
+  rotate: true
+  xy: 550, 152
+  size: 83, 126
+  orig: 200, 172
+  offset: 73, 36
+  index: -1
+die/19
+  rotate: true
+  xy: 405, 102
+  size: 49, 128
+  orig: 200, 172
+  offset: 75, 38
+  index: -1
+die/20
+  rotate: true
+  xy: 691, 7
+  size: 40, 100
+  orig: 200, 172
+  offset: 76, 34
+  index: -1
+die/21
+  rotate: true
+  xy: 793, 20
+  size: 53, 94
+  orig: 200, 172
+  offset: 70, 24
+  index: -1
+die/22
+  rotate: false
+  xy: 889, 44
+  size: 73, 79
+  orig: 200, 172
+  offset: 60, 13
+  index: -1
+die/23
+  rotate: true
+  xy: 411, 10
+  size: 90, 98
+  orig: 200, 172
+  offset: 52, 4
+  index: -1
+die/24
+  rotate: false
+  xy: 2, 7
+  size: 109, 110
+  orig: 200, 172
+  offset: 43, 0
+  index: -1

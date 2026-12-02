@@ -1,0 +1,55 @@
+
+zuoci_skill2_2.png
+size: 336,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6
+  rotate: true
+  xy: 244, 370
+  size: 160, 58
+  orig: 160, 58
+  offset: 0, 0
+  index: -1
+guangquan
+  rotate: true
+  xy: 244, 270
+  size: 98, 39
+  orig: 100, 40
+  offset: 1, 0
+  index: -1
+shandian01
+  rotate: false
+  xy: 143, 2
+  size: 90, 263
+  orig: 143, 281
+  offset: 26, 9
+  index: -1
+shandian02
+  rotate: false
+  xy: 147, 267
+  size: 95, 263
+  orig: 143, 281
+  offset: 24, 9
+  index: -1
+shandian03
+  rotate: false
+  xy: 2, 2
+  size: 139, 264
+  orig: 143, 281
+  offset: 4, 9
+  index: -1
+shandian04
+  rotate: false
+  xy: 2, 268
+  size: 143, 262
+  orig: 143, 281
+  offset: 0, 12
+  index: -1
+shandian05
+  rotate: false
+  xy: 235, 10
+  size: 99, 255
+  orig: 143, 281
+  offset: 22, 15
+  index: -1

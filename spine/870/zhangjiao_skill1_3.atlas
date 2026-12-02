@@ -1,0 +1,62 @@
+
+zhangjiao_skill1_3.png
+size: 343,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx1_60001
+  rotate: false
+  xy: 139, 2
+  size: 47, 47
+  orig: 50, 50
+  offset: 1, 2
+  index: -1
+fx1_60002
+  rotate: false
+  xy: 188, 4
+  size: 46, 45
+  orig: 50, 50
+  offset: 2, 3
+  index: -1
+fx1_7
+  rotate: false
+  xy: 270, 164
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+fx3_10001
+  rotate: false
+  xy: 139, 152
+  size: 129, 114
+  orig: 150, 150
+  offset: 10, 22
+  index: -1
+fx3_10002
+  rotate: false
+  xy: 139, 51
+  size: 109, 99
+  orig: 150, 150
+  offset: 27, 30
+  index: -1
+fx3_10003
+  rotate: false
+  xy: 250, 42
+  size: 89, 108
+  orig: 150, 150
+  offset: 31, 17
+  index: -1
+fx3_10004
+  rotate: true
+  xy: 270, 187
+  size: 79, 71
+  orig: 150, 150
+  offset: 38, 33
+  index: -1
+fx3_4
+  rotate: false
+  xy: 2, 17
+  size: 135, 249
+  orig: 162, 285
+  offset: 12, 21
+  index: -1

@@ -1,0 +1,76 @@
+
+zhanghe_skill1_1.png
+size: 323,185
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+liliangzhuanghuan/bo
+  rotate: false
+  xy: 183, 23
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+liliangzhuanghuan/qiang
+  rotate: true
+  xy: 183, 2
+  size: 19, 121
+  orig: 19, 125
+  offset: 0, 3
+  index: -1
+liliangzhuanghuan/shengguang1
+  rotate: false
+  xy: 292, 44
+  size: 28, 29
+  orig: 33, 33
+  offset: 1, 4
+  index: -1
+liliangzhuanghuan/shengguang2
+  rotate: true
+  xy: 282, 75
+  size: 32, 33
+  orig: 33, 33
+  offset: 1, 0
+  index: -1
+liliangzhuanghuan/shengguang3
+  rotate: false
+  xy: 282, 109
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+liliangzhuanghuan/shengguang4
+  rotate: false
+  xy: 257, 40
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+liliangzhuanghuan/xingguang
+  rotate: false
+  xy: 282, 144
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+liliangzhuanghuan/yuandeqiang
+  rotate: false
+  xy: 272, 87
+  size: 8, 96
+  orig: 12, 96
+  offset: 2, 0
+  index: -1
+liliangzhuanghuan/ziqiu
+  rotate: false
+  xy: 183, 97
+  size: 87, 86
+  orig: 87, 86
+  offset: 0, 0
+  index: -1
+liliangzhuanghuan/ziquan
+  rotate: false
+  xy: 2, 4
+  size: 179, 179
+  orig: 179, 179
+  offset: 0, 0
+  index: -1

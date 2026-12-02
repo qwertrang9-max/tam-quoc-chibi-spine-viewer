@@ -1,0 +1,34 @@
+
+yuanshao_skill3_2.png
+size: 276,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+diquan
+  rotate: true
+  xy: 188, 76
+  size: 189, 60
+  orig: 200, 60
+  offset: 4, 0
+  index: -1
+guangzhu
+  rotate: false
+  xy: 2, 2
+  size: 184, 263
+  orig: 200, 280
+  offset: 5, 5
+  index: -1
+guangzhu_xian
+  rotate: false
+  xy: 250, 57
+  size: 24, 208
+  orig: 25, 240
+  offset: 1, 12
+  index: -1
+shan
+  rotate: false
+  xy: 188, 50
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1

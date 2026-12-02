@@ -1,0 +1,48 @@
+
+zhangjiao_skill03.png
+size: 665,154
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhangjiao_skill03/00
+  rotate: true
+  xy: 632, 29
+  size: 123, 31
+  orig: 150, 150
+  offset: 20, 4
+  index: -1
+zhangjiao_skill03/01
+  rotate: true
+  xy: 596, 18
+  size: 134, 34
+  orig: 150, 150
+  offset: 12, 2
+  index: -1
+zhangjiao_skill03/02
+  rotate: false
+  xy: 453, 2
+  size: 141, 150
+  orig: 150, 150
+  offset: 7, 0
+  index: -1
+zhangjiao_skill03/03
+  rotate: false
+  xy: 304, 2
+  size: 147, 150
+  orig: 150, 150
+  offset: 3, 0
+  index: -1
+zhangjiao_skill03/04
+  rotate: false
+  xy: 154, 2
+  size: 148, 150
+  orig: 150, 150
+  offset: 2, 0
+  index: -1
+zhangjiao_skill03/05
+  rotate: false
+  xy: 2, 2
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1

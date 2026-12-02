@@ -1,0 +1,48 @@
+
+yuji_phyattack_2.png
+size: 661,137
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/TX_sj02_0000
+  rotate: true
+  xy: 385, 21
+  size: 114, 112
+  orig: 150, 130
+  offset: 18, 8
+  index: -1
+ef/TX_sj02_0001
+  rotate: true
+  xy: 146, 2
+  size: 133, 119
+  orig: 150, 130
+  offset: 8, 3
+  index: -1
+ef/TX_sj02_0002
+  rotate: false
+  xy: 2, 11
+  size: 142, 124
+  orig: 150, 130
+  offset: 4, 4
+  index: -1
+ef/TX_sj02_0003
+  rotate: false
+  xy: 267, 11
+  size: 116, 124
+  orig: 150, 130
+  offset: 16, 5
+  index: -1
+ef/TX_sj02_0004
+  rotate: true
+  xy: 499, 25
+  size: 110, 108
+  orig: 150, 130
+  offset: 19, 8
+  index: -1
+ef/dd
+  rotate: false
+  xy: 609, 85
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

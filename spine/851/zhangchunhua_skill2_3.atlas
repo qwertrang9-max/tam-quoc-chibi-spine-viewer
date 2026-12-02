@@ -1,0 +1,97 @@
+
+zhangchunhua_skill2_3.png
+size: 351,283
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuaxi/baoza0001
+  rotate: false
+  xy: 263, 16
+  size: 44, 51
+  orig: 66, 85
+  offset: 11, 17
+  index: -1
+zhuaxi/baoza0002
+  rotate: true
+  xy: 119, 2
+  size: 56, 67
+  orig: 66, 85
+  offset: 5, 9
+  index: -1
+zhuaxi/baoza0003
+  rotate: true
+  xy: 188, 3
+  size: 59, 73
+  orig: 66, 85
+  offset: 3, 6
+  index: -1
+zhuaxi/baoza0004
+  rotate: false
+  xy: 119, 60
+  size: 60, 77
+  orig: 66, 85
+  offset: 3, 4
+  index: -1
+zhuaxi/baoza0005
+  rotate: false
+  xy: 181, 64
+  size: 58, 75
+  orig: 66, 85
+  offset: 4, 5
+  index: -1
+zhuaxi/guangbo
+  rotate: false
+  xy: 2, 139
+  size: 142, 142
+  orig: 142, 142
+  offset: 0, 0
+  index: -1
+zhuaxi/shanguang
+  rotate: true
+  xy: 241, 69
+  size: 70, 42
+  orig: 70, 42
+  offset: 0, 0
+  index: -1
+zhuaxi/zhuaxi0002
+  rotate: true
+  xy: 300, 210
+  size: 71, 35
+  orig: 253, 90
+  offset: 167, 40
+  index: -1
+zhuaxi/zhuaxi0003
+  rotate: true
+  xy: 76, 27
+  size: 110, 41
+  orig: 253, 90
+  offset: 128, 37
+  index: -1
+zhuaxi/zhuaxi0004
+  rotate: true
+  xy: 289, 75
+  size: 133, 60
+  orig: 253, 90
+  offset: 84, 23
+  index: -1
+zhuaxi/zhuaxi0005
+  rotate: false
+  xy: 146, 141
+  size: 141, 67
+  orig: 253, 90
+  offset: 44, 20
+  index: -1
+zhuaxi/zhuaxi0006
+  rotate: true
+  xy: 2, 2
+  size: 135, 72
+  orig: 253, 90
+  offset: 13, 11
+  index: -1
+zhuaxi/zhuaxi0007
+  rotate: false
+  xy: 146, 210
+  size: 152, 71
+  orig: 253, 90
+  offset: 0, 10
+  index: -1

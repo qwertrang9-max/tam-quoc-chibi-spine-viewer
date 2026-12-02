@@ -1,0 +1,76 @@
+
+zhangjiao_skill02_02.png
+size: 993,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhangjiao_skill02/001
+  rotate: false
+  xy: 900, 9
+  size: 88, 56
+  orig: 98, 60
+  offset: 7, 2
+  index: -1
+zhangjiao_skill02/002
+  rotate: false
+  xy: 900, 67
+  size: 88, 57
+  orig: 98, 60
+  offset: 6, 2
+  index: -1
+zhangjiao_skill02/004
+  rotate: false
+  xy: 900, 67
+  size: 88, 57
+  orig: 98, 60
+  offset: 6, 2
+  index: -1
+zhangjiao_skill02/003
+  rotate: false
+  xy: 900, 126
+  size: 91, 56
+  orig: 98, 60
+  offset: 4, 2
+  index: -1
+zhangjiao_skill02/17
+  rotate: false
+  xy: 759, 12
+  size: 139, 170
+  orig: 150, 200
+  offset: 11, 13
+  index: -1
+zhangjiao_skill02/18
+  rotate: false
+  xy: 610, 10
+  size: 147, 172
+  orig: 150, 200
+  offset: 3, 11
+  index: -1
+zhangjiao_skill02/19
+  rotate: false
+  xy: 458, 4
+  size: 150, 178
+  orig: 150, 200
+  offset: 0, 8
+  index: -1
+zhangjiao_skill02/20
+  rotate: false
+  xy: 306, 3
+  size: 150, 179
+  orig: 150, 200
+  offset: 0, 7
+  index: -1
+zhangjiao_skill02/21
+  rotate: false
+  xy: 2, 2
+  size: 150, 180
+  orig: 150, 200
+  offset: 0, 7
+  index: -1
+zhangjiao_skill02/22
+  rotate: false
+  xy: 154, 2
+  size: 150, 180
+  orig: 150, 200
+  offset: 0, 7
+  index: -1

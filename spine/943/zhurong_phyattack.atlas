@@ -1,0 +1,69 @@
+
+zhurong_phyattack.png
+size: 346,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+putonggongji/hutou0001
+  rotate: false
+  xy: 309, 54
+  size: 35, 40
+  orig: 35, 40
+  offset: 0, 0
+  index: -1
+putonggongji/hutou0002
+  rotate: false
+  xy: 159, 2
+  size: 33, 39
+  orig: 33, 39
+  offset: 0, 0
+  index: -1
+putonggongji/hutou0003
+  rotate: false
+  xy: 247, 3
+  size: 33, 37
+  orig: 33, 37
+  offset: 0, 0
+  index: -1
+putonggongji/hutou0004
+  rotate: false
+  xy: 282, 6
+  size: 33, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+putonggongji/huya0001
+  rotate: true
+  xy: 194, 2
+  size: 38, 51
+  orig: 135, 115
+  offset: 87, 32
+  index: -1
+putonggongji/huya0002
+  rotate: true
+  xy: 159, 43
+  size: 51, 75
+  orig: 135, 115
+  offset: 55, 35
+  index: -1
+putonggongji/huya0003
+  rotate: true
+  xy: 236, 42
+  size: 52, 71
+  orig: 135, 115
+  offset: 19, 27
+  index: -1
+putonggongji/huya0004
+  rotate: false
+  xy: 87, 20
+  size: 70, 74
+  orig: 135, 115
+  offset: 9, 13
+  index: -1
+putonggongji/huya0005
+  rotate: false
+  xy: 2, 3
+  size: 83, 91
+  orig: 135, 115
+  offset: 4, 7
+  index: -1

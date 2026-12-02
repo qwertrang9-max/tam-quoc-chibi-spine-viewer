@@ -1,0 +1,27 @@
+
+yuanshu_skill2_2.png
+size: 444,124
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+diquan
+  rotate: false
+  xy: 2, 22
+  size: 248, 100
+  orig: 250, 100
+  offset: 0, 0
+  index: -1
+guangxian
+  rotate: false
+  xy: 414, 58
+  size: 28, 64
+  orig: 30, 75
+  offset: 2, 7
+  index: -1
+guangzhu
+  rotate: true
+  xy: 252, 2
+  size: 120, 160
+  orig: 120, 160
+  offset: 0, 0
+  index: -1

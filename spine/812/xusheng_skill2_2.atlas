@@ -1,0 +1,195 @@
+
+xusheng_skill2_2.png
+size: 788,145
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 595, 73
+  size: 71, 70
+  orig: 80, 80
+  offset: 5, 5
+  index: -1
+guangdian01
+  rotate: false
+  xy: 668, 73
+  size: 71, 70
+  orig: 80, 80
+  offset: 5, 5
+  index: -1
+guangdian02
+  rotate: false
+  xy: 200, 3
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+guangquan
+  rotate: false
+  xy: 498, 49
+  size: 95, 94
+  orig: 100, 100
+  offset: 2, 2
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 15
+  size: 29, 166
+  orig: 40, 180
+  offset: 4, 5
+  index: -1
+po01
+  rotate: false
+  xy: 694, 44
+  size: 41, 27
+  orig: 47, 34
+  offset: 3, 2
+  index: -1
+po02
+  rotate: false
+  xy: 396, 2
+  size: 50, 34
+  orig: 53, 40
+  offset: 2, 2
+  index: -1
+po03
+  rotate: false
+  xy: 595, 36
+  size: 48, 35
+  orig: 53, 40
+  offset: 2, 2
+  index: -1
+po04
+  rotate: false
+  xy: 456, 42
+  size: 39, 24
+  orig: 47, 27
+  offset: 4, 1
+  index: -1
+po05
+  rotate: true
+  xy: 170, 2
+  size: 42, 28
+  orig: 47, 34
+  offset: 2, 2
+  index: -1
+po06
+  rotate: false
+  xy: 705, 23
+  size: 36, 19
+  orig: 40, 27
+  offset: 2, 4
+  index: -1
+po07
+  rotate: false
+  xy: 591, 8
+  size: 41, 26
+  orig: 47, 34
+  offset: 2, 4
+  index: -1
+po08
+  rotate: false
+  xy: 737, 47
+  size: 47, 22
+  orig: 53, 33
+  offset: 3, 3
+  index: -1
+po09
+  rotate: false
+  xy: 645, 46
+  size: 47, 25
+  orig: 53, 33
+  offset: 3, 2
+  index: -1
+po10
+  rotate: false
+  xy: 676, 13
+  size: 27, 29
+  orig: 33, 33
+  offset: 3, 2
+  index: -1
+po11
+  rotate: false
+  xy: 741, 109
+  size: 45, 34
+  orig: 53, 40
+  offset: 4, 2
+  index: -1
+po12
+  rotate: true
+  xy: 487, 2
+  size: 38, 29
+  orig: 40, 33
+  offset: 0, 2
+  index: -1
+po13
+  rotate: false
+  xy: 518, 12
+  size: 35, 35
+  orig: 40, 40
+  offset: 3, 2
+  index: -1
+po14
+  rotate: true
+  xy: 705, 2
+  size: 19, 34
+  orig: 27, 41
+  offset: 4, 3
+  index: -1
+po15
+  rotate: true
+  xy: 741, 71
+  size: 36, 41
+  orig: 40, 47
+  offset: 2, 2
+  index: -1
+po16
+  rotate: false
+  xy: 448, 2
+  size: 37, 34
+  orig: 40, 40
+  offset: 1, 4
+  index: -1
+po17
+  rotate: false
+  xy: 555, 17
+  size: 34, 30
+  orig: 40, 40
+  offset: 3, 5
+  index: -1
+po18
+  rotate: false
+  xy: 645, 2
+  size: 29, 42
+  orig: 40, 47
+  offset: 6, 3
+  index: -1
+po19
+  rotate: true
+  xy: 396, 38
+  size: 28, 58
+  orig: 33, 59
+  offset: 2, 0
+  index: -1
+pojun01
+  rotate: false
+  xy: 342, 68
+  size: 154, 75
+  orig: 160, 76
+  offset: 3, 0
+  index: -1
+pojun02
+  rotate: false
+  xy: 2, 46
+  size: 196, 97
+  orig: 200, 100
+  offset: 2, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 342, 15
+  size: 52, 51
+  orig: 60, 60
+  offset: 4, 5
+  index: -1

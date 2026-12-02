@@ -1,0 +1,41 @@
+
+yuanshu_skill3_1.png
+size: 715,94
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+diquan
+  rotate: false
+  xy: 2, 2
+  size: 245, 90
+  orig: 250, 90
+  offset: 2, 0
+  index: -1
+diquan2
+  rotate: false
+  xy: 249, 2
+  size: 245, 90
+  orig: 250, 90
+  offset: 2, 0
+  index: -1
+guangzhu
+  rotate: true
+  xy: 496, 55
+  size: 37, 200
+  orig: 38, 200
+  offset: 1, 0
+  index: -1
+shangsheng
+  rotate: true
+  xy: 648, 15
+  size: 38, 65
+  orig: 38, 65
+  offset: 0, 0
+  index: -1
+shangsheng_xian
+  rotate: true
+  xy: 496, 17
+  size: 36, 150
+  orig: 40, 150
+  offset: 2, 0
+  index: -1

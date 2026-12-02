@@ -1,0 +1,104 @@
+
+xiandengsishi_skill1.png
+size: 487,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_1
+  rotate: false
+  xy: 18, 8
+  size: 98, 98
+  orig: 100, 100
+  offset: 1, 1
+  index: -1
+tx_2_0001
+  rotate: true
+  xy: 200, 8
+  size: 14, 59
+  orig: 18, 135
+  offset: 3, 75
+  index: -1
+tx_2_0002
+  rotate: true
+  xy: 118, 6
+  size: 14, 80
+  orig: 18, 135
+  offset: 3, 52
+  index: -1
+tx_2_0003
+  rotate: false
+  xy: 2, 5
+  size: 14, 101
+  orig: 18, 135
+  offset: 3, 30
+  index: -1
+tx_2_0004
+  rotate: true
+  xy: 261, 9
+  size: 13, 121
+  orig: 18, 135
+  offset: 3, 8
+  index: -1
+tx_2_0005
+  rotate: true
+  xy: 422, 93
+  size: 13, 63
+  orig: 18, 135
+  offset: 3, 7
+  index: -1
+tx_2_0006
+  rotate: false
+  xy: 416, 2
+  size: 11, 11
+  orig: 18, 135
+  offset: 4, 3
+  index: -1
+tx_3
+  rotate: true
+  xy: 422, 68
+  size: 23, 61
+  orig: 25, 62
+  offset: 1, 1
+  index: -1
+tx_4_0001
+  rotate: false
+  xy: 384, 3
+  size: 30, 30
+  orig: 87, 80
+  offset: 26, 18
+  index: -1
+tx_4_0002
+  rotate: false
+  xy: 422, 15
+  size: 59, 51
+  orig: 87, 80
+  offset: 14, 10
+  index: -1
+tx_4_0003
+  rotate: true
+  xy: 356, 35
+  size: 71, 64
+  orig: 87, 80
+  offset: 11, 6
+  index: -1
+tx_4_0004
+  rotate: true
+  xy: 279, 27
+  size: 79, 75
+  orig: 87, 80
+  offset: 8, 1
+  index: -1
+tx_4_0005
+  rotate: true
+  xy: 198, 24
+  size: 82, 79
+  orig: 87, 80
+  offset: 4, 0
+  index: -1
+tx_4_0006
+  rotate: true
+  xy: 118, 22
+  size: 84, 78
+  orig: 87, 80
+  offset: 1, 0
+  index: -1

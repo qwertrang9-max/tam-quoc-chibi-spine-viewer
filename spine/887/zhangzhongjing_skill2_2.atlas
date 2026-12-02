@@ -1,0 +1,48 @@
+
+zhangzhongjing_skill2_2.png
+size: 910,171
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha0001
+  rotate: true
+  xy: 2, 2
+  size: 167, 160
+  orig: 200, 200
+  offset: 13, 27
+  index: -1
+baozha0003
+  rotate: true
+  xy: 329, 3
+  size: 166, 155
+  orig: 200, 200
+  offset: 12, 29
+  index: -1
+baozha0005
+  rotate: true
+  xy: 486, 7
+  size: 162, 148
+  orig: 200, 200
+  offset: 14, 30
+  index: -1
+baozha0007
+  rotate: false
+  xy: 636, 17
+  size: 151, 152
+  orig: 200, 200
+  offset: 24, 24
+  index: -1
+baozha0009
+  rotate: false
+  xy: 164, 6
+  size: 163, 163
+  orig: 200, 200
+  offset: 18, 19
+  index: -1
+baozha0011
+  rotate: true
+  xy: 789, 23
+  size: 146, 119
+  orig: 200, 200
+  offset: 28, 41
+  index: -1

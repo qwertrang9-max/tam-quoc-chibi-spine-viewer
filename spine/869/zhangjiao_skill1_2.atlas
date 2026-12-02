@@ -1,0 +1,27 @@
+
+zhangjiao_skill1_2.png
+size: 146,51
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx1_60001
+  rotate: false
+  xy: 2, 2
+  size: 47, 47
+  orig: 50, 50
+  offset: 1, 2
+  index: -1
+fx1_60002
+  rotate: false
+  xy: 98, 4
+  size: 46, 45
+  orig: 50, 50
+  offset: 2, 3
+  index: -1
+fx1_60003
+  rotate: false
+  xy: 51, 2
+  size: 45, 47
+  orig: 50, 50
+  offset: 2, 2
+  index: -1

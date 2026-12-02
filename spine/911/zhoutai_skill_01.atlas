@@ -1,0 +1,111 @@
+
+zhoutai_skill_01.png
+size: 984,335
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+die_guangyun_0001
+  rotate: true
+  xy: 917, 73
+  size: 64, 65
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+skill1_huoxing_0001
+  rotate: false
+  xy: 48, 2
+  size: 115, 90
+  orig: 121, 90
+  offset: 0, 0
+  index: -1
+skill1_huoxing_0003
+  rotate: false
+  xy: 165, 2
+  size: 112, 90
+  orig: 121, 90
+  offset: 7, 0
+  index: -1
+skill1_huoxing_0005
+  rotate: true
+  xy: 430, 3
+  size: 119, 84
+  orig: 121, 90
+  offset: 2, 6
+  index: -1
+skill1_huoxing_0007
+  rotate: true
+  xy: 516, 3
+  size: 119, 83
+  orig: 121, 90
+  offset: 2, 7
+  index: -1
+skill1_huoxing_0009
+  rotate: true
+  xy: 601, 16
+  size: 106, 79
+  orig: 121, 90
+  offset: 13, 11
+  index: -1
+skill1_huoxing_0011
+  rotate: true
+  xy: 840, 31
+  size: 106, 75
+  orig: 121, 90
+  offset: 13, 15
+  index: -1
+skill2_penshe_0001
+  rotate: false
+  xy: 279, 18
+  size: 149, 85
+  orig: 250, 188
+  offset: 100, 0
+  index: -1
+skill2_penshe_0003
+  rotate: false
+  xy: 682, 3
+  size: 156, 134
+  orig: 250, 188
+  offset: 88, 0
+  index: -1
+skill2_penshe_0005
+  rotate: true
+  xy: 800, 139
+  size: 194, 182
+  orig: 250, 188
+  offset: 56, 0
+  index: -1
+skill2_penshe_0008
+  rotate: true
+  xy: 612, 139
+  size: 194, 186
+  orig: 250, 188
+  offset: 54, 0
+  index: -1
+skill2_penshe_0011
+  rotate: true
+  xy: 237, 105
+  size: 228, 186
+  orig: 250, 188
+  offset: 19, 0
+  index: -1
+skill2_penshe_0014
+  rotate: true
+  xy: 48, 94
+  size: 239, 187
+  orig: 250, 188
+  offset: 5, 0
+  index: -1
+skill2_penshe_0017
+  rotate: true
+  xy: 425, 124
+  size: 209, 185
+  orig: 250, 188
+  offset: 35, 0
+  index: -1
+skill_dilie_0001
+  rotate: true
+  xy: 2, 26
+  size: 307, 44
+  orig: 315, 50
+  offset: 4, 2
+  index: -1

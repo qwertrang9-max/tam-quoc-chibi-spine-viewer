@@ -1,0 +1,34 @@
+
+xunyu_phyattack_1.png
+size: 242,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huojian0001
+  rotate: true
+  xy: 71, 5
+  size: 149, 67
+  orig: 175, 90
+  offset: 0, 12
+  index: -1
+huojian0003
+  rotate: true
+  xy: 140, 2
+  size: 152, 59
+  orig: 175, 90
+  offset: 0, 17
+  index: -1
+huojian0005
+  rotate: true
+  xy: 2, 2
+  size: 152, 67
+  orig: 175, 90
+  offset: 0, 12
+  index: -1
+wuqi01
+  rotate: true
+  xy: 201, 69
+  size: 85, 39
+  orig: 100, 40
+  offset: 7, 1
+  index: -1

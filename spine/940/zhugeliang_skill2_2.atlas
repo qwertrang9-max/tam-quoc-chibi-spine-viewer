@@ -1,0 +1,55 @@
+
+zhugeliang_skill2_2.png
+size: 347,307
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao01
+  rotate: true
+  xy: 274, 2
+  size: 89, 71
+  orig: 120, 120
+  offset: 15, 25
+  index: -1
+bao02
+  rotate: true
+  xy: 196, 6
+  size: 109, 76
+  orig: 120, 120
+  offset: 5, 27
+  index: -1
+bao03
+  rotate: false
+  xy: 2, 48
+  size: 114, 77
+  orig: 120, 120
+  offset: 3, 26
+  index: -1
+bao04
+  rotate: true
+  xy: 118, 11
+  size: 114, 76
+  orig: 120, 120
+  offset: 3, 26
+  index: -1
+bing
+  rotate: false
+  xy: 281, 93
+  size: 45, 212
+  orig: 50, 220
+  offset: 3, 3
+  index: -1
+guangquan
+  rotate: true
+  xy: 199, 117
+  size: 188, 80
+  orig: 200, 80
+  offset: 6, 0
+  index: -1
+guangzhu
+  rotate: true
+  xy: 2, 127
+  size: 178, 195
+  orig: 200, 220
+  offset: 11, 12
+  index: -1

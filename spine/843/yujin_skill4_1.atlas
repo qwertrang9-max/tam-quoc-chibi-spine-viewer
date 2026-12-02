@@ -1,0 +1,160 @@
+
+yujin_skill4_1.png
+size: 361,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kuiwei/dadao
+  rotate: false
+  xy: 2, 73
+  size: 73, 192
+  orig: 76, 194
+  offset: 2, 2
+  index: -1
+kuiwei/daliefeng0001
+  rotate: true
+  xy: 331, 73
+  size: 41, 20
+  orig: 53, 28
+  offset: 7, 4
+  index: -1
+kuiwei/daliefeng0002
+  rotate: true
+  xy: 331, 116
+  size: 53, 28
+  orig: 53, 28
+  offset: 0, 0
+  index: -1
+kuiwei/daobo0001
+  rotate: false
+  xy: 167, 180
+  size: 126, 85
+  orig: 189, 193
+  offset: 35, 80
+  index: -1
+kuiwei/daobo0002
+  rotate: false
+  xy: 77, 124
+  size: 88, 141
+  orig: 189, 193
+  offset: 0, 49
+  index: -1
+kuiwei/daobo0003
+  rotate: false
+  xy: 2, 6
+  size: 58, 65
+  orig: 189, 193
+  offset: 33, 32
+  index: -1
+kuiwei/daobo0004
+  rotate: false
+  xy: 259, 23
+  size: 59, 55
+  orig: 189, 193
+  offset: 27, 22
+  index: -1
+kuiwei/hongzhuzi
+  rotate: true
+  xy: 77, 88
+  size: 34, 86
+  orig: 34, 86
+  offset: 0, 0
+  index: -1
+kuiwei/shan
+  rotate: false
+  xy: 167, 91
+  size: 116, 87
+  orig: 160, 100
+  offset: 21, 6
+  index: -1
+kuiwei/shitou0001
+  rotate: false
+  xy: 149, 23
+  size: 81, 25
+  orig: 93, 47
+  offset: 7, 11
+  index: -1
+kuiwei/shitou0002
+  rotate: false
+  xy: 62, 18
+  size: 85, 30
+  orig: 93, 47
+  offset: 5, 11
+  index: -1
+kuiwei/shitou0003
+  rotate: false
+  xy: 77, 50
+  size: 89, 36
+  orig: 93, 47
+  offset: 3, 10
+  index: -1
+kuiwei/shitou0004
+  rotate: false
+  xy: 168, 50
+  size: 89, 39
+  orig: 93, 47
+  offset: 3, 7
+  index: -1
+kuiwei/shitou0005
+  rotate: true
+  xy: 285, 80
+  size: 89, 44
+  orig: 93, 47
+  offset: 3, 2
+  index: -1
+kuiwei/suishi
+  rotate: true
+  xy: 149, 2
+  size: 19, 21
+  orig: 23, 28
+  offset: 3, 1
+  index: -1
+kuiwei/suishi2
+  rotate: true
+  xy: 62, 57
+  size: 14, 13
+  orig: 19, 19
+  offset: 1, 3
+  index: -1
+kuiwei/suishi3
+  rotate: true
+  xy: 172, 2
+  size: 19, 8
+  orig: 19, 19
+  offset: 0, 6
+  index: -1
+kuiwei/yanbo
+  rotate: true
+  xy: 295, 171
+  size: 94, 48
+  orig: 94, 48
+  offset: 0, 0
+  index: -1
+kuiwei/yanwu0001
+  rotate: true
+  xy: 345, 240
+  size: 25, 14
+  orig: 32, 21
+  offset: 3, 4
+  index: -1
+kuiwei/yanwu0002
+  rotate: false
+  xy: 320, 17
+  size: 29, 20
+  orig: 32, 21
+  offset: 1, 0
+  index: -1
+kuiwei/yanwu0003
+  rotate: true
+  xy: 232, 16
+  size: 32, 21
+  orig: 32, 21
+  offset: 0, 0
+  index: -1
+kuiwei/yanwu0004
+  rotate: true
+  xy: 320, 39
+  size: 32, 21
+  orig: 32, 21
+  offset: 0, 0
+  index: -1

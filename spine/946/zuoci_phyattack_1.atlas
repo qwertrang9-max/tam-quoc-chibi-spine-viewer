@@ -1,0 +1,48 @@
+
+zuoci_phyattack_1.png
+size: 905,117
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangbo0001
+  rotate: false
+  xy: 828, 28
+  size: 75, 87
+  orig: 130, 200
+  offset: 50, 53
+  index: -1
+guangbo0002
+  rotate: true
+  xy: 677, 2
+  size: 113, 149
+  orig: 130, 200
+  offset: 15, 26
+  index: -1
+guangbo0003
+  rotate: true
+  xy: 361, 14
+  size: 101, 160
+  orig: 130, 200
+  offset: 7, 20
+  index: -1
+guangbo0004
+  rotate: true
+  xy: 2, 3
+  size: 112, 191
+  orig: 130, 200
+  offset: 1, 5
+  index: -1
+guangbo0005
+  rotate: true
+  xy: 195, 17
+  size: 98, 164
+  orig: 130, 200
+  offset: 17, 19
+  index: -1
+guangbo0006
+  rotate: true
+  xy: 523, 12
+  size: 103, 152
+  orig: 130, 200
+  offset: 14, 25
+  index: -1

@@ -1,0 +1,55 @@
+
+yuanshao_skill1_1.png
+size: 251,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+diquan
+  rotate: true
+  xy: 159, 76
+  size: 189, 60
+  orig: 200, 60
+  offset: 4, 0
+  index: -1
+diquan_2
+  rotate: true
+  xy: 221, 182
+  size: 83, 25
+  orig: 85, 25
+  offset: 1, 0
+  index: -1
+fazhuang_quan
+  rotate: false
+  xy: 94, 2
+  size: 61, 60
+  orig: 62, 62
+  offset: 1, 1
+  index: -1
+guang
+  rotate: true
+  xy: 94, 64
+  size: 201, 63
+  orig: 205, 70
+  offset: 3, 3
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 20
+  size: 13, 86
+  orig: 15, 90
+  offset: 1, 2
+  index: -1
+guangzhu
+  rotate: false
+  xy: 2, 35
+  size: 90, 230
+  orig: 90, 230
+  offset: 0, 0
+  index: -1
+huiji_dian
+  rotate: false
+  xy: 221, 174
+  size: 28, 6
+  orig: 30, 8
+  offset: 2, 0
+  index: -1

@@ -1,0 +1,48 @@
+
+yuanshu_phyattack_1.png
+size: 247,187
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qiu0001
+  rotate: false
+  xy: 2, 115
+  size: 100, 70
+  orig: 100, 70
+  offset: 0, 0
+  index: -1
+qiu0002
+  rotate: true
+  xy: 174, 2
+  size: 81, 70
+  orig: 100, 70
+  offset: 0, 0
+  index: -1
+qiu0003
+  rotate: true
+  xy: 176, 86
+  size: 99, 69
+  orig: 100, 70
+  offset: 0, 1
+  index: -1
+qiu0004
+  rotate: true
+  xy: 2, 14
+  size: 99, 70
+  orig: 100, 70
+  offset: 0, 0
+  index: -1
+qiu0005
+  rotate: true
+  xy: 104, 85
+  size: 100, 70
+  orig: 100, 70
+  offset: 0, 0
+  index: -1
+qiu0006
+  rotate: false
+  xy: 74, 13
+  size: 98, 70
+  orig: 100, 70
+  offset: 0, 0
+  index: -1

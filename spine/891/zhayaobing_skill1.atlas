@@ -1,0 +1,104 @@
+
+zhayaobing_skill1.png
+size: 705,155
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_2_0001
+  rotate: false
+  xy: 621, 5
+  size: 57, 47
+  orig: 120, 130
+  offset: 44, 33
+  index: -1
+tx_2_0002
+  rotate: true
+  xy: 613, 74
+  size: 79, 82
+  orig: 120, 130
+  offset: 32, 28
+  index: -1
+tx_2_0003
+  rotate: false
+  xy: 381, 51
+  size: 105, 102
+  orig: 120, 130
+  offset: 11, 21
+  index: -1
+tx_2_0004
+  rotate: true
+  xy: 496, 37
+  size: 116, 115
+  orig: 120, 130
+  offset: 4, 13
+  index: -1
+tx_2_0005
+  rotate: false
+  xy: 267, 32
+  size: 112, 121
+  orig: 120, 130
+  offset: 2, 9
+  index: -1
+tx_2_0006
+  rotate: false
+  xy: 152, 32
+  size: 113, 121
+  orig: 120, 130
+  offset: 2, 9
+  index: -1
+tx_2_0007
+  rotate: false
+  xy: 496, 3
+  size: 17, 12
+  orig: 120, 130
+  offset: 76, 77
+  index: -1
+tx_60001
+  rotate: false
+  xy: 613, 54
+  size: 90, 18
+  orig: 200, 20
+  offset: 1, 0
+  index: -1
+tx_60002
+  rotate: false
+  xy: 496, 17
+  size: 123, 18
+  orig: 200, 20
+  offset: 4, 0
+  index: -1
+tx_60003
+  rotate: false
+  xy: 340, 12
+  size: 154, 18
+  orig: 200, 20
+  offset: 7, 0
+  index: -1
+tx_60004
+  rotate: false
+  xy: 152, 12
+  size: 186, 18
+  orig: 200, 20
+  offset: 11, 0
+  index: -1
+tx_60005
+  rotate: false
+  xy: 381, 32
+  size: 101, 17
+  orig: 200, 20
+  offset: 97, 1
+  index: -1
+tx_60006
+  rotate: false
+  xy: 515, 2
+  size: 15, 13
+  orig: 200, 20
+  offset: 185, 3
+  index: -1
+tx_7
+  rotate: true
+  xy: 2, 4
+  size: 149, 148
+  orig: 150, 150
+  offset: 1, 0
+  index: -1

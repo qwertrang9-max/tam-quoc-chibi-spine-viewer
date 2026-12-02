@@ -1,0 +1,41 @@
+
+xusheng_skill1_1.png
+size: 102,72
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 56, 25
+  size: 44, 45
+  orig: 50, 50
+  offset: 3, 3
+  index: -1
+juguangdian02
+  rotate: false
+  xy: 56, 25
+  size: 44, 45
+  orig: 50, 50
+  offset: 3, 3
+  index: -1
+juguangdian
+  rotate: false
+  xy: 56, 25
+  size: 44, 45
+  orig: 50, 50
+  offset: 3, 3
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 2
+  size: 15, 83
+  orig: 20, 90
+  offset: 2, 3
+  index: -1
+xingxing
+  rotate: false
+  xy: 2, 19
+  size: 52, 51
+  orig: 60, 60
+  offset: 4, 5
+  index: -1

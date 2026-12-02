@@ -1,0 +1,69 @@
+
+xingcai_skill2_2.png
+size: 360,542
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha0001
+  rotate: false
+  xy: 2, 2
+  size: 157, 153
+  orig: 240, 216
+  offset: 37, 35
+  index: -1
+baozha0003
+  rotate: false
+  xy: 195, 373
+  size: 156, 167
+  orig: 240, 216
+  offset: 38, 35
+  index: -1
+baozha0005
+  rotate: false
+  xy: 2, 157
+  size: 164, 181
+  orig: 240, 216
+  offset: 36, 26
+  index: -1
+baozha0007
+  rotate: false
+  xy: 2, 340
+  size: 191, 200
+  orig: 240, 216
+  offset: 21, 13
+  index: -1
+baozha0009
+  rotate: true
+  xy: 264, 217
+  size: 154, 83
+  orig: 240, 216
+  offset: 40, 38
+  index: -1
+paodan0001
+  rotate: false
+  xy: 264, 80
+  size: 94, 135
+  orig: 120, 171
+  offset: 9, 0
+  index: -1
+paodan0003
+  rotate: false
+  xy: 161, 7
+  size: 94, 148
+  orig: 120, 171
+  offset: 9, 6
+  index: -1
+paodan0005
+  rotate: false
+  xy: 168, 175
+  size: 94, 163
+  orig: 120, 171
+  offset: 9, 0
+  index: -1
+shitou
+  rotate: true
+  xy: 257, 16
+  size: 62, 77
+  orig: 80, 90
+  offset: 9, 7
+  index: -1

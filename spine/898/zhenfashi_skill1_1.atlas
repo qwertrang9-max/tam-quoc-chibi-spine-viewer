@@ -1,0 +1,97 @@
+
+zhenfashi_skill1_1.png
+size: 850,157
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian0001
+  rotate: true
+  xy: 612, 76
+  size: 79, 78
+  orig: 100, 100
+  offset: 10, 11
+  index: -1
+dian0003
+  rotate: true
+  xy: 693, 2
+  size: 75, 77
+  orig: 100, 100
+  offset: 10, 13
+  index: -1
+dian0005
+  rotate: false
+  xy: 692, 79
+  size: 80, 76
+  orig: 100, 100
+  offset: 12, 14
+  index: -1
+dian0007
+  rotate: false
+  xy: 612, 2
+  size: 79, 72
+  orig: 100, 100
+  offset: 10, 15
+  index: -1
+guangfen
+  rotate: false
+  xy: 2, 2
+  size: 152, 153
+  orig: 160, 160
+  offset: 4, 3
+  index: -1
+guangquan
+  rotate: false
+  xy: 156, 11
+  size: 144, 144
+  orig: 160, 160
+  offset: 8, 8
+  index: -1
+guangxian
+  rotate: true
+  xy: 302, 32
+  size: 29, 164
+  orig: 40, 200
+  offset: 7, 17
+  index: -1
+guangzhu
+  rotate: true
+  xy: 302, 63
+  size: 92, 200
+  orig: 120, 200
+  offset: 16, 0
+  index: -1
+juguangdian
+  rotate: false
+  xy: 504, 49
+  size: 106, 106
+  orig: 120, 120
+  offset: 7, 7
+  index: -1
+juguangdian02
+  rotate: false
+  xy: 504, 49
+  size: 106, 106
+  orig: 120, 120
+  offset: 7, 7
+  index: -1
+xianguang
+  rotate: true
+  xy: 302, 19
+  size: 11, 215
+  orig: 20, 240
+  offset: 5, 13
+  index: -1
+xingguang
+  rotate: false
+  xy: 774, 27
+  size: 53, 52
+  orig: 60, 60
+  offset: 3, 5
+  index: -1
+xingxing
+  rotate: false
+  xy: 774, 81
+  size: 74, 74
+  orig: 80, 80
+  offset: 4, 3
+  index: -1

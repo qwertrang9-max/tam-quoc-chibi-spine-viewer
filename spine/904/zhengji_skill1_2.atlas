@@ -1,0 +1,125 @@
+
+zhengji_skill1_2.png
+size: 632,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10
+  rotate: true
+  xy: 615, 41
+  size: 21, 12
+  orig: 25, 20
+  offset: 1, 4
+  index: -1
+11
+  rotate: false
+  xy: 525, 64
+  size: 105, 30
+  orig: 105, 30
+  offset: 0, 0
+  index: -1
+12
+  rotate: true
+  xy: 554, 96
+  size: 106, 64
+  orig: 110, 70
+  offset: 1, 3
+  index: -1
+12-0001
+  rotate: false
+  xy: 452, 25
+  size: 71, 75
+  orig: 90, 110
+  offset: 9, 4
+  index: -1
+12-0002
+  rotate: false
+  xy: 113, 4
+  size: 90, 87
+  orig: 90, 110
+  offset: 0, 2
+  index: -1
+12-0003
+  rotate: false
+  xy: 462, 108
+  size: 90, 94
+  orig: 90, 110
+  offset: 0, 0
+  index: -1
+12-0004
+  rotate: false
+  xy: 278, 99
+  size: 90, 103
+  orig: 90, 110
+  offset: 0, 0
+  index: -1
+12-0005
+  rotate: true
+  xy: 2, 2
+  size: 89, 109
+  orig: 90, 110
+  offset: 1, 1
+  index: -1
+12-0006
+  rotate: false
+  xy: 2, 93
+  size: 90, 109
+  orig: 90, 110
+  offset: 0, 1
+  index: -1
+12-0007
+  rotate: false
+  xy: 94, 93
+  size: 90, 109
+  orig: 90, 110
+  offset: 0, 1
+  index: -1
+12-0008
+  rotate: false
+  xy: 186, 95
+  size: 90, 107
+  orig: 90, 110
+  offset: 0, 3
+  index: -1
+12-0009
+  rotate: false
+  xy: 205, 6
+  size: 84, 87
+  orig: 90, 110
+  offset: 6, 23
+  index: -1
+12-0010
+  rotate: true
+  xy: 291, 15
+  size: 82, 78
+  orig: 90, 110
+  offset: 8, 32
+  index: -1
+13
+  rotate: false
+  xy: 370, 102
+  size: 90, 100
+  orig: 90, 100
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 584, 13
+  size: 29, 49
+  orig: 35, 50
+  offset: 3, 1
+  index: -1
+8
+  rotate: false
+  xy: 371, 21
+  size: 79, 79
+  orig: 85, 85
+  offset: 4, 4
+  index: -1
+9
+  rotate: false
+  xy: 525, 5
+  size: 57, 57
+  orig: 65, 65
+  offset: 4, 4
+  index: -1

@@ -1,0 +1,69 @@
+
+xunyou_skill2_2.png
+size: 330,169
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen
+  rotate: true
+  xy: 282, 71
+  size: 96, 46
+  orig: 100, 50
+  offset: 2, 2
+  index: -1
+moshui0001
+  rotate: false
+  xy: 164, 10
+  size: 62, 76
+  orig: 80, 96
+  offset: 10, 4
+  index: -1
+moshui0003
+  rotate: false
+  xy: 2, 77
+  size: 76, 90
+  orig: 80, 96
+  offset: 2, 4
+  index: -1
+moshui0005
+  rotate: true
+  xy: 2, 5
+  size: 70, 90
+  orig: 80, 96
+  offset: 5, 3
+  index: -1
+moshui0007
+  rotate: false
+  xy: 80, 83
+  size: 69, 84
+  orig: 80, 96
+  offset: 6, 6
+  index: -1
+moshui0009
+  rotate: false
+  xy: 94, 2
+  size: 68, 79
+  orig: 80, 96
+  offset: 7, 6
+  index: -1
+moshui0011
+  rotate: false
+  xy: 151, 88
+  size: 65, 79
+  orig: 80, 96
+  offset: 7, 7
+  index: -1
+moshui0013
+  rotate: false
+  xy: 218, 94
+  size: 62, 73
+  orig: 80, 96
+  offset: 8, 8
+  index: -1
+moshui0017
+  rotate: false
+  xy: 228, 6
+  size: 62, 63
+  orig: 80, 96
+  offset: 8, 10
+  index: -1

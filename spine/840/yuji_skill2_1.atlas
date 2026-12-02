@@ -1,0 +1,83 @@
+
+yuji_skill2_1.png
+size: 422,170
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd
+  rotate: false
+  xy: 363, 54
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/fx311_0001
+  rotate: true
+  xy: 156, 2
+  size: 25, 78
+  orig: 25, 78
+  offset: 0, 0
+  index: -1
+ef/fx311_0002
+  rotate: true
+  xy: 236, 7
+  size: 20, 72
+  orig: 25, 78
+  offset: 3, 6
+  index: -1
+ef/fx311_0003
+  rotate: false
+  xy: 390, 106
+  size: 14, 62
+  orig: 25, 78
+  offset: 6, 14
+  index: -1
+ef/fx311_0004
+  rotate: false
+  xy: 406, 110
+  size: 14, 58
+  orig: 25, 78
+  offset: 6, 18
+  index: -1
+ef/g2
+  rotate: false
+  xy: 156, 29
+  size: 88, 139
+  orig: 100, 147
+  offset: 6, 8
+  index: -1
+ef/gq
+  rotate: true
+  xy: 2, 12
+  size: 156, 152
+  orig: 156, 156
+  offset: 0, 0
+  index: -1
+ef/tx_sd102
+  rotate: false
+  xy: 246, 96
+  size: 49, 72
+  orig: 66, 80
+  offset: 2, 7
+  index: -1
+ef/tx_sd104
+  rotate: true
+  xy: 310, 106
+  size: 62, 78
+  orig: 66, 80
+  offset: 0, 2
+  index: -1
+ef/tx_sd106
+  rotate: false
+  xy: 297, 33
+  size: 64, 71
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/tx_sd108
+  rotate: true
+  xy: 246, 31
+  size: 63, 49
+  orig: 66, 80
+  offset: 2, 0
+  index: -1

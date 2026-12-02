@@ -1,0 +1,41 @@
+
+xusheng_phyattack.png
+size: 484,98
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang0001
+  rotate: true
+  xy: 414, 5
+  size: 91, 68
+  orig: 133, 93
+  offset: 42, 25
+  index: -1
+daoguang0002
+  rotate: false
+  xy: 2, 15
+  size: 122, 81
+  orig: 133, 93
+  offset: 0, 9
+  index: -1
+daoguang0004
+  rotate: false
+  xy: 126, 6
+  size: 100, 90
+  orig: 133, 93
+  offset: 0, 0
+  index: -1
+daoguang0006
+  rotate: false
+  xy: 228, 7
+  size: 95, 89
+  orig: 133, 93
+  offset: 3, 1
+  index: -1
+daoguang0008
+  rotate: true
+  xy: 325, 2
+  size: 94, 87
+  orig: 133, 93
+  offset: 5, 1
+  index: -1

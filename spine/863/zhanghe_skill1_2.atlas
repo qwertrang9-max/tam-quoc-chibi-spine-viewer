@@ -1,0 +1,27 @@
+
+zhanghe_skill1_2.png
+size: 101,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+liliangzhuanghuan/diyuan
+  rotate: false
+  xy: 2, 59
+  size: 97, 51
+  orig: 98, 52
+  offset: 0, 1
+  index: -1
+liliangzhuanghuan/renwuqiang
+  rotate: false
+  xy: 75, 2
+  size: 19, 55
+  orig: 19, 55
+  offset: 0, 0
+  index: -1
+liliangzhuanghuan/zizhu
+  rotate: true
+  xy: 2, 14
+  size: 43, 71
+  orig: 43, 71
+  offset: 0, 0
+  index: -1

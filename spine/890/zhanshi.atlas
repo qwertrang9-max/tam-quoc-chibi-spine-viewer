@@ -1,0 +1,153 @@
+
+zhanshi.png
+size: 992,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chibang02
+  rotate: true
+  xy: 38, 5
+  size: 125, 143
+  orig: 170, 170
+  offset: 30, 17
+  index: -1
+chibang03
+  rotate: false
+  xy: 744, 14
+  size: 136, 154
+  orig: 170, 170
+  offset: 19, 6
+  index: -1
+fazhen01
+  rotate: true
+  xy: 666, 2
+  size: 214, 76
+  orig: 220, 83
+  offset: 2, 3
+  index: -1
+fazhen02
+  rotate: true
+  xy: 423, 33
+  size: 174, 73
+  orig: 200, 90
+  offset: 13, 8
+  index: -1
+fazhen04
+  rotate: false
+  xy: 765, 170
+  size: 216, 90
+  orig: 240, 99
+  offset: 12, 4
+  index: -1
+fazhen07
+  rotate: true
+  xy: 688, 234
+  size: 284, 75
+  orig: 300, 97
+  offset: 8, 10
+  index: -1
+guang
+  rotate: false
+  xy: 765, 262
+  size: 220, 124
+  orig: 220, 124
+  offset: 0, 0
+  index: -1
+guangdian00
+  rotate: true
+  xy: 882, 95
+  size: 73, 75
+  orig: 80, 80
+  offset: 4, 2
+  index: -1
+guangdian02
+  rotate: false
+  xy: 2, 10
+  size: 26, 28
+  orig: 40, 40
+  offset: 7, 5
+  index: -1
+guangdian03
+  rotate: false
+  xy: 765, 388
+  size: 225, 130
+  orig: 260, 160
+  offset: 17, 18
+  index: -1
+guangdian05
+  rotate: true
+  xy: 183, 4
+  size: 200, 172
+  orig: 200, 173
+  offset: 0, 1
+  index: -1
+guangqiu
+  rotate: false
+  xy: 498, 37
+  size: 166, 170
+  orig: 180, 180
+  offset: 5, 2
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 40
+  size: 478, 34
+  orig: 478, 34
+  offset: 0, 0
+  index: -1
+guangxian04
+  rotate: true
+  xy: 272, 206
+  size: 312, 54
+  orig: 330, 60
+  offset: 9, 3
+  index: -1
+guangxian05
+  rotate: true
+  xy: 517, 218
+  size: 300, 169
+  orig: 300, 169
+  offset: 0, 0
+  index: -1
+guangxian06
+  rotate: true
+  xy: 170, 206
+  size: 312, 100
+  orig: 330, 100
+  offset: 9, 0
+  index: -1
+guangzhu01
+  rotate: false
+  xy: 38, 132
+  size: 130, 386
+  orig: 170, 420
+  offset: 18, 13
+  index: -1
+guangzhu03
+  rotate: false
+  xy: 328, 209
+  size: 187, 309
+  orig: 210, 330
+  offset: 11, 9
+  index: -1
+yun01
+  rotate: true
+  xy: 357, 30
+  size: 177, 64
+  orig: 177, 64
+  offset: 0, 0
+  index: -1
+yun02
+  rotate: false
+  xy: 2, 6
+  size: 2, 2
+  orig: 2, 2
+  offset: 0, 0
+  index: -1
+yun03
+  rotate: false
+  xy: 2, 3
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1

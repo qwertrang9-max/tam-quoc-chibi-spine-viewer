@@ -1,0 +1,97 @@
+
+xunyou_skill2_1.png
+size: 333,278
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang0001
+  rotate: false
+  xy: 2, 5
+  size: 76, 41
+  orig: 160, 109
+  offset: 73, 11
+  index: -1
+daoguang0002
+  rotate: true
+  xy: 244, 148
+  size: 128, 77
+  orig: 160, 109
+  offset: 32, 1
+  index: -1
+daoguang0003
+  rotate: true
+  xy: 2, 48
+  size: 126, 96
+  orig: 160, 109
+  offset: 11, 0
+  index: -1
+daoguang0004
+  rotate: false
+  xy: 2, 176
+  size: 124, 100
+  orig: 160, 109
+  offset: 10, 0
+  index: -1
+daoguang0005
+  rotate: false
+  xy: 100, 63
+  size: 113, 104
+  orig: 160, 109
+  offset: 8, 0
+  index: -1
+daoguang0006
+  rotate: false
+  xy: 128, 169
+  size: 114, 107
+  orig: 160, 109
+  offset: 6, 0
+  index: -1
+daoguang0008
+  rotate: true
+  xy: 215, 65
+  size: 81, 103
+  orig: 160, 109
+  offset: 2, 6
+  index: -1
+daoguang0011
+  rotate: true
+  xy: 215, 3
+  size: 60, 86
+  orig: 160, 109
+  offset: 7, 18
+  index: -1
+fazhen
+  rotate: true
+  xy: 303, 5
+  size: 58, 28
+  orig: 60, 30
+  offset: 1, 1
+  index: -1
+guangxian
+  rotate: false
+  xy: 80, 6
+  size: 19, 40
+  orig: 30, 45
+  offset: 6, 2
+  index: -1
+juguangdian
+  rotate: false
+  xy: 101, 21
+  size: 39, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+juguangdian02
+  rotate: false
+  xy: 142, 2
+  size: 28, 28
+  orig: 30, 30
+  offset: 1, 1
+  index: -1
+xingxing
+  rotate: false
+  xy: 142, 32
+  size: 29, 29
+  orig: 30, 30
+  offset: 0, 1
+  index: -1

@@ -1,0 +1,48 @@
+
+wushi_skill1_1.png
+size: 359,139
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hei
+  rotate: true
+  xy: 246, 7
+  size: 30, 79
+  orig: 40, 85
+  offset: 5, 3
+  index: -1
+hei_10001
+  rotate: false
+  xy: 2, 6
+  size: 208, 9
+  orig: 220, 10
+  offset: 11, 0
+  index: -1
+hei_10002
+  rotate: true
+  xy: 348, 2
+  size: 135, 9
+  orig: 220, 10
+  offset: 41, 0
+  index: -1
+hei_2
+  rotate: false
+  xy: 246, 39
+  size: 100, 98
+  orig: 115, 115
+  offset: 8, 9
+  index: -1
+zhou
+  rotate: false
+  xy: 2, 17
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+zhou2
+  rotate: false
+  xy: 124, 17
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1

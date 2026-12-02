@@ -1,0 +1,34 @@
+
+yujin_skill1_2.png
+size: 504,107
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fukeqizhong/jianbo
+  rotate: true
+  xy: 382, 2
+  size: 103, 113
+  orig: 209, 113
+  offset: 0, 0
+  index: -1
+fukeqizhong/jianci
+  rotate: true
+  xy: 497, 61
+  size: 44, 5
+  orig: 44, 5
+  offset: 0, 0
+  index: -1
+fukeqizhong/jianwei
+  rotate: false
+  xy: 219, 32
+  size: 161, 73
+  orig: 175, 80
+  offset: 4, 5
+  index: -1
+fukeqizhong/jianxu
+  rotate: false
+  xy: 2, 35
+  size: 215, 70
+  orig: 227, 70
+  offset: 2, 0
+  index: -1

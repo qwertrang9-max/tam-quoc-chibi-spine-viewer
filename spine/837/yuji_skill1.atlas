@@ -1,0 +1,62 @@
+
+yuji_skill1.png
+size: 499,259
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd
+  rotate: false
+  xy: 357, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/gq
+  rotate: false
+  xy: 275, 105
+  size: 156, 152
+  orig: 156, 156
+  offset: 0, 0
+  index: -1
+ef/quan1
+  rotate: false
+  xy: 275, 23
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ef/sjx
+  rotate: false
+  xy: 2, 8
+  size: 271, 249
+  orig: 300, 300
+  offset: 14, 13
+  index: -1
+ef/tx_sd102
+  rotate: false
+  xy: 433, 32
+  size: 49, 72
+  orig: 66, 80
+  offset: 2, 7
+  index: -1
+ef/tx_sd104
+  rotate: false
+  xy: 433, 179
+  size: 62, 78
+  orig: 66, 80
+  offset: 0, 2
+  index: -1
+ef/tx_sd106
+  rotate: false
+  xy: 433, 106
+  size: 64, 71
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/tx_sd108
+  rotate: false
+  xy: 357, 54
+  size: 63, 49
+  orig: 66, 80
+  offset: 2, 0
+  index: -1

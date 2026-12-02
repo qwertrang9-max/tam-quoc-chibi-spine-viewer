@@ -1,0 +1,97 @@
+
+zhangzhongjing_phyattack_1.png
+size: 290,517
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha0001
+  rotate: false
+  xy: 2, 2
+  size: 125, 88
+  orig: 160, 160
+  offset: 17, 0
+  index: -1
+baozha0002
+  rotate: false
+  xy: 2, 234
+  size: 149, 134
+  orig: 160, 160
+  offset: 11, 1
+  index: -1
+baozha0004
+  rotate: true
+  xy: 153, 368
+  size: 147, 135
+  orig: 160, 160
+  offset: 11, 18
+  index: -1
+baozha0006
+  rotate: false
+  xy: 2, 370
+  size: 149, 145
+  orig: 160, 160
+  offset: 9, 15
+  index: -1
+baozha0008
+  rotate: false
+  xy: 2, 92
+  size: 123, 140
+  orig: 160, 160
+  offset: 22, 18
+  index: -1
+baozha0010
+  rotate: true
+  xy: 153, 262
+  size: 104, 134
+  orig: 160, 160
+  offset: 34, 21
+  index: -1
+baozha0012
+  rotate: true
+  xy: 153, 174
+  size: 86, 120
+  orig: 160, 160
+  offset: 37, 35
+  index: -1
+baozha0014
+  rotate: false
+  xy: 196, 61
+  size: 78, 38
+  orig: 160, 160
+  offset: 44, 112
+  index: -1
+fazhen01
+  rotate: false
+  xy: 129, 4
+  size: 58, 28
+  orig: 70, 35
+  offset: 6, 3
+  index: -1
+fazhen02
+  rotate: false
+  xy: 127, 101
+  size: 156, 71
+  orig: 160, 80
+  offset: 2, 3
+  index: -1
+guangdian
+  rotate: true
+  xy: 196, 7
+  size: 52, 53
+  orig: 60, 60
+  offset: 4, 3
+  index: -1
+guangxian
+  rotate: false
+  xy: 251, 17
+  size: 29, 42
+  orig: 40, 50
+  offset: 6, 4
+  index: -1
+xingxing
+  rotate: false
+  xy: 129, 34
+  size: 65, 65
+  orig: 70, 70
+  offset: 2, 2
+  index: -1

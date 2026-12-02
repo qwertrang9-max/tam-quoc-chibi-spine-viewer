@@ -1,0 +1,27 @@
+
+yuanshao_skill1_2.png
+size: 234,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quan
+  rotate: false
+  xy: 121, 28
+  size: 111, 111
+  orig: 130, 130
+  offset: 11, 12
+  index: -1
+shan
+  rotate: false
+  xy: 121, 2
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+zi
+  rotate: false
+  xy: 2, 11
+  size: 117, 128
+  orig: 130, 130
+  offset: 4, 2
+  index: -1

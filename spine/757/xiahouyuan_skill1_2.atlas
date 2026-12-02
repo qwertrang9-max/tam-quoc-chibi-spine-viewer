@@ -1,0 +1,97 @@
+
+xiahouyuan_skill1_2.png
+size: 465,206
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0001_arrow
+  rotate: true
+  xy: 229, 93
+  size: 111, 17
+  orig: 111, 17
+  offset: 0, 0
+  index: -1
+jiangquedaji/baiguangquan
+  rotate: false
+  xy: 274, 111
+  size: 93, 93
+  orig: 93, 93
+  offset: 0, 0
+  index: -1
+jiangquedaji/baozha0001
+  rotate: true
+  xy: 392, 67
+  size: 65, 66
+  orig: 73, 70
+  offset: 4, 2
+  index: -1
+jiangquedaji/baozha0002
+  rotate: true
+  xy: 320, 7
+  size: 73, 70
+  orig: 73, 70
+  offset: 0, 0
+  index: -1
+jiangquedaji/baozha0003
+  rotate: false
+  xy: 392, 134
+  size: 71, 70
+  orig: 73, 70
+  offset: 2, 0
+  index: -1
+jiangquedaji/baozha0004
+  rotate: false
+  xy: 183, 2
+  size: 67, 68
+  orig: 73, 70
+  offset: 3, 2
+  index: -1
+jiangquedaji/baozha0005
+  rotate: true
+  xy: 252, 3
+  size: 67, 66
+  orig: 73, 70
+  offset: 3, 2
+  index: -1
+jiangquedaji/guangbaoguang
+  rotate: true
+  xy: 2, 7
+  size: 197, 179
+  orig: 197, 179
+  offset: 0, 0
+  index: -1
+jiangquedaji/guangdian
+  rotate: false
+  xy: 248, 72
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+jiangquedaji/guangquansan
+  rotate: false
+  xy: 392, 3
+  size: 62, 62
+  orig: 62, 62
+  offset: 0, 0
+  index: -1
+jiangquedaji/jiandao
+  rotate: false
+  xy: 183, 72
+  size: 44, 132
+  orig: 44, 132
+  offset: 0, 0
+  index: -1
+jiangquedaji/jiantou
+  rotate: false
+  xy: 286, 82
+  size: 62, 27
+  orig: 62, 27
+  offset: 0, 0
+  index: -1
+jiangquedaji/jianying0001
+  rotate: true
+  xy: 248, 110
+  size: 94, 24
+  orig: 94, 24
+  offset: 0, 0
+  index: -1

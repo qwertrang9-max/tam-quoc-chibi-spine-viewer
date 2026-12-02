@@ -1,0 +1,69 @@
+
+yuanshu_skill1_2.png
+size: 476,293
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dilie
+  rotate: false
+  xy: 2, 163
+  size: 365, 128
+  orig: 365, 130
+  offset: 0, 0
+  index: -1
+diquan
+  rotate: false
+  xy: 143, 13
+  size: 184, 48
+  orig: 185, 50
+  offset: 0, 1
+  index: -1
+guangzhu
+  rotate: false
+  xy: 384, 4
+  size: 49, 73
+  orig: 50, 73
+  offset: 1, 0
+  index: -1
+yuxi
+  rotate: false
+  xy: 2, 13
+  size: 139, 148
+  orig: 140, 150
+  offset: 1, 2
+  index: -1
+yuxi2
+  rotate: false
+  xy: 288, 64
+  size: 89, 97
+  orig: 94, 100
+  offset: 1, 2
+  index: -1
+zha10001
+  rotate: false
+  xy: 369, 235
+  size: 105, 56
+  orig: 111, 60
+  offset: 2, 2
+  index: -1
+zha10003
+  rotate: true
+  xy: 379, 79
+  size: 154, 84
+  orig: 184, 100
+  offset: 15, 1
+  index: -1
+zha20001
+  rotate: true
+  xy: 329, 2
+  size: 60, 53
+  orig: 61, 55
+  offset: 0, 2
+  index: -1
+zha20003
+  rotate: false
+  xy: 143, 63
+  size: 143, 98
+  orig: 163, 115
+  offset: 0, 17
+  index: -1

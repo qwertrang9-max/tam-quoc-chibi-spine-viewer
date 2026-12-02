@@ -1,0 +1,48 @@
+
+zhangzhao_phyattack_2.png
+size: 618,407
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha0001
+  rotate: true
+  xy: 206, 27
+  size: 149, 201
+  orig: 220, 234
+  offset: 27, 4
+  index: -1
+baozha0003
+  rotate: false
+  xy: 409, 185
+  size: 194, 220
+  orig: 220, 234
+  offset: 19, 1
+  index: -1
+baozha0005
+  rotate: false
+  xy: 2, 178
+  size: 209, 227
+  orig: 220, 234
+  offset: 0, 1
+  index: -1
+baozha0007
+  rotate: false
+  xy: 213, 189
+  size: 185, 216
+  orig: 220, 234
+  offset: 27, 15
+  index: -1
+baozha0009
+  rotate: true
+  xy: 2, 2
+  size: 174, 202
+  orig: 220, 234
+  offset: 29, 15
+  index: -1
+baozha0011
+  rotate: true
+  xy: 409, 48
+  size: 135, 207
+  orig: 220, 234
+  offset: 32, 12
+  index: -1

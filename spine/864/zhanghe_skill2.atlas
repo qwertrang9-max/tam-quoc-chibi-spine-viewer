@@ -1,0 +1,83 @@
+
+zhanghe_skill2.png
+size: 234,504
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jieliqiangji/biaoqiang
+  rotate: true
+  xy: 2, 495
+  size: 7, 189
+  orig: 7, 189
+  offset: 0, 0
+  index: -1
+jieliqiangji/boci0001
+  rotate: true
+  xy: 133, 2
+  size: 104, 94
+  orig: 104, 94
+  offset: 0, 0
+  index: -1
+jieliqiangji/boci0002
+  rotate: true
+  xy: 2, 201
+  size: 84, 144
+  orig: 85, 145
+  offset: 0, 1
+  index: -1
+jieliqiangji/boci0003
+  rotate: true
+  xy: 2, 120
+  size: 79, 139
+  orig: 80, 139
+  offset: 1, 0
+  index: -1
+jieliqiangji/boci0004
+  rotate: true
+  xy: 148, 197
+  size: 88, 84
+  orig: 88, 85
+  offset: 0, 1
+  index: -1
+jieliqiangji/boci0005
+  rotate: false
+  xy: 2, 14
+  size: 129, 104
+  orig: 129, 106
+  offset: 0, 1
+  index: -1
+jieliqiangji/boci0006
+  rotate: true
+  xy: 2, 287
+  size: 107, 159
+  orig: 108, 160
+  offset: 1, 1
+  index: -1
+jieliqiangji/boci0007
+  rotate: true
+  xy: 2, 396
+  size: 97, 172
+  orig: 97, 172
+  offset: 0, 0
+  index: -1
+jieliqiangji/yingzi
+  rotate: true
+  xy: 163, 331
+  size: 63, 68
+  orig: 63, 68
+  offset: 0, 0
+  index: -1
+jieliqiangji/ziqiu
+  rotate: false
+  xy: 193, 472
+  size: 31, 30
+  orig: 31, 30
+  offset: 0, 0
+  index: -1
+jieliqiangji/ziquan
+  rotate: false
+  xy: 143, 108
+  size: 87, 87
+  orig: 87, 87
+  offset: 0, 0
+  index: -1
