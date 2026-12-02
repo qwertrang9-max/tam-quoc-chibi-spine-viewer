@@ -1,0 +1,139 @@
+
+gongsunzan_2_phyattack1_3.png
+size: 697,262
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/baox
+  rotate: false
+  xy: 2, 4
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+ef/dd_4
+  rotate: false
+  xy: 645, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/gc
+  rotate: false
+  xy: 260, 107
+  size: 153, 153
+  orig: 200, 200
+  offset: 24, 24
+  index: -1
+ef/quan7
+  rotate: false
+  xy: 415, 114
+  size: 146, 146
+  orig: 150, 150
+  offset: 2, 2
+  index: -1
+ef/tx_baodian02
+  rotate: true
+  xy: 260, 9
+  size: 45, 74
+  orig: 50, 100
+  offset: 1, 1
+  index: -1
+ef/tx_baodian03
+  rotate: true
+  xy: 260, 56
+  size: 49, 80
+  orig: 50, 100
+  offset: 0, 10
+  index: -1
+ef/tx_baodian04
+  rotate: false
+  xy: 645, 56
+  size: 50, 73
+  orig: 50, 100
+  offset: 0, 23
+  index: -1
+ef/tx_baodian05
+  rotate: true
+  xy: 393, 8
+  size: 48, 67
+  orig: 50, 100
+  offset: 2, 33
+  index: -1
+ef/tx_baodian06
+  rotate: false
+  xy: 492, 55
+  size: 50, 57
+  orig: 50, 100
+  offset: 0, 43
+  index: -1
+ef/tx_baodian07
+  rotate: false
+  xy: 462, 8
+  size: 50, 45
+  orig: 50, 100
+  offset: 0, 55
+  index: -1
+ef/tx_baodian08
+  rotate: true
+  xy: 514, 6
+  size: 47, 38
+  orig: 50, 100
+  offset: 1, 62
+  index: -1
+ef/txsd (1)
+  rotate: true
+  xy: 336, 2
+  size: 29, 32
+  orig: 66, 80
+  offset: 21, 13
+  index: -1
+ef/txsd (2)
+  rotate: false
+  xy: 342, 33
+  size: 49, 72
+  orig: 66, 80
+  offset: 2, 7
+  index: -1
+ef/txsd (3)
+  rotate: true
+  xy: 415, 58
+  size: 54, 75
+  orig: 66, 80
+  offset: 1, 5
+  index: -1
+ef/txsd (4)
+  rotate: false
+  xy: 629, 182
+  size: 62, 78
+  orig: 66, 80
+  offset: 0, 2
+  index: -1
+ef/txsd (5)
+  rotate: true
+  xy: 563, 51
+  size: 63, 80
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/txsd (6)
+  rotate: false
+  xy: 563, 189
+  size: 64, 71
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/txsd (7)
+  rotate: false
+  xy: 563, 116
+  size: 64, 71
+  orig: 66, 80
+  offset: 2, 0
+  index: -1
+ef/txsd (8)
+  rotate: false
+  xy: 629, 131
+  size: 63, 49
+  orig: 66, 80
+  offset: 2, 0
+  index: -1

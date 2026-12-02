@@ -1,0 +1,34 @@
+
+jiangwei_phyattack_01.png
+size: 938,187
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_skill1_canying_0001
+  rotate: false
+  xy: 822, 82
+  size: 114, 103
+  orig: 120, 110
+  offset: 4, 2
+  index: -1
+TX_skill1_daoguang_0001
+  rotate: false
+  xy: 2, 2
+  size: 275, 183
+  orig: 275, 200
+  offset: 0, 11
+  index: -1
+TX_skill1_daoguang_0003
+  rotate: false
+  xy: 279, 15
+  size: 272, 170
+  orig: 275, 200
+  offset: 3, 24
+  index: -1
+TX_skill1_daoguang_0005
+  rotate: false
+  xy: 553, 49
+  size: 267, 136
+  orig: 275, 200
+  offset: 4, 58
+  index: -1

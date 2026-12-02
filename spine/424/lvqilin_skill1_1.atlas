@@ -1,0 +1,69 @@
+
+lvqilin_skill1_1.png
+size: 577,167
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangquan
+  rotate: false
+  xy: 2, 2
+  size: 163, 163
+  orig: 180, 180
+  offset: 8, 8
+  index: -1
+guangxian
+  rotate: true
+  xy: 167, 2
+  size: 29, 164
+  orig: 40, 200
+  offset: 6, 17
+  index: -1
+huo guang0001
+  rotate: false
+  xy: 392, 136
+  size: 172, 29
+  orig: 172, 29
+  offset: 0, 0
+  index: -1
+huo guang0002
+  rotate: false
+  xy: 167, 89
+  size: 224, 35
+  orig: 224, 35
+  offset: 0, 0
+  index: -1
+huo guang0003
+  rotate: false
+  xy: 167, 126
+  size: 223, 39
+  orig: 223, 39
+  offset: 0, 0
+  index: -1
+huo guang0004
+  rotate: false
+  xy: 167, 33
+  size: 172, 54
+  orig: 172, 54
+  offset: 0, 0
+  index: -1
+juguangdian
+  rotate: false
+  xy: 393, 30
+  size: 104, 104
+  orig: 120, 120
+  offset: 8, 8
+  index: -1
+juguangdian02
+  rotate: false
+  xy: 393, 30
+  size: 104, 104
+  orig: 120, 120
+  offset: 8, 8
+  index: -1
+xingxing
+  rotate: false
+  xy: 499, 58
+  size: 76, 76
+  orig: 80, 80
+  offset: 2, 2
+  index: -1

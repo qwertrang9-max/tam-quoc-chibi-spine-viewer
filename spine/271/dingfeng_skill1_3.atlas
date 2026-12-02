@@ -1,0 +1,62 @@
+
+dingfeng_skill1_3.png
+size: 208,527
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bing01
+  rotate: false
+  xy: 96, 379
+  size: 110, 146
+  orig: 113, 146
+  offset: 0, 0
+  index: -1
+bing02
+  rotate: false
+  xy: 2, 340
+  size: 92, 185
+  orig: 100, 187
+  offset: 5, 0
+  index: -1
+bing03
+  rotate: false
+  xy: 96, 259
+  size: 105, 118
+  orig: 113, 120
+  offset: 4, 0
+  index: -1
+bing04
+  rotate: true
+  xy: 77, 160
+  size: 97, 118
+  orig: 113, 120
+  offset: 6, 0
+  index: -1
+bing05
+  rotate: false
+  xy: 73, 64
+  size: 102, 94
+  orig: 113, 106
+  offset: 5, 6
+  index: -1
+fazhen02
+  rotate: false
+  xy: 73, 2
+  size: 122, 60
+  orig: 140, 69
+  offset: 9, 4
+  index: -1
+fazhen03
+  rotate: true
+  xy: 2, 41
+  size: 140, 69
+  orig: 140, 69
+  offset: 0, 0
+  index: -1
+fazhen04
+  rotate: true
+  xy: 2, 183
+  size: 155, 73
+  orig: 160, 74
+  offset: 3, 0
+  index: -1

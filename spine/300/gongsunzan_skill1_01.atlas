@@ -1,0 +1,83 @@
+
+gongsunzan_skill1_01.png
+size: 598,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+001/01
+  rotate: true
+  xy: 339, 145
+  size: 153, 130
+  orig: 200, 135
+  offset: 0, 1
+  index: -1
+001/02
+  rotate: true
+  xy: 2, 102
+  size: 196, 127
+  orig: 200, 135
+  offset: 4, 1
+  index: -1
+001/03
+  rotate: true
+  xy: 131, 115
+  size: 183, 115
+  orig: 200, 135
+  offset: 16, 5
+  index: -1
+001/04
+  rotate: false
+  xy: 151, 12
+  size: 158, 101
+  orig: 200, 135
+  offset: 29, 15
+  index: -1
+001/05
+  rotate: false
+  xy: 2, 8
+  size: 147, 92
+  orig: 200, 135
+  offset: 42, 19
+  index: -1
+001/06
+  rotate: true
+  xy: 248, 142
+  size: 156, 89
+  orig: 200, 135
+  offset: 44, 22
+  index: -1
+001/07
+  rotate: true
+  xy: 471, 149
+  size: 149, 82
+  orig: 200, 135
+  offset: 50, 22
+  index: -1
+001/08
+  rotate: true
+  xy: 383, 10
+  size: 133, 79
+  orig: 200, 135
+  offset: 54, 23
+  index: -1
+001/09
+  rotate: false
+  xy: 464, 64
+  size: 132, 79
+  orig: 200, 135
+  offset: 57, 19
+  index: -1
+001/10
+  rotate: true
+  xy: 311, 2
+  size: 138, 70
+  orig: 200, 135
+  offset: 62, 24
+  index: -1
+001/11
+  rotate: false
+  xy: 464, 2
+  size: 115, 60
+  orig: 200, 135
+  offset: 84, 23
+  index: -1

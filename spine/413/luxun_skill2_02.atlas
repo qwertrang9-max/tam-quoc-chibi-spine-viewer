@@ -1,0 +1,111 @@
+
+luxun_skill2_02.png
+size: 968,459
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_dmfh_00001
+  rotate: false
+  xy: 849, 60
+  size: 115, 136
+  orig: 134, 149
+  offset: 10, 0
+  index: -1
+TX_dmfh_00002
+  rotate: false
+  xy: 602, 317
+  size: 118, 140
+  orig: 134, 149
+  offset: 8, 0
+  index: -1
+TX_dmfh_00003
+  rotate: false
+  xy: 602, 172
+  size: 121, 143
+  orig: 134, 149
+  offset: 6, 0
+  index: -1
+TX_dmfh_00005
+  rotate: false
+  xy: 725, 176
+  size: 122, 139
+  orig: 134, 149
+  offset: 6, 9
+  index: -1
+TX_dmfh_00007
+  rotate: false
+  xy: 849, 198
+  size: 117, 117
+  orig: 134, 149
+  offset: 9, 31
+  index: -1
+TX_gy_0013
+  rotate: true
+  xy: 725, 383
+  size: 74, 76
+  orig: 74, 76
+  offset: 0, 0
+  index: -1
+TX_hy03_00000
+  rotate: false
+  xy: 173, 4
+  size: 169, 144
+  orig: 182, 150
+  offset: 0, 6
+  index: -1
+TX_hy03_00001
+  rotate: false
+  xy: 344, 2
+  size: 168, 150
+  orig: 182, 150
+  offset: 0, 0
+  index: -1
+TX_hy03_00002
+  rotate: false
+  xy: 2, 2
+  size: 169, 146
+  orig: 182, 150
+  offset: 4, 0
+  index: -1
+TX_hy03_00003
+  rotate: false
+  xy: 808, 317
+  size: 149, 140
+  orig: 182, 150
+  offset: 30, 0
+  index: -1
+TX_ph_0013
+  rotate: false
+  xy: 514, 6
+  size: 292, 149
+  orig: 310, 156
+  offset: 2, 6
+  index: -1
+TX_ph_0015
+  rotate: true
+  xy: 2, 150
+  size: 307, 154
+  orig: 310, 156
+  offset: 2, 0
+  index: -1
+TX_ph_0017
+  rotate: true
+  xy: 310, 154
+  size: 303, 154
+  orig: 310, 156
+  offset: 2, 2
+  index: -1
+TX_ph_0019
+  rotate: true
+  xy: 158, 150
+  size: 307, 150
+  orig: 310, 156
+  offset: 3, 4
+  index: -1
+TX_ph_0021
+  rotate: true
+  xy: 466, 157
+  size: 300, 134
+  orig: 310, 156
+  offset: 4, 15
+  index: -1

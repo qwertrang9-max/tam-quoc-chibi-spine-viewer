@@ -1,0 +1,62 @@
+
+dingfeng_skill2_1.png
+size: 653,158
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 520, 2
+  size: 54, 54
+  orig: 60, 60
+  offset: 3, 3
+  index: -1
+guangxian
+  rotate: true
+  xy: 200, 2
+  size: 29, 164
+  orig: 40, 200
+  offset: 6, 19
+  index: -1
+ju0001
+  rotate: false
+  xy: 2, 8
+  size: 196, 148
+  orig: 200, 151
+  offset: 2, 1
+  index: -1
+ju0002
+  rotate: false
+  xy: 200, 33
+  size: 176, 123
+  orig: 200, 151
+  offset: 21, 10
+  index: -1
+ju0003
+  rotate: false
+  xy: 378, 39
+  size: 140, 117
+  orig: 200, 151
+  offset: 38, 16
+  index: -1
+ju0004
+  rotate: false
+  xy: 520, 58
+  size: 69, 98
+  orig: 200, 151
+  offset: 66, 27
+  index: -1
+ju0005
+  rotate: false
+  xy: 591, 88
+  size: 60, 68
+  orig: 200, 151
+  offset: 66, 47
+  index: -1
+xingxing
+  rotate: false
+  xy: 591, 26
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1

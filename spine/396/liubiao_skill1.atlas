@@ -1,0 +1,195 @@
+
+liubiao_skill1.png
+size: 949,191
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+123
+  rotate: false
+  xy: 530, 2
+  size: 41, 82
+  orig: 55, 93
+  offset: 3, 8
+  index: -1
+1_1
+  rotate: true
+  xy: 644, 7
+  size: 77, 75
+  orig: 77, 75
+  offset: 0, 0
+  index: -1
+1_110002
+  rotate: true
+  xy: 929, 61
+  size: 59, 18
+  orig: 113, 103
+  offset: 25, 15
+  index: -1
+1_110004
+  rotate: false
+  xy: 866, 7
+  size: 62, 48
+  orig: 113, 103
+  offset: 22, 7
+  index: -1
+1_110006
+  rotate: true
+  xy: 866, 57
+  size: 62, 60
+  orig: 113, 103
+  offset: 22, 0
+  index: -1
+1_110008
+  rotate: false
+  xy: 861, 121
+  size: 66, 68
+  orig: 113, 103
+  offset: 22, 0
+  index: -1
+1_110010
+  rotate: false
+  xy: 459, 2
+  size: 69, 76
+  orig: 113, 103
+  offset: 22, 0
+  index: -1
+1_110012
+  rotate: false
+  xy: 573, 4
+  size: 69, 80
+  orig: 113, 103
+  offset: 22, 0
+  index: -1
+1_110014
+  rotate: false
+  xy: 790, 103
+  size: 69, 86
+  orig: 113, 103
+  offset: 22, 0
+  index: -1
+1_110016
+  rotate: true
+  xy: 367, 7
+  size: 69, 90
+  orig: 113, 103
+  offset: 22, 0
+  index: -1
+1_110018
+  rotate: true
+  xy: 270, 6
+  size: 69, 95
+  orig: 113, 103
+  offset: 22, 0
+  index: -1
+1_110020
+  rotate: true
+  xy: 168, 5
+  size: 69, 100
+  orig: 113, 103
+  offset: 22, 0
+  index: -1
+1_110022
+  rotate: false
+  xy: 720, 90
+  size: 68, 99
+  orig: 113, 103
+  offset: 22, 4
+  index: -1
+1_110024
+  rotate: false
+  xy: 584, 86
+  size: 68, 103
+  orig: 113, 103
+  offset: 22, 0
+  index: -1
+1_110026
+  rotate: true
+  xy: 63, 5
+  size: 69, 103
+  orig: 113, 103
+  offset: 21, 0
+  index: -1
+1_110028
+  rotate: false
+  xy: 654, 86
+  size: 64, 103
+  orig: 113, 103
+  offset: 24, 0
+  index: -1
+1_110030
+  rotate: false
+  xy: 483, 86
+  size: 99, 103
+  orig: 113, 103
+  offset: 7, 0
+  index: -1
+1_110032
+  rotate: true
+  xy: 396, 80
+  size: 109, 85
+  orig: 113, 103
+  offset: 2, 0
+  index: -1
+1_110034
+  rotate: true
+  xy: 114, 76
+  size: 113, 89
+  orig: 113, 103
+  offset: 0, 0
+  index: -1
+1_110036
+  rotate: true
+  xy: 20, 76
+  size: 113, 92
+  orig: 113, 103
+  offset: 0, 0
+  index: -1
+1_110038
+  rotate: true
+  xy: 205, 77
+  size: 112, 92
+  orig: 113, 103
+  offset: 0, 0
+  index: -1
+1_110040
+  rotate: true
+  xy: 299, 78
+  size: 111, 95
+  orig: 113, 103
+  offset: 0, 0
+  index: -1
+1_110042
+  rotate: false
+  xy: 721, 2
+  size: 90, 86
+  orig: 113, 103
+  offset: 13, 0
+  index: -1
+1_110044
+  rotate: false
+  xy: 813, 17
+  size: 51, 84
+  orig: 113, 103
+  offset: 30, 4
+  index: -1
+1_12
+  rotate: true
+  xy: 929, 122
+  size: 67, 18
+  orig: 80, 29
+  offset: 6, 4
+  index: -1
+1_2
+  rotate: true
+  xy: 2, 7
+  size: 53, 59
+  orig: 76, 67
+  offset: 9, 3
+  index: -1
+1_3
+  rotate: false
+  xy: 2, 62
+  size: 16, 127
+  orig: 52, 162
+  offset: 19, 16
+  index: -1

@@ -1,0 +1,146 @@
+
+guanyu_skill1.png
+size: 440,143
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx1_1
+  rotate: false
+  xy: 300, 19
+  size: 7, 50
+  orig: 12, 59
+  offset: 2, 5
+  index: -1
+fx1_1a
+  rotate: false
+  xy: 309, 48
+  size: 51, 51
+  orig: 51, 51
+  offset: 0, 0
+  index: -1
+fx1_1b
+  rotate: false
+  xy: 91, 15
+  size: 63, 16
+  orig: 63, 16
+  offset: 0, 0
+  index: -1
+fx1_2
+  rotate: true
+  xy: 362, 33
+  size: 25, 24
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+fx1_3
+  rotate: true
+  xy: 300, 3
+  size: 6, 53
+  orig: 6, 53
+  offset: 0, 0
+  index: -1
+fx1_4
+  rotate: true
+  xy: 2, 2
+  size: 19, 47
+  orig: 19, 47
+  offset: 0, 0
+  index: -1
+fx1_50001
+  rotate: false
+  xy: 309, 11
+  size: 47, 35
+  orig: 83, 108
+  offset: 6, 0
+  index: -1
+fx1_50003
+  rotate: true
+  xy: 235, 2
+  size: 61, 63
+  orig: 83, 108
+  offset: 17, 0
+  index: -1
+fx1_50005
+  rotate: false
+  xy: 169, 65
+  size: 77, 76
+  orig: 83, 108
+  offset: 4, 4
+  index: -1
+fx1_50007
+  rotate: false
+  xy: 248, 71
+  size: 59, 70
+  orig: 83, 108
+  offset: 18, 32
+  index: -1
+fx1_50009
+  rotate: false
+  xy: 169, 2
+  size: 64, 61
+  orig: 83, 108
+  offset: 14, 47
+  index: -1
+fx1_6
+  rotate: false
+  xy: 309, 101
+  size: 85, 40
+  orig: 88, 78
+  offset: 1, 19
+  index: -1
+fx1_70001
+  rotate: false
+  xy: 396, 91
+  size: 42, 50
+  orig: 44, 50
+  offset: 1, 0
+  index: -1
+fx1_70002
+  rotate: true
+  xy: 388, 56
+  size: 33, 47
+  orig: 44, 50
+  offset: 1, 0
+  index: -1
+fx1_70003
+  rotate: false
+  xy: 362, 60
+  size: 24, 39
+  orig: 44, 50
+  offset: 2, 0
+  index: -1
+fx1_8
+  rotate: true
+  xy: 358, 9
+  size: 22, 24
+  orig: 28, 28
+  offset: 3, 2
+  index: -1
+fx1_9
+  rotate: false
+  xy: 91, 33
+  size: 76, 77
+  orig: 90, 90
+  offset: 7, 7
+  index: -1
+guangdian02
+  rotate: false
+  xy: 2, 23
+  size: 87, 87
+  orig: 100, 100
+  offset: 7, 6
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 112
+  size: 29, 164
+  orig: 40, 200
+  offset: 7, 18
+  index: -1
+xingxing
+  rotate: false
+  xy: 388, 13
+  size: 41, 41
+  orig: 50, 50
+  offset: 5, 4
+  index: -1

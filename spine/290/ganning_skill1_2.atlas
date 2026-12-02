@@ -1,0 +1,20 @@
+
+ganning_skill1_2.png
+size: 203,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zidanxin01
+  rotate: true
+  xy: 119, 3
+  size: 99, 82
+  orig: 100, 83
+  offset: 0, 0
+  index: -1
+zidanxin02
+  rotate: false
+  xy: 2, 2
+  size: 115, 100
+  orig: 120, 104
+  offset: 2, 2
+  index: -1

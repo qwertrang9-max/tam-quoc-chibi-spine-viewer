@@ -1,0 +1,62 @@
+
+daqiao_skill2_1.png
+size: 771,157
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_2
+  rotate: true
+  xy: 706, 77
+  size: 78, 63
+  orig: 80, 65
+  offset: 0, 1
+  index: -1
+tx_40001
+  rotate: true
+  xy: 706, 2
+  size: 73, 59
+  orig: 155, 160
+  offset: 56, 36
+  index: -1
+tx_40002
+  rotate: false
+  xy: 602, 50
+  size: 102, 105
+  orig: 155, 160
+  offset: 40, 29
+  index: -1
+tx_40003
+  rotate: true
+  xy: 469, 20
+  size: 135, 131
+  orig: 155, 160
+  offset: 14, 19
+  index: -1
+tx_40004
+  rotate: true
+  xy: 318, 4
+  size: 151, 149
+  orig: 155, 160
+  offset: 3, 9
+  index: -1
+tx_40005
+  rotate: true
+  xy: 160, 10
+  size: 145, 156
+  orig: 155, 160
+  offset: 2, 4
+  index: -1
+tx_40006
+  rotate: true
+  xy: 2, 8
+  size: 147, 156
+  orig: 155, 160
+  offset: 0, 4
+  index: -1
+tx_40007
+  rotate: false
+  xy: 469, 3
+  size: 20, 15
+  orig: 155, 160
+  offset: 98, 92
+  index: -1

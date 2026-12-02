@@ -1,0 +1,118 @@
+
+gongsunzan_2_skill1_2.png
+size: 472,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/01
+  rotate: false
+  xy: 2, 29
+  size: 254, 173
+  orig: 256, 179
+  offset: 2, 6
+  index: -1
+ef/dd_4
+  rotate: false
+  xy: 391, 11
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/huoqiu02
+  rotate: true
+  xy: 404, 111
+  size: 44, 66
+  orig: 60, 80
+  offset: 8, 2
+  index: -1
+ef/huoqiu03
+  rotate: true
+  xy: 404, 157
+  size: 45, 66
+  orig: 60, 80
+  offset: 7, 2
+  index: -1
+ef/huoqiu04
+  rotate: true
+  xy: 258, 2
+  size: 47, 67
+  orig: 60, 80
+  offset: 5, 2
+  index: -1
+ef/huoqiu05
+  rotate: false
+  xy: 355, 65
+  size: 45, 67
+  orig: 60, 80
+  offset: 7, 1
+  index: -1
+ef/huoqiu06
+  rotate: false
+  xy: 309, 53
+  size: 44, 72
+  orig: 60, 80
+  offset: 10, 1
+  index: -1
+ef/huoqiu07
+  rotate: false
+  xy: 309, 127
+  size: 42, 75
+  orig: 60, 80
+  offset: 10, 2
+  index: -1
+ef/huoqiu08
+  rotate: false
+  xy: 258, 51
+  size: 49, 74
+  orig: 60, 80
+  offset: 7, 3
+  index: -1
+ef/huoqiu09
+  rotate: false
+  xy: 258, 127
+  size: 49, 75
+  orig: 60, 80
+  offset: 7, 2
+  index: -1
+ef/huoqiu10
+  rotate: false
+  xy: 353, 134
+  size: 49, 68
+  orig: 60, 80
+  offset: 5, 2
+  index: -1
+ef/huoqiu11
+  rotate: true
+  xy: 327, 5
+  size: 46, 62
+  orig: 60, 80
+  offset: 6, 3
+  index: -1
+ef/huoqiu12
+  rotate: true
+  xy: 402, 63
+  size: 46, 64
+  orig: 60, 80
+  offset: 7, 2
+  index: -1
+ef/yan_03
+  rotate: false
+  xy: 120, 12
+  size: 53, 15
+  orig: 64, 32
+  offset: 4, 5
+  index: -1
+ef/yan_04
+  rotate: false
+  xy: 2, 11
+  size: 56, 16
+  orig: 64, 32
+  offset: 3, 5
+  index: -1
+ef/yan_05
+  rotate: false
+  xy: 60, 14
+  size: 58, 13
+  orig: 64, 32
+  offset: 3, 5
+  index: -1

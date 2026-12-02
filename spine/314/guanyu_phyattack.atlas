@@ -1,0 +1,104 @@
+
+guanyu_phyattack.png
+size: 523,534
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha0001
+  rotate: false
+  xy: 363, 245
+  size: 154, 103
+  orig: 220, 169
+  offset: 66, 3
+  index: -1
+baozha0002
+  rotate: false
+  xy: 2, 9
+  size: 146, 131
+  orig: 220, 169
+  offset: 44, 3
+  index: -1
+baozha0003
+  rotate: false
+  xy: 178, 103
+  size: 171, 144
+  orig: 220, 169
+  offset: 18, 3
+  index: -1
+baozha0004
+  rotate: false
+  xy: 2, 142
+  size: 174, 148
+  orig: 220, 169
+  offset: 14, 8
+  index: -1
+baozha0005
+  rotate: false
+  xy: 187, 249
+  size: 174, 156
+  orig: 220, 169
+  offset: 5, 8
+  index: -1
+baozha0006
+  rotate: false
+  xy: 224, 18
+  size: 113, 83
+  orig: 220, 169
+  offset: 61, 21
+  index: -1
+baozha0007
+  rotate: false
+  xy: 339, 21
+  size: 112, 80
+  orig: 220, 169
+  offset: 60, 25
+  index: -1
+baozha0008
+  rotate: true
+  xy: 150, 2
+  size: 99, 72
+  orig: 220, 169
+  offset: 60, 35
+  index: -1
+baozha0009
+  rotate: false
+  xy: 456, 196
+  size: 52, 47
+  orig: 220, 169
+  offset: 94, 43
+  index: -1
+daoguang0001
+  rotate: true
+  xy: 351, 118
+  size: 125, 103
+  orig: 220, 169
+  offset: 64, 61
+  index: -1
+daoguang0002
+  rotate: false
+  xy: 2, 417
+  size: 208, 115
+  orig: 220, 169
+  offset: 7, 24
+  index: -1
+daoguang0003
+  rotate: false
+  xy: 212, 407
+  size: 187, 125
+  orig: 220, 169
+  offset: 6, 8
+  index: -1
+daoguang0005
+  rotate: false
+  xy: 2, 292
+  size: 183, 123
+  orig: 220, 169
+  offset: 9, 10
+  index: -1
+daoguang0007
+  rotate: true
+  xy: 401, 350
+  size: 182, 120
+  orig: 220, 169
+  offset: 9, 11
+  index: -1

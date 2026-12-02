@@ -1,0 +1,69 @@
+
+ganning_skill2_1.png
+size: 545,323
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha00001
+  rotate: false
+  xy: 453, 21
+  size: 81, 132
+  orig: 180, 175
+  offset: 90, 18
+  index: -1
+baozha00002
+  rotate: true
+  xy: 166, 2
+  size: 149, 160
+  orig: 180, 175
+  offset: 24, 9
+  index: -1
+baozha00003
+  rotate: true
+  xy: 273, 156
+  size: 165, 162
+  orig: 180, 175
+  offset: 8, 7
+  index: -1
+baozha00004
+  rotate: true
+  xy: 2, 150
+  size: 171, 161
+  orig: 180, 175
+  offset: 4, 9
+  index: -1
+baozha00005
+  rotate: false
+  xy: 2, 3
+  size: 162, 145
+  orig: 180, 175
+  offset: 6, 15
+  index: -1
+baozha00006
+  rotate: true
+  xy: 328, 10
+  size: 144, 123
+  orig: 180, 175
+  offset: 7, 30
+  index: -1
+baozha00007
+  rotate: true
+  xy: 437, 191
+  size: 130, 101
+  orig: 180, 175
+  offset: 7, 32
+  index: -1
+baozha00008
+  rotate: true
+  xy: 453, 155
+  size: 34, 90
+  orig: 180, 175
+  offset: 10, 43
+  index: -1
+quantou
+  rotate: true
+  xy: 165, 153
+  size: 168, 106
+  orig: 180, 120
+  offset: 4, 6
+  index: -1

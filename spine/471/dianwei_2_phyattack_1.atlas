@@ -1,0 +1,118 @@
+
+dianwei_2_phyattack_1.png
+size: 217,537
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/Glow_ShockWave_004
+  rotate: true
+  xy: 2, 109
+  size: 140, 57
+  orig: 150, 75
+  offset: 5, 11
+  index: -1
+ef/bao (1)
+  rotate: false
+  xy: 90, 2
+  size: 65, 52
+  orig: 170, 128
+  offset: 40, 32
+  index: -1
+ef/bao (2)
+  rotate: false
+  xy: 2, 251
+  size: 104, 110
+  orig: 171, 128
+  offset: 41, 14
+  index: -1
+ef/bao (3)
+  rotate: true
+  xy: 2, 29
+  size: 78, 86
+  orig: 171, 128
+  offset: 42, 24
+  index: -1
+ef/bao (4)
+  rotate: true
+  xy: 61, 187
+  size: 62, 86
+  orig: 170, 128
+  offset: 59, 26
+  index: -1
+ef/bao (5)
+  rotate: false
+  xy: 108, 275
+  size: 56, 86
+  orig: 171, 128
+  offset: 62, 26
+  index: -1
+ef/dd
+  rotate: false
+  xy: 157, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/qq
+  rotate: false
+  xy: 2, 363
+  size: 157, 172
+  orig: 200, 200
+  offset: 29, 14
+  index: -1
+ef/tx_sd101
+  rotate: true
+  xy: 166, 290
+  size: 29, 32
+  orig: 66, 80
+  offset: 21, 13
+  index: -1
+ef/tx_sd102
+  rotate: false
+  xy: 161, 386
+  size: 49, 72
+  orig: 66, 80
+  offset: 2, 7
+  index: -1
+ef/tx_sd103
+  rotate: false
+  xy: 161, 460
+  size: 54, 75
+  orig: 66, 80
+  offset: 1, 5
+  index: -1
+ef/tx_sd104
+  rotate: false
+  xy: 149, 195
+  size: 62, 78
+  orig: 66, 80
+  offset: 0, 2
+  index: -1
+ef/tx_sd105
+  rotate: true
+  xy: 90, 56
+  size: 63, 80
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/tx_sd106
+  rotate: true
+  xy: 61, 121
+  size: 64, 71
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/tx_sd107
+  rotate: true
+  xy: 134, 121
+  size: 64, 71
+  orig: 66, 80
+  offset: 2, 0
+  index: -1
+ef/tx_sd108
+  rotate: true
+  xy: 166, 321
+  size: 63, 49
+  orig: 66, 80
+  offset: 2, 0
+  index: -1

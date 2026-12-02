@@ -1,0 +1,83 @@
+
+dingfeng_phyattack.png
+size: 993,238
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daougang0001
+  rotate: false
+  xy: 732, 127
+  size: 178, 109
+  orig: 200, 125
+  offset: 7, 13
+  index: -1
+daougang0003
+  rotate: false
+  xy: 2, 8
+  size: 184, 111
+  orig: 200, 125
+  offset: 4, 12
+  index: -1
+daougang0005
+  rotate: false
+  xy: 2, 121
+  size: 185, 115
+  orig: 200, 125
+  offset: 5, 7
+  index: -1
+daougang0007
+  rotate: false
+  xy: 370, 117
+  size: 176, 119
+  orig: 200, 125
+  offset: 17, 4
+  index: -1
+daougang0009
+  rotate: false
+  xy: 189, 115
+  size: 179, 121
+  orig: 200, 125
+  offset: 16, 2
+  index: -1
+daougang0011
+  rotate: false
+  xy: 548, 124
+  size: 182, 112
+  orig: 200, 125
+  offset: 14, 2
+  index: -1
+guang0001
+  rotate: false
+  xy: 894, 7
+  size: 97, 118
+  orig: 200, 133
+  offset: 99, 13
+  index: -1
+guang0003
+  rotate: false
+  xy: 188, 3
+  size: 180, 110
+  orig: 200, 133
+  offset: 4, 14
+  index: -1
+guang0005
+  rotate: false
+  xy: 548, 8
+  size: 165, 114
+  orig: 200, 133
+  offset: 7, 1
+  index: -1
+guang0007
+  rotate: false
+  xy: 370, 2
+  size: 162, 113
+  orig: 200, 133
+  offset: 10, 3
+  index: -1
+guang0009
+  rotate: false
+  xy: 732, 16
+  size: 160, 109
+  orig: 200, 133
+  offset: 10, 5
+  index: -1

@@ -1,0 +1,90 @@
+
+daoshi_skill2.png
+size: 187,254
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoshi_skill2_01
+  rotate: false
+  xy: 125, 13
+  size: 56, 56
+  orig: 100, 100
+  offset: 13, 12
+  index: -1
+daoshi_skill2_02
+  rotate: false
+  xy: 66, 2
+  size: 57, 59
+  orig: 100, 100
+  offset: 12, 12
+  index: -1
+daoshi_skill2_03
+  rotate: false
+  xy: 2, 3
+  size: 62, 59
+  orig: 100, 100
+  offset: 11, 11
+  index: -1
+daoshi_skill2_04
+  rotate: true
+  xy: 66, 63
+  size: 61, 56
+  orig: 100, 100
+  offset: 10, 12
+  index: -1
+daoshi_skill2_05
+  rotate: false
+  xy: 69, 190
+  size: 62, 62
+  orig: 100, 100
+  offset: 10, 8
+  index: -1
+daoshi_skill2_06
+  rotate: false
+  xy: 127, 129
+  size: 58, 59
+  orig: 100, 100
+  offset: 10, 11
+  index: -1
+daoshi_skill2_07
+  rotate: false
+  xy: 2, 64
+  size: 62, 60
+  orig: 100, 100
+  offset: 14, 18
+  index: -1
+daoshi_skill2_08
+  rotate: true
+  xy: 68, 126
+  size: 61, 57
+  orig: 100, 100
+  offset: 15, 20
+  index: -1
+daoshi_skill2_09
+  rotate: false
+  xy: 2, 189
+  size: 65, 63
+  orig: 100, 100
+  offset: 16, 20
+  index: -1
+daoshi_skill2_10
+  rotate: false
+  xy: 2, 126
+  size: 64, 61
+  orig: 100, 100
+  offset: 19, 22
+  index: -1
+daoshi_skill2_11
+  rotate: false
+  xy: 133, 203
+  size: 50, 49
+  orig: 100, 100
+  offset: 31, 33
+  index: -1
+daoshi_skill2_12
+  rotate: true
+  xy: 127, 71
+  size: 56, 57
+  orig: 100, 100
+  offset: 32, 25
+  index: -1

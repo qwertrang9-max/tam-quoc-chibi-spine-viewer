@@ -1,0 +1,41 @@
+
+nupao_skill1_1.png
+size: 104,176
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0008_arrow1v
+  rotate: false
+  xy: 59, 5
+  size: 34, 56
+  orig: 34, 56
+  offset: 0, 0
+  index: -1
+guangdian1
+  rotate: false
+  xy: 2, 2
+  size: 55, 55
+  orig: 55, 55
+  offset: 0, 0
+  index: -1
+guangdian1_1
+  rotate: false
+  xy: 48, 119
+  size: 54, 55
+  orig: 54, 55
+  offset: 0, 0
+  index: -1
+guangdian1_2
+  rotate: false
+  xy: 48, 63
+  size: 54, 54
+  orig: 54, 54
+  offset: 0, 0
+  index: -1
+guangxian1
+  rotate: false
+  xy: 2, 59
+  size: 44, 115
+  orig: 44, 115
+  offset: 0, 0
+  index: -1

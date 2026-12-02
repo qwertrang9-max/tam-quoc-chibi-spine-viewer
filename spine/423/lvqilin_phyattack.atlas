@@ -1,0 +1,55 @@
+
+lvqilin_phyattack.png
+size: 826,162
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang0000
+  rotate: true
+  xy: 359, 2
+  size: 158, 122
+  orig: 200, 150
+  offset: 13, 16
+  index: -1
+daoguang0001
+  rotate: true
+  xy: 483, 4
+  size: 156, 111
+  orig: 173, 126
+  offset: 4, 9
+  index: -1
+daoguang0003
+  rotate: true
+  xy: 596, 10
+  size: 150, 79
+  orig: 173, 126
+  offset: 11, 41
+  index: -1
+daoguang0005
+  rotate: false
+  xy: 677, 83
+  size: 147, 77
+  orig: 173, 126
+  offset: 11, 44
+  index: -1
+daoguang0007
+  rotate: false
+  xy: 677, 5
+  size: 144, 76
+  orig: 173, 126
+  offset: 14, 43
+  index: -1
+feichu0001
+  rotate: true
+  xy: 175, 44
+  size: 116, 182
+  orig: 116, 182
+  offset: 0, 0
+  index: -1
+feichu0002
+  rotate: false
+  xy: 2, 10
+  size: 171, 150
+  orig: 171, 150
+  offset: 0, 0
+  index: -1

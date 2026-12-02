@@ -1,0 +1,139 @@
+
+jiaxu_skill1_02.png
+size: 714,413
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_g
+  rotate: false
+  xy: 86, 205
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+at_feixinglizi_0001
+  rotate: false
+  xy: 361, 2
+  size: 90, 109
+  orig: 100, 133
+  offset: 6, 16
+  index: -1
+at_feixinglizi_0003
+  rotate: true
+  xy: 632, 33
+  size: 90, 80
+  orig: 100, 133
+  offset: 6, 22
+  index: -1
+at_feixinglizi_0005
+  rotate: true
+  xy: 544, 33
+  size: 90, 86
+  orig: 100, 133
+  offset: 6, 23
+  index: -1
+at_feixinglizi_0007
+  rotate: false
+  xy: 580, 125
+  size: 90, 88
+  orig: 100, 133
+  offset: 6, 29
+  index: -1
+at_feixinglizi_0009
+  rotate: false
+  xy: 496, 284
+  size: 89, 127
+  orig: 100, 133
+  offset: 6, 0
+  index: -1
+at_feixinglizi_0011
+  rotate: false
+  xy: 178, 3
+  size: 89, 96
+  orig: 100, 133
+  offset: 6, 6
+  index: -1
+at_feixinglizi_0013
+  rotate: false
+  xy: 269, 5
+  size: 90, 94
+  orig: 100, 133
+  offset: 6, 16
+  index: -1
+at_feixinglizi_0015
+  rotate: false
+  xy: 453, 4
+  size: 89, 107
+  orig: 100, 133
+  offset: 7, 13
+  index: -1
+cn_0001
+  rotate: false
+  xy: 226, 261
+  size: 130, 150
+  orig: 150, 165
+  offset: 3, 15
+  index: -1
+cn_0003
+  rotate: true
+  xy: 312, 113
+  size: 146, 142
+  orig: 150, 165
+  offset: 4, 4
+  index: -1
+cn_0005
+  rotate: false
+  xy: 358, 275
+  size: 136, 136
+  orig: 150, 165
+  offset: 14, 10
+  index: -1
+cn_0007
+  rotate: false
+  xy: 456, 140
+  size: 122, 133
+  orig: 150, 165
+  offset: 27, 20
+  index: -1
+cn_0009
+  rotate: false
+  xy: 86, 257
+  size: 138, 154
+  orig: 150, 165
+  offset: 5, 6
+  index: -1
+cn_0011
+  rotate: false
+  xy: 178, 101
+  size: 132, 154
+  orig: 150, 165
+  offset: 3, 11
+  index: -1
+guangquan1_00000
+  rotate: true
+  xy: 587, 215
+  size: 91, 92
+  orig: 100, 99
+  offset: 2, 5
+  index: -1
+sk1_guangxianjizhong_00000
+  rotate: true
+  xy: 2, 9
+  size: 187, 174
+  orig: 200, 183
+  offset: 8, 3
+  index: -1
+sk2_quan_00000
+  rotate: true
+  xy: 587, 308
+  size: 103, 105
+  orig: 110, 110
+  offset: 3, 3
+  index: -1
+skill1_dingguang
+  rotate: false
+  xy: 2, 198
+  size: 82, 213
+  orig: 100, 257
+  offset: 9, 26
+  index: -1

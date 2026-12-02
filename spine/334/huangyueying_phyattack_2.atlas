@@ -1,0 +1,27 @@
+
+huangyueying_phyattack_2.png
+size: 325,121
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+putonggongji/baiguangzhu
+  rotate: true
+  xy: 123, 29
+  size: 90, 137
+  orig: 90, 138
+  offset: 0, 0
+  index: -1
+putonggongji/shangguang
+  rotate: true
+  xy: 262, 12
+  size: 107, 61
+  orig: 159, 79
+  offset: 43, 14
+  index: -1
+putonggongji/xiaohua
+  rotate: false
+  xy: 2, 2
+  size: 119, 117
+  orig: 119, 118
+  offset: 0, 1
+  index: -1

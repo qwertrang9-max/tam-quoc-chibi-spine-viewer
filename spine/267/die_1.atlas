@@ -1,0 +1,90 @@
+
+die_1.png
+size: 464,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/TX_fg_0010
+  rotate: false
+  xy: 2, 124
+  size: 244, 182
+  orig: 265, 192
+  offset: 20, 8
+  index: -1
+images/TX_gx_00000
+  rotate: false
+  xy: 2, 308
+  size: 288, 234
+  orig: 292, 235
+  offset: 2, 1
+  index: -1
+images/TX_gy_00000
+  rotate: true
+  xy: 275, 74
+  size: 99, 98
+  orig: 99, 99
+  offset: 0, 0
+  index: -1
+images/TX_lz_00000
+  rotate: false
+  xy: 2, 6
+  size: 131, 116
+  orig: 133, 116
+  offset: 2, 0
+  index: -1
+images/TX_quan
+  rotate: false
+  xy: 292, 372
+  size: 169, 170
+  orig: 220, 220
+  offset: 25, 25
+  index: -1
+images/TX_xs_00001
+  rotate: false
+  xy: 275, 2
+  size: 73, 70
+  orig: 155, 94
+  offset: 2, 10
+  index: -1
+images/TX_xs_00003
+  rotate: true
+  xy: 375, 167
+  size: 134, 78
+  orig: 155, 94
+  offset: 3, 12
+  index: -1
+images/TX_xs_00005
+  rotate: false
+  xy: 135, 33
+  size: 138, 89
+  orig: 155, 94
+  offset: 17, 4
+  index: -1
+images/TX_xs_00008
+  rotate: true
+  xy: 375, 77
+  size: 88, 87
+  orig: 155, 94
+  offset: 67, 0
+  index: -1
+images/TX_xs_00010
+  rotate: false
+  xy: 350, 6
+  size: 52, 66
+  orig: 155, 94
+  offset: 103, 4
+  index: -1
+images/TX_xt
+  rotate: false
+  xy: 292, 303
+  size: 139, 67
+  orig: 140, 67
+  offset: 0, 0
+  index: -1
+images/TX_yan3
+  rotate: false
+  xy: 248, 175
+  size: 125, 126
+  orig: 128, 128
+  offset: 1, 1
+  index: -1

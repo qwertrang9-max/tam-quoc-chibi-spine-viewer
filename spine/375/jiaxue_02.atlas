@@ -1,0 +1,27 @@
+
+jiaxue_02.png
+size: 274,174
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: false
+  xy: 2, 5
+  size: 135, 66
+  orig: 160, 80
+  offset: 12, 6
+  index: -1
+fazhen02
+  rotate: true
+  xy: 176, 2
+  size: 170, 96
+  orig: 180, 97
+  offset: 4, 0
+  index: -1
+fazhen03
+  rotate: false
+  xy: 2, 73
+  size: 172, 99
+  orig: 180, 100
+  offset: 4, 0
+  index: -1

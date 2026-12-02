@@ -1,0 +1,174 @@
+
+guojia_skill4.png
+size: 513,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yice/10005
+  rotate: false
+  xy: 2, 42
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: -1
+yice/baoguangdian
+  rotate: false
+  xy: 102, 58
+  size: 82, 82
+  orig: 82, 82
+  offset: 0, 0
+  index: -1
+yice/character_guojia-skill4_1
+  rotate: false
+  xy: 264, 64
+  size: 76, 76
+  orig: 76, 76
+  offset: 0, 0
+  index: -1
+yice/character_guojia-skill4_14
+  rotate: false
+  xy: 186, 62
+  size: 76, 78
+  orig: 76, 78
+  offset: 0, 0
+  index: -1
+yice/character_guojia-skill4_21
+  rotate: false
+  xy: 342, 71
+  size: 83, 69
+  orig: 83, 69
+  offset: 0, 0
+  index: -1
+yice/character_guojia-skill4_25
+  rotate: false
+  xy: 427, 76
+  size: 84, 64
+  orig: 84, 64
+  offset: 0, 0
+  index: -1
+yice/character_guojia-skill4_7
+  rotate: true
+  xy: 351, 2
+  size: 67, 81
+  orig: 67, 81
+  offset: 0, 0
+  index: -1
+yice/huijuquan
+  rotate: true
+  xy: 434, 12
+  size: 62, 61
+  orig: 62, 61
+  offset: 0, 0
+  index: -1
+yice/juguang
+  rotate: false
+  xy: 108, 3
+  size: 76, 41
+  orig: 76, 41
+  offset: 0, 0
+  index: -1
+yice/juguangtiao
+  rotate: true
+  xy: 102, 46
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+yice/kuansanquan
+  rotate: true
+  xy: 186, 8
+  size: 52, 50
+  orig: 52, 50
+  offset: 0, 0
+  index: -1
+yice/suipian/1
+  rotate: true
+  xy: 287, 32
+  size: 30, 19
+  orig: 31, 21
+  offset: 1, 1
+  index: -1
+yice/suipian/10
+  rotate: true
+  xy: 308, 36
+  size: 26, 20
+  orig: 27, 20
+  offset: 0, 0
+  index: -1
+yice/suipian/11
+  rotate: true
+  xy: 271, 3
+  size: 26, 22
+  orig: 27, 23
+  offset: 0, 1
+  index: -1
+yice/suipian/12
+  rotate: false
+  xy: 53, 12
+  size: 27, 28
+  orig: 28, 29
+  offset: 1, 1
+  index: -1
+yice/suipian/13
+  rotate: true
+  xy: 238, 30
+  size: 30, 23
+  orig: 30, 24
+  offset: 0, 1
+  index: -1
+yice/suipian/2
+  rotate: false
+  xy: 317, 14
+  size: 20, 20
+  orig: 21, 20
+  offset: 1, 0
+  index: -1
+yice/suipian/3
+  rotate: false
+  xy: 2, 9
+  size: 26, 31
+  orig: 28, 32
+  offset: 1, 0
+  index: -1
+yice/suipian/4
+  rotate: true
+  xy: 30, 2
+  size: 38, 21
+  orig: 39, 23
+  offset: 0, 1
+  index: -1
+yice/suipian/5
+  rotate: false
+  xy: 238, 7
+  size: 31, 21
+  orig: 32, 22
+  offset: 0, 0
+  index: -1
+yice/suipian/6
+  rotate: true
+  xy: 295, 4
+  size: 26, 20
+  orig: 27, 21
+  offset: 0, 1
+  index: -1
+yice/suipian/7
+  rotate: true
+  xy: 82, 9
+  size: 31, 24
+  orig: 31, 24
+  offset: 0, 0
+  index: -1
+yice/suipian/8
+  rotate: true
+  xy: 263, 31
+  size: 29, 22
+  orig: 30, 24
+  offset: 1, 1
+  index: -1
+yice/suipian/9
+  rotate: true
+  xy: 330, 42
+  size: 20, 19
+  orig: 22, 21
+  offset: 1, 1
+  index: -1

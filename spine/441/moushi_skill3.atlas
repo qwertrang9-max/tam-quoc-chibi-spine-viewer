@@ -1,0 +1,48 @@
+
+moushi_skill3.png
+size: 410,154
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangzi0001
+  rotate: false
+  xy: 2, 2
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+shuaxiao0001
+  rotate: true
+  xy: 279, 32
+  size: 120, 54
+  orig: 120, 60
+  offset: 0, 2
+  index: -1
+shuaxiao0002
+  rotate: true
+  xy: 335, 54
+  size: 98, 51
+  orig: 120, 60
+  offset: 22, 6
+  index: -1
+shuaxiao0003
+  rotate: false
+  xy: 335, 8
+  size: 73, 44
+  orig: 120, 60
+  offset: 47, 10
+  index: -1
+shuaxiao0004
+  rotate: false
+  xy: 279, 23
+  size: 27, 7
+  orig: 120, 60
+  offset: 93, 29
+  index: -1
+zi
+  rotate: false
+  xy: 154, 30
+  size: 123, 122
+  orig: 130, 130
+  offset: 3, 3
+  index: -1

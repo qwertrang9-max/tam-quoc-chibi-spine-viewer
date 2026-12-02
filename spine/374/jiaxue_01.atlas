@@ -1,0 +1,27 @@
+
+jiaxue_01.png
+size: 366,163
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangzhu
+  rotate: true
+  xy: 2, 14
+  size: 147, 314
+  orig: 160, 320
+  offset: 6, 6
+  index: -1
+guangzhu02
+  rotate: true
+  xy: 2, 2
+  size: 10, 350
+  orig: 30, 400
+  offset: 10, 27
+  index: -1
+xingxing
+  rotate: false
+  xy: 318, 110
+  size: 46, 51
+  orig: 50, 56
+  offset: 2, 2
+  index: -1

@@ -1,0 +1,62 @@
+
+lvqilin_skill3.png
+size: 768,172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao2_1
+  rotate: false
+  xy: 671, 83
+  size: 95, 87
+  orig: 200, 167
+  offset: 52, 40
+  index: -1
+bao2_2
+  rotate: false
+  xy: 404, 40
+  size: 150, 130
+  orig: 200, 167
+  offset: 25, 17
+  index: -1
+bao2_3
+  rotate: false
+  xy: 204, 6
+  size: 198, 164
+  orig: 200, 167
+  offset: 0, 1
+  index: -1
+bao2_4
+  rotate: false
+  xy: 2, 3
+  size: 200, 167
+  orig: 200, 167
+  offset: 0, 0
+  index: -1
+guangdian
+  rotate: false
+  xy: 571, 2
+  size: 53, 53
+  orig: 60, 60
+  offset: 4, 3
+  index: -1
+guangquan
+  rotate: false
+  xy: 556, 57
+  size: 113, 113
+  orig: 120, 120
+  offset: 3, 4
+  index: -1
+guangxian
+  rotate: true
+  xy: 404, 11
+  size: 27, 165
+  orig: 40, 200
+  offset: 7, 15
+  index: -1
+xingxing
+  rotate: false
+  xy: 671, 8
+  size: 73, 73
+  orig: 80, 80
+  offset: 4, 3
+  index: -1

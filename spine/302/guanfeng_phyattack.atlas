@@ -1,0 +1,41 @@
+
+guanfeng_phyattack.png
+size: 821,258
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang0001
+  rotate: true
+  xy: 685, 34
+  size: 222, 134
+  orig: 260, 184
+  offset: 27, 26
+  index: -1
+daoguang0003
+  rotate: true
+  xy: 358, 9
+  size: 247, 167
+  orig: 260, 184
+  offset: 5, 7
+  index: -1
+daoguang0005
+  rotate: true
+  xy: 182, 7
+  size: 249, 174
+  orig: 260, 184
+  offset: 4, 5
+  index: -1
+daoguang0007
+  rotate: true
+  xy: 2, 2
+  size: 254, 178
+  orig: 260, 184
+  offset: 1, 4
+  index: -1
+daoguang0009
+  rotate: true
+  xy: 527, 20
+  size: 236, 156
+  orig: 260, 184
+  offset: 4, 8
+  index: -1

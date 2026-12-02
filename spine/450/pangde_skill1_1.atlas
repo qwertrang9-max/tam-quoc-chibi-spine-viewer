@@ -1,0 +1,69 @@
+
+pangde_skill1_1.png
+size: 976,146
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jitiyanhu/baozha0001
+  rotate: true
+  xy: 560, 14
+  size: 130, 129
+  orig: 146, 139
+  offset: 8, 5
+  index: -1
+jitiyanhu/baozha0002
+  rotate: false
+  xy: 2, 5
+  size: 146, 139
+  orig: 146, 139
+  offset: 0, 0
+  index: -1
+jitiyanhu/baozha0003
+  rotate: true
+  xy: 150, 2
+  size: 142, 139
+  orig: 146, 139
+  offset: 4, 0
+  index: -1
+jitiyanhu/baozha0004
+  rotate: false
+  xy: 291, 9
+  size: 134, 135
+  orig: 146, 139
+  offset: 6, 4
+  index: -1
+jitiyanhu/baozha0005
+  rotate: true
+  xy: 427, 11
+  size: 133, 131
+  orig: 146, 139
+  offset: 6, 4
+  index: -1
+jitiyanhu/guangdian
+  rotate: false
+  xy: 927, 28
+  size: 47, 47
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+jitiyanhu/guangquan
+  rotate: false
+  xy: 691, 15
+  size: 129, 129
+  orig: 129, 129
+  offset: 0, 0
+  index: -1
+jitiyanhu/guangquansan
+  rotate: true
+  xy: 927, 77
+  size: 67, 38
+  orig: 67, 38
+  offset: 0, 0
+  index: -1
+jitiyanhu/xuanzhuan
+  rotate: true
+  xy: 822, 9
+  size: 135, 103
+  orig: 193, 193
+  offset: 39, 77
+  index: -1

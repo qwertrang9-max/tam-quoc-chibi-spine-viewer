@@ -1,0 +1,83 @@
+
+huangyueying_2_skill1_2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bagua4
+  rotate: false
+  xy: 2, 174
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ef/dd_4
+  rotate: false
+  xy: 204, 188
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/xz_01
+  rotate: false
+  xy: 2, 2
+  size: 38, 41
+  orig: 100, 100
+  offset: 10, 26
+  index: -1
+ef/xz_02
+  rotate: false
+  xy: 204, 240
+  size: 68, 47
+  orig: 100, 100
+  offset: 9, 20
+  index: -1
+ef/xz_03
+  rotate: false
+  xy: 2, 127
+  size: 79, 45
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_04
+  rotate: false
+  xy: 204, 330
+  size: 80, 44
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_06
+  rotate: true
+  xy: 2, 45
+  size: 80, 42
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_08
+  rotate: false
+  xy: 204, 289
+  size: 80, 39
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_10
+  rotate: false
+  xy: 286, 335
+  size: 80, 39
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_12
+  rotate: false
+  xy: 83, 132
+  size: 80, 40
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_14
+  rotate: false
+  xy: 46, 100
+  size: 22, 25
+  orig: 100, 100
+  offset: 68, 25
+  index: -1

@@ -1,0 +1,174 @@
+
+jiaxu_skill2_02.png
+size: 235,506
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0025_w_tou
+  rotate: true
+  xy: 222, 429
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+_0026_w_ding1
+  rotate: true
+  xy: 229, 400
+  size: 5, 4
+  orig: 5, 4
+  offset: 0, 0
+  index: -1
+_0027_w_ding2
+  rotate: false
+  xy: 222, 402
+  size: 5, 5
+  orig: 5, 5
+  offset: 0, 0
+  index: -1
+_0028_w_ding3
+  rotate: true
+  xy: 222, 409
+  size: 3, 6
+  orig: 3, 6
+  offset: 0, 0
+  index: -1
+_0029_w_ding4
+  rotate: false
+  xy: 222, 395
+  size: 5, 5
+  orig: 5, 5
+  offset: 0, 0
+  index: -1
+_0030_w_zuoshou
+  rotate: false
+  xy: 229, 387
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+_0031_w_zuotui
+  rotate: false
+  xy: 229, 393
+  size: 4, 5
+  orig: 4, 5
+  offset: 0, 0
+  index: -1
+_0032_w_youtui
+  rotate: true
+  xy: 222, 389
+  size: 4, 5
+  orig: 4, 5
+  offset: 0, 0
+  index: -1
+_0033_w_zuotui
+  rotate: false
+  xy: 222, 421
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1
+_0034_w_youshou
+  rotate: true
+  xy: 230, 407
+  size: 5, 3
+  orig: 5, 3
+  offset: 0, 0
+  index: -1
+_0035_w_shengzi
+  rotate: true
+  xy: 222, 414
+  size: 5, 7
+  orig: 5, 7
+  offset: 0, 0
+  index: -1
+at_feixinglizi_0001
+  rotate: true
+  xy: 146, 381
+  size: 61, 74
+  orig: 67, 89
+  offset: 4, 10
+  index: -1
+at_feixinglizi_0003
+  rotate: true
+  xy: 133, 10
+  size: 61, 55
+  orig: 67, 89
+  offset: 4, 14
+  index: -1
+at_feixinglizi_0005
+  rotate: false
+  xy: 146, 133
+  size: 61, 58
+  orig: 67, 89
+  offset: 4, 15
+  index: -1
+at_feixinglizi_0007
+  rotate: false
+  xy: 133, 73
+  size: 61, 58
+  orig: 67, 89
+  offset: 4, 20
+  index: -1
+at_feixinglizi_0009
+  rotate: true
+  xy: 146, 444
+  size: 60, 85
+  orig: 67, 89
+  offset: 4, 0
+  index: -1
+at_feixinglizi_0011
+  rotate: true
+  xy: 146, 256
+  size: 60, 65
+  orig: 67, 89
+  offset: 4, 4
+  index: -1
+at_feixinglizi_0013
+  rotate: true
+  xy: 146, 193
+  size: 61, 63
+  orig: 67, 89
+  offset: 4, 10
+  index: -1
+at_feixinglizi_0015
+  rotate: true
+  xy: 146, 318
+  size: 61, 73
+  orig: 67, 89
+  offset: 4, 8
+  index: -1
+sk2_tuowei_00000
+  rotate: false
+  xy: 2, 413
+  size: 142, 91
+  orig: 154, 91
+  offset: 7, 0
+  index: -1
+sk2_tuowei_00003
+  rotate: false
+  xy: 2, 320
+  size: 142, 91
+  orig: 154, 91
+  offset: 7, 0
+  index: -1
+sk2_tuowei_00007
+  rotate: false
+  xy: 2, 227
+  size: 142, 91
+  orig: 154, 91
+  offset: 7, 0
+  index: -1
+sk2_tuowei_00010
+  rotate: false
+  xy: 2, 134
+  size: 142, 91
+  orig: 154, 91
+  offset: 7, 0
+  index: -1
+sk2_xuanzhuan_00000
+  rotate: false
+  xy: 2, 2
+  size: 129, 130
+  orig: 140, 140
+  offset: 6, 6
+  index: -1

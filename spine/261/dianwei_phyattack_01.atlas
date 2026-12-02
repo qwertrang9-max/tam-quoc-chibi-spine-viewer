@@ -1,0 +1,125 @@
+
+dianwei_phyattack_01.png
+size: 947,348
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_S1_lizi_0061
+  rotate: false
+  xy: 732, 17
+  size: 50, 64
+  orig: 89, 126
+  offset: 0, 24
+  index: -1
+TX_S1_lizi_0062
+  rotate: true
+  xy: 839, 16
+  size: 74, 100
+  orig: 89, 126
+  offset: 0, 10
+  index: -1
+TX_S1_lizi_0063
+  rotate: false
+  xy: 759, 83
+  size: 78, 123
+  orig: 89, 126
+  offset: 10, 1
+  index: -1
+TX_S1_lizi_0064
+  rotate: false
+  xy: 871, 220
+  size: 74, 126
+  orig: 89, 126
+  offset: 15, 0
+  index: -1
+TX_S1_lizi_0065
+  rotate: false
+  xy: 871, 92
+  size: 73, 126
+  orig: 89, 126
+  offset: 16, 0
+  index: -1
+at_daoguang_001
+  rotate: true
+  xy: 2, 141
+  size: 205, 142
+  orig: 210, 146
+  offset: 3, 2
+  index: -1
+at_daoguang_002
+  rotate: true
+  xy: 146, 142
+  size: 204, 142
+  orig: 210, 146
+  offset: 4, 2
+  index: -1
+at_daoguang_003
+  rotate: true
+  xy: 290, 143
+  size: 203, 142
+  orig: 210, 146
+  offset: 5, 2
+  index: -1
+at_daoguang_004
+  rotate: true
+  xy: 434, 144
+  size: 202, 141
+  orig: 210, 146
+  offset: 6, 3
+  index: -1
+at_daoguang_005
+  rotate: false
+  xy: 256, 2
+  size: 202, 138
+  orig: 210, 146
+  offset: 6, 4
+  index: -1
+shanguang2
+  rotate: false
+  xy: 577, 203
+  size: 143, 143
+  orig: 150, 143
+  offset: 2, 0
+  index: -1
+sj_00000
+  rotate: true
+  xy: 609, 38
+  size: 120, 121
+  orig: 150, 138
+  offset: 15, 8
+  index: -1
+sj_00001
+  rotate: false
+  xy: 135, 13
+  size: 119, 126
+  orig: 150, 138
+  offset: 15, 5
+  index: -1
+sj_00002
+  rotate: false
+  xy: 2, 2
+  size: 131, 137
+  orig: 150, 138
+  offset: 9, 0
+  index: -1
+sj_00003
+  rotate: false
+  xy: 460, 4
+  size: 147, 138
+  orig: 150, 138
+  offset: 0, 0
+  index: -1
+sj_00004
+  rotate: false
+  xy: 722, 208
+  size: 147, 138
+  orig: 150, 138
+  offset: 3, 0
+  index: -1
+xian_00000
+  rotate: false
+  xy: 577, 160
+  size: 180, 41
+  orig: 180, 57
+  offset: 0, 8
+  index: -1

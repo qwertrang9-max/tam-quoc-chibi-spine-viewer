@@ -1,0 +1,48 @@
+
+huangzhong_skill2_2.png
+size: 614,125
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huoliejian/huojiangda0001
+  rotate: false
+  xy: 409, 4
+  size: 195, 62
+  orig: 233, 84
+  offset: 1, 12
+  index: -1
+huoliejian/huojiangda0002
+  rotate: false
+  xy: 409, 68
+  size: 203, 55
+  orig: 233, 84
+  offset: 1, 16
+  index: -1
+huoliejian/huojiangda0003
+  rotate: false
+  xy: 207, 7
+  size: 200, 52
+  orig: 233, 84
+  offset: 1, 18
+  index: -1
+huoliejian/huojiangda0004
+  rotate: false
+  xy: 2, 2
+  size: 203, 57
+  orig: 233, 84
+  offset: 1, 15
+  index: -1
+huoliejian/huojiangda0005
+  rotate: false
+  xy: 207, 61
+  size: 200, 62
+  orig: 233, 84
+  offset: 1, 12
+  index: -1
+huoliejian/huojiangda0006
+  rotate: false
+  xy: 2, 61
+  size: 203, 62
+  orig: 233, 84
+  offset: 1, 12
+  index: -1

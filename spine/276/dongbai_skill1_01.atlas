@@ -1,0 +1,167 @@
+
+dongbai_skill1_01.png
+size: 1007,287
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect2_1_00000
+  rotate: true
+  xy: 837, 83
+  size: 75, 40
+  orig: 150, 100
+  offset: 57, 52
+  index: -1
+effect2_1_00001
+  rotate: false
+  xy: 892, 208
+  size: 113, 77
+  orig: 150, 100
+  offset: 27, 23
+  index: -1
+effect2_1_00002
+  rotate: false
+  xy: 866, 13
+  size: 59, 68
+  orig: 150, 100
+  offset: 33, 27
+  index: -1
+effect2_1_00003
+  rotate: false
+  xy: 684, 90
+  size: 71, 68
+  orig: 150, 100
+  offset: 13, 20
+  index: -1
+effect2_1_00004
+  rotate: false
+  xy: 892, 154
+  size: 90, 52
+  orig: 150, 100
+  offset: 13, 16
+  index: -1
+effect2_1_00005
+  rotate: true
+  xy: 684, 2
+  size: 86, 48
+  orig: 150, 100
+  offset: 16, 15
+  index: -1
+sk1_SG
+  rotate: false
+  xy: 2, 10
+  size: 74, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+sk1_baozha_00000
+  rotate: false
+  xy: 424, 16
+  size: 121, 136
+  orig: 141, 168
+  offset: 14, 16
+  index: -1
+sk1_baozha_00001
+  rotate: false
+  xy: 294, 2
+  size: 128, 150
+  orig: 141, 168
+  offset: 10, 10
+  index: -1
+sk1_baozha_00002
+  rotate: false
+  xy: 547, 26
+  size: 135, 154
+  orig: 141, 168
+  offset: 5, 8
+  index: -1
+sk1_baozha_00003
+  rotate: true
+  xy: 135, 22
+  size: 140, 157
+  orig: 141, 168
+  offset: 0, 5
+  index: -1
+sk1_hongguang
+  rotate: false
+  xy: 954, 102
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+sk1_hyan_00000
+  rotate: true
+  xy: 734, 18
+  size: 70, 58
+  orig: 121, 72
+  offset: 33, 3
+  index: -1
+sk1_hyan_00001
+  rotate: false
+  xy: 757, 98
+  size: 78, 60
+  orig: 121, 72
+  offset: 23, 3
+  index: -1
+sk1_hyan_00002
+  rotate: false
+  xy: 879, 89
+  size: 73, 63
+  orig: 121, 72
+  offset: 19, 3
+  index: -1
+sk1_hyan_00003
+  rotate: false
+  xy: 794, 15
+  size: 70, 66
+  orig: 121, 72
+  offset: 14, 3
+  index: -1
+sk1_hyan_00004
+  rotate: false
+  xy: 927, 19
+  size: 66, 68
+  orig: 121, 72
+  offset: 13, 3
+  index: -1
+sk1_hyan_00005
+  rotate: true
+  xy: 78, 36
+  size: 49, 55
+  orig: 121, 72
+  offset: 10, 6
+  index: -1
+sk1_sd_00000
+  rotate: true
+  xy: 526, 182
+  size: 103, 197
+  orig: 139, 205
+  offset: 22, 8
+  index: -1
+sk1_sd_00002
+  rotate: true
+  xy: 135, 164
+  size: 121, 205
+  orig: 139, 205
+  offset: 12, 0
+  index: -1
+sk1_sd_00004
+  rotate: true
+  xy: 725, 160
+  size: 125, 165
+  orig: 139, 205
+  offset: 10, 4
+  index: -1
+sk1_sd_00006
+  rotate: true
+  xy: 342, 154
+  size: 131, 182
+  orig: 139, 205
+  offset: 7, 4
+  index: -1
+sk1_sd_00008
+  rotate: false
+  xy: 2, 87
+  size: 131, 198
+  orig: 139, 205
+  offset: 3, 3
+  index: -1

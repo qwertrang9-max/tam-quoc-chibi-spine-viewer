@@ -1,0 +1,55 @@
+
+huatuo_skill1_2.png
+size: 217,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qingnangjing/1
+  rotate: true
+  xy: 131, 6
+  size: 18, 30
+  orig: 18, 30
+  offset: 0, 0
+  index: -1
+qingnangjing/2
+  rotate: false
+  xy: 185, 36
+  size: 21, 40
+  orig: 21, 40
+  offset: 0, 0
+  index: -1
+qingnangjing/3
+  rotate: false
+  xy: 185, 10
+  size: 30, 24
+  orig: 30, 24
+  offset: 0, 0
+  index: -1
+qingnangjing/baoguangdian
+  rotate: false
+  xy: 68, 15
+  size: 61, 61
+  orig: 61, 61
+  offset: 0, 0
+  index: -1
+qingnangjing/baoza/yanwu
+  rotate: false
+  xy: 2, 12
+  size: 64, 64
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+qingnangjing/kuansanquan
+  rotate: false
+  xy: 131, 26
+  size: 52, 50
+  orig: 52, 50
+  offset: 0, 0
+  index: -1
+qingnangjing/xiaoguo/guangban
+  rotate: false
+  xy: 2, 2
+  size: 17, 8
+  orig: 18, 8
+  offset: 1, 0
+  index: -1

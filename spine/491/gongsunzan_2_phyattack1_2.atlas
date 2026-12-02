@@ -1,0 +1,62 @@
+
+gongsunzan_2_phyattack1_2.png
+size: 197,159
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/_0065_weapon2
+  rotate: true
+  xy: 2, 39
+  size: 118, 36
+  orig: 129, 37
+  offset: 11, 0
+  index: -1
+ef/tx_baodian02
+  rotate: false
+  xy: 91, 83
+  size: 45, 74
+  orig: 50, 100
+  offset: 1, 1
+  index: -1
+ef/tx_baodian03
+  rotate: false
+  xy: 40, 77
+  size: 49, 80
+  orig: 50, 100
+  offset: 0, 10
+  index: -1
+ef/tx_baodian04
+  rotate: false
+  xy: 40, 2
+  size: 50, 73
+  orig: 50, 100
+  offset: 0, 23
+  index: -1
+ef/tx_baodian05
+  rotate: false
+  xy: 92, 14
+  size: 48, 67
+  orig: 50, 100
+  offset: 2, 33
+  index: -1
+ef/tx_baodian06
+  rotate: true
+  xy: 138, 107
+  size: 50, 57
+  orig: 50, 100
+  offset: 0, 43
+  index: -1
+ef/tx_baodian07
+  rotate: false
+  xy: 142, 60
+  size: 50, 45
+  orig: 50, 100
+  offset: 0, 55
+  index: -1
+ef/tx_baodian08
+  rotate: false
+  xy: 142, 20
+  size: 47, 38
+  orig: 50, 100
+  offset: 1, 62
+  index: -1

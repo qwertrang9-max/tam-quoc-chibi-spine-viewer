@@ -1,0 +1,55 @@
+
+huangyueying_2_phyattack_2.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_4
+  rotate: false
+  xy: 88, 79
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/hqq_01
+  rotate: false
+  xy: 2, 211
+  size: 133, 43
+  orig: 150, 113
+  offset: 9, 37
+  index: -1
+ef/hqq_02
+  rotate: true
+  xy: 2, 2
+  size: 127, 41
+  orig: 150, 112
+  offset: 13, 36
+  index: -1
+ef/hqq_03
+  rotate: false
+  xy: 2, 171
+  size: 132, 38
+  orig: 150, 113
+  offset: 11, 39
+  index: -1
+ef/hqq_04
+  rotate: false
+  xy: 2, 131
+  size: 132, 38
+  orig: 150, 113
+  offset: 11, 40
+  index: -1
+ef/hqq_05
+  rotate: false
+  xy: 88, 39
+  size: 129, 38
+  orig: 150, 112
+  offset: 13, 40
+  index: -1
+ef/hqq_06
+  rotate: true
+  xy: 45, 6
+  size: 123, 41
+  orig: 150, 113
+  offset: 13, 39
+  index: -1

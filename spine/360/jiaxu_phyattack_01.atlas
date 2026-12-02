@@ -1,0 +1,62 @@
+
+jiaxu_phyattack_01.png
+size: 342,552
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_g
+  rotate: true
+  xy: 204, 2
+  size: 99, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+at_qishou_0015
+  rotate: false
+  xy: 204, 103
+  size: 127, 143
+  orig: 150, 178
+  offset: 16, 18
+  index: -1
+at_qishou_0016
+  rotate: true
+  xy: 184, 248
+  size: 135, 156
+  orig: 150, 178
+  offset: 11, 12
+  index: -1
+at_qishou_0017
+  rotate: false
+  xy: 2, 14
+  size: 142, 163
+  orig: 150, 178
+  offset: 6, 8
+  index: -1
+at_qishou_0018
+  rotate: false
+  xy: 184, 385
+  size: 148, 165
+  orig: 150, 178
+  offset: 0, 6
+  index: -1
+at_quan_00000
+  rotate: false
+  xy: 146, 14
+  size: 56, 163
+  orig: 61, 163
+  offset: 2, 0
+  index: -1
+guangquan1_00000
+  rotate: false
+  xy: 2, 368
+  size: 180, 182
+  orig: 200, 197
+  offset: 5, 11
+  index: -1
+sk1_guangxianjizhong_00000
+  rotate: true
+  xy: 2, 179
+  size: 187, 174
+  orig: 200, 183
+  offset: 8, 3
+  index: -1

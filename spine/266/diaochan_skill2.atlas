@@ -1,0 +1,69 @@
+
+diaochan_skill2.png
+size: 302,309
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1/00
+  rotate: false
+  xy: 2, 179
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+skill1/08
+  rotate: true
+  xy: 2, 2
+  size: 62, 71
+  orig: 128, 128
+  offset: 33, 33
+  index: -1
+skill1/09
+  rotate: false
+  xy: 228, 228
+  size: 72, 79
+  orig: 128, 128
+  offset: 27, 29
+  index: -1
+skill1/10
+  rotate: false
+  xy: 222, 129
+  size: 78, 85
+  orig: 128, 128
+  offset: 24, 23
+  index: -1
+skill1/11
+  rotate: true
+  xy: 132, 216
+  size: 91, 94
+  orig: 128, 128
+  offset: 17, 17
+  index: -1
+skill1/12
+  rotate: false
+  xy: 116, 74
+  size: 104, 103
+  orig: 128, 128
+  offset: 10, 11
+  index: -1
+skill1/13
+  rotate: false
+  xy: 2, 66
+  size: 112, 111
+  orig: 128, 128
+  offset: 6, 7
+  index: -1
+skill1/14
+  rotate: false
+  xy: 116, 2
+  size: 72, 70
+  orig: 128, 128
+  offset: 27, 28
+  index: -1
+skill1/15
+  rotate: false
+  xy: 190, 2
+  size: 70, 70
+  orig: 128, 128
+  offset: 29, 28
+  index: -1

@@ -1,0 +1,97 @@
+
+lianyaoshi_skill1_1.png
+size: 440,279
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SK1_bao
+  rotate: false
+  xy: 201, 60
+  size: 94, 91
+  orig: 100, 100
+  offset: 3, 5
+  index: -1
+SK1_bao2
+  rotate: false
+  xy: 366, 48
+  size: 60, 50
+  orig: 60, 50
+  offset: 0, 0
+  index: -1
+SK1_fazhang1
+  rotate: true
+  xy: 2, 3
+  size: 114, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+SK1_fazhang2
+  rotate: false
+  xy: 297, 71
+  size: 67, 80
+  orig: 70, 80
+  offset: 0, 0
+  index: -1
+SK1_guang
+  rotate: true
+  xy: 162, 153
+  size: 124, 190
+  orig: 125, 200
+  offset: 0, 9
+  index: -1
+SK1_linghun0001
+  rotate: false
+  xy: 162, 121
+  size: 24, 30
+  orig: 29, 32
+  offset: 1, 0
+  index: -1
+SK1_linghun0002
+  rotate: false
+  xy: 353, 2
+  size: 29, 44
+  orig: 40, 55
+  offset: 5, 9
+  index: -1
+SK1_linghun0003
+  rotate: true
+  xy: 201, 22
+  size: 36, 81
+  orig: 43, 82
+  offset: 2, 1
+  index: -1
+SK1_linghun0004
+  rotate: false
+  xy: 124, 16
+  size: 75, 101
+  orig: 77, 102
+  offset: 1, 0
+  index: -1
+SK1_linghun0005
+  rotate: false
+  xy: 354, 175
+  size: 75, 102
+  orig: 78, 106
+  offset: 1, 4
+  index: -1
+SK1_linghun0006
+  rotate: true
+  xy: 366, 100
+  size: 73, 72
+  orig: 73, 72
+  offset: 0, 0
+  index: -1
+SK1_linghun0007
+  rotate: false
+  xy: 297, 20
+  size: 54, 49
+  orig: 60, 57
+  offset: 6, 8
+  index: -1
+phy_shifashan
+  rotate: false
+  xy: 2, 119
+  size: 158, 158
+  orig: 160, 160
+  offset: 2, 0
+  index: -1

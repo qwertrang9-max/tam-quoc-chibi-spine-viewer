@@ -1,0 +1,34 @@
+
+huatuo_phyattack_2.png
+size: 447,189
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+putonggongji/beihouguanghuan
+  rotate: false
+  xy: 224, 15
+  size: 173, 172
+  orig: 176, 176
+  offset: 0, 4
+  index: -1
+putonggongji/guangxiao
+  rotate: true
+  xy: 2, 2
+  size: 185, 220
+  orig: 185, 220
+  offset: 0, 0
+  index: -1
+putonggongji/shizijia
+  rotate: false
+  xy: 399, 122
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+putonggongji/xiaoquan
+  rotate: false
+  xy: 399, 141
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1

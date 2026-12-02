@@ -1,0 +1,90 @@
+
+guanfeng_skill2_2.png
+size: 567,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5
+  rotate: true
+  xy: 2, 90
+  size: 175, 309
+  orig: 182, 311
+  offset: 4, 0
+  index: -1
+6
+  rotate: true
+  xy: 438, 12
+  size: 159, 30
+  orig: 173, 39
+  offset: 6, 2
+  index: -1
+7
+  rotate: true
+  xy: 470, 2
+  size: 113, 12
+  orig: 116, 18
+  offset: 0, 4
+  index: -1
+8-0001
+  rotate: true
+  xy: 540, 67
+  size: 104, 25
+  orig: 124, 92
+  offset: 5, 0
+  index: -1
+8-0002
+  rotate: true
+  xy: 484, 9
+  size: 106, 50
+  orig: 124, 92
+  offset: 0, 0
+  index: -1
+8-0003
+  rotate: false
+  xy: 210, 20
+  size: 108, 68
+  orig: 124, 92
+  offset: 0, 0
+  index: -1
+8-0004
+  rotate: false
+  xy: 2, 3
+  size: 115, 85
+  orig: 124, 92
+  offset: 4, 0
+  index: -1
+8-0005
+  rotate: false
+  xy: 438, 173
+  size: 124, 92
+  orig: 124, 92
+  offset: 0, 0
+  index: -1
+8-0006
+  rotate: false
+  xy: 320, 2
+  size: 98, 87
+  orig: 124, 92
+  offset: 1, 0
+  index: -1
+8-0007
+  rotate: false
+  xy: 119, 5
+  size: 89, 83
+  orig: 124, 92
+  offset: 9, 0
+  index: -1
+8-0008
+  rotate: true
+  xy: 470, 117
+  size: 54, 68
+  orig: 124, 92
+  offset: 27, 1
+  index: -1
+9
+  rotate: true
+  xy: 313, 91
+  size: 174, 123
+  orig: 174, 123
+  offset: 0, 0
+  index: -1

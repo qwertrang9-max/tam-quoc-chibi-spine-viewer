@@ -1,0 +1,62 @@
+
+jiangwei_phyattack_02.png
+size: 961,489
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_skill1_daoheng_0001
+  rotate: true
+  xy: 845, 251
+  size: 236, 62
+  orig: 265, 70
+  offset: 17, 4
+  index: -1
+TX_skill1_shouji_0001
+  rotate: false
+  xy: 795, 32
+  size: 164, 177
+  orig: 300, 330
+  offset: 60, 92
+  index: -1
+TX_skill1_shouji_0004
+  rotate: true
+  xy: 2, 10
+  size: 215, 227
+  orig: 300, 330
+  offset: 35, 59
+  index: -1
+TX_skill1_shouji_0005
+  rotate: true
+  xy: 309, 16
+  size: 215, 242
+  orig: 300, 330
+  offset: 35, 44
+  index: -1
+TX_skill1_shouji_0007
+  rotate: false
+  xy: 597, 211
+  size: 246, 276
+  orig: 300, 330
+  offset: 17, 30
+  index: -1
+TX_skill1_shouji_0009
+  rotate: true
+  xy: 309, 233
+  size: 254, 286
+  orig: 300, 330
+  offset: 17, 20
+  index: -1
+TX_skill1_shouji_0010
+  rotate: true
+  xy: 2, 227
+  size: 260, 305
+  orig: 300, 330
+  offset: 12, 16
+  index: -1
+TX_skill1_shouji_0013
+  rotate: true
+  xy: 553, 2
+  size: 207, 240
+  orig: 300, 330
+  offset: 51, 60
+  index: -1

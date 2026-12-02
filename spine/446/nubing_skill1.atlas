@@ -1,0 +1,83 @@
+
+nubing_skill1.png
+size: 556,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian1
+  rotate: false
+  xy: 312, 49
+  size: 55, 55
+  orig: 55, 55
+  offset: 0, 0
+  index: -1
+guangdian1_1
+  rotate: true
+  xy: 415, 13
+  size: 54, 55
+  orig: 54, 55
+  offset: 0, 0
+  index: -1
+guangdian1_2
+  rotate: false
+  xy: 472, 13
+  size: 54, 54
+  orig: 54, 54
+  offset: 0, 0
+  index: -1
+guangdian2
+  rotate: false
+  xy: 369, 60
+  size: 44, 44
+  orig: 44, 44
+  offset: 0, 0
+  index: -1
+guangdian3
+  rotate: true
+  xy: 302, 2
+  size: 45, 51
+  orig: 45, 51
+  offset: 0, 0
+  index: -1
+guangquan1
+  rotate: true
+  xy: 195, 23
+  size: 35, 105
+  orig: 35, 105
+  offset: 0, 0
+  index: -1
+guangquan2
+  rotate: true
+  xy: 195, 106
+  size: 96, 218
+  orig: 96, 218
+  offset: 0, 0
+  index: -1
+guangquan3
+  rotate: false
+  xy: 2, 11
+  size: 191, 191
+  orig: 191, 191
+  offset: 0, 0
+  index: -1
+guangquan4
+  rotate: false
+  xy: 415, 69
+  size: 134, 133
+  orig: 134, 133
+  offset: 0, 0
+  index: -1
+guangxian1
+  rotate: true
+  xy: 195, 60
+  size: 44, 115
+  orig: 44, 115
+  offset: 0, 0
+  index: -1
+shizhiguangxian1
+  rotate: true
+  xy: 551, 127
+  size: 75, 3
+  orig: 75, 3
+  offset: 0, 0
+  index: -1

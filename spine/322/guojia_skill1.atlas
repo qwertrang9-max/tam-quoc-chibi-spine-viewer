@@ -1,0 +1,48 @@
+
+guojia_skill1.png
+size: 282,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fanji/fuzhi
+  rotate: true
+  xy: 156, 26
+  size: 220, 69
+  orig: 220, 69
+  offset: 0, 0
+  index: -1
+fanji/guangtiao
+  rotate: false
+  xy: 227, 73
+  size: 41, 173
+  orig: 44, 182
+  offset: 1, 0
+  index: -1
+fanji/juguangtiao
+  rotate: false
+  xy: 270, 231
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+fanji/lizi
+  rotate: false
+  xy: 2, 89
+  size: 152, 157
+  orig: 152, 157
+  offset: 0, 0
+  index: -1
+fanji/xingguang
+  rotate: true
+  xy: 2, 2
+  size: 85, 111
+  orig: 87, 113
+  offset: 1, 1
+  index: -1
+fanji/zhanguangbai
+  rotate: false
+  xy: 227, 23
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1

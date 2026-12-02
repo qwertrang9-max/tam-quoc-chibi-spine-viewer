@@ -1,0 +1,223 @@
+
+huangyueying_2_skill1_1.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/22_000
+  rotate: false
+  xy: 100, 62
+  size: 32, 29
+  orig: 100, 100
+  offset: 22, 8
+  index: -1
+ef/22_002
+  rotate: true
+  xy: 439, 402
+  size: 38, 66
+  orig: 100, 100
+  offset: 10, 11
+  index: -1
+ef/22_004
+  rotate: false
+  xy: 306, 438
+  size: 71, 72
+  orig: 100, 100
+  offset: 10, 14
+  index: -1
+ef/22_006
+  rotate: false
+  xy: 2, 28
+  size: 72, 67
+  orig: 100, 100
+  offset: 11, 19
+  index: -1
+ef/22_008
+  rotate: false
+  xy: 379, 445
+  size: 71, 65
+  orig: 100, 100
+  offset: 12, 21
+  index: -1
+ef/22_010
+  rotate: false
+  xy: 103, 113
+  size: 71, 62
+  orig: 100, 100
+  offset: 12, 23
+  index: -1
+ef/22_012
+  rotate: false
+  xy: 298, 327
+  size: 68, 62
+  orig: 100, 100
+  offset: 14, 22
+  index: -1
+ef/bagua4
+  rotate: false
+  xy: 2, 310
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ef/baon
+  rotate: false
+  xy: 2, 197
+  size: 114, 111
+  orig: 133, 133
+  offset: 3, 11
+  index: -1
+ef/dd_4
+  rotate: false
+  xy: 387, 393
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/gen_splat1
+  rotate: false
+  xy: 2, 97
+  size: 99, 98
+  orig: 100, 100
+  offset: 1, 2
+  index: -1
+ef/liu_01
+  rotate: true
+  xy: 501, 456
+  size: 54, 9
+  orig: 98, 25
+  offset: 3, 13
+  index: -1
+ef/liu_03
+  rotate: false
+  xy: 204, 296
+  size: 84, 20
+  orig: 98, 25
+  offset: 9, 3
+  index: -1
+ef/liu_05
+  rotate: false
+  xy: 2, 3
+  size: 77, 23
+  orig: 98, 25
+  offset: 18, 1
+  index: -1
+ef/liu_07
+  rotate: false
+  xy: 176, 101
+  size: 74, 25
+  orig: 98, 25
+  offset: 23, 0
+  index: -1
+ef/liu_09
+  rotate: true
+  xy: 76, 28
+  size: 67, 22
+  orig: 98, 25
+  offset: 29, 2
+  index: -1
+ef/liu_11
+  rotate: true
+  xy: 368, 327
+  size: 62, 19
+  orig: 98, 25
+  offset: 33, 3
+  index: -1
+ef/liu_13
+  rotate: false
+  xy: 103, 93
+  size: 57, 18
+  orig: 98, 25
+  offset: 38, 4
+  index: -1
+ef/liu_15
+  rotate: true
+  xy: 258, 130
+  size: 37, 15
+  orig: 98, 25
+  offset: 58, 7
+  index: -1
+ef/quan
+  rotate: false
+  xy: 204, 410
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ef/quan (2)
+  rotate: true
+  xy: 118, 223
+  size: 85, 80
+  orig: 100, 100
+  offset: 7, 11
+  index: -1
+ef/xingxing5
+  rotate: false
+  xy: 204, 318
+  size: 92, 90
+  orig: 100, 104
+  offset: 0, 10
+  index: -1
+ef/xz_01
+  rotate: false
+  xy: 389, 350
+  size: 38, 41
+  orig: 100, 100
+  offset: 10, 26
+  index: -1
+ef/xz_02
+  rotate: true
+  xy: 452, 442
+  size: 68, 47
+  orig: 100, 100
+  offset: 9, 20
+  index: -1
+ef/xz_03
+  rotate: false
+  xy: 306, 391
+  size: 79, 45
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_04
+  rotate: false
+  xy: 118, 177
+  size: 80, 44
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_06
+  rotate: false
+  xy: 200, 252
+  size: 80, 42
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_08
+  rotate: false
+  xy: 200, 169
+  size: 80, 39
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_10
+  rotate: false
+  xy: 176, 128
+  size: 80, 39
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_12
+  rotate: false
+  xy: 200, 210
+  size: 80, 40
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_14
+  rotate: false
+  xy: 100, 35
+  size: 22, 25
+  orig: 100, 100
+  offset: 68, 25
+  index: -1

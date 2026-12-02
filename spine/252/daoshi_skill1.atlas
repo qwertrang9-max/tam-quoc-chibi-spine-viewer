@@ -1,0 +1,139 @@
+
+daoshi_skill1.png
+size: 815,282
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bai
+  rotate: false
+  xy: 616, 2
+  size: 75, 69
+  orig: 80, 80
+  offset: 1, 6
+  index: -1
+dian10001
+  rotate: true
+  xy: 750, 11
+  size: 31, 36
+  orig: 200, 200
+  offset: 71, 129
+  index: -1
+dian10002
+  rotate: true
+  xy: 750, 44
+  size: 84, 56
+  orig: 200, 200
+  offset: 71, 113
+  index: -1
+dian10003
+  rotate: false
+  xy: 477, 137
+  size: 134, 143
+  orig: 200, 200
+  offset: 59, 36
+  index: -1
+dian10004
+  rotate: false
+  xy: 337, 127
+  size: 138, 153
+  orig: 200, 200
+  offset: 59, 32
+  index: -1
+dian10005
+  rotate: true
+  xy: 134, 8
+  size: 111, 116
+  orig: 200, 200
+  offset: 53, 64
+  index: -1
+dian10006
+  rotate: true
+  xy: 172, 121
+  size: 159, 163
+  orig: 200, 200
+  offset: 19, 21
+  index: -1
+dian10007
+  rotate: false
+  xy: 2, 125
+  size: 168, 155
+  orig: 200, 200
+  offset: 15, 15
+  index: -1
+dian10008
+  rotate: true
+  xy: 477, 7
+  size: 128, 137
+  orig: 200, 200
+  offset: 58, 36
+  index: -1
+dian10009
+  rotate: true
+  xy: 616, 73
+  size: 69, 132
+  orig: 200, 200
+  offset: 106, 32
+  index: -1
+dian10010
+  rotate: false
+  xy: 801, 233
+  size: 12, 47
+  orig: 200, 200
+  offset: 112, 64
+  index: -1
+dian20001
+  rotate: true
+  xy: 693, 9
+  size: 62, 55
+  orig: 130, 125
+  offset: 25, 34
+  index: -1
+dian20003
+  rotate: false
+  xy: 2, 4
+  size: 130, 119
+  orig: 130, 125
+  offset: 0, 6
+  index: -1
+dian20005
+  rotate: false
+  xy: 252, 37
+  size: 71, 82
+  orig: 130, 125
+  offset: 2, 7
+  index: -1
+diguang
+  rotate: true
+  xy: 750, 130
+  size: 150, 49
+  orig: 160, 70
+  offset: 4, 10
+  index: -1
+diguang2
+  rotate: false
+  xy: 325, 71
+  size: 144, 48
+  orig: 160, 70
+  offset: 6, 10
+  index: -1
+guangfu
+  rotate: true
+  xy: 252, 10
+  size: 25, 45
+  orig: 25, 50
+  offset: 0, 4
+  index: -1
+juguangquan
+  rotate: false
+  xy: 613, 144
+  size: 135, 136
+  orig: 150, 150
+  offset: 9, 11
+  index: -1
+juguangquan2
+  rotate: false
+  xy: 325, 35
+  size: 34, 34
+  orig: 75, 75
+  offset: 22, 22
+  index: -1

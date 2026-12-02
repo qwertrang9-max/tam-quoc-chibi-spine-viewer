@@ -1,0 +1,97 @@
+
+guanyu_skill2.png
+size: 937,263
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_xuanzhuan0001
+  rotate: true
+  xy: 855, 131
+  size: 130, 80
+  orig: 130, 80
+  offset: 0, 0
+  index: -1
+TX_xuanzhuan0002
+  rotate: false
+  xy: 2, 11
+  size: 130, 80
+  orig: 130, 80
+  offset: 0, 0
+  index: -1
+TX_xuanzhuan0003
+  rotate: true
+  xy: 855, 2
+  size: 127, 80
+  orig: 130, 80
+  offset: 0, 0
+  index: -1
+bao0001
+  rotate: false
+  xy: 175, 2
+  size: 140, 95
+  orig: 200, 171
+  offset: 20, 40
+  index: -1
+bao0003
+  rotate: false
+  xy: 347, 110
+  size: 180, 151
+  orig: 200, 171
+  offset: 7, 10
+  index: -1
+bao0005
+  rotate: false
+  xy: 175, 99
+  size: 170, 162
+  orig: 200, 171
+  offset: 24, 5
+  index: -1
+bao0007
+  rotate: false
+  xy: 2, 93
+  size: 171, 168
+  orig: 200, 171
+  offset: 26, 2
+  index: -1
+bao0009
+  rotate: false
+  xy: 347, 2
+  size: 161, 106
+  orig: 200, 171
+  offset: 28, 34
+  index: -1
+daoguang0001
+  rotate: false
+  xy: 688, 127
+  size: 165, 134
+  orig: 200, 165
+  offset: 31, 31
+  index: -1
+daoguang0002
+  rotate: false
+  xy: 529, 113
+  size: 157, 148
+  orig: 200, 165
+  offset: 19, 3
+  index: -1
+daoguang0004
+  rotate: true
+  xy: 688, 3
+  size: 122, 153
+  orig: 200, 165
+  offset: 0, 2
+  index: -1
+daoguang0006
+  rotate: true
+  xy: 510, 8
+  size: 100, 99
+  orig: 200, 165
+  offset: 6, 2
+  index: -1
+daoguang0008
+  rotate: false
+  xy: 611, 61
+  size: 53, 50
+  orig: 200, 165
+  offset: 30, 2
+  index: -1

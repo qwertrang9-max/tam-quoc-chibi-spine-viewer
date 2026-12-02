@@ -1,0 +1,62 @@
+
+jiaxu_skill3_03.png
+size: 564,183
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_g
+  rotate: false
+  xy: 380, 2
+  size: 99, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+sk1_qixuan_00000
+  rotate: false
+  xy: 418, 114
+  size: 138, 67
+  orig: 175, 100
+  offset: 22, 10
+  index: -1
+sk1_qixuan_00001
+  rotate: false
+  xy: 137, 105
+  size: 143, 76
+  orig: 175, 100
+  offset: 21, 9
+  index: -1
+sk1_qixuan_00002
+  rotate: false
+  xy: 282, 104
+  size: 134, 77
+  orig: 175, 100
+  offset: 22, 8
+  index: -1
+sk1_qixuan_00003
+  rotate: true
+  xy: 481, 20
+  size: 92, 81
+  orig: 175, 100
+  offset: 48, 7
+  index: -1
+sk1_qixuan_00004
+  rotate: false
+  xy: 268, 26
+  size: 110, 76
+  orig: 175, 100
+  offset: 35, 8
+  index: -1
+sk1_qixuan_00005
+  rotate: false
+  xy: 137, 32
+  size: 129, 71
+  orig: 175, 100
+  offset: 23, 10
+  index: -1
+sk3_yuan_00000
+  rotate: false
+  xy: 2, 53
+  size: 133, 128
+  orig: 150, 144
+  offset: 10, 6
+  index: -1

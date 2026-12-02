@@ -1,0 +1,62 @@
+
+judunbing_phyattack.png
+size: 455,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_dun1
+  rotate: false
+  xy: 297, 60
+  size: 59, 98
+  orig: 65, 100
+  offset: 3, 2
+  index: -1
+TX_guangdian0001
+  rotate: false
+  xy: 358, 83
+  size: 68, 75
+  orig: 93, 78
+  offset: 24, 2
+  index: -1
+TX_guangdian0002
+  rotate: true
+  xy: 297, 2
+  size: 56, 58
+  orig: 93, 78
+  offset: 15, 11
+  index: -1
+TX_guangdian0003
+  rotate: true
+  xy: 357, 3
+  size: 55, 58
+  orig: 93, 78
+  offset: 7, 11
+  index: -1
+TX_guangdian0004
+  rotate: true
+  xy: 417, 30
+  size: 51, 36
+  orig: 93, 78
+  offset: 1, 23
+  index: -1
+TX_quanquan1
+  rotate: false
+  xy: 221, 14
+  size: 74, 144
+  orig: 76, 145
+  offset: 1, 0
+  index: -1
+TX_quanquan2
+  rotate: false
+  xy: 145, 13
+  size: 74, 145
+  orig: 76, 145
+  offset: 1, 0
+  index: -1
+TX_xian0001
+  rotate: true
+  xy: 2, 12
+  size: 146, 141
+  orig: 150, 145
+  offset: 1, 3
+  index: -1

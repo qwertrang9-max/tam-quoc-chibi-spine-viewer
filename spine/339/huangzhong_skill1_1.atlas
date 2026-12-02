@@ -1,0 +1,83 @@
+
+huangzhong_skill1_1.png
+size: 688,111
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lieyanbaoxi/dibo
+  rotate: false
+  xy: 480, 54
+  size: 115, 55
+  orig: 119, 59
+  offset: 2, 2
+  index: -1
+lieyanbaoxi/dun
+  rotate: false
+  xy: 480, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+lieyanbaoxi/huanquan
+  rotate: false
+  xy: 2, 2
+  size: 107, 107
+  orig: 107, 107
+  offset: 0, 0
+  index: -1
+lieyanbaoxi/qiang
+  rotate: true
+  xy: 532, 25
+  size: 19, 154
+  orig: 19, 167
+  offset: 0, 8
+  index: -1
+lieyanbaoxi/sanhuo0001
+  rotate: false
+  xy: 298, 18
+  size: 75, 91
+  orig: 85, 92
+  offset: 0, 0
+  index: -1
+lieyanbaoxi/sanhuo0002
+  rotate: false
+  xy: 211, 17
+  size: 85, 92
+  orig: 85, 92
+  offset: 0, 0
+  index: -1
+lieyanbaoxi/sanhuo0003
+  rotate: false
+  xy: 395, 17
+  size: 83, 92
+  orig: 85, 92
+  offset: 2, 0
+  index: -1
+lieyanbaoxi/sanhuo0004
+  rotate: true
+  xy: 597, 46
+  size: 63, 78
+  orig: 85, 92
+  offset: 14, 7
+  index: -1
+lieyanbaoxi/shangqiang
+  rotate: true
+  xy: 211, 8
+  size: 7, 182
+  orig: 12, 182
+  offset: 3, 0
+  index: -1
+lieyanbaoxi/su
+  rotate: false
+  xy: 375, 56
+  size: 8, 53
+  orig: 8, 53
+  offset: 0, 0
+  index: -1
+lieyanbaoxi/zhongshan
+  rotate: false
+  xy: 111, 5
+  size: 98, 104
+  orig: 110, 110
+  offset: 5, 4
+  index: -1

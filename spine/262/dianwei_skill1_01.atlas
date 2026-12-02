@@ -1,0 +1,104 @@
+
+dianwei_skill1_01.png
+size: 906,430
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+at_daoguang_001
+  rotate: true
+  xy: 393, 223
+  size: 205, 142
+  orig: 210, 146
+  offset: 3, 2
+  index: -1
+at_daoguang_002
+  rotate: true
+  xy: 395, 17
+  size: 204, 142
+  orig: 210, 146
+  offset: 4, 2
+  index: -1
+at_daoguang_003
+  rotate: true
+  xy: 537, 225
+  size: 203, 142
+  orig: 210, 146
+  offset: 5, 2
+  index: -1
+at_daoguang_004
+  rotate: true
+  xy: 539, 21
+  size: 202, 141
+  orig: 210, 146
+  offset: 6, 3
+  index: -1
+at_daoguang_005
+  rotate: true
+  xy: 681, 226
+  size: 202, 138
+  orig: 210, 146
+  offset: 6, 4
+  index: -1
+at_shouji_00002
+  rotate: false
+  xy: 2, 2
+  size: 195, 213
+  orig: 200, 215
+  offset: 3, 0
+  index: -1
+at_shouji_00003
+  rotate: false
+  xy: 2, 217
+  size: 197, 211
+  orig: 200, 215
+  offset: 2, 0
+  index: -1
+at_shouji_00004
+  rotate: false
+  xy: 199, 2
+  size: 194, 213
+  orig: 200, 215
+  offset: 5, 0
+  index: -1
+at_shouji_00005
+  rotate: false
+  xy: 201, 234
+  size: 190, 194
+  orig: 200, 215
+  offset: 5, 0
+  index: -1
+at_shouji_00006
+  rotate: true
+  xy: 808, 92
+  size: 132, 91
+  orig: 200, 215
+  offset: 35, 0
+  index: -1
+shanguang
+  rotate: true
+  xy: 821, 272
+  size: 72, 79
+  orig: 90, 90
+  offset: 9, 5
+  index: -1
+sk2_lizi
+  rotate: false
+  xy: 682, 112
+  size: 124, 112
+  orig: 156, 135
+  offset: 20, 14
+  index: -1
+skill1_2_1
+  rotate: true
+  xy: 821, 346
+  size: 82, 83
+  orig: 90, 90
+  offset: 4, 4
+  index: -1
+yuan_00000
+  rotate: true
+  xy: 682, 23
+  size: 87, 86
+  orig: 100, 96
+  offset: 7, 4
+  index: -1

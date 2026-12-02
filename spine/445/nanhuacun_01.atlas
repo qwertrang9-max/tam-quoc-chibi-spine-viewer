@@ -1,0 +1,62 @@
+
+nanhuacun_01.png
+size: 609,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg01
+  rotate: true
+  xy: 198, 72
+  size: 100, 81
+  orig: 100, 81
+  offset: 0, 0
+  index: -1
+bg02
+  rotate: true
+  xy: 198, 174
+  size: 100, 404
+  orig: 100, 404
+  offset: 0, 0
+  index: -1
+chibang02
+  rotate: true
+  xy: 464, 47
+  size: 125, 143
+  orig: 170, 170
+  offset: 30, 17
+  index: -1
+chibang03
+  rotate: false
+  xy: 326, 18
+  size: 136, 154
+  orig: 170, 170
+  offset: 19, 6
+  index: -1
+guang
+  rotate: true
+  xy: 72, 54
+  size: 220, 124
+  orig: 220, 124
+  offset: 0, 0
+  index: -1
+guangzhu04
+  rotate: false
+  xy: 72, 6
+  size: 90, 46
+  orig: 100, 50
+  offset: 5, 2
+  index: -1
+huawen1
+  rotate: false
+  xy: 164, 11
+  size: 160, 41
+  orig: 160, 41
+  offset: 0, 0
+  index: -1
+huawen2
+  rotate: true
+  xy: 2, 2
+  size: 272, 68
+  orig: 272, 68
+  offset: 0, 0
+  index: -1

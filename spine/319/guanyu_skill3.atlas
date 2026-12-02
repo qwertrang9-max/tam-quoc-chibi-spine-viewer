@@ -1,0 +1,90 @@
+
+guanyu_skill3.png
+size: 463,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 2, 24
+  size: 26, 27
+  orig: 30, 30
+  offset: 2, 1
+  index: -1
+guangdian02
+  rotate: false
+  xy: 2, 53
+  size: 96, 97
+  orig: 120, 120
+  offset: 12, 10
+  index: -1
+guanyu_skill3_01
+  rotate: false
+  xy: 318, 7
+  size: 71, 70
+  orig: 125, 125
+  offset: 30, 25
+  index: -1
+guanyu_skill3_02
+  rotate: true
+  xy: 251, 79
+  size: 71, 72
+  orig: 125, 125
+  offset: 30, 24
+  index: -1
+guanyu_skill3_03
+  rotate: false
+  xy: 100, 77
+  size: 73, 73
+  orig: 125, 125
+  offset: 30, 24
+  index: -1
+guanyu_skill3_04
+  rotate: false
+  xy: 325, 79
+  size: 71, 71
+  orig: 125, 125
+  offset: 30, 24
+  index: -1
+guanyu_skill3_05
+  rotate: false
+  xy: 245, 6
+  size: 71, 71
+  orig: 125, 125
+  offset: 31, 24
+  index: -1
+guanyu_skill3_06
+  rotate: false
+  xy: 391, 6
+  size: 70, 71
+  orig: 125, 125
+  offset: 32, 24
+  index: -1
+guanyu_skill3_07
+  rotate: false
+  xy: 173, 2
+  size: 70, 73
+  orig: 125, 125
+  offset: 31, 23
+  index: -1
+guanyu_skill3_08
+  rotate: true
+  xy: 175, 79
+  size: 71, 74
+  orig: 125, 125
+  offset: 30, 23
+  index: -1
+guanyu_skill3_09
+  rotate: false
+  xy: 100, 2
+  size: 71, 73
+  orig: 125, 125
+  offset: 30, 24
+  index: -1
+guanyu_skill3_10
+  rotate: false
+  xy: 398, 95
+  size: 59, 55
+  orig: 125, 125
+  offset: 35, 30
+  index: -1

@@ -1,0 +1,27 @@
+
+lvbu_skill2_1.png
+size: 739,99
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_1_0001
+  rotate: false
+  xy: 2, 3
+  size: 256, 94
+  orig: 260, 95
+  offset: 3, 0
+  index: -1
+tx_1_0002
+  rotate: false
+  xy: 260, 2
+  size: 252, 95
+  orig: 260, 95
+  offset: 8, 0
+  index: -1
+tx_1_0003
+  rotate: false
+  xy: 514, 10
+  size: 223, 87
+  orig: 260, 95
+  offset: 2, 0
+  index: -1

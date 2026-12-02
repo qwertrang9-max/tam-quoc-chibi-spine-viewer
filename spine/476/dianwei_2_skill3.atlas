@@ -1,0 +1,181 @@
+
+dianwei_2_skill3.png
+size: 345,537
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/Glow_ShockWave_004
+  rotate: true
+  xy: 2, 5
+  size: 140, 57
+  orig: 150, 75
+  offset: 5, 11
+  index: -1
+ef/bao (1)
+  rotate: false
+  xy: 138, 166
+  size: 65, 52
+  orig: 170, 128
+  offset: 40, 32
+  index: -1
+ef/bao (2)
+  rotate: false
+  xy: 50, 229
+  size: 104, 110
+  orig: 171, 128
+  offset: 41, 14
+  index: -1
+ef/bao (3)
+  rotate: true
+  xy: 50, 149
+  size: 78, 86
+  orig: 171, 128
+  offset: 42, 24
+  index: -1
+ef/bao (4)
+  rotate: false
+  xy: 208, 262
+  size: 62, 86
+  orig: 170, 128
+  offset: 59, 26
+  index: -1
+ef/bao (5)
+  rotate: false
+  xy: 153, 78
+  size: 56, 86
+  orig: 171, 128
+  offset: 62, 26
+  index: -1
+ef/dd
+  rotate: false
+  xy: 276, 62
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/guangquan
+  rotate: false
+  xy: 2, 341
+  size: 194, 194
+  orig: 200, 200
+  offset: 4, 2
+  index: -1
+ef/ktb2
+  rotate: true
+  xy: 204, 2
+  size: 45, 48
+  orig: 71, 49
+  offset: 13, 1
+  index: -1
+ef/ktb3
+  rotate: false
+  xy: 272, 191
+  size: 71, 46
+  orig: 71, 49
+  offset: 0, 0
+  index: -1
+ef/tx_sd101
+  rotate: false
+  xy: 254, 15
+  size: 29, 32
+  orig: 66, 80
+  offset: 21, 13
+  index: -1
+ef/tx_sd102
+  rotate: false
+  xy: 153, 4
+  size: 49, 72
+  orig: 66, 80
+  offset: 2, 7
+  index: -1
+ef/tx_sd103
+  rotate: false
+  xy: 276, 114
+  size: 54, 75
+  orig: 66, 80
+  offset: 1, 5
+  index: -1
+ef/tx_sd104
+  rotate: false
+  xy: 208, 182
+  size: 62, 78
+  orig: 66, 80
+  offset: 0, 2
+  index: -1
+ef/tx_sd105
+  rotate: false
+  xy: 211, 100
+  size: 63, 80
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/tx_sd106
+  rotate: true
+  xy: 272, 305
+  size: 64, 71
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/tx_sd107
+  rotate: true
+  xy: 272, 239
+  size: 64, 71
+  orig: 66, 80
+  offset: 2, 0
+  index: -1
+ef/tx_sd108
+  rotate: false
+  xy: 211, 49
+  size: 63, 49
+  orig: 66, 80
+  offset: 2, 0
+  index: -1
+ef/tx_sds01
+  rotate: false
+  xy: 113, 19
+  size: 38, 128
+  orig: 50, 200
+  offset: 7, 48
+  index: -1
+ef/tx_sds03
+  rotate: false
+  xy: 198, 350
+  size: 49, 185
+  orig: 50, 200
+  offset: 1, 7
+  index: -1
+ef/tx_sds05
+  rotate: false
+  xy: 2, 147
+  size: 46, 192
+  orig: 50, 200
+  offset: 3, 3
+  index: -1
+ef/tx_sds07
+  rotate: false
+  xy: 300, 372
+  size: 43, 163
+  orig: 50, 200
+  offset: 7, 25
+  index: -1
+ef/tx_sds09
+  rotate: false
+  xy: 249, 371
+  size: 49, 164
+  orig: 50, 200
+  offset: 1, 19
+  index: -1
+ef/tx_sds11
+  rotate: false
+  xy: 61, 16
+  size: 50, 131
+  orig: 50, 200
+  offset: 0, 40
+  index: -1
+ef/tx_sds13
+  rotate: false
+  xy: 156, 220
+  size: 50, 119
+  orig: 50, 200
+  offset: 0, 50
+  index: -1

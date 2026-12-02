@@ -1,0 +1,27 @@
+
+lianyaoshi_skill2_1.png
+size: 283,119
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SK2_diquan2
+  rotate: true
+  xy: 204, 2
+  size: 115, 50
+  orig: 115, 50
+  offset: 0, 0
+  index: -1
+SK2_jiaxuedian
+  rotate: false
+  xy: 256, 92
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+SK2_jiaxueguang
+  rotate: true
+  xy: 2, 15
+  size: 102, 200
+  orig: 115, 200
+  offset: 8, 0
+  index: -1

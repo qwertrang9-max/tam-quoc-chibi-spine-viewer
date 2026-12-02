@@ -1,0 +1,69 @@
+
+diaochan_skill1.png
+size: 566,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bai
+  rotate: false
+  xy: 121, 12
+  size: 102, 106
+  orig: 108, 108
+  offset: 5, 0
+  index: -1
+guangdian
+  rotate: false
+  xy: 501, 55
+  size: 63, 63
+  orig: 75, 75
+  offset: 6, 6
+  index: -1
+guangquan
+  rotate: false
+  xy: 2, 2
+  size: 117, 116
+  orig: 120, 120
+  offset: 2, 3
+  index: -1
+guangquan3
+  rotate: false
+  xy: 225, 19
+  size: 102, 99
+  orig: 105, 105
+  offset: 1, 3
+  index: -1
+guangyun
+  rotate: false
+  xy: 329, 34
+  size: 84, 84
+  orig: 88, 88
+  offset: 2, 2
+  index: -1
+guangyun2
+  rotate: false
+  xy: 415, 34
+  size: 84, 84
+  orig: 88, 88
+  offset: 2, 2
+  index: -1
+huaban
+  rotate: false
+  xy: 501, 28
+  size: 38, 25
+  orig: 40, 25
+  offset: 2, 0
+  index: -1
+huaban2
+  rotate: false
+  xy: 467, 7
+  size: 27, 25
+  orig: 40, 25
+  offset: 8, 0
+  index: -1
+xian
+  rotate: true
+  xy: 329, 18
+  size: 14, 136
+  orig: 15, 150
+  offset: 0, 7
+  index: -1

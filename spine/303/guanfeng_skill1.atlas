@@ -1,0 +1,146 @@
+
+guanfeng_skill1.png
+size: 881,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao (1)
+  rotate: true
+  xy: 698, 14
+  size: 104, 55
+  orig: 160, 97
+  offset: 37, 4
+  index: -1
+bao (2)
+  rotate: true
+  xy: 560, 118
+  size: 136, 70
+  orig: 160, 97
+  offset: 24, 1
+  index: -1
+bao (3)
+  rotate: false
+  xy: 197, 7
+  size: 153, 91
+  orig: 160, 97
+  offset: 6, 4
+  index: -1
+bao (4)
+  rotate: true
+  xy: 2, 98
+  size: 156, 86
+  orig: 160, 97
+  offset: 3, 11
+  index: -1
+dao0001
+  rotate: false
+  xy: 755, 166
+  size: 124, 88
+  orig: 260, 116
+  offset: 135, 16
+  index: -1
+dao0002
+  rotate: false
+  xy: 352, 3
+  size: 145, 102
+  orig: 260, 116
+  offset: 98, 9
+  index: -1
+dao0003
+  rotate: true
+  xy: 452, 116
+  size: 138, 106
+  orig: 260, 116
+  offset: 83, 7
+  index: -1
+dao0004
+  rotate: true
+  xy: 341, 107
+  size: 147, 109
+  orig: 260, 116
+  offset: 52, 5
+  index: -1
+dao0005
+  rotate: true
+  xy: 632, 120
+  size: 134, 104
+  orig: 260, 116
+  offset: 21, 8
+  index: -1
+dao0006
+  rotate: true
+  xy: 96, 2
+  size: 96, 99
+  orig: 260, 116
+  offset: 0, 10
+  index: -1
+daoguang0001
+  rotate: true
+  xy: 769, 82
+  size: 82, 91
+  orig: 160, 138
+  offset: 56, 43
+  index: -1
+daoguang0002
+  rotate: true
+  xy: 90, 100
+  size: 154, 126
+  orig: 160, 138
+  offset: 0, 8
+  index: -1
+daoguang0003
+  rotate: true
+  xy: 218, 102
+  size: 152, 121
+  orig: 160, 138
+  offset: 3, 3
+  index: -1
+daoguang0004
+  rotate: true
+  xy: 499, 4
+  size: 110, 120
+  orig: 160, 138
+  offset: 2, 2
+  index: -1
+fenghuong
+  rotate: true
+  xy: 621, 8
+  size: 108, 75
+  orig: 108, 75
+  offset: 0, 0
+  index: -1
+guangquan
+  rotate: true
+  xy: 2, 3
+  size: 93, 92
+  orig: 93, 93
+  offset: 0, 0
+  index: -1
+guangxian
+  rotate: false
+  xy: 738, 123
+  size: 29, 41
+  orig: 40, 50
+  offset: 7, 5
+  index: -1
+juguangdian
+  rotate: false
+  xy: 823, 28
+  size: 52, 52
+  orig: 60, 60
+  offset: 4, 4
+  index: -1
+juguangdian02
+  rotate: false
+  xy: 823, 28
+  size: 52, 52
+  orig: 60, 60
+  offset: 4, 4
+  index: -1
+xingxing
+  rotate: false
+  xy: 755, 14
+  size: 66, 66
+  orig: 80, 80
+  offset: 8, 6
+  index: -1

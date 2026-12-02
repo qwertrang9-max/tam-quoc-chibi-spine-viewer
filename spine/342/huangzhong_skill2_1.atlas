@@ -1,0 +1,83 @@
+
+huangzhong_skill2_1.png
+size: 230,275
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huoliejian/dun
+  rotate: false
+  xy: 173, 108
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+huoliejian/jian
+  rotate: false
+  xy: 91, 160
+  size: 89, 28
+  orig: 94, 67
+  offset: 1, 17
+  index: -1
+huoliejian/jiankoubo
+  rotate: false
+  xy: 185, 203
+  size: 39, 70
+  orig: 40, 70
+  offset: 0, 0
+  index: -1
+huoliejian/jianxuan
+  rotate: false
+  xy: 150, 2
+  size: 70, 63
+  orig: 70, 70
+  offset: 0, 6
+  index: -1
+huoliejian/qiu
+  rotate: false
+  xy: 2, 2
+  size: 66, 66
+  orig: 70, 70
+  offset: 2, 2
+  index: -1
+huoliejian/sanhuo0001
+  rotate: false
+  xy: 96, 67
+  size: 75, 91
+  orig: 85, 92
+  offset: 0, 0
+  index: -1
+huoliejian/sanhuo0002
+  rotate: true
+  xy: 2, 70
+  size: 85, 92
+  orig: 85, 92
+  offset: 0, 0
+  index: -1
+huoliejian/sanhuo0003
+  rotate: true
+  xy: 91, 190
+  size: 83, 92
+  orig: 85, 92
+  offset: 2, 0
+  index: -1
+huoliejian/sanhuo0004
+  rotate: true
+  xy: 70, 2
+  size: 63, 78
+  orig: 85, 92
+  offset: 14, 7
+  index: -1
+huoliejian/shan
+  rotate: true
+  xy: 2, 157
+  size: 116, 87
+  orig: 160, 100
+  offset: 21, 6
+  index: -1
+huoliejian/su
+  rotate: true
+  xy: 173, 98
+  size: 8, 55
+  orig: 8, 55
+  offset: 0, 0
+  index: -1

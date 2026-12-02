@@ -1,0 +1,55 @@
+
+guanfeng_skill4.png
+size: 478,137
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: true
+  xy: 353, 34
+  size: 101, 48
+  orig: 120, 60
+  offset: 10, 6
+  index: -1
+fazhen02
+  rotate: true
+  xy: 2, 15
+  size: 120, 60
+  orig: 120, 60
+  offset: 0, 0
+  index: -1
+fazhen03
+  rotate: true
+  xy: 64, 17
+  size: 118, 67
+  orig: 120, 67
+  offset: 2, 0
+  index: -1
+guangdian
+  rotate: false
+  xy: 249, 33
+  size: 102, 102
+  orig: 120, 120
+  offset: 9, 9
+  index: -1
+guangquan
+  rotate: false
+  xy: 133, 21
+  size: 114, 114
+  orig: 120, 120
+  offset: 3, 3
+  index: -1
+guangxian
+  rotate: true
+  xy: 249, 2
+  size: 29, 164
+  orig: 40, 200
+  offset: 6, 19
+  index: -1
+xingxing
+  rotate: false
+  xy: 403, 62
+  size: 73, 73
+  orig: 80, 80
+  offset: 3, 3
+  index: -1

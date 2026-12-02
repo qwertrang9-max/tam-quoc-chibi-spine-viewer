@@ -1,0 +1,62 @@
+
+huoyoukongmingdeng_phyattack_1.png
+size: 690,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_3_0001
+  rotate: true
+  xy: 96, 12
+  size: 114, 98
+  orig: 130, 100
+  offset: 1, 1
+  index: -1
+tx_3_0002
+  rotate: true
+  xy: 196, 6
+  size: 120, 89
+  orig: 130, 100
+  offset: 5, 5
+  index: -1
+tx_3_0003
+  rotate: true
+  xy: 374, 2
+  size: 124, 82
+  orig: 130, 100
+  offset: 5, 8
+  index: -1
+tx_3_0004
+  rotate: true
+  xy: 539, 2
+  size: 124, 74
+  orig: 130, 100
+  offset: 6, 12
+  index: -1
+tx_3_0005
+  rotate: true
+  xy: 615, 17
+  size: 109, 73
+  orig: 130, 100
+  offset: 6, 13
+  index: -1
+tx_3_0006
+  rotate: true
+  xy: 458, 6
+  size: 120, 79
+  orig: 130, 100
+  offset: 5, 10
+  index: -1
+tx_3_0007
+  rotate: true
+  xy: 287, 2
+  size: 124, 85
+  orig: 130, 100
+  offset: 5, 7
+  index: -1
+tx_3_0008
+  rotate: true
+  xy: 2, 2
+  size: 124, 92
+  orig: 130, 100
+  offset: 6, 4
+  index: -1

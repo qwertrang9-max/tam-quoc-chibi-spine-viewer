@@ -1,0 +1,118 @@
+
+pangtong_skill2_2.png
+size: 724,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha0001
+  rotate: false
+  xy: 509, 145
+  size: 141, 137
+  orig: 200, 200
+  offset: 26, 41
+  index: -1
+baozha0003
+  rotate: false
+  xy: 358, 117
+  size: 149, 165
+  orig: 200, 200
+  offset: 21, 28
+  index: -1
+baozha0005
+  rotate: false
+  xy: 192, 102
+  size: 164, 180
+  orig: 200, 200
+  offset: 20, 16
+  index: -1
+baozha0007
+  rotate: false
+  xy: 2, 86
+  size: 188, 196
+  orig: 200, 200
+  offset: 6, 4
+  index: -1
+fazhen01
+  rotate: false
+  xy: 74, 19
+  size: 135, 65
+  orig: 160, 80
+  offset: 13, 7
+  index: -1
+fazhen02
+  rotate: false
+  xy: 211, 10
+  size: 180, 90
+  orig: 180, 90
+  offset: 0, 0
+  index: -1
+fazhen03
+  rotate: true
+  xy: 510, 31
+  size: 88, 45
+  orig: 90, 45
+  offset: 1, 0
+  index: -1
+fenghuang01
+  rotate: false
+  xy: 393, 5
+  size: 115, 110
+  orig: 115, 110
+  offset: 0, 0
+  index: -1
+fenghuang02
+  rotate: false
+  xy: 616, 70
+  size: 61, 68
+  orig: 61, 68
+  offset: 0, 0
+  index: -1
+fenghuang03
+  rotate: false
+  xy: 2, 2
+  size: 70, 82
+  orig: 70, 82
+  offset: 0, 0
+  index: -1
+fenghuang04
+  rotate: false
+  xy: 557, 43
+  size: 57, 76
+  orig: 57, 76
+  offset: 0, 0
+  index: -1
+fenghuang05
+  rotate: true
+  xy: 679, 81
+  size: 57, 36
+  orig: 57, 36
+  offset: 0, 0
+  index: -1
+guangquan02
+  rotate: false
+  xy: 616, 17
+  size: 53, 51
+  orig: 60, 60
+  offset: 3, 4
+  index: -1
+guangzhu
+  rotate: false
+  xy: 652, 140
+  size: 70, 142
+  orig: 80, 150
+  offset: 5, 4
+  index: -1
+guangzhu02
+  rotate: true
+  xy: 509, 121
+  size: 22, 88
+  orig: 30, 88
+  offset: 4, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 671, 21
+  size: 46, 47
+  orig: 50, 50
+  offset: 2, 1
+  index: -1

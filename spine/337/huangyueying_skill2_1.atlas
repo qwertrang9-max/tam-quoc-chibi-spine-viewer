@@ -1,0 +1,111 @@
+
+huangyueying_skill2_1.png
+size: 282,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yuzhao/bagua
+  rotate: true
+  xy: 164, 229
+  size: 61, 91
+  orig: 61, 92
+  offset: 0, 1
+  index: -1
+yuzhao/bagua1
+  rotate: true
+  xy: 221, 9
+  size: 42, 59
+  orig: 50, 66
+  offset: 2, 5
+  index: -1
+yuzhao/bagua2
+  rotate: false
+  xy: 221, 53
+  size: 54, 53
+  orig: 65, 59
+  offset: 3, 4
+  index: -1
+yuzhao/bagua3
+  rotate: false
+  xy: 166, 2
+  size: 53, 69
+  orig: 60, 77
+  offset: 2, 5
+  index: -1
+yuzhao/bagua4
+  rotate: true
+  xy: 126, 73
+  size: 33, 63
+  orig: 39, 71
+  offset: 2, 5
+  index: -1
+yuzhao/bagua5
+  rotate: true
+  xy: 2, 18
+  size: 49, 87
+  orig: 59, 97
+  offset: 4, 7
+  index: -1
+yuzhao/bagua6
+  rotate: false
+  xy: 91, 11
+  size: 73, 56
+  orig: 83, 65
+  offset: 3, 6
+  index: -1
+yuzhao/huanquan
+  rotate: false
+  xy: 2, 354
+  size: 164, 164
+  orig: 168, 168
+  offset: 2, 2
+  index: -1
+yuzhao/posui0001
+  rotate: true
+  xy: 168, 292
+  size: 88, 102
+  orig: 140, 180
+  offset: 26, 39
+  index: -1
+yuzhao/posui0002
+  rotate: false
+  xy: 168, 382
+  size: 112, 136
+  orig: 140, 180
+  offset: 14, 22
+  index: -1
+yuzhao/posui0003
+  rotate: true
+  xy: 126, 108
+  size: 119, 150
+  orig: 140, 180
+  offset: 10, 15
+  index: -1
+yuzhao/posui0004
+  rotate: true
+  xy: 2, 229
+  size: 123, 160
+  orig: 140, 180
+  offset: 8, 10
+  index: -1
+yuzhao/posui0005
+  rotate: false
+  xy: 2, 69
+  size: 122, 158
+  orig: 140, 180
+  offset: 9, 11
+  index: -1
+yuzhao/qiang
+  rotate: false
+  xy: 272, 229
+  size: 4, 151
+  orig: 15, 169
+  offset: 6, 11
+  index: -1
+yuzhao/xiaohuanqiu
+  rotate: false
+  xy: 191, 86
+  size: 20, 20
+  orig: 23, 23
+  offset: 2, 1
+  index: -1

@@ -1,0 +1,62 @@
+
+luxun_phyattack_01.png
+size: 620,313
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_gq_0002
+  rotate: false
+  xy: 489, 31
+  size: 95, 92
+  orig: 103, 99
+  offset: 4, 3
+  index: -1
+TX_gy_0013
+  rotate: false
+  xy: 544, 235
+  size: 74, 76
+  orig: 74, 76
+  offset: 0, 0
+  index: -1
+TX_hypk_00001
+  rotate: false
+  xy: 370, 11
+  size: 117, 112
+  orig: 198, 168
+  offset: 65, 28
+  index: -1
+TX_hypk_00002
+  rotate: false
+  xy: 196, 2
+  size: 172, 146
+  orig: 198, 168
+  offset: 17, 13
+  index: -1
+TX_hypk_00003
+  rotate: true
+  xy: 386, 125
+  size: 186, 156
+  orig: 198, 168
+  offset: 7, 7
+  index: -1
+TX_hypk_00004
+  rotate: false
+  xy: 196, 150
+  size: 188, 161
+  orig: 198, 168
+  offset: 7, 4
+  index: -1
+TX_hypk_00006
+  rotate: false
+  xy: 2, 144
+  size: 192, 167
+  orig: 198, 168
+  offset: 5, 1
+  index: -1
+TX_lz_00000
+  rotate: true
+  xy: 2, 11
+  size: 131, 154
+  orig: 135, 155
+  offset: 3, 0
+  index: -1

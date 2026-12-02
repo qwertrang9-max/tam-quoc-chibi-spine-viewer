@@ -1,0 +1,132 @@
+
+jiangwei_skill1_01.png
+size: 362,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_0001
+  rotate: true
+  xy: 330, 417
+  size: 48, 28
+  orig: 67, 44
+  offset: 2, 1
+  index: -1
+TX_0002
+  rotate: true
+  xy: 289, 30
+  size: 52, 25
+  orig: 67, 44
+  offset: 3, 2
+  index: -1
+TX_0003
+  rotate: true
+  xy: 330, 467
+  size: 51, 30
+  orig: 67, 44
+  offset: 8, 2
+  index: -1
+TX_0004
+  rotate: true
+  xy: 320, 300
+  size: 52, 35
+  orig: 67, 44
+  offset: 11, 1
+  index: -1
+TX_0005
+  rotate: true
+  xy: 316, 153
+  size: 48, 37
+  orig: 67, 44
+  offset: 16, 2
+  index: -1
+TX_0006
+  rotate: false
+  xy: 166, 43
+  size: 50, 39
+  orig: 67, 44
+  offset: 15, 2
+  index: -1
+TX_0007
+  rotate: true
+  xy: 320, 249
+  size: 49, 38
+  orig: 67, 44
+  offset: 16, 4
+  index: -1
+TX_0008
+  rotate: false
+  xy: 167, 2
+  size: 47, 39
+  orig: 67, 44
+  offset: 17, 4
+  index: -1
+TX_0009
+  rotate: true
+  xy: 320, 203
+  size: 44, 39
+  orig: 67, 44
+  offset: 20, 4
+  index: -1
+TX_0010
+  rotate: false
+  xy: 289, 13
+  size: 25, 15
+  orig: 67, 44
+  offset: 23, 27
+  index: -1
+TX_0011
+  rotate: false
+  xy: 216, 2
+  size: 20, 9
+  orig: 67, 44
+  offset: 26, 31
+  index: -1
+TX_qiling_0001
+  rotate: true
+  xy: 172, 84
+  size: 126, 142
+  orig: 133, 145
+  offset: 4, 0
+  index: -1
+TX_qilingchong_0001
+  rotate: false
+  xy: 2, 354
+  size: 326, 164
+  orig: 345, 175
+  offset: 7, 8
+  index: -1
+TX_skill1_ci_0001
+  rotate: false
+  xy: 2, 2
+  size: 163, 27
+  orig: 177, 37
+  offset: 14, 5
+  index: -1
+TX_skill1_guangqiu_0001
+  rotate: false
+  xy: 218, 13
+  size: 69, 69
+  orig: 79, 79
+  offset: 5, 5
+  index: -1
+TX_skill1_guangquan_0001
+  rotate: false
+  xy: 2, 183
+  size: 168, 169
+  orig: 170, 170
+  offset: 1, 1
+  index: -1
+TX_skill1_guangzhu_0001
+  rotate: false
+  xy: 172, 212
+  size: 146, 140
+  orig: 160, 140
+  offset: 9, 0
+  index: -1
+TX_skill1_xuli_0001
+  rotate: false
+  xy: 2, 31
+  size: 162, 150
+  orig: 165, 150
+  offset: 3, 0
+  index: -1

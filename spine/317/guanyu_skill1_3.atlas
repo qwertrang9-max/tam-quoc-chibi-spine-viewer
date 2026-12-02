@@ -1,0 +1,90 @@
+
+guanyu_skill1_3.png
+size: 708,297
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao0001
+  rotate: true
+  xy: 569, 15
+  size: 140, 95
+  orig: 200, 171
+  offset: 20, 40
+  index: -1
+bao0003
+  rotate: true
+  xy: 2, 115
+  size: 180, 151
+  orig: 200, 171
+  offset: 7, 10
+  index: -1
+bao0005
+  rotate: true
+  xy: 325, 125
+  size: 170, 162
+  orig: 200, 171
+  offset: 24, 5
+  index: -1
+bao0007
+  rotate: true
+  xy: 155, 124
+  size: 171, 168
+  orig: 200, 171
+  offset: 26, 2
+  index: -1
+bao0009
+  rotate: false
+  xy: 406, 17
+  size: 161, 106
+  orig: 200, 171
+  offset: 28, 34
+  index: -1
+fx3_1
+  rotate: false
+  xy: 202, 13
+  size: 104, 109
+  orig: 109, 114
+  offset: 2, 4
+  index: -1
+fx3_1a
+  rotate: true
+  xy: 489, 234
+  size: 61, 78
+  orig: 90, 83
+  offset: 12, 3
+  index: -1
+fx3_20001
+  rotate: true
+  xy: 489, 172
+  size: 60, 69
+  orig: 100, 113
+  offset: 22, 22
+  index: -1
+fx3_20003
+  rotate: false
+  xy: 308, 14
+  size: 96, 108
+  orig: 100, 113
+  offset: 3, 3
+  index: -1
+fx3_20005
+  rotate: false
+  xy: 2, 2
+  size: 97, 111
+  orig: 100, 113
+  offset: 2, 1
+  index: -1
+fx3_20006
+  rotate: false
+  xy: 101, 3
+  size: 99, 110
+  orig: 100, 113
+  offset: 0, 1
+  index: -1
+guangdian
+  rotate: false
+  xy: 569, 157
+  size: 137, 138
+  orig: 160, 160
+  offset: 12, 10
+  index: -1

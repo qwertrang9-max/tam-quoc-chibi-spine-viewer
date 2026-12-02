@@ -1,0 +1,48 @@
+
+lusu_phyattack_2.png
+size: 541,138
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 263, 26
+  size: 109, 110
+  orig: 120, 120
+  offset: 6, 5
+  index: -1
+guangxian
+  rotate: true
+  xy: 374, 2
+  size: 29, 165
+  orig: 40, 180
+  offset: 6, 5
+  index: -1
+mo
+  rotate: false
+  xy: 374, 33
+  size: 107, 103
+  orig: 120, 120
+  offset: 6, 9
+  index: -1
+mo02
+  rotate: false
+  xy: 2, 7
+  size: 130, 129
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 483, 90
+  size: 47, 46
+  orig: 50, 50
+  offset: 2, 1
+  index: -1
+zhen
+  rotate: false
+  xy: 134, 10
+  size: 127, 126
+  orig: 140, 140
+  offset: 6, 7
+  index: -1

@@ -1,0 +1,34 @@
+
+daoshi_phyattack.png
+size: 103,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoshi_phyattack_01
+  rotate: false
+  xy: 53, 2
+  size: 47, 47
+  orig: 128, 128
+  offset: 42, 41
+  index: -1
+daoshi_phyattack_02
+  rotate: false
+  xy: 2, 51
+  size: 49, 47
+  orig: 128, 128
+  offset: 41, 41
+  index: -1
+daoshi_phyattack_03
+  rotate: false
+  xy: 2, 2
+  size: 49, 47
+  orig: 128, 128
+  offset: 41, 41
+  index: -1
+daoshi_phyattack_04
+  rotate: false
+  xy: 53, 51
+  size: 48, 47
+  orig: 128, 128
+  offset: 41, 41
+  index: -1

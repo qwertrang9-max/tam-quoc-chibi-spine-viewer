@@ -1,0 +1,27 @@
+
+machao_skill1_2.png
+size: 427,179
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fxsk207
+  rotate: true
+  xy: 179, 44
+  size: 133, 120
+  orig: 133, 120
+  offset: 0, 0
+  index: -1
+fxsk208
+  rotate: true
+  xy: 301, 55
+  size: 122, 124
+  orig: 122, 124
+  offset: 0, 0
+  index: -1
+fxsk209
+  rotate: false
+  xy: 2, 2
+  size: 175, 175
+  orig: 175, 175
+  offset: 0, 0
+  index: -1

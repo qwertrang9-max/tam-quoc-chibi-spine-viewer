@@ -1,0 +1,83 @@
+
+daqiao_phyattack.png
+size: 641,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_10001
+  rotate: true
+  xy: 2, 2
+  size: 104, 115
+  orig: 120, 120
+  offset: 15, 2
+  index: -1
+tx_10002
+  rotate: true
+  xy: 119, 3
+  size: 103, 102
+  orig: 120, 120
+  offset: 7, 16
+  index: -1
+tx_10003
+  rotate: true
+  xy: 223, 5
+  size: 101, 100
+  orig: 120, 120
+  offset: 6, 17
+  index: -1
+tx_10004
+  rotate: true
+  xy: 325, 11
+  size: 95, 89
+  orig: 120, 120
+  offset: 3, 25
+  index: -1
+tx_10005
+  rotate: true
+  xy: 430, 25
+  size: 81, 77
+  orig: 120, 120
+  offset: 10, 31
+  index: -1
+tx_10006
+  rotate: true
+  xy: 509, 37
+  size: 69, 68
+  orig: 120, 120
+  offset: 19, 39
+  index: -1
+tx_20001
+  rotate: true
+  xy: 579, 2
+  size: 48, 54
+  orig: 55, 63
+  offset: 2, 4
+  index: -1
+tx_20002
+  rotate: true
+  xy: 579, 52
+  size: 54, 60
+  orig: 55, 63
+  offset: 0, 1
+  index: -1
+tx_20003
+  rotate: true
+  xy: 430, 3
+  size: 20, 61
+  orig: 55, 63
+  offset: 15, 2
+  index: -1
+tx_5
+  rotate: true
+  xy: 493, 3
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+tx_6
+  rotate: true
+  xy: 416, 15
+  size: 91, 12
+  orig: 95, 12
+  offset: 2, 0
+  index: -1

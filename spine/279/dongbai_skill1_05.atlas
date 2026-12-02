@@ -1,0 +1,48 @@
+
+dongbai_skill1_05.png
+size: 497,181
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect1_1
+  rotate: true
+  xy: 431, 51
+  size: 128, 64
+  orig: 128, 64
+  offset: 0, 0
+  index: -1
+sk1_SG
+  rotate: false
+  xy: 329, 3
+  size: 74, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+sk1_fuwen
+  rotate: true
+  xy: 152, 2
+  size: 177, 98
+  orig: 180, 100
+  offset: 1, 1
+  index: -1
+sk1_hongguang
+  rotate: true
+  xy: 329, 80
+  size: 99, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+sk1_xing_00000
+  rotate: true
+  xy: 2, 29
+  size: 150, 148
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+sk1_yuan_00000
+  rotate: true
+  xy: 252, 29
+  size: 150, 75
+  orig: 150, 75
+  offset: 0, 0
+  index: -1

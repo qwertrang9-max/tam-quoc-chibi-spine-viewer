@@ -1,0 +1,69 @@
+
+lejin_skill2_1.png
+size: 533,277
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shunsha/dao
+  rotate: false
+  xy: 496, 33
+  size: 21, 94
+  orig: 21, 105
+  offset: 0, 6
+  index: -1
+shunsha/daobo1
+  rotate: true
+  xy: 243, 7
+  size: 93, 135
+  orig: 96, 137
+  offset: 1, 2
+  index: -1
+shunsha/daobo2
+  rotate: false
+  xy: 2, 120
+  size: 260, 155
+  orig: 261, 156
+  offset: 0, 0
+  index: -1
+shunsha/daobo3
+  rotate: false
+  xy: 264, 102
+  size: 178, 173
+  orig: 181, 179
+  offset: 0, 6
+  index: -1
+shunsha/daobo4
+  rotate: true
+  xy: 2, 2
+  size: 116, 170
+  orig: 118, 173
+  offset: 0, 0
+  index: -1
+shunsha/daobo5
+  rotate: true
+  xy: 380, 5
+  size: 95, 114
+  orig: 97, 123
+  offset: 0, 3
+  index: -1
+shunsha/daobo6
+  rotate: true
+  xy: 174, 21
+  size: 97, 67
+  orig: 98, 68
+  offset: 0, 0
+  index: -1
+shunsha/dibo
+  rotate: false
+  xy: 444, 129
+  size: 59, 28
+  orig: 61, 30
+  offset: 0, 1
+  index: -1
+shunsha/shan
+  rotate: true
+  xy: 444, 159
+  size: 116, 87
+  orig: 160, 100
+  offset: 21, 6
+  index: -1

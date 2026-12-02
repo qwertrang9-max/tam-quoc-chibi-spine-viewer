@@ -1,0 +1,69 @@
+
+piliche_phyattack.png
+size: 246,115
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_1_0001
+  rotate: true
+  xy: 2, 2
+  size: 53, 54
+  orig: 60, 60
+  offset: 4, 4
+  index: -1
+tx_1_0002
+  rotate: true
+  xy: 58, 2
+  size: 53, 54
+  orig: 60, 60
+  offset: 4, 4
+  index: -1
+tx_1_0003
+  rotate: false
+  xy: 2, 57
+  size: 56, 56
+  orig: 60, 60
+  offset: 2, 3
+  index: -1
+tx_1_0004
+  rotate: false
+  xy: 60, 57
+  size: 56, 56
+  orig: 60, 60
+  offset: 2, 3
+  index: -1
+tx_1_0005
+  rotate: false
+  xy: 175, 59
+  size: 54, 54
+  orig: 60, 60
+  offset: 3, 4
+  index: -1
+tx_1_0006
+  rotate: false
+  xy: 118, 57
+  size: 55, 56
+  orig: 60, 60
+  offset: 3, 2
+  index: -1
+tx_2_0001
+  rotate: false
+  xy: 231, 50
+  size: 13, 63
+  orig: 30, 90
+  offset: 12, 14
+  index: -1
+tx_2_0002
+  rotate: true
+  xy: 114, 31
+  size: 24, 87
+  orig: 30, 90
+  offset: 1, 2
+  index: -1
+tx_2_0003
+  rotate: true
+  xy: 114, 9
+  size: 20, 59
+  orig: 30, 90
+  offset: 8, 24
+  index: -1

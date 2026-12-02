@@ -1,0 +1,62 @@
+
+lusu_skill2_2.png
+size: 298,511
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen
+  rotate: false
+  xy: 2, 267
+  size: 278, 120
+  orig: 280, 120
+  offset: 1, 0
+  index: -1
+fazhen01
+  rotate: false
+  xy: 111, 16
+  size: 140, 67
+  orig: 160, 76
+  offset: 10, 4
+  index: -1
+fazhen02
+  rotate: true
+  xy: 206, 92
+  size: 173, 87
+  orig: 180, 87
+  offset: 4, 0
+  index: -1
+fazhen03
+  rotate: true
+  xy: 111, 85
+  size: 180, 93
+  orig: 180, 93
+  offset: 0, 0
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 2
+  size: 12, 291
+  orig: 20, 300
+  offset: 4, 7
+  index: -1
+guangzhu
+  rotate: false
+  xy: 2, 22
+  size: 107, 243
+  orig: 120, 250
+  offset: 6, 3
+  index: -1
+quanquan
+  rotate: false
+  xy: 2, 389
+  size: 292, 120
+  orig: 300, 130
+  offset: 3, 4
+  index: -1
+xingxing
+  rotate: true
+  xy: 253, 46
+  size: 44, 43
+  orig: 50, 50
+  offset: 3, 4
+  index: -1

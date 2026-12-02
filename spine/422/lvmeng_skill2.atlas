@@ -1,0 +1,55 @@
+
+lvmeng_skill2.png
+size: 476,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: true
+  xy: 223, 37
+  size: 101, 48
+  orig: 120, 60
+  offset: 10, 6
+  index: -1
+fazhen02
+  rotate: false
+  xy: 354, 78
+  size: 120, 60
+  orig: 120, 60
+  offset: 0, 0
+  index: -1
+fazhen03
+  rotate: true
+  xy: 285, 20
+  size: 118, 67
+  orig: 120, 67
+  offset: 2, 0
+  index: -1
+guangdian
+  rotate: true
+  xy: 118, 34
+  size: 104, 103
+  orig: 120, 120
+  offset: 8, 8
+  index: -1
+guangquan
+  rotate: false
+  xy: 2, 24
+  size: 114, 114
+  orig: 120, 120
+  offset: 3, 3
+  index: -1
+guangxian
+  rotate: true
+  xy: 118, 3
+  size: 29, 165
+  orig: 40, 200
+  offset: 6, 19
+  index: -1
+xingxing
+  rotate: false
+  xy: 354, 2
+  size: 74, 74
+  orig: 80, 80
+  offset: 3, 3
+  index: -1

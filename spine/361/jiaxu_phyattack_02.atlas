@@ -1,0 +1,97 @@
+
+jiaxu_phyattack_02.png
+size: 647,193
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_g
+  rotate: true
+  xy: 545, 2
+  size: 99, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+at_dianqiu_00000
+  rotate: false
+  xy: 455, 104
+  size: 88, 87
+  orig: 92, 92
+  offset: 2, 2
+  index: -1
+at_dianqiu_00003
+  rotate: false
+  xy: 94, 107
+  size: 87, 84
+  orig: 92, 92
+  offset: 3, 4
+  index: -1
+at_dianqiu_00005
+  rotate: false
+  xy: 183, 106
+  size: 88, 85
+  orig: 92, 92
+  offset: 2, 4
+  index: -1
+at_dianqiu_00008
+  rotate: false
+  xy: 273, 105
+  size: 88, 86
+  orig: 92, 92
+  offset: 2, 3
+  index: -1
+at_feixinglizi_0001
+  rotate: true
+  xy: 338, 13
+  size: 90, 109
+  orig: 100, 133
+  offset: 6, 16
+  index: -1
+at_feixinglizi_0003
+  rotate: false
+  xy: 2, 111
+  size: 90, 80
+  orig: 100, 133
+  offset: 6, 22
+  index: -1
+at_feixinglizi_0005
+  rotate: false
+  xy: 363, 105
+  size: 90, 86
+  orig: 100, 133
+  offset: 6, 23
+  index: -1
+at_feixinglizi_0007
+  rotate: false
+  xy: 545, 103
+  size: 90, 88
+  orig: 100, 133
+  offset: 6, 29
+  index: -1
+at_feixinglizi_0009
+  rotate: true
+  xy: 2, 16
+  size: 89, 127
+  orig: 100, 133
+  offset: 6, 0
+  index: -1
+at_feixinglizi_0011
+  rotate: true
+  xy: 131, 15
+  size: 89, 96
+  orig: 100, 133
+  offset: 6, 6
+  index: -1
+at_feixinglizi_0013
+  rotate: true
+  xy: 449, 12
+  size: 90, 94
+  orig: 100, 133
+  offset: 6, 16
+  index: -1
+at_feixinglizi_0015
+  rotate: true
+  xy: 229, 14
+  size: 89, 107
+  orig: 100, 133
+  offset: 7, 13
+  index: -1

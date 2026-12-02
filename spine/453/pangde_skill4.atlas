@@ -1,0 +1,62 @@
+
+pangde_skill4.png
+size: 810,154
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qima/baidun
+  rotate: true
+  xy: 717, 62
+  size: 90, 91
+  orig: 94, 94
+  offset: 1, 2
+  index: -1
+qima/baozha0001
+  rotate: true
+  xy: 276, 22
+  size: 130, 129
+  orig: 146, 139
+  offset: 8, 5
+  index: -1
+qima/baozha0003
+  rotate: true
+  xy: 2, 10
+  size: 142, 139
+  orig: 146, 139
+  offset: 4, 0
+  index: -1
+qima/baozha0005
+  rotate: true
+  xy: 143, 19
+  size: 133, 131
+  orig: 146, 139
+  offset: 6, 4
+  index: -1
+qima/guangdian
+  rotate: false
+  xy: 717, 11
+  size: 49, 49
+  orig: 49, 49
+  offset: 0, 0
+  index: -1
+qima/guangquan
+  rotate: false
+  xy: 513, 43
+  size: 109, 109
+  orig: 109, 109
+  offset: 0, 0
+  index: -1
+qima/liuguang0001
+  rotate: false
+  xy: 624, 31
+  size: 91, 121
+  orig: 91, 121
+  offset: 0, 0
+  index: -1
+qima/liuguang0003
+  rotate: false
+  xy: 407, 2
+  size: 104, 150
+  orig: 104, 150
+  offset: 0, 0
+  index: -1

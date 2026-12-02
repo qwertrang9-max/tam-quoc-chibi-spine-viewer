@@ -1,0 +1,139 @@
+
+caocao_skill2.png
+size: 536,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_gy_0010
+  rotate: false
+  xy: 2, 25
+  size: 99, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+bd/tx_xbq01
+  rotate: true
+  xy: 2, 6
+  size: 17, 36
+  orig: 80, 80
+  offset: 30, 6
+  index: -1
+bd/tx_xbq02
+  rotate: true
+  xy: 190, 2
+  size: 34, 53
+  orig: 80, 80
+  offset: 21, 11
+  index: -1
+bd/tx_xbq03
+  rotate: false
+  xy: 437, 62
+  size: 39, 51
+  orig: 80, 80
+  offset: 20, 19
+  index: -1
+bd/tx_xbq04
+  rotate: false
+  xy: 437, 9
+  size: 42, 51
+  orig: 80, 80
+  offset: 20, 26
+  index: -1
+bd/tx_xbq05
+  rotate: true
+  xy: 463, 127
+  size: 42, 49
+  orig: 80, 80
+  offset: 20, 28
+  index: -1
+bd/tx_xbq06
+  rotate: false
+  xy: 478, 79
+  size: 42, 46
+  orig: 80, 80
+  offset: 20, 31
+  index: -1
+bd/tx_xbq07
+  rotate: false
+  xy: 481, 39
+  size: 39, 38
+  orig: 80, 80
+  offset: 21, 35
+  index: -1
+bd/tx_xbq08
+  rotate: true
+  xy: 40, 2
+  size: 21, 15
+  orig: 80, 80
+  offset: 26, 55
+  index: -1
+effect1_1
+  rotate: false
+  xy: 288, 16
+  size: 99, 97
+  orig: 100, 99
+  offset: 1, 0
+  index: -1
+mask_03
+  rotate: false
+  xy: 154, 136
+  size: 132, 130
+  orig: 150, 150
+  offset: 9, 9
+  index: -1
+qinghongzhan/guangtiao
+  rotate: true
+  xy: 288, 162
+  size: 41, 173
+  orig: 44, 182
+  offset: 1, 0
+  index: -1
+qinghongzhan/xingguang
+  rotate: false
+  xy: 103, 2
+  size: 85, 111
+  orig: 87, 113
+  offset: 1, 1
+  index: -1
+qinghongzhan/zhanguangbai
+  rotate: false
+  xy: 190, 38
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+tx_guangdd1
+  rotate: false
+  xy: 2, 127
+  size: 150, 139
+  orig: 150, 150
+  offset: 0, 11
+  index: -1
+tx_guangzhu
+  rotate: false
+  xy: 463, 171
+  size: 71, 95
+  orig: 81, 100
+  offset: 5, 5
+  index: -1
+yitianjianjue/guangzhu
+  rotate: true
+  xy: 288, 115
+  size: 45, 166
+  orig: 50, 171
+  offset: 1, 4
+  index: -1
+yitianjianjue/jianjian
+  rotate: true
+  xy: 389, 36
+  size: 77, 46
+  orig: 77, 46
+  offset: 0, 0
+  index: -1
+yitianjianjue/jianluo
+  rotate: true
+  xy: 288, 205
+  size: 61, 172
+  orig: 93, 187
+  offset: 16, 0
+  index: -1

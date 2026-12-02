@@ -1,0 +1,132 @@
+
+dingfeng_skill1_2.png
+size: 890,241
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bing01
+  rotate: false
+  xy: 252, 93
+  size: 110, 146
+  orig: 113, 146
+  offset: 0, 0
+  index: -1
+bing02
+  rotate: false
+  xy: 2, 54
+  size: 92, 185
+  orig: 100, 187
+  offset: 5, 0
+  index: -1
+bing03
+  rotate: false
+  xy: 581, 121
+  size: 105, 118
+  orig: 113, 120
+  offset: 4, 0
+  index: -1
+bing04
+  rotate: false
+  xy: 688, 121
+  size: 97, 118
+  orig: 113, 120
+  offset: 6, 0
+  index: -1
+bing05
+  rotate: false
+  xy: 406, 3
+  size: 102, 94
+  orig: 113, 106
+  offset: 5, 6
+  index: -1
+bingbao0001
+  rotate: false
+  xy: 497, 119
+  size: 82, 120
+  orig: 140, 122
+  offset: 51, 0
+  index: -1
+bingbao0002
+  rotate: true
+  xy: 96, 2
+  size: 79, 116
+  orig: 140, 122
+  offset: 50, 2
+  index: -1
+bingbao0003
+  rotate: true
+  xy: 735, 14
+  size: 78, 109
+  orig: 140, 122
+  offset: 49, 10
+  index: -1
+bingbao0004
+  rotate: true
+  xy: 214, 2
+  size: 80, 109
+  orig: 140, 122
+  offset: 49, 11
+  index: -1
+bingbao0005
+  rotate: false
+  xy: 626, 3
+  size: 107, 116
+  orig: 140, 122
+  offset: 23, 4
+  index: -1
+bingbao0006
+  rotate: true
+  xy: 510, 2
+  size: 115, 114
+  orig: 140, 122
+  offset: 16, 7
+  index: -1
+bingbao0007
+  rotate: false
+  xy: 325, 3
+  size: 79, 88
+  orig: 140, 122
+  offset: 17, 9
+  index: -1
+bingbao0008
+  rotate: true
+  xy: 787, 167
+  size: 72, 101
+  orig: 140, 122
+  offset: 7, 10
+  index: -1
+bingbao0009
+  rotate: true
+  xy: 787, 94
+  size: 71, 99
+  orig: 140, 122
+  offset: 6, 14
+  index: -1
+fazhen01
+  rotate: true
+  xy: 96, 83
+  size: 156, 79
+  orig: 160, 79
+  offset: 1, 0
+  index: -1
+fazhen02
+  rotate: true
+  xy: 435, 117
+  size: 122, 60
+  orig: 140, 69
+  offset: 9, 4
+  index: -1
+fazhen03
+  rotate: true
+  xy: 364, 99
+  size: 140, 69
+  orig: 140, 69
+  offset: 0, 0
+  index: -1
+fazhen04
+  rotate: true
+  xy: 177, 84
+  size: 155, 73
+  orig: 160, 74
+  offset: 3, 0
+  index: -1

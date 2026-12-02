@@ -1,0 +1,76 @@
+
+fazheng_phyattack_1.png
+size: 752,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huo0001
+  rotate: true
+  xy: 302, 17
+  size: 125, 69
+  orig: 160, 102
+  offset: 6, 17
+  index: -1
+huo0002
+  rotate: true
+  xy: 373, 24
+  size: 118, 73
+  orig: 160, 102
+  offset: 18, 13
+  index: -1
+huo0003
+  rotate: true
+  xy: 229, 15
+  size: 127, 71
+  orig: 160, 102
+  offset: 21, 15
+  index: -1
+huo0004
+  rotate: true
+  xy: 2, 2
+  size: 140, 74
+  orig: 160, 102
+  offset: 20, 16
+  index: -1
+huo0005
+  rotate: false
+  xy: 596, 2
+  size: 152, 69
+  orig: 160, 102
+  offset: 6, 17
+  index: -1
+huo0006
+  rotate: true
+  xy: 521, 29
+  size: 113, 73
+  orig: 160, 102
+  offset: 18, 13
+  index: -1
+huo0007
+  rotate: true
+  xy: 448, 27
+  size: 115, 71
+  orig: 160, 102
+  offset: 21, 15
+  index: -1
+huo0008
+  rotate: true
+  xy: 153, 14
+  size: 128, 74
+  orig: 160, 102
+  offset: 20, 16
+  index: -1
+huo0009
+  rotate: false
+  xy: 596, 73
+  size: 154, 69
+  orig: 160, 102
+  offset: 6, 17
+  index: -1
+huo0010
+  rotate: true
+  xy: 78, 2
+  size: 140, 73
+  orig: 160, 102
+  offset: 18, 13
+  index: -1

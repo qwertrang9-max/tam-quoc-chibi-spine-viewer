@@ -1,0 +1,34 @@
+
+muniuliuma_skill1_1.png
+size: 140,294
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sk1_banzi
+  rotate: true
+  xy: 2, 74
+  size: 90, 105
+  orig: 90, 105
+  offset: 0, 0
+  index: -1
+sk1_buff_1
+  rotate: true
+  xy: 2, 166
+  size: 126, 136
+  orig: 130, 140
+  offset: 2, 0
+  index: -1
+sk1_diquan
+  rotate: false
+  xy: 2, 2
+  size: 110, 70
+  orig: 110, 70
+  offset: 0, 0
+  index: -1
+sk1_guangxian
+  rotate: false
+  xy: 109, 101
+  size: 16, 63
+  orig: 16, 65
+  offset: 0, 0
+  index: -1

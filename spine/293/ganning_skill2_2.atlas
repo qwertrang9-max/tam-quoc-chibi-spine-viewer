@@ -1,0 +1,48 @@
+
+ganning_skill2_2.png
+size: 731,168
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 657, 49
+  size: 45, 45
+  orig: 50, 50
+  offset: 3, 2
+  index: -1
+shouji00001
+  rotate: false
+  xy: 2, 2
+  size: 173, 164
+  orig: 180, 165
+  offset: 1, 1
+  index: -1
+shouji00003
+  rotate: false
+  xy: 177, 6
+  size: 172, 160
+  orig: 180, 165
+  offset: 0, 4
+  index: -1
+shouji00005
+  rotate: false
+  xy: 351, 22
+  size: 168, 144
+  orig: 180, 165
+  offset: 2, 14
+  index: -1
+shouji00007
+  rotate: true
+  xy: 521, 23
+  size: 143, 134
+  orig: 180, 165
+  offset: 16, 21
+  index: -1
+shouji00009
+  rotate: true
+  xy: 657, 96
+  size: 70, 72
+  orig: 180, 165
+  offset: 56, 44
+  index: -1

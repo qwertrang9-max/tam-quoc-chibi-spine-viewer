@@ -1,0 +1,13 @@
+
+dongbai_phyattack_01.png
+size: 177,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+at_dgfx_00000
+  rotate: false
+  xy: 2, 2
+  size: 173, 200
+  orig: 188, 200
+  offset: 5, 0
+  index: -1

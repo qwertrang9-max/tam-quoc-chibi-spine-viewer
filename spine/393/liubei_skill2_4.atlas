@@ -1,0 +1,160 @@
+
+liubei_skill2_4.png
+size: 278,155
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: true
+  xy: 216, 91
+  size: 29, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+guangyun
+  rotate: false
+  xy: 177, 4
+  size: 69, 69
+  orig: 80, 80
+  offset: 5, 4
+  index: -1
+guangzhuxia0001
+  rotate: false
+  xy: 186, 80
+  size: 28, 40
+  orig: 30, 100
+  offset: 1, 59
+  index: -1
+guangzhuxia0002
+  rotate: false
+  xy: 117, 17
+  size: 28, 45
+  orig: 30, 100
+  offset: 1, 54
+  index: -1
+guangzhuxia0003
+  rotate: false
+  xy: 87, 11
+  size: 28, 51
+  orig: 30, 100
+  offset: 1, 48
+  index: -1
+guangzhuxia0004
+  rotate: false
+  xy: 57, 5
+  size: 28, 57
+  orig: 30, 100
+  offset: 1, 42
+  index: -1
+guangzhuxia0005
+  rotate: false
+  xy: 147, 5
+  size: 28, 62
+  orig: 30, 100
+  offset: 1, 37
+  index: -1
+guangzhuxia0006
+  rotate: false
+  xy: 248, 11
+  size: 28, 67
+  orig: 30, 100
+  offset: 1, 32
+  index: -1
+guangzhuxia0007
+  rotate: false
+  xy: 248, 80
+  size: 28, 73
+  orig: 30, 100
+  offset: 1, 26
+  index: -1
+guangzhuxia0008
+  rotate: false
+  xy: 156, 75
+  size: 28, 78
+  orig: 30, 100
+  offset: 1, 21
+  index: -1
+guangzhuxia0009
+  rotate: false
+  xy: 126, 69
+  size: 28, 84
+  orig: 30, 100
+  offset: 1, 15
+  index: -1
+guangzhuxia0010
+  rotate: false
+  xy: 33, 64
+  size: 29, 89
+  orig: 30, 100
+  offset: 1, 10
+  index: -1
+guangzhuxia0011
+  rotate: false
+  xy: 64, 64
+  size: 29, 89
+  orig: 30, 100
+  offset: 1, 10
+  index: -1
+guangzhuxia0012
+  rotate: false
+  xy: 95, 64
+  size: 29, 89
+  orig: 30, 100
+  offset: 1, 10
+  index: -1
+guangzhuxia0013
+  rotate: false
+  xy: 2, 61
+  size: 29, 92
+  orig: 30, 100
+  offset: 1, 7
+  index: -1
+guangzhuxia0014
+  rotate: false
+  xy: 2, 61
+  size: 29, 92
+  orig: 30, 100
+  offset: 1, 7
+  index: -1
+guangzhuxia0017
+  rotate: false
+  xy: 2, 61
+  size: 29, 92
+  orig: 30, 100
+  offset: 1, 7
+  index: -1
+guangzhuxia0018
+  rotate: false
+  xy: 2, 61
+  size: 29, 92
+  orig: 30, 100
+  offset: 1, 7
+  index: -1
+guangzhuxia0015
+  rotate: false
+  xy: 2, 61
+  size: 29, 92
+  orig: 30, 100
+  offset: 1, 7
+  index: -1
+guangzhuxia0016
+  rotate: false
+  xy: 2, 61
+  size: 29, 92
+  orig: 30, 100
+  offset: 1, 7
+  index: -1
+xingguang
+  rotate: true
+  xy: 2, 2
+  size: 57, 53
+  orig: 70, 70
+  offset: 9, 7
+  index: -1
+xingxing
+  rotate: false
+  xy: 186, 122
+  size: 42, 31
+  orig: 50, 50
+  offset: 5, 8
+  index: -1

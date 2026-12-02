@@ -1,0 +1,34 @@
+
+lianyaoshi_skill1.png
+size: 338,171
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SK1_diquan
+  rotate: false
+  xy: 2, 2
+  size: 170, 52
+  orig: 170, 52
+  offset: 0, 0
+  index: -1
+SK1_guangxian
+  rotate: true
+  xy: 2, 56
+  size: 26, 210
+  orig: 30, 210
+  offset: 2, 0
+  index: -1
+SK1_guangzhu
+  rotate: true
+  xy: 2, 84
+  size: 85, 215
+  orig: 85, 215
+  offset: 0, 0
+  index: -1
+SK1_yuanguang
+  rotate: true
+  xy: 219, 46
+  size: 123, 117
+  orig: 124, 124
+  offset: 1, 2
+  index: -1

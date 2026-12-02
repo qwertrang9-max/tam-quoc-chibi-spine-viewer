@@ -1,0 +1,27 @@
+
+luxun_skill2_03.png
+size: 473,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_dmgq_00004
+  rotate: true
+  xy: 2, 2
+  size: 208, 206
+  orig: 216, 214
+  offset: 4, 4
+  index: -1
+TX_gq_0002
+  rotate: true
+  xy: 210, 22
+  size: 188, 183
+  orig: 205, 197
+  offset: 9, 6
+  index: -1
+TX_gy_0013
+  rotate: true
+  xy: 395, 136
+  size: 74, 76
+  orig: 74, 76
+  offset: 0, 0
+  index: -1

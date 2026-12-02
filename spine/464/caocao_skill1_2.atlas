@@ -1,0 +1,118 @@
+
+caocao_skill1_2.png
+size: 526,531
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_gx_0026
+  rotate: false
+  xy: 181, 27
+  size: 122, 120
+  orig: 124, 123
+  offset: 1, 1
+  index: -1
+TX_show_0001
+  rotate: true
+  xy: 364, 90
+  size: 79, 85
+  orig: 95, 95
+  offset: 6, 6
+  index: -1
+quanquanjx056
+  rotate: false
+  xy: 2, 2
+  size: 115, 113
+  orig: 128, 128
+  offset: 5, 6
+  index: -1
+tx_baz01
+  rotate: true
+  xy: 119, 69
+  size: 46, 60
+  orig: 220, 230
+  offset: 142, 166
+  index: -1
+tx_baz02
+  rotate: false
+  xy: 364, 171
+  size: 160, 167
+  orig: 220, 230
+  offset: 37, 41
+  index: -1
+tx_baz03
+  rotate: true
+  xy: 181, 149
+  size: 184, 181
+  orig: 220, 230
+  offset: 25, 27
+  index: -1
+tx_baz04
+  rotate: false
+  xy: 2, 335
+  size: 201, 194
+  orig: 220, 230
+  offset: 12, 14
+  index: -1
+tx_baz05
+  rotate: false
+  xy: 2, 117
+  size: 177, 216
+  orig: 220, 230
+  offset: 34, 2
+  index: -1
+tx_baz06
+  rotate: true
+  xy: 205, 340
+  size: 189, 204
+  orig: 220, 230
+  offset: 31, 26
+  index: -1
+zhan01
+  rotate: false
+  xy: 346, 6
+  size: 46, 45
+  orig: 46, 45
+  offset: 0, 0
+  index: -1
+zhan02
+  rotate: false
+  xy: 119, 6
+  size: 44, 61
+  orig: 44, 61
+  offset: 0, 0
+  index: -1
+zhan03
+  rotate: true
+  xy: 451, 86
+  size: 83, 64
+  orig: 83, 64
+  offset: 0, 0
+  index: -1
+zhan04
+  rotate: true
+  xy: 411, 354
+  size: 48, 82
+  orig: 48, 82
+  offset: 0, 0
+  index: -1
+zhan05
+  rotate: true
+  xy: 346, 53
+  size: 35, 57
+  orig: 35, 57
+  offset: 0, 0
+  index: -1
+zhan06
+  rotate: false
+  xy: 305, 43
+  size: 39, 104
+  orig: 39, 104
+  offset: 0, 0
+  index: -1
+zhanmohu
+  rotate: false
+  xy: 411, 404
+  size: 100, 125
+  orig: 100, 125
+  offset: 0, 0
+  index: -1

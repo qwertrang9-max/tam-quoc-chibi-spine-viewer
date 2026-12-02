@@ -1,0 +1,62 @@
+
+ganning_phyattack.png
+size: 853,107
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang00001
+  rotate: true
+  xy: 800, 13
+  size: 92, 51
+  orig: 220, 106
+  offset: 128, 25
+  index: -1
+daoguang00002
+  rotate: true
+  xy: 737, 6
+  size: 99, 61
+  orig: 220, 106
+  offset: 103, 20
+  index: -1
+daoguang00003
+  rotate: false
+  xy: 531, 22
+  size: 113, 83
+  orig: 220, 106
+  offset: 84, 9
+  index: -1
+daoguang00004
+  rotate: false
+  xy: 270, 9
+  size: 133, 96
+  orig: 220, 106
+  offset: 57, 3
+  index: -1
+daoguang00005
+  rotate: false
+  xy: 140, 4
+  size: 128, 101
+  orig: 220, 106
+  offset: 45, 1
+  index: -1
+daoguang00006
+  rotate: false
+  xy: 2, 2
+  size: 136, 103
+  orig: 220, 106
+  offset: 22, 0
+  index: -1
+daoguang00007
+  rotate: false
+  xy: 405, 6
+  size: 124, 99
+  orig: 220, 106
+  offset: 5, 1
+  index: -1
+daoguang00008
+  rotate: false
+  xy: 646, 10
+  size: 89, 95
+  orig: 220, 106
+  offset: 0, 4
+  index: -1

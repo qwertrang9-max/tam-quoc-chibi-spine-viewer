@@ -1,0 +1,41 @@
+
+caopi_skill1_02.png
+size: 598,195
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_bw01_00000
+  rotate: false
+  xy: 349, 26
+  size: 166, 167
+  orig: 169, 167
+  offset: 2, 0
+  index: -1
+TX_gy
+  rotate: false
+  xy: 517, 113
+  size: 79, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TX_gy2_00011
+  rotate: false
+  xy: 517, 35
+  size: 79, 76
+  orig: 79, 76
+  offset: 0, 0
+  index: -1
+TX_wq_00000
+  rotate: false
+  xy: 188, 5
+  size: 159, 188
+  orig: 188, 190
+  offset: 15, 1
+  index: -1
+TX_xz02_00002
+  rotate: false
+  xy: 2, 2
+  size: 184, 191
+  orig: 190, 191
+  offset: 6, 0
+  index: -1

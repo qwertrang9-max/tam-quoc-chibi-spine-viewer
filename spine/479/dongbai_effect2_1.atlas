@@ -1,0 +1,111 @@
+
+dongbai_effect2_1.png
+size: 782,194
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect2_1_00000
+  rotate: false
+  xy: 589, 30
+  size: 75, 40
+  orig: 150, 100
+  offset: 57, 52
+  index: -1
+effect2_1_00001
+  rotate: true
+  xy: 690, 25
+  size: 113, 77
+  orig: 150, 100
+  offset: 27, 23
+  index: -1
+effect2_1_00002
+  rotate: true
+  xy: 326, 8
+  size: 59, 68
+  orig: 150, 100
+  offset: 33, 27
+  index: -1
+effect2_1_00003
+  rotate: false
+  xy: 516, 2
+  size: 71, 68
+  orig: 150, 100
+  offset: 13, 20
+  index: -1
+effect2_1_00004
+  rotate: false
+  xy: 690, 140
+  size: 90, 52
+  orig: 150, 100
+  offset: 13, 16
+  index: -1
+effect2_1_00005
+  rotate: false
+  xy: 115, 5
+  size: 86, 48
+  orig: 150, 100
+  offset: 16, 15
+  index: -1
+effect2_2_00001
+  rotate: false
+  xy: 2, 4
+  size: 111, 49
+  orig: 135, 171
+  offset: 11, 0
+  index: -1
+effect2_2_00002
+  rotate: false
+  xy: 396, 2
+  size: 118, 66
+  orig: 135, 171
+  offset: 12, 4
+  index: -1
+effect2_2_00003
+  rotate: false
+  xy: 203, 4
+  size: 121, 62
+  orig: 135, 171
+  offset: 10, 11
+  index: -1
+effect2_2_00005
+  rotate: true
+  xy: 365, 70
+  size: 122, 100
+  orig: 135, 171
+  offset: 9, 16
+  index: -1
+effect2_2_00007
+  rotate: true
+  xy: 581, 72
+  size: 120, 107
+  orig: 135, 171
+  offset: 10, 20
+  index: -1
+effect2_2_00009
+  rotate: false
+  xy: 242, 69
+  size: 121, 123
+  orig: 135, 171
+  offset: 10, 23
+  index: -1
+effect2_2_00010
+  rotate: false
+  xy: 2, 55
+  size: 124, 137
+  orig: 135, 171
+  offset: 11, 26
+  index: -1
+effect2_2_00012
+  rotate: true
+  xy: 128, 68
+  size: 124, 112
+  orig: 135, 171
+  offset: 11, 59
+  index: -1
+effect2_2_00014
+  rotate: true
+  xy: 467, 72
+  size: 120, 112
+  orig: 135, 171
+  offset: 10, 59
+  index: -1

@@ -1,0 +1,13 @@
+
+dongbai_effect1_1.png
+size: 132,68
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect1_1
+  rotate: false
+  xy: 2, 2
+  size: 128, 64
+  orig: 128, 64
+  offset: 0, 0
+  index: -1

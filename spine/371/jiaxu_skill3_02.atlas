@@ -1,0 +1,139 @@
+
+jiaxu_skill3_02.png
+size: 385,531
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_g
+  rotate: true
+  xy: 2, 100
+  size: 99, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+guangquan1_00000
+  rotate: false
+  xy: 87, 6
+  size: 91, 92
+  orig: 100, 99
+  offset: 2, 5
+  index: -1
+sk1_guangxianjizhong_00000
+  rotate: false
+  xy: 2, 355
+  size: 187, 174
+  orig: 200, 183
+  offset: 8, 3
+  index: -1
+sk3_xian_00000
+  rotate: false
+  xy: 191, 488
+  size: 180, 41
+  orig: 180, 57
+  offset: 0, 8
+  index: -1
+sk3_yan1__00001
+  rotate: false
+  xy: 143, 177
+  size: 111, 64
+  orig: 150, 86
+  offset: 24, 0
+  index: -1
+sk3_yan1__00003
+  rotate: false
+  xy: 150, 243
+  size: 141, 76
+  orig: 150, 86
+  offset: 4, 0
+  index: -1
+sk3_yan1__00005
+  rotate: false
+  xy: 191, 321
+  size: 146, 81
+  orig: 150, 86
+  offset: 1, 0
+  index: -1
+sk3_yan1__00007
+  rotate: false
+  xy: 191, 404
+  size: 148, 82
+  orig: 150, 86
+  offset: 0, 0
+  index: -1
+sk3_yan1__00009
+  rotate: false
+  xy: 2, 273
+  size: 146, 80
+  orig: 150, 86
+  offset: 0, 0
+  index: -1
+sk3_yan1__00012
+  rotate: false
+  xy: 2, 201
+  size: 139, 70
+  orig: 150, 86
+  offset: 0, 2
+  index: -1
+sk3_yan3_00001
+  rotate: false
+  xy: 250, 22
+  size: 50, 64
+  orig: 100, 100
+  offset: 22, 4
+  index: -1
+sk3_yan3_00004
+  rotate: true
+  xy: 104, 101
+  size: 71, 91
+  orig: 100, 100
+  offset: 13, 0
+  index: -1
+sk3_yan3_00008
+  rotate: false
+  xy: 2, 2
+  size: 83, 96
+  orig: 100, 100
+  offset: 5, 4
+  index: -1
+sk3_yan3_00011
+  rotate: false
+  xy: 290, 88
+  size: 86, 84
+  orig: 100, 100
+  offset: 2, 16
+  index: -1
+sk3_yan3_00014
+  rotate: false
+  xy: 197, 96
+  size: 91, 79
+  orig: 100, 100
+  offset: 0, 21
+  index: -1
+sk3_yan3_00017
+  rotate: false
+  xy: 293, 245
+  size: 89, 74
+  orig: 100, 100
+  offset: 0, 26
+  index: -1
+skill_2_0001
+  rotate: false
+  xy: 293, 174
+  size: 88, 69
+  orig: 95, 78
+  offset: 3, 6
+  index: -1
+skill_2_0004
+  rotate: false
+  xy: 180, 15
+  size: 68, 71
+  orig: 95, 78
+  offset: 21, 3
+  index: -1
+skill_2_0007
+  rotate: true
+  xy: 339, 324
+  size: 78, 44
+  orig: 95, 78
+  offset: 11, 3
+  index: -1

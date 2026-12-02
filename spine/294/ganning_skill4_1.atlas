@@ -1,0 +1,48 @@
+
+ganning_skill4_1.png
+size: 475,162
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 164, 27
+  size: 132, 133
+  orig: 150, 150
+  offset: 9, 9
+  index: -1
+guangxian
+  rotate: true
+  xy: 164, 3
+  size: 22, 126
+  orig: 30, 135
+  offset: 3, 3
+  index: -1
+mo
+  rotate: true
+  xy: 411, 86
+  size: 74, 62
+  orig: 80, 67
+  offset: 2, 3
+  index: -1
+mo02
+  rotate: false
+  xy: 298, 61
+  size: 111, 99
+  orig: 120, 107
+  offset: 3, 3
+  index: -1
+xingxing
+  rotate: false
+  xy: 298, 20
+  size: 39, 39
+  orig: 45, 45
+  offset: 3, 3
+  index: -1
+zhen
+  rotate: false
+  xy: 2, 2
+  size: 160, 158
+  orig: 160, 160
+  offset: 0, 2
+  index: -1

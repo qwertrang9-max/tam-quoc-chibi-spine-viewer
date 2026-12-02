@@ -1,0 +1,20 @@
+
+guang_guangzhu.png
+size: 134,379
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangzhu
+  rotate: false
+  xy: 16, 155
+  size: 116, 222
+  orig: 140, 224
+  offset: 11, 2
+  index: -1
+guangzhu02
+  rotate: false
+  xy: 2, 2
+  size: 12, 375
+  orig: 30, 400
+  offset: 9, 13
+  index: -1

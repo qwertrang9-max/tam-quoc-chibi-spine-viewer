@@ -1,0 +1,90 @@
+
+moushi_skill1_2.png
+size: 375,93
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yun0001
+  rotate: false
+  xy: 2, 13
+  size: 80, 78
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+yun0002
+  rotate: false
+  xy: 84, 13
+  size: 80, 78
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+yun0003
+  rotate: false
+  xy: 166, 14
+  size: 80, 77
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+yun0004
+  rotate: false
+  xy: 248, 14
+  size: 80, 77
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+zi0001
+  rotate: false
+  xy: 18, 2
+  size: 8, 9
+  orig: 30, 30
+  offset: 2, 16
+  index: -1
+zi0002
+  rotate: false
+  xy: 2, 2
+  size: 14, 9
+  orig: 30, 30
+  offset: 2, 16
+  index: -1
+zi0003
+  rotate: false
+  xy: 166, 2
+  size: 20, 10
+  orig: 30, 30
+  offset: 2, 15
+  index: -1
+zi0004
+  rotate: true
+  xy: 330, 2
+  size: 20, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1
+zi0005
+  rotate: false
+  xy: 353, 24
+  size: 20, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1
+zi0006
+  rotate: false
+  xy: 330, 24
+  size: 21, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1
+zi0007
+  rotate: false
+  xy: 330, 47
+  size: 24, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1
+zi0008
+  rotate: false
+  xy: 330, 70
+  size: 27, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1

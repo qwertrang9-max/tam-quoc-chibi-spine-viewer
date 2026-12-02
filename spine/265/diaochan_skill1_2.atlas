@@ -1,0 +1,48 @@
+
+diaochan_skill1_2.png
+size: 249,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen0001
+  rotate: false
+  xy: 2, 75
+  size: 160, 71
+  orig: 160, 75
+  offset: 0, 2
+  index: -1
+fazhenbai
+  rotate: false
+  xy: 2, 2
+  size: 160, 71
+  orig: 160, 75
+  offset: 0, 2
+  index: -1
+guang
+  rotate: false
+  xy: 164, 31
+  size: 67, 115
+  orig: 67, 117
+  offset: 0, 0
+  index: -1
+huaban
+  rotate: false
+  xy: 164, 4
+  size: 38, 25
+  orig: 40, 25
+  offset: 2, 0
+  index: -1
+huabanbai
+  rotate: false
+  xy: 204, 4
+  size: 27, 25
+  orig: 40, 25
+  offset: 8, 0
+  index: -1
+xian
+  rotate: false
+  xy: 233, 10
+  size: 14, 136
+  orig: 15, 150
+  offset: 0, 7
+  index: -1

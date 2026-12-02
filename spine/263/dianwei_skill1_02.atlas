@@ -1,0 +1,41 @@
+
+dianwei_skill1_02.png
+size: 969,70
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+at_dilie
+  rotate: false
+  xy: 595, 12
+  size: 192, 56
+  orig: 200, 65
+  offset: 0, 2
+  index: -1
+diyuan_0025
+  rotate: false
+  xy: 789, 2
+  size: 178, 66
+  orig: 200, 72
+  offset: 9, 2
+  index: -1
+diyuan_0027
+  rotate: false
+  xy: 403, 2
+  size: 190, 66
+  orig: 200, 72
+  offset: 5, 2
+  index: -1
+diyuan_0028
+  rotate: false
+  xy: 2, 2
+  size: 198, 66
+  orig: 200, 72
+  offset: 1, 2
+  index: -1
+diyuan_0030
+  rotate: false
+  xy: 202, 4
+  size: 199, 64
+  orig: 200, 72
+  offset: 0, 2
+  index: -1

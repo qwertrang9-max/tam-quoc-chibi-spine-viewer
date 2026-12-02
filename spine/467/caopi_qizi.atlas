@@ -1,0 +1,181 @@
+
+caopi_qizi.png
+size: 979,303
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_bqsx_00002
+  rotate: true
+  xy: 767, 32
+  size: 75, 127
+  orig: 75, 127
+  offset: 0, 0
+  index: -1
+TX_bqsx_00003
+  rotate: true
+  xy: 528, 15
+  size: 75, 127
+  orig: 75, 127
+  offset: 0, 0
+  index: -1
+TX_dmsx_00044
+  rotate: false
+  xy: 570, 224
+  size: 163, 77
+  orig: 168, 85
+  offset: 2, 4
+  index: -1
+TX_dmsx_00045
+  rotate: false
+  xy: 168, 155
+  size: 163, 75
+  orig: 168, 85
+  offset: 2, 4
+  index: -1
+TX_dmsx_00046
+  rotate: false
+  xy: 735, 225
+  size: 163, 76
+  orig: 168, 85
+  offset: 2, 3
+  index: -1
+TX_dmsx_00047
+  rotate: false
+  xy: 162, 78
+  size: 163, 75
+  orig: 168, 85
+  offset: 2, 2
+  index: -1
+TX_dmsx_00048
+  rotate: false
+  xy: 372, 178
+  size: 163, 71
+  orig: 168, 85
+  offset: 2, 2
+  index: -1
+TX_gy
+  rotate: true
+  xy: 897, 141
+  size: 79, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TX_gy2_00011
+  rotate: true
+  xy: 900, 222
+  size: 79, 76
+  orig: 79, 76
+  offset: 0, 0
+  index: -1
+TX_jg_00000
+  rotate: false
+  xy: 897, 47
+  size: 52, 92
+  orig: 52, 92
+  offset: 0, 0
+  index: -1
+TX_lizi_00000
+  rotate: false
+  xy: 767, 109
+  size: 128, 114
+  orig: 128, 114
+  offset: 0, 0
+  index: -1
+TX_qz1
+  rotate: false
+  xy: 2, 2
+  size: 101, 66
+  orig: 109, 66
+  offset: 7, 0
+  index: -1
+TX_qz2
+  rotate: false
+  xy: 105, 6
+  size: 98, 62
+  orig: 98, 62
+  offset: 0, 0
+  index: -1
+TX_sg_00044
+  rotate: false
+  xy: 168, 232
+  size: 202, 69
+  orig: 202, 69
+  offset: 0, 0
+  index: -1
+TX_sj01_00044
+  rotate: true
+  xy: 657, 2
+  size: 86, 94
+  orig: 88, 107
+  offset: 0, 0
+  index: -1
+TX_sj01_00045
+  rotate: true
+  xy: 327, 2
+  size: 88, 101
+  orig: 88, 107
+  offset: 0, 6
+  index: -1
+TX_sj01_00047
+  rotate: true
+  xy: 430, 2
+  size: 88, 96
+  orig: 88, 107
+  offset: 0, 11
+  index: -1
+TX_sj01_00049
+  rotate: true
+  xy: 333, 92
+  size: 84, 78
+  orig: 88, 107
+  offset: 0, 29
+  index: -1
+TX_sj02_00044
+  rotate: true
+  xy: 673, 90
+  size: 132, 92
+  orig: 168, 116
+  offset: 20, 0
+  index: -1
+TX_sj02_00046
+  rotate: false
+  xy: 2, 70
+  size: 158, 114
+  orig: 168, 116
+  offset: 6, 0
+  index: -1
+TX_sj02_00048
+  rotate: false
+  xy: 2, 186
+  size: 164, 115
+  orig: 168, 116
+  offset: 3, 0
+  index: -1
+TX_sj02_00050
+  rotate: false
+  xy: 205, 5
+  size: 104, 71
+  orig: 105, 72
+  offset: 1, 1
+  index: -1
+TX_xt_00011
+  rotate: true
+  xy: 372, 251
+  size: 50, 196
+  orig: 50, 197
+  offset: 0, 0
+  index: -1
+tx_qqquan
+  rotate: false
+  xy: 537, 92
+  size: 134, 130
+  orig: 136, 134
+  offset: 2, 1
+  index: -1
+tx_quanbo
+  rotate: true
+  xy: 413, 93
+  size: 83, 86
+  orig: 85, 86
+  offset: 2, 0
+  index: -1

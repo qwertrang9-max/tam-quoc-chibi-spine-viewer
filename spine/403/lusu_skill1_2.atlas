@@ -1,0 +1,104 @@
+
+lusu_skill1_2.png
+size: 267,527
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: true
+  xy: 126, 293
+  size: 68, 33
+  orig: 80, 40
+  offset: 6, 3
+  index: -1
+fazhen02
+  rotate: false
+  xy: 2, 435
+  size: 180, 90
+  orig: 180, 90
+  offset: 0, 0
+  index: -1
+fazhen03
+  rotate: true
+  xy: 111, 171
+  size: 120, 60
+  orig: 120, 60
+  offset: 0, 0
+  index: -1
+guangzhu
+  rotate: true
+  xy: 110, 39
+  size: 70, 142
+  orig: 80, 150
+  offset: 5, 4
+  index: -1
+guangzhu02
+  rotate: false
+  xy: 169, 364
+  size: 11, 69
+  orig: 15, 70
+  offset: 2, 0
+  index: -1
+shandian0001
+  rotate: true
+  xy: 126, 363
+  size: 70, 41
+  orig: 130, 145
+  offset: 48, 26
+  index: -1
+shandian0002
+  rotate: true
+  xy: 2, 2
+  size: 101, 97
+  orig: 130, 145
+  offset: 29, 0
+  index: -1
+shandian0003
+  rotate: false
+  xy: 2, 105
+  size: 106, 102
+  orig: 130, 145
+  offset: 16, 5
+  index: -1
+shandian0004
+  rotate: false
+  xy: 2, 314
+  size: 122, 119
+  orig: 130, 145
+  offset: 3, 3
+  index: -1
+shandian0005
+  rotate: false
+  xy: 2, 209
+  size: 107, 103
+  orig: 130, 145
+  offset: 10, 19
+  index: -1
+shandian0006
+  rotate: false
+  xy: 182, 251
+  size: 82, 133
+  orig: 130, 145
+  offset: 19, 5
+  index: -1
+shandian0007
+  rotate: false
+  xy: 184, 386
+  size: 81, 139
+  orig: 130, 145
+  offset: 18, 6
+  index: -1
+shandian0008
+  rotate: false
+  xy: 173, 111
+  size: 78, 138
+  orig: 130, 145
+  offset: 14, 6
+  index: -1
+xingxing
+  rotate: false
+  xy: 110, 122
+  size: 46, 47
+  orig: 50, 50
+  offset: 2, 1
+  index: -1

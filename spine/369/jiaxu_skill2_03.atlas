@@ -1,0 +1,104 @@
+
+jiaxu_skill2_03.png
+size: 888,261
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_g
+  rotate: false
+  xy: 699, 209
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+sk2_lizi_0001
+  rotate: false
+  xy: 332, 4
+  size: 106, 76
+  orig: 116, 77
+  offset: 0, 1
+  index: -1
+sk2_lizi_0003
+  rotate: false
+  xy: 229, 3
+  size: 101, 77
+  orig: 116, 77
+  offset: 11, 0
+  index: -1
+sk2_lizi_0005
+  rotate: false
+  xy: 440, 13
+  size: 110, 68
+  orig: 116, 77
+  offset: 4, 0
+  index: -1
+sk2_lizi_0007
+  rotate: false
+  xy: 2, 4
+  size: 113, 63
+  orig: 116, 77
+  offset: 3, 3
+  index: -1
+sk2_lizi_0009
+  rotate: false
+  xy: 117, 7
+  size: 110, 60
+  orig: 116, 77
+  offset: 2, 2
+  index: -1
+sk2_lizi_0011
+  rotate: true
+  xy: 552, 3
+  size: 96, 57
+  orig: 116, 77
+  offset: 17, 1
+  index: -1
+sk2_shizi_00000
+  rotate: false
+  xy: 611, 9
+  size: 140, 90
+  orig: 142, 90
+  offset: 2, 0
+  index: -1
+sk2_sj_0029
+  rotate: true
+  xy: 753, 2
+  size: 127, 125
+  orig: 190, 184
+  offset: 28, 31
+  index: -1
+sk2_sj_0031
+  rotate: false
+  xy: 540, 101
+  size: 157, 158
+  orig: 190, 184
+  offset: 16, 12
+  index: -1
+sk2_sj_0033
+  rotate: false
+  xy: 363, 83
+  size: 175, 176
+  orig: 190, 184
+  offset: 9, 3
+  index: -1
+sk2_sj_0035
+  rotate: true
+  xy: 2, 69
+  size: 190, 184
+  orig: 190, 184
+  offset: 0, 0
+  index: -1
+sk2_sj_0036
+  rotate: true
+  xy: 188, 82
+  size: 177, 173
+  orig: 190, 184
+  offset: 5, 7
+  index: -1
+sk3_yuan_00000
+  rotate: false
+  xy: 753, 131
+  size: 133, 128
+  orig: 150, 144
+  offset: 10, 6
+  index: -1

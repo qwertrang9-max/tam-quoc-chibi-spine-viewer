@@ -1,0 +1,139 @@
+
+moushi_skill1.png
+size: 374,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 108, 10
+  size: 37, 37
+  orig: 40, 40
+  offset: 2, 2
+  index: -1
+wuqi
+  rotate: false
+  xy: 352, 130
+  size: 10, 26
+  orig: 10, 30
+  offset: 0, 2
+  index: -1
+xishou0001
+  rotate: true
+  xy: 145, 171
+  size: 94, 112
+  orig: 150, 150
+  offset: 33, 19
+  index: -1
+xishou0003
+  rotate: false
+  xy: 2, 169
+  size: 141, 96
+  orig: 150, 150
+  offset: 4, 27
+  index: -1
+xishou0005
+  rotate: true
+  xy: 108, 49
+  size: 118, 80
+  orig: 150, 150
+  offset: 15, 35
+  index: -1
+xishou0007
+  rotate: false
+  xy: 2, 36
+  size: 104, 131
+  orig: 150, 150
+  offset: 19, 8
+  index: -1
+xishou0009
+  rotate: true
+  xy: 259, 181
+  size: 84, 113
+  orig: 150, 150
+  offset: 26, 18
+  index: -1
+yun0001
+  rotate: true
+  xy: 190, 89
+  size: 80, 78
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+yun0002
+  rotate: false
+  xy: 270, 101
+  size: 80, 78
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+yun0003
+  rotate: false
+  xy: 190, 10
+  size: 80, 77
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+yun0004
+  rotate: true
+  xy: 272, 19
+  size: 80, 77
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+zi0001
+  rotate: true
+  xy: 259, 171
+  size: 8, 9
+  orig: 30, 30
+  offset: 2, 16
+  index: -1
+zi0002
+  rotate: false
+  xy: 2, 2
+  size: 14, 9
+  orig: 30, 30
+  offset: 2, 16
+  index: -1
+zi0003
+  rotate: false
+  xy: 147, 14
+  size: 20, 10
+  orig: 30, 30
+  offset: 2, 15
+  index: -1
+zi0004
+  rotate: false
+  xy: 352, 158
+  size: 20, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1
+zi0005
+  rotate: false
+  xy: 54, 13
+  size: 20, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1
+zi0006
+  rotate: false
+  xy: 31, 13
+  size: 21, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1
+zi0007
+  rotate: false
+  xy: 147, 26
+  size: 24, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1
+zi0008
+  rotate: false
+  xy: 2, 13
+  size: 27, 21
+  orig: 30, 30
+  offset: 2, 4
+  index: -1

@@ -1,0 +1,125 @@
+
+fazheng_skill1_2.png
+size: 755,398
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao
+  rotate: false
+  xy: 542, 174
+  size: 107, 107
+  orig: 120, 120
+  offset: 7, 6
+  index: -1
+baozha0001
+  rotate: true
+  xy: 341, 260
+  size: 136, 134
+  orig: 220, 202
+  offset: 38, 40
+  index: -1
+baozha0002
+  rotate: false
+  xy: 178, 39
+  size: 153, 160
+  orig: 220, 202
+  offset: 29, 28
+  index: -1
+baozha0003
+  rotate: false
+  xy: 2, 19
+  size: 174, 180
+  orig: 220, 202
+  offset: 18, 16
+  index: -1
+baozha0004
+  rotate: false
+  xy: 2, 201
+  size: 191, 195
+  orig: 220, 202
+  offset: 11, 4
+  index: -1
+baozha0005
+  rotate: true
+  xy: 333, 51
+  size: 186, 110
+  orig: 220, 203
+  offset: 10, 93
+  index: -1
+fazhen
+  rotate: true
+  xy: 700, 77
+  size: 110, 53
+  orig: 120, 60
+  offset: 4, 3
+  index: -1
+fazhen02
+  rotate: false
+  xy: 630, 17
+  size: 120, 58
+  orig: 120, 60
+  offset: 0, 1
+  index: -1
+fazhen03
+  rotate: false
+  xy: 542, 103
+  size: 156, 69
+  orig: 160, 80
+  offset: 2, 5
+  index: -1
+fazhen04
+  rotate: false
+  xy: 592, 324
+  size: 151, 72
+  orig: 160, 80
+  offset: 4, 4
+  index: -1
+guangbao
+  rotate: true
+  xy: 195, 239
+  size: 157, 144
+  orig: 160, 148
+  offset: 1, 3
+  index: -1
+guangdian02
+  rotate: false
+  xy: 477, 283
+  size: 113, 113
+  orig: 120, 120
+  offset: 4, 3
+  index: -1
+guanghuan
+  rotate: false
+  xy: 195, 207
+  size: 98, 30
+  orig: 100, 30
+  offset: 1, 0
+  index: -1
+guangxian02
+  rotate: true
+  xy: 2, 2
+  size: 15, 387
+  orig: 40, 400
+  offset: 12, 6
+  index: -1
+guangzhu
+  rotate: false
+  xy: 445, 79
+  size: 95, 179
+  orig: 110, 200
+  offset: 7, 10
+  index: -1
+guangzhu02
+  rotate: true
+  xy: 445, 6
+  size: 71, 183
+  orig: 90, 200
+  offset: 9, 8
+  index: -1
+heixi
+  rotate: true
+  xy: 651, 189
+  size: 133, 74
+  orig: 140, 75
+  offset: 2, 1
+  index: -1

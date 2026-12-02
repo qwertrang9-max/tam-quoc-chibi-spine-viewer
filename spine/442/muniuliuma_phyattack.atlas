@@ -1,0 +1,27 @@
+
+muniuliuma_phyattack.png
+size: 184,291
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+phy_diquan
+  rotate: false
+  xy: 2, 2
+  size: 180, 53
+  orig: 180, 55
+  offset: 0, 2
+  index: -1
+phy_niutou
+  rotate: false
+  xy: 2, 119
+  size: 175, 170
+  orig: 175, 170
+  offset: 0, 0
+  index: -1
+phy_quan
+  rotate: true
+  xy: 2, 57
+  size: 60, 175
+  orig: 60, 175
+  offset: 0, 0
+  index: -1

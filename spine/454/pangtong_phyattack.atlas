@@ -1,0 +1,41 @@
+
+pangtong_phyattack.png
+size: 175,146
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fazhen01
+  rotate: false
+  xy: 2, 84
+  size: 115, 60
+  orig: 120, 60
+  offset: 3, 0
+  index: -1
+fazhen02
+  rotate: false
+  xy: 2, 26
+  size: 113, 56
+  orig: 120, 60
+  offset: 4, 1
+  index: -1
+guangdian
+  rotate: false
+  xy: 119, 90
+  size: 54, 54
+  orig: 60, 60
+  offset: 3, 3
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 2
+  size: 22, 126
+  orig: 30, 135
+  offset: 3, 3
+  index: -1
+xingxing
+  rotate: false
+  xy: 119, 45
+  size: 44, 43
+  orig: 50, 50
+  offset: 3, 4
+  index: -1

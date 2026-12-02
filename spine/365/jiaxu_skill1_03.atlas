@@ -1,0 +1,48 @@
+
+jiaxu_skill1_03.png
+size: 393,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dilie
+  rotate: false
+  xy: 2, 76
+  size: 284, 75
+  orig: 300, 90
+  offset: 1, 8
+  index: -1
+shitou1
+  rotate: false
+  xy: 210, 33
+  size: 46, 41
+  orig: 50, 50
+  offset: 2, 3
+  index: -1
+shitou2
+  rotate: false
+  xy: 167, 27
+  size: 41, 47
+  orig: 50, 50
+  offset: 3, 1
+  index: -1
+shitou3
+  rotate: true
+  xy: 258, 2
+  size: 42, 44
+  orig: 50, 50
+  offset: 3, 2
+  index: -1
+sk1_diliequan
+  rotate: true
+  xy: 2, 18
+  size: 56, 163
+  orig: 61, 163
+  offset: 2, 0
+  index: -1
+sk2_quan_00000
+  rotate: false
+  xy: 288, 46
+  size: 103, 105
+  orig: 110, 110
+  offset: 3, 3
+  index: -1

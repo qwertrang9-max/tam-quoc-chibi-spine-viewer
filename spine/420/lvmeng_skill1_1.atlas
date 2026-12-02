@@ -1,0 +1,97 @@
+
+lvmeng_skill1_1.png
+size: 537,541
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoguang0001
+  rotate: false
+  xy: 397, 110
+  size: 138, 112
+  orig: 200, 167
+  offset: 31, 27
+  index: -1
+baoguang0002
+  rotate: true
+  xy: 401, 377
+  size: 162, 132
+  orig: 200, 167
+  offset: 20, 17
+  index: -1
+baoguang0003
+  rotate: false
+  xy: 2, 44
+  size: 182, 147
+  orig: 200, 167
+  offset: 10, 10
+  index: -1
+baoguang0004
+  rotate: false
+  xy: 2, 193
+  size: 193, 156
+  orig: 200, 167
+  offset: 4, 5
+  index: -1
+baozha0001
+  rotate: false
+  xy: 2, 351
+  size: 197, 188
+  orig: 200, 189
+  offset: 3, 1
+  index: -1
+baozha0002
+  rotate: false
+  xy: 201, 356
+  size: 198, 183
+  orig: 200, 189
+  offset: 1, 4
+  index: -1
+baozha0003
+  rotate: false
+  xy: 201, 187
+  size: 194, 167
+  orig: 200, 189
+  offset: 4, 15
+  index: -1
+baozha0004
+  rotate: true
+  xy: 186, 19
+  size: 166, 154
+  orig: 200, 189
+  offset: 20, 23
+  index: -1
+baozha0005
+  rotate: true
+  xy: 401, 224
+  size: 151, 126
+  orig: 200, 189
+  offset: 37, 30
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 13
+  size: 29, 165
+  orig: 40, 200
+  offset: 5, 16
+  index: -1
+juguangdian
+  rotate: true
+  xy: 342, 2
+  size: 106, 105
+  orig: 120, 120
+  offset: 7, 7
+  index: -1
+juguangdian02
+  rotate: true
+  xy: 342, 2
+  size: 106, 105
+  orig: 120, 120
+  offset: 7, 7
+  index: -1
+xingxing
+  rotate: false
+  xy: 449, 36
+  size: 72, 72
+  orig: 80, 80
+  offset: 5, 3
+  index: -1

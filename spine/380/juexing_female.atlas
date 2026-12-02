@@ -1,0 +1,20 @@
+
+juexing_female.png
+size: 114,163
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huaban
+  rotate: false
+  xy: 2, 2
+  size: 40, 46
+  orig: 50, 50
+  offset: 5, 4
+  index: -1
+shengboshouji2
+  rotate: false
+  xy: 2, 50
+  size: 110, 111
+  orig: 111, 111
+  offset: 0, 0
+  index: -1

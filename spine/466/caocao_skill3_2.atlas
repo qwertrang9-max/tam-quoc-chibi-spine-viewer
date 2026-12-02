@@ -1,0 +1,41 @@
+
+caocao_skill3_2.png
+size: 527,201
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yitianjianyi/hx002
+  rotate: false
+  xy: 203, 27
+  size: 200, 98
+  orig: 200, 98
+  offset: 0, 0
+  index: -1
+yitianjianyi/jian1
+  rotate: false
+  xy: 203, 127
+  size: 230, 72
+  orig: 230, 72
+  offset: 0, 0
+  index: -1
+yitianjianyi/suduxian
+  rotate: true
+  xy: 435, 78
+  size: 121, 90
+  orig: 128, 128
+  offset: 3, 25
+  index: -1
+yitianjianyi/tx_dg
+  rotate: false
+  xy: 405, 46
+  size: 93, 30
+  orig: 100, 50
+  offset: 0, 10
+  index: -1
+yitianjianyi/tx_hengxiang
+  rotate: false
+  xy: 2, 2
+  size: 199, 197
+  orig: 200, 209
+  offset: 0, 9
+  index: -1

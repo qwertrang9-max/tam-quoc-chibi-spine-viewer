@@ -1,0 +1,90 @@
+
+liubiao_phyattack.png
+size: 633,123
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangxiao0001
+  rotate: false
+  xy: 311, 9
+  size: 74, 63
+  orig: 78, 112
+  offset: 4, 4
+  index: -1
+guangxiao0002
+  rotate: true
+  xy: 551, 22
+  size: 74, 80
+  orig: 78, 112
+  offset: 4, 0
+  index: -1
+guangxiao0003
+  rotate: false
+  xy: 472, 17
+  size: 77, 77
+  orig: 78, 112
+  offset: 1, 0
+  index: -1
+guangxiao0004
+  rotate: false
+  xy: 157, 2
+  size: 75, 70
+  orig: 78, 112
+  offset: 2, 0
+  index: -1
+guangxiao0005
+  rotate: false
+  xy: 234, 3
+  size: 75, 69
+  orig: 78, 112
+  offset: 2, 0
+  index: -1
+guangxiao0006
+  rotate: true
+  xy: 387, 7
+  size: 74, 83
+  orig: 78, 112
+  offset: 2, 0
+  index: -1
+guangxiao0007
+  rotate: false
+  xy: 82, 9
+  size: 73, 112
+  orig: 78, 112
+  offset: 4, 0
+  index: -1
+guangxiao0008
+  rotate: false
+  xy: 2, 9
+  size: 78, 112
+  orig: 78, 112
+  offset: 0, 0
+  index: -1
+guangxiao0009
+  rotate: true
+  xy: 393, 96
+  size: 25, 88
+  orig: 78, 112
+  offset: 25, 12
+  index: -1
+guangxiao0010
+  rotate: true
+  xy: 483, 98
+  size: 23, 74
+  orig: 78, 112
+  offset: 27, 11
+  index: -1
+xingxing0001
+  rotate: true
+  xy: 317, 83
+  size: 38, 74
+  orig: 62, 176
+  offset: 12, 55
+  index: -1
+xingxing0002
+  rotate: true
+  xy: 157, 74
+  size: 47, 158
+  orig: 62, 176
+  offset: 7, 18
+  index: -1

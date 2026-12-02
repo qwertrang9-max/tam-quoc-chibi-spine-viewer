@@ -1,0 +1,125 @@
+
+machao_skill1.png
+size: 233,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx105_0001
+  rotate: false
+  xy: 2, 367
+  size: 176, 50
+  orig: 200, 50
+  offset: 16, 0
+  index: -1
+fx105_0002
+  rotate: true
+  xy: 187, 339
+  size: 179, 44
+  orig: 200, 50
+  offset: 9, 2
+  index: -1
+fx105_0003
+  rotate: false
+  xy: 2, 451
+  size: 177, 35
+  orig: 200, 50
+  offset: 9, 8
+  index: -1
+fx105_0004
+  rotate: false
+  xy: 2, 488
+  size: 183, 30
+  orig: 200, 50
+  offset: 7, 10
+  index: -1
+fx105_0005
+  rotate: false
+  xy: 2, 419
+  size: 177, 30
+  orig: 200, 50
+  offset: 8, 10
+  index: -1
+fx105_0006
+  rotate: false
+  xy: 2, 342
+  size: 168, 23
+  orig: 200, 50
+  offset: 10, 14
+  index: -1
+fx105_0007
+  rotate: false
+  xy: 100, 17
+  size: 103, 17
+  orig: 200, 50
+  offset: 69, 16
+  index: -1
+fxsk109_0001
+  rotate: true
+  xy: 2, 227
+  size: 53, 162
+  orig: 80, 300
+  offset: 14, 130
+  index: -1
+fxsk109_0002
+  rotate: true
+  xy: 2, 282
+  size: 58, 166
+  orig: 80, 300
+  offset: 12, 78
+  index: -1
+fxsk109_0003
+  rotate: false
+  xy: 170, 171
+  size: 58, 166
+  orig: 80, 300
+  offset: 12, 28
+  index: -1
+fxsk109_0004
+  rotate: true
+  xy: 2, 170
+  size: 55, 135
+  orig: 80, 300
+  offset: 13, 22
+  index: -1
+fxsk109_0005
+  rotate: false
+  xy: 2, 5
+  size: 52, 104
+  orig: 80, 300
+  offset: 15, 16
+  index: -1
+fxsk109_0006
+  rotate: true
+  xy: 135, 46
+  size: 47, 74
+  orig: 80, 300
+  offset: 17, 9
+  index: -1
+fxsk109_0007
+  rotate: true
+  xy: 56, 2
+  size: 32, 42
+  orig: 80, 300
+  offset: 25, 3
+  index: -1
+fxsk201
+  rotate: true
+  xy: 56, 36
+  size: 73, 77
+  orig: 73, 77
+  offset: 0, 0
+  index: -1
+fxsk202
+  rotate: true
+  xy: 139, 95
+  size: 74, 83
+  orig: 74, 83
+  offset: 0, 0
+  index: -1
+fxsk203
+  rotate: true
+  xy: 2, 111
+  size: 57, 122
+  orig: 66, 128
+  offset: 5, 4
+  index: -1

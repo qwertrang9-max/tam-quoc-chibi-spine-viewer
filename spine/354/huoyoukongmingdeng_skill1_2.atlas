@@ -1,0 +1,55 @@
+
+huoyoukongmingdeng_skill1_2.png
+size: 141,270
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_5_0001
+  rotate: true
+  xy: 97, 14
+  size: 66, 42
+  orig: 100, 85
+  offset: 19, 1
+  index: -1
+tx_5_0002
+  rotate: true
+  xy: 79, 82
+  size: 85, 53
+  orig: 100, 85
+  offset: 9, 2
+  index: -1
+tx_5_0003
+  rotate: false
+  xy: 2, 2
+  size: 93, 65
+  orig: 100, 85
+  offset: 3, 1
+  index: -1
+tx_5_0004
+  rotate: true
+  xy: 2, 69
+  size: 98, 75
+  orig: 100, 85
+  offset: 1, 1
+  index: -1
+tx_5_0005
+  rotate: true
+  xy: 2, 169
+  size: 99, 84
+  orig: 100, 85
+  offset: 0, 1
+  index: -1
+tx_5_0006
+  rotate: true
+  xy: 110, 193
+  size: 75, 19
+  orig: 100, 85
+  offset: 11, 1
+  index: -1
+tx_6
+  rotate: true
+  xy: 88, 169
+  size: 99, 20
+  orig: 100, 22
+  offset: 1, 1
+  index: -1

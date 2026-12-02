@@ -1,0 +1,41 @@
+
+pangtong_skill1_1.png
+size: 283,237
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 195, 148
+  size: 86, 87
+  orig: 100, 100
+  offset: 7, 6
+  index: -1
+guangxian
+  rotate: true
+  xy: 2, 9
+  size: 24, 158
+  orig: 30, 165
+  offset: 2, 3
+  index: -1
+juguangdian
+  rotate: false
+  xy: 195, 2
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+juguangdian02
+  rotate: false
+  xy: 2, 35
+  size: 191, 200
+  orig: 200, 200
+  offset: 4, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 195, 74
+  size: 71, 72
+  orig: 80, 80
+  offset: 4, 3
+  index: -1

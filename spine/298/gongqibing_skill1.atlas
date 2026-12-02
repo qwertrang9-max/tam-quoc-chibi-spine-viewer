@@ -1,0 +1,125 @@
+
+gongqibing_skill1.png
+size: 361,519
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lanshe/baoguangdian
+  rotate: false
+  xy: 236, 12
+  size: 82, 82
+  orig: 82, 82
+  offset: 0, 0
+  index: -1
+lanshe/dianguang0001
+  rotate: true
+  xy: 212, 85
+  size: 88, 22
+  orig: 96, 29
+  offset: 8, 2
+  index: -1
+lanshe/dianguang0002
+  rotate: true
+  xy: 212, 175
+  size: 96, 29
+  orig: 96, 29
+  offset: 0, 0
+  index: -1
+lanshe/dianguang0003
+  rotate: true
+  xy: 331, 276
+  size: 96, 26
+  orig: 96, 29
+  offset: 0, 1
+  index: -1
+lanshe/dianguang0004
+  rotate: true
+  xy: 331, 189
+  size: 85, 25
+  orig: 96, 29
+  offset: 9, 0
+  index: -1
+lanshe/gongxuan
+  rotate: false
+  xy: 212, 26
+  size: 11, 57
+  orig: 11, 57
+  offset: 0, 0
+  index: -1
+lanshe/guanggong
+  rotate: false
+  xy: 249, 224
+  size: 80, 148
+  orig: 80, 148
+  offset: 0, 0
+  index: -1
+lanshe/huijuquan
+  rotate: false
+  xy: 2, 273
+  size: 245, 244
+  orig: 245, 244
+  offset: 0, 0
+  index: -1
+lanshe/kuansanquan
+  rotate: false
+  xy: 2, 71
+  size: 208, 200
+  orig: 208, 200
+  offset: 0, 0
+  index: -1
+lanshe/liuguang0001
+  rotate: false
+  xy: 320, 48
+  size: 28, 46
+  orig: 28, 46
+  offset: 0, 0
+  index: -1
+lanshe/liuguang0002
+  rotate: false
+  xy: 157, 27
+  size: 45, 42
+  orig: 45, 42
+  offset: 0, 0
+  index: -1
+lanshe/liuguang0003
+  rotate: false
+  xy: 50, 13
+  size: 55, 56
+  orig: 55, 56
+  offset: 0, 0
+  index: -1
+lanshe/liuguang0004
+  rotate: true
+  xy: 2, 2
+  size: 67, 46
+  orig: 67, 46
+  offset: 0, 0
+  index: -1
+lanshe/liuguang0005
+  rotate: false
+  xy: 107, 12
+  size: 48, 57
+  orig: 48, 57
+  offset: 0, 0
+  index: -1
+lanshe/liuguang0006
+  rotate: true
+  xy: 243, 194
+  size: 28, 49
+  orig: 28, 49
+  offset: 0, 0
+  index: -1
+lanshe/shesan0001
+  rotate: false
+  xy: 249, 374
+  size: 110, 143
+  orig: 110, 143
+  offset: 0, 0
+  index: -1
+lanshe/shesan0002
+  rotate: true
+  xy: 243, 96
+  size: 91, 112
+  orig: 91, 112
+  offset: 0, 0
+  index: -1

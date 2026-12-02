@@ -1,0 +1,174 @@
+
+huoyoukongmingdeng_skill2.png
+size: 551,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_1_0001
+  rotate: false
+  xy: 395, 120
+  size: 131, 43
+  orig: 180, 60
+  offset: 25, 6
+  index: -1
+tx_1_0002
+  rotate: true
+  xy: 248, 40
+  size: 164, 47
+  orig: 180, 60
+  offset: 10, 8
+  index: -1
+tx_1_0003
+  rotate: true
+  xy: 297, 43
+  size: 161, 47
+  orig: 180, 60
+  offset: 6, 8
+  index: -1
+tx_1_0004
+  rotate: false
+  xy: 395, 75
+  size: 120, 43
+  orig: 180, 60
+  offset: 34, 11
+  index: -1
+tx_1_0005
+  rotate: true
+  xy: 346, 56
+  size: 148, 47
+  orig: 180, 60
+  offset: 16, 7
+  index: -1
+tx_1_0006
+  rotate: true
+  xy: 197, 36
+  size: 166, 49
+  orig: 180, 60
+  offset: 10, 6
+  index: -1
+tx_1_0007
+  rotate: false
+  xy: 403, 165
+  size: 144, 47
+  orig: 180, 60
+  offset: 10, 8
+  index: -1
+tx_2_0001
+  rotate: false
+  xy: 385, 20
+  size: 33, 20
+  orig: 50, 40
+  offset: 7, 20
+  index: -1
+tx_2_0002
+  rotate: false
+  xy: 302, 7
+  size: 44, 34
+  orig: 50, 40
+  offset: 2, 6
+  index: -1
+tx_2_0003
+  rotate: true
+  xy: 348, 8
+  size: 46, 35
+  orig: 50, 40
+  offset: 1, 5
+  index: -1
+tx_2_0004
+  rotate: false
+  xy: 501, 35
+  size: 48, 35
+  orig: 50, 40
+  offset: 0, 5
+  index: -1
+tx_3_0001
+  rotate: false
+  xy: 403, 214
+  size: 144, 56
+  orig: 200, 70
+  offset: 36, 7
+  index: -1
+tx_3_0002
+  rotate: true
+  xy: 68, 14
+  size: 188, 62
+  orig: 200, 70
+  offset: 9, 5
+  index: -1
+tx_3_0003
+  rotate: true
+  xy: 132, 15
+  size: 187, 63
+  orig: 200, 70
+  offset: 6, 5
+  index: -1
+tx_3_0004
+  rotate: true
+  xy: 2, 2
+  size: 200, 64
+  orig: 200, 70
+  offset: 0, 5
+  index: -1
+tx_3_0005
+  rotate: false
+  xy: 203, 206
+  size: 198, 64
+  orig: 200, 70
+  offset: 1, 5
+  index: -1
+tx_3_0006
+  rotate: false
+  xy: 2, 204
+  size: 199, 66
+  orig: 200, 70
+  offset: 1, 3
+  index: -1
+tx_4
+  rotate: true
+  xy: 528, 72
+  size: 91, 21
+  orig: 93, 25
+  offset: 1, 3
+  index: -1
+tx_5_0001
+  rotate: false
+  xy: 395, 183
+  size: 6, 21
+  orig: 25, 110
+  offset: 6, 86
+  index: -1
+tx_5_0002
+  rotate: false
+  xy: 517, 75
+  size: 7, 43
+  orig: 25, 110
+  offset: 6, 64
+  index: -1
+tx_5_0003
+  rotate: true
+  xy: 68, 2
+  size: 10, 70
+  orig: 25, 110
+  offset: 6, 36
+  index: -1
+tx_5_0004
+  rotate: true
+  xy: 395, 42
+  size: 13, 104
+  orig: 25, 110
+  offset: 6, 4
+  index: -1
+tx_5_0005
+  rotate: true
+  xy: 395, 57
+  size: 16, 103
+  orig: 25, 110
+  offset: 5, 4
+  index: -1
+tx_5_0006
+  rotate: true
+  xy: 197, 19
+  size: 15, 103
+  orig: 25, 110
+  offset: 6, 4
+  index: -1

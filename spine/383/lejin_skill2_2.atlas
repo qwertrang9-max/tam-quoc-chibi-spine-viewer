@@ -1,0 +1,153 @@
+
+lejin_skill2_2.png
+size: 379,522
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shunsha/baiguangquan
+  rotate: false
+  xy: 281, 135
+  size: 87, 87
+  orig: 87, 87
+  offset: 0, 0
+  index: -1
+shunsha/baozha0001
+  rotate: true
+  xy: 2, 4
+  size: 133, 159
+  orig: 170, 212
+  offset: 19, 26
+  index: -1
+shunsha/baozha0002
+  rotate: false
+  xy: 2, 332
+  size: 158, 188
+  orig: 170, 212
+  offset: 6, 12
+  index: -1
+shunsha/baozha0003
+  rotate: true
+  xy: 162, 374
+  size: 146, 190
+  orig: 170, 212
+  offset: 11, 11
+  index: -1
+shunsha/baozha0004
+  rotate: true
+  xy: 162, 224
+  size: 148, 186
+  orig: 170, 212
+  offset: 11, 13
+  index: -1
+shunsha/baozha0005
+  rotate: false
+  xy: 2, 139
+  size: 148, 191
+  orig: 170, 212
+  offset: 11, 10
+  index: -1
+shunsha/daqiang
+  rotate: true
+  xy: 163, 22
+  size: 16, 66
+  orig: 23, 69
+  offset: 4, 2
+  index: -1
+shunsha/sha
+  rotate: false
+  xy: 163, 40
+  size: 100, 93
+  orig: 100, 93
+  offset: 0, 0
+  index: -1
+shunsha/sha1
+  rotate: false
+  xy: 350, 272
+  size: 24, 31
+  orig: 24, 31
+  offset: 0, 0
+  index: -1
+shunsha/sha10
+  rotate: false
+  xy: 354, 495
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+shunsha/sha11
+  rotate: false
+  xy: 350, 305
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+shunsha/sha12
+  rotate: false
+  xy: 265, 77
+  size: 60, 56
+  orig: 60, 56
+  offset: 0, 0
+  index: -1
+shunsha/sha2
+  rotate: false
+  xy: 265, 37
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+shunsha/sha3
+  rotate: false
+  xy: 305, 37
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+shunsha/sha4
+  rotate: true
+  xy: 350, 338
+  size: 34, 27
+  orig: 34, 27
+  offset: 0, 0
+  index: -1
+shunsha/sha5
+  rotate: false
+  xy: 186, 2
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+shunsha/sha6
+  rotate: false
+  xy: 207, 2
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+shunsha/sha7
+  rotate: false
+  xy: 228, 2
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+shunsha/sha8
+  rotate: true
+  xy: 327, 88
+  size: 45, 40
+  orig: 45, 40
+  offset: 0, 0
+  index: -1
+shunsha/sha9
+  rotate: true
+  xy: 163, 2
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+shunsha/shan
+  rotate: false
+  xy: 163, 135
+  size: 116, 87
+  orig: 160, 100
+  offset: 21, 6
+  index: -1

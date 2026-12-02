@@ -1,0 +1,13 @@
+
+liubei_skill1_02.png
+size: 206,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill1_fazhang_0001
+  rotate: false
+  xy: 2, 2
+  size: 202, 100
+  orig: 210, 100
+  offset: 6, 0
+  index: -1

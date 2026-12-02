@@ -1,0 +1,41 @@
+
+dongzhuo_sp_effect2_1.png
+size: 157,113
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/sd01 (2)
+  rotate: true
+  xy: 2, 2
+  size: 32, 59
+  orig: 44, 59
+  offset: 1, 0
+  index: -1
+ef/sd02 (2)
+  rotate: false
+  xy: 117, 54
+  size: 38, 57
+  orig: 44, 59
+  offset: 1, 0
+  index: -1
+ef/sd03 (2)
+  rotate: false
+  xy: 73, 2
+  size: 42, 53
+  orig: 44, 59
+  offset: 0, 6
+  index: -1
+ef/sd04 (2)
+  rotate: false
+  xy: 73, 57
+  size: 42, 54
+  orig: 44, 59
+  offset: 2, 5
+  index: -1
+ef/y
+  rotate: false
+  xy: 2, 36
+  size: 69, 75
+  orig: 80, 80
+  offset: 5, 0
+  index: -1

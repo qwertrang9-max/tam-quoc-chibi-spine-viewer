@@ -1,0 +1,41 @@
+
+gushou_phyattack.png
+size: 258,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 84, 4
+  size: 78, 78
+  orig: 80, 80
+  offset: 2, 0
+  index: -1
+guang2
+  rotate: false
+  xy: 2, 2
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+guang3
+  rotate: false
+  xy: 164, 5
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+guang4
+  rotate: false
+  xy: 216, 42
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+guang5
+  rotate: false
+  xy: 164, 32
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

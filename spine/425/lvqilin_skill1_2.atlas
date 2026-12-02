@@ -1,0 +1,111 @@
+
+lvqilin_skill1_2.png
+size: 717,213
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao0001
+  rotate: false
+  xy: 230, 11
+  size: 89, 63
+  orig: 107, 92
+  offset: 8, 0
+  index: -1
+bao0002
+  rotate: true
+  xy: 574, 2
+  size: 103, 88
+  orig: 107, 92
+  offset: 1, 4
+  index: -1
+bao0003
+  rotate: false
+  xy: 467, 12
+  size: 105, 88
+  orig: 107, 92
+  offset: 0, 4
+  index: -1
+bao0004
+  rotate: true
+  xy: 515, 107
+  size: 104, 86
+  orig: 107, 92
+  offset: 1, 6
+  index: -1
+bao0005
+  rotate: true
+  xy: 603, 107
+  size: 104, 84
+  orig: 107, 92
+  offset: 1, 8
+  index: -1
+bao0006
+  rotate: true
+  xy: 381, 11
+  size: 89, 84
+  orig: 107, 92
+  offset: 8, 8
+  index: -1
+bao0007
+  rotate: true
+  xy: 88, 2
+  size: 22, 82
+  orig: 107, 92
+  offset: 41, 9
+  index: -1
+bao0008
+  rotate: true
+  xy: 298, 77
+  size: 23, 81
+  orig: 107, 92
+  offset: 46, 9
+  index: -1
+dian0001
+  rotate: true
+  xy: 172, 4
+  size: 70, 56
+  orig: 107, 93
+  offset: 25, 10
+  index: -1
+fazhen01
+  rotate: true
+  xy: 88, 26
+  size: 185, 82
+  orig: 200, 95
+  offset: 7, 6
+  index: -1
+fazhen02
+  rotate: true
+  xy: 2, 16
+  size: 195, 84
+  orig: 200, 85
+  offset: 2, 1
+  index: -1
+fazhen04
+  rotate: false
+  xy: 298, 102
+  size: 215, 109
+  orig: 220, 110
+  offset: 2, 1
+  index: -1
+guangdian
+  rotate: false
+  xy: 689, 185
+  size: 26, 26
+  orig: 30, 30
+  offset: 2, 2
+  index: -1
+guangdun
+  rotate: true
+  xy: 172, 76
+  size: 135, 124
+  orig: 147, 137
+  offset: 6, 7
+  index: -1
+guangzhu
+  rotate: true
+  xy: 664, 28
+  size: 77, 46
+  orig: 90, 55
+  offset: 7, 5
+  index: -1

@@ -1,0 +1,132 @@
+
+huangyueying_2_phyattack_3.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_4
+  rotate: false
+  xy: 83, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/quan
+  rotate: false
+  xy: 136, 52
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ef/tx_hul02
+  rotate: false
+  xy: 327, 310
+  size: 112, 83
+  orig: 200, 124
+  offset: 42, 8
+  index: -1
+ef/tx_hul03
+  rotate: false
+  xy: 2, 54
+  size: 132, 98
+  orig: 200, 124
+  offset: 28, 8
+  index: -1
+ef/tx_hul04
+  rotate: false
+  xy: 327, 395
+  size: 148, 104
+  orig: 200, 124
+  offset: 20, 8
+  index: -1
+ef/tx_hul05
+  rotate: false
+  xy: 2, 154
+  size: 158, 111
+  orig: 200, 124
+  offset: 13, 8
+  index: -1
+ef/tx_hul06
+  rotate: false
+  xy: 166, 386
+  size: 159, 113
+  orig: 200, 124
+  offset: 12, 8
+  index: -1
+ef/tx_hul07
+  rotate: false
+  xy: 2, 267
+  size: 160, 114
+  orig: 200, 124
+  offset: 11, 8
+  index: -1
+ef/tx_hul08
+  rotate: false
+  xy: 2, 383
+  size: 162, 116
+  orig: 200, 124
+  offset: 9, 8
+  index: -1
+ef/xz_01
+  rotate: true
+  xy: 248, 346
+  size: 38, 41
+  orig: 100, 100
+  offset: 10, 26
+  index: -1
+ef/xz_02
+  rotate: false
+  xy: 162, 213
+  size: 68, 47
+  orig: 100, 100
+  offset: 9, 20
+  index: -1
+ef/xz_03
+  rotate: false
+  xy: 2, 7
+  size: 79, 45
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_04
+  rotate: true
+  xy: 441, 313
+  size: 80, 44
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_06
+  rotate: false
+  xy: 135, 8
+  size: 80, 42
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_08
+  rotate: false
+  xy: 166, 345
+  size: 80, 39
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_10
+  rotate: false
+  xy: 164, 262
+  size: 80, 39
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_12
+  rotate: false
+  xy: 164, 303
+  size: 80, 40
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_14
+  rotate: false
+  xy: 477, 474
+  size: 22, 25
+  orig: 100, 100
+  offset: 68, 25
+  index: -1

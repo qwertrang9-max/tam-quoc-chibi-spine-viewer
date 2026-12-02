@@ -1,0 +1,104 @@
+
+muniuliuma_skill1.png
+size: 330,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sk1_banzi
+  rotate: true
+  xy: 2, 175
+  size: 90, 105
+  orig: 90, 105
+  offset: 0, 0
+  index: -1
+sk1_banziguang
+  rotate: false
+  xy: 2, 2
+  size: 73, 88
+  orig: 75, 90
+  offset: 1, 1
+  index: -1
+sk1_diquan
+  rotate: false
+  xy: 99, 63
+  size: 110, 70
+  orig: 110, 70
+  offset: 0, 0
+  index: -1
+sk1_guangdian
+  rotate: true
+  xy: 81, 151
+  size: 22, 18
+  orig: 22, 18
+  offset: 0, 0
+  index: -1
+sk1_guangxian
+  rotate: false
+  xy: 81, 24
+  size: 16, 125
+  orig: 16, 130
+  offset: 0, 1
+  index: -1
+sk1_shan
+  rotate: false
+  xy: 146, 195
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+sk1_shangsheng
+  rotate: true
+  xy: 109, 135
+  size: 130, 35
+  orig: 130, 35
+  offset: 0, 0
+  index: -1
+sk1_yanjing
+  rotate: true
+  xy: 77, 2
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1
+sk1_zhongxin
+  rotate: false
+  xy: 2, 92
+  size: 77, 81
+  orig: 90, 90
+  offset: 8, 4
+  index: -1
+sk1_zhuan0001
+  rotate: false
+  xy: 146, 138
+  size: 110, 55
+  orig: 110, 55
+  offset: 0, 0
+  index: -1
+sk1_zhuan0002
+  rotate: true
+  xy: 268, 99
+  size: 109, 55
+  orig: 110, 55
+  offset: 0, 0
+  index: -1
+sk1_zhuan0003
+  rotate: false
+  xy: 218, 210
+  size: 110, 55
+  orig: 110, 55
+  offset: 0, 0
+  index: -1
+sk1_zhuan0004
+  rotate: false
+  xy: 99, 7
+  size: 110, 54
+  orig: 110, 55
+  offset: 0, 0
+  index: -1
+sk1_zhuan0005
+  rotate: true
+  xy: 211, 26
+  size: 110, 55
+  orig: 110, 55
+  offset: 0, 0
+  index: -1

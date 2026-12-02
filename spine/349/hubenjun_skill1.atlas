@@ -1,0 +1,111 @@
+
+hubenjun_skill1.png
+size: 643,110
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_phy_diquan
+  rotate: false
+  xy: 391, 63
+  size: 100, 45
+  orig: 100, 45
+  offset: 0, 0
+  index: -1
+tx_skill1_dao
+  rotate: false
+  xy: 493, 63
+  size: 80, 45
+  orig: 80, 45
+  offset: 0, 0
+  index: -1
+tx_skill1_guangdian
+  rotate: false
+  xy: 626, 2
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+tx_skill1_huiji1
+  rotate: true
+  xy: 230, 5
+  size: 86, 87
+  orig: 87, 87
+  offset: 0, 0
+  index: -1
+tx_skill1_xuan0001
+  rotate: false
+  xy: 601, 13
+  size: 23, 23
+  orig: 25, 23
+  offset: 1, 0
+  index: -1
+tx_skill1_xuan0003
+  rotate: true
+  xy: 521, 4
+  size: 57, 41
+  orig: 60, 43
+  offset: 1, 2
+  index: -1
+tx_skill1_xuan0005
+  rotate: false
+  xy: 456, 9
+  size: 63, 52
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+tx_skill1_xuan0007
+  rotate: false
+  xy: 575, 38
+  size: 64, 70
+  orig: 72, 72
+  offset: 4, 0
+  index: -1
+tx_skill1_xuan0009
+  rotate: false
+  xy: 319, 17
+  size: 70, 74
+  orig: 73, 74
+  offset: 2, 0
+  index: -1
+tx_skill1_xuan0011
+  rotate: true
+  xy: 564, 2
+  size: 34, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+tx_skill1_xuan0013
+  rotate: true
+  xy: 626, 19
+  size: 17, 15
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+tx_skill1_xuanzhuan0003
+  rotate: false
+  xy: 113, 12
+  size: 115, 96
+  orig: 120, 120
+  offset: 4, 7
+  index: -1
+tx_skill1_xuanzhuan0005
+  rotate: true
+  xy: 2, 2
+  size: 106, 109
+  orig: 120, 120
+  offset: 6, 5
+  index: -1
+tx_skill2_guang
+  rotate: false
+  xy: 391, 2
+  size: 63, 59
+  orig: 65, 65
+  offset: 1, 3
+  index: -1
+tx_skill2_guangxian
+  rotate: false
+  xy: 230, 93
+  size: 159, 15
+  orig: 160, 15
+  offset: 1, 0
+  index: -1

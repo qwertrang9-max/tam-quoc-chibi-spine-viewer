@@ -1,0 +1,41 @@
+
+menghuo_phyattack.png
+size: 188,282
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+phy_chong
+  rotate: false
+  xy: 54, 66
+  size: 130, 90
+  orig: 130, 90
+  offset: 0, 0
+  index: -1
+phy_diquan
+  rotate: false
+  xy: 2, 230
+  size: 184, 50
+  orig: 185, 50
+  offset: 0, 0
+  index: -1
+phy_guangquan
+  rotate: true
+  xy: 2, 158
+  size: 70, 170
+  orig: 70, 170
+  offset: 0, 0
+  index: -1
+phy_muguang
+  rotate: false
+  xy: 54, 2
+  size: 99, 62
+  orig: 100, 80
+  offset: 1, 9
+  index: -1
+phy_muzhuang
+  rotate: true
+  xy: 2, 2
+  size: 154, 50
+  orig: 155, 50
+  offset: 1, 0
+  index: -1

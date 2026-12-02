@@ -1,0 +1,48 @@
+
+guojia_phyattack.png
+size: 686,331
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+putonggongji/baiguangquan
+  rotate: false
+  xy: 279, 56
+  size: 273, 273
+  orig: 273, 273
+  offset: 0, 0
+  index: -1
+putonggongji/baoguang
+  rotate: false
+  xy: 2, 54
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+putonggongji/guangquan
+  rotate: true
+  xy: 554, 181
+  size: 148, 130
+  orig: 148, 130
+  offset: 0, 0
+  index: -1
+putonggongji/guangtiao
+  rotate: false
+  xy: 554, 67
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+putonggongji/leisheguang
+  rotate: false
+  xy: 2, 2
+  size: 377, 50
+  orig: 379, 50
+  offset: 2, 0
+  index: -1
+putonggongji/yanfaguang
+  rotate: false
+  xy: 554, 84
+  size: 72, 95
+  orig: 72, 95
+  offset: 0, 0
+  index: -1

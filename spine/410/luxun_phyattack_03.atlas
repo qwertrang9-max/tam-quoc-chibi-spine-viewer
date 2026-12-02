@@ -1,0 +1,83 @@
+
+luxun_phyattack_03.png
+size: 661,314
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_gq_0002
+  rotate: false
+  xy: 564, 220
+  size: 95, 92
+  orig: 103, 99
+  offset: 4, 3
+  index: -1
+TX_gy_0013
+  rotate: true
+  xy: 562, 61
+  size: 74, 76
+  orig: 74, 76
+  offset: 0, 0
+  index: -1
+TX_hy03_00000
+  rotate: false
+  xy: 275, 20
+  size: 169, 144
+  orig: 182, 150
+  offset: 0, 6
+  index: -1
+TX_hy03_00001
+  rotate: true
+  xy: 2, 144
+  size: 168, 150
+  orig: 182, 150
+  offset: 0, 0
+  index: -1
+TX_hy03_00002
+  rotate: false
+  xy: 154, 166
+  size: 169, 146
+  orig: 182, 150
+  offset: 4, 0
+  index: -1
+TX_hy03_00003
+  rotate: false
+  xy: 2, 2
+  size: 149, 140
+  orig: 182, 150
+  offset: 30, 0
+  index: -1
+TX_zsj_0010
+  rotate: true
+  xy: 564, 137
+  size: 81, 83
+  orig: 124, 127
+  offset: 29, 17
+  index: -1
+TX_zsj_0011
+  rotate: false
+  xy: 446, 79
+  size: 114, 108
+  orig: 124, 127
+  offset: 4, 10
+  index: -1
+TX_zsj_0012
+  rotate: false
+  xy: 445, 189
+  size: 117, 123
+  orig: 124, 127
+  offset: 3, 0
+  index: -1
+TX_zsj_0013
+  rotate: false
+  xy: 325, 187
+  size: 118, 125
+  orig: 124, 127
+  offset: 4, 0
+  index: -1
+TX_zsj_0014
+  rotate: false
+  xy: 153, 16
+  size: 120, 126
+  orig: 124, 127
+  offset: 4, 0
+  index: -1

@@ -1,0 +1,139 @@
+
+dongzhuo_sp_skill2_1.png
+size: 758,202
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/TX_xuli_0001
+  rotate: false
+  xy: 2, 10
+  size: 190, 190
+  orig: 200, 193
+  offset: 6, 0
+  index: -1
+ef/dd
+  rotate: false
+  xy: 706, 150
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/g2
+  rotate: true
+  xy: 494, 112
+  size: 88, 139
+  orig: 100, 147
+  offset: 6, 8
+  index: -1
+ef/gq3
+  rotate: false
+  xy: 194, 48
+  size: 156, 152
+  orig: 156, 156
+  offset: 0, 0
+  index: -1
+ef/quan4
+  rotate: false
+  xy: 352, 60
+  size: 140, 140
+  orig: 150, 150
+  offset: 5, 5
+  index: -1
+ef/sd (1)
+  rotate: true
+  xy: 717, 66
+  size: 29, 32
+  orig: 66, 80
+  offset: 21, 13
+  index: -1
+ef/sd (2)
+  rotate: true
+  xy: 352, 9
+  size: 49, 72
+  orig: 66, 80
+  offset: 2, 7
+  index: -1
+ef/sd (3)
+  rotate: true
+  xy: 631, 4
+  size: 54, 75
+  orig: 66, 80
+  offset: 1, 5
+  index: -1
+ef/sd (4)
+  rotate: false
+  xy: 567, 32
+  size: 62, 78
+  orig: 66, 80
+  offset: 0, 2
+  index: -1
+ef/sd (5)
+  rotate: true
+  xy: 635, 60
+  size: 63, 80
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/sd (6)
+  rotate: true
+  xy: 494, 46
+  size: 64, 71
+  orig: 66, 80
+  offset: 1, 0
+  index: -1
+ef/sd (7)
+  rotate: false
+  xy: 426, 9
+  size: 63, 49
+  orig: 66, 80
+  offset: 2, 0
+  index: -1
+ef/tx_xbq02
+  rotate: false
+  xy: 708, 5
+  size: 34, 53
+  orig: 80, 80
+  offset: 21, 11
+  index: -1
+ef/tx_xbq03
+  rotate: false
+  xy: 717, 97
+  size: 39, 51
+  orig: 80, 80
+  offset: 20, 19
+  index: -1
+ef/tx_xbq04
+  rotate: true
+  xy: 491, 2
+  size: 42, 51
+  orig: 80, 80
+  offset: 20, 26
+  index: -1
+ef/tx_xbq05
+  rotate: true
+  xy: 194, 4
+  size: 42, 49
+  orig: 80, 80
+  offset: 20, 28
+  index: -1
+ef/tx_xbq06
+  rotate: true
+  xy: 245, 4
+  size: 42, 46
+  orig: 80, 80
+  offset: 20, 31
+  index: -1
+ef/tx_xbq07
+  rotate: false
+  xy: 293, 8
+  size: 40, 38
+  orig: 80, 80
+  offset: 20, 35
+  index: -1
+ef/y
+  rotate: false
+  xy: 635, 125
+  size: 69, 75
+  orig: 80, 80
+  offset: 5, 0
+  index: -1

@@ -1,0 +1,55 @@
+
+gongjianshou_skill1.png
+size: 603,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lianshe/baoguangdian
+  rotate: false
+  xy: 450, 2
+  size: 82, 82
+  orig: 82, 82
+  offset: 0, 0
+  index: -1
+lianshe/gongxuan
+  rotate: true
+  xy: 2, 5
+  size: 6, 46
+  orig: 6, 46
+  offset: 0, 0
+  index: -1
+lianshe/guanggong
+  rotate: false
+  xy: 550, 57
+  size: 51, 108
+  orig: 51, 108
+  offset: 0, 0
+  index: -1
+lianshe/huijuquan
+  rotate: true
+  xy: 2, 13
+  size: 245, 244
+  orig: 245, 244
+  offset: 0, 0
+  index: -1
+lianshe/kuansanquan
+  rotate: true
+  xy: 248, 50
+  size: 208, 200
+  orig: 208, 200
+  offset: 0, 0
+  index: -1
+lianshe/shesan0001
+  rotate: true
+  xy: 450, 86
+  size: 79, 98
+  orig: 79, 98
+  offset: 0, 0
+  index: -1
+lianshe/shesan0002
+  rotate: true
+  xy: 450, 167
+  size: 91, 112
+  orig: 91, 112
+  offset: 0, 0
+  index: -1

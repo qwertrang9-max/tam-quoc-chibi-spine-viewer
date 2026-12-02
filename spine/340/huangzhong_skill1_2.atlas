@@ -1,0 +1,48 @@
+
+huangzhong_skill1_2.png
+size: 620,182
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lieyanbaoxi/huojian0001
+  rotate: false
+  xy: 205, 2
+  size: 197, 88
+  orig: 233, 120
+  offset: 1, 17
+  index: -1
+lieyanbaoxi/huojian0002
+  rotate: false
+  xy: 414, 101
+  size: 204, 79
+  orig: 233, 120
+  offset: 1, 22
+  index: -1
+lieyanbaoxi/huojian0003
+  rotate: false
+  xy: 414, 21
+  size: 201, 78
+  orig: 233, 120
+  offset: 1, 23
+  index: -1
+lieyanbaoxi/huojian0004
+  rotate: false
+  xy: 208, 100
+  size: 204, 80
+  orig: 233, 120
+  offset: 1, 21
+  index: -1
+lieyanbaoxi/huojian0005
+  rotate: false
+  xy: 2, 2
+  size: 201, 88
+  orig: 233, 120
+  offset: 1, 17
+  index: -1
+lieyanbaoxi/huojian0006
+  rotate: false
+  xy: 2, 92
+  size: 204, 88
+  orig: 233, 120
+  offset: 1, 17
+  index: -1

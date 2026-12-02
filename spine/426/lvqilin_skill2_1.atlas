@@ -1,0 +1,69 @@
+
+lvqilin_skill2_1.png
+size: 437,275
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aixin
+  rotate: false
+  xy: 213, 54
+  size: 28, 25
+  orig: 28, 25
+  offset: 0, 0
+  index: -1
+guang quan
+  rotate: false
+  xy: 131, 2
+  size: 77, 38
+  orig: 80, 45
+  offset: 1, 3
+  index: -1
+yan hua0001
+  rotate: true
+  xy: 2, 3
+  size: 119, 127
+  orig: 119, 127
+  offset: 0, 0
+  index: -1
+yan hua0002
+  rotate: false
+  xy: 299, 7
+  size: 132, 128
+  orig: 132, 128
+  offset: 0, 0
+  index: -1
+yan hua0003
+  rotate: false
+  xy: 299, 137
+  size: 136, 136
+  orig: 136, 136
+  offset: 0, 0
+  index: -1
+yan hua0004
+  rotate: false
+  xy: 154, 129
+  size: 143, 144
+  orig: 143, 144
+  offset: 0, 0
+  index: -1
+yan hua0005
+  rotate: false
+  xy: 2, 124
+  size: 150, 149
+  orig: 150, 149
+  offset: 0, 0
+  index: -1
+yuan huan0001
+  rotate: false
+  xy: 213, 81
+  size: 46, 46
+  orig: 50, 50
+  offset: 2, 2
+  index: -1
+yuan huan0004
+  rotate: false
+  xy: 131, 42
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

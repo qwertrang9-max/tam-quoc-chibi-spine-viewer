@@ -1,0 +1,48 @@
+
+dongzhuo_sp_skill0_2.png
+size: 1008,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/TX_dmsj_0000
+  rotate: false
+  xy: 791, 33
+  size: 163, 118
+  orig: 200, 150
+  offset: 29, 0
+  index: -1
+ef/TX_dmsj_0001
+  rotate: false
+  xy: 601, 11
+  size: 188, 140
+  orig: 200, 150
+  offset: 6, 0
+  index: -1
+ef/TX_dmsj_0002
+  rotate: false
+  xy: 402, 7
+  size: 197, 144
+  orig: 200, 150
+  offset: 2, 0
+  index: -1
+ef/TX_dmsj_0003
+  rotate: false
+  xy: 202, 3
+  size: 198, 148
+  orig: 200, 150
+  offset: 1, 1
+  index: -1
+ef/TX_dmsj_0004
+  rotate: false
+  xy: 2, 2
+  size: 198, 149
+  orig: 200, 150
+  offset: 1, 1
+  index: -1
+ef/dd
+  rotate: false
+  xy: 956, 101
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

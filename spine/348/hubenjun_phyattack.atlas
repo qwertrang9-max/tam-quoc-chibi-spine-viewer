@@ -1,0 +1,62 @@
+
+hubenjun_phyattack.png
+size: 585,311
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_phy_baodian
+  rotate: false
+  xy: 2, 65
+  size: 156, 244
+  orig: 156, 244
+  offset: 0, 0
+  index: -1
+tx_phy_daoguang01
+  rotate: true
+  xy: 160, 2
+  size: 105, 120
+  orig: 105, 120
+  offset: 0, 0
+  index: -1
+tx_phy_daoguang02
+  rotate: false
+  xy: 282, 23
+  size: 150, 95
+  orig: 150, 95
+  offset: 0, 0
+  index: -1
+tx_phy_daoguang03
+  rotate: false
+  xy: 434, 103
+  size: 149, 75
+  orig: 150, 75
+  offset: 0, 0
+  index: -1
+tx_phy_diqi0001
+  rotate: true
+  xy: 434, 14
+  size: 87, 79
+  orig: 87, 79
+  offset: 0, 0
+  index: -1
+tx_phy_diqi0002
+  rotate: false
+  xy: 401, 180
+  size: 179, 129
+  orig: 179, 131
+  offset: 0, 1
+  index: -1
+tx_phy_diqi0003
+  rotate: true
+  xy: 252, 120
+  size: 189, 147
+  orig: 191, 149
+  offset: 1, 1
+  index: -1
+tx_phy_diquan
+  rotate: true
+  xy: 160, 109
+  size: 200, 90
+  orig: 200, 90
+  offset: 0, 0
+  index: -1

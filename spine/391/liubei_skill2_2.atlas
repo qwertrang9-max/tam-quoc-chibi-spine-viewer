@@ -1,0 +1,111 @@
+
+liubei_skill2_2.png
+size: 258,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian
+  rotate: false
+  xy: 158, 14
+  size: 29, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+guangquan
+  rotate: true
+  xy: 2, 5
+  size: 146, 65
+  orig: 150, 70
+  offset: 2, 3
+  index: -1
+guangzhu0001
+  rotate: false
+  xy: 129, 2
+  size: 27, 42
+  orig: 30, 75
+  offset: 2, 0
+  index: -1
+guangzhu0002
+  rotate: false
+  xy: 219, 15
+  size: 27, 46
+  orig: 30, 75
+  offset: 2, 0
+  index: -1
+guangzhu0003
+  rotate: true
+  xy: 206, 123
+  size: 28, 50
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0004
+  rotate: false
+  xy: 189, 7
+  size: 28, 54
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0005
+  rotate: true
+  xy: 189, 63
+  size: 28, 58
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0006
+  rotate: true
+  xy: 189, 93
+  size: 28, 62
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0007
+  rotate: false
+  xy: 99, 8
+  size: 28, 66
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0008
+  rotate: false
+  xy: 69, 4
+  size: 28, 70
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0009
+  rotate: false
+  xy: 69, 76
+  size: 28, 75
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0010
+  rotate: false
+  xy: 99, 76
+  size: 28, 75
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0011
+  rotate: true
+  xy: 129, 123
+  size: 28, 75
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0012
+  rotate: false
+  xy: 129, 46
+  size: 28, 75
+  orig: 30, 75
+  offset: 1, 0
+  index: -1
+guangzhu0013
+  rotate: false
+  xy: 159, 46
+  size: 28, 75
+  orig: 30, 75
+  offset: 1, 0
+  index: -1

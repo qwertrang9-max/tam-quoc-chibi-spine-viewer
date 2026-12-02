@@ -1,0 +1,160 @@
+
+liubiao_skill2.png
+size: 379,282
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_12_0001
+  rotate: true
+  xy: 50, 54
+  size: 127, 58
+  orig: 160, 67
+  offset: 19, 2
+  index: -1
+tx_12_0002
+  rotate: false
+  xy: 2, 183
+  size: 143, 52
+  orig: 160, 67
+  offset: 11, 6
+  index: -1
+tx_12_0003
+  rotate: false
+  xy: 2, 237
+  size: 154, 43
+  orig: 160, 67
+  offset: 5, 14
+  index: -1
+tx_12_0004
+  rotate: false
+  xy: 158, 246
+  size: 156, 34
+  orig: 160, 67
+  offset: 2, 21
+  index: -1
+tx_12_0005
+  rotate: true
+  xy: 2, 32
+  size: 149, 46
+  orig: 160, 67
+  offset: 1, 20
+  index: -1
+tx_1_0001
+  rotate: true
+  xy: 340, 6
+  size: 55, 34
+  orig: 93, 75
+  offset: 37, 3
+  index: -1
+tx_1_0003
+  rotate: true
+  xy: 186, 183
+  size: 61, 53
+  orig: 93, 75
+  offset: 15, 6
+  index: -1
+tx_1_0005
+  rotate: false
+  xy: 316, 111
+  size: 45, 62
+  orig: 93, 75
+  offset: 6, 6
+  index: -1
+tx_1_0007
+  rotate: true
+  xy: 311, 175
+  size: 36, 60
+  orig: 93, 75
+  offset: 4, 11
+  index: -1
+tx_1_0009
+  rotate: true
+  xy: 50, 16
+  size: 36, 56
+  orig: 93, 75
+  offset: 4, 16
+  index: -1
+tx_1_0011
+  rotate: false
+  xy: 147, 183
+  size: 37, 52
+  orig: 93, 75
+  offset: 2, 19
+  index: -1
+tx_3
+  rotate: false
+  xy: 240, 92
+  size: 74, 75
+  orig: 75, 75
+  offset: 1, 0
+  index: -1
+tx_4_0001
+  rotate: false
+  xy: 241, 169
+  size: 68, 75
+  orig: 100, 100
+  offset: 17, 12
+  index: -1
+tx_4_0003
+  rotate: false
+  xy: 110, 93
+  size: 84, 88
+  orig: 100, 100
+  offset: 9, 5
+  index: -1
+tx_4_0005
+  rotate: false
+  xy: 276, 15
+  size: 62, 75
+  orig: 100, 100
+  offset: 21, 11
+  index: -1
+tx_4_0007
+  rotate: true
+  xy: 195, 14
+  size: 76, 79
+  orig: 100, 100
+  offset: 14, 9
+  index: -1
+tx_6_0001
+  rotate: true
+  xy: 316, 92
+  size: 17, 39
+  orig: 100, 90
+  offset: 79, 23
+  index: -1
+tx_6_0003
+  rotate: true
+  xy: 316, 213
+  size: 67, 61
+  orig: 100, 90
+  offset: 19, 2
+  index: -1
+tx_6_0005
+  rotate: true
+  xy: 110, 40
+  size: 51, 83
+  orig: 100, 90
+  offset: 8, 2
+  index: -1
+tx_6_0007
+  rotate: false
+  xy: 196, 103
+  size: 42, 78
+  orig: 100, 90
+  offset: 5, 10
+  index: -1
+tx_6_0009
+  rotate: true
+  xy: 108, 2
+  size: 36, 52
+  orig: 100, 90
+  offset: 5, 37
+  index: -1
+tx_6_0011
+  rotate: true
+  xy: 340, 63
+  size: 27, 37
+  orig: 100, 90
+  offset: 11, 50
+  index: -1

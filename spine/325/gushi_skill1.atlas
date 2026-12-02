@@ -1,0 +1,69 @@
+
+gushi_skill1.png
+size: 119,62
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guwu/gutoutuowei
+  rotate: false
+  xy: 47, 23
+  size: 28, 37
+  orig: 30, 37
+  offset: 0, 0
+  index: -1
+guwu/juguang0000
+  rotate: false
+  xy: 2, 2
+  size: 14, 11
+  orig: 24, 30
+  offset: 0, 2
+  index: -1
+guwu/juguang0001
+  rotate: true
+  xy: 97, 6
+  size: 21, 19
+  orig: 24, 30
+  offset: 0, 0
+  index: -1
+guwu/juguang0002
+  rotate: true
+  xy: 47, 2
+  size: 19, 27
+  orig: 24, 30
+  offset: 5, 2
+  index: -1
+guwu/juguang0003
+  rotate: false
+  xy: 77, 2
+  size: 18, 25
+  orig: 24, 30
+  offset: 6, 5
+  index: -1
+guwu/juguang0004
+  rotate: false
+  xy: 18, 3
+  size: 14, 10
+  orig: 24, 30
+  offset: 6, 18
+  index: -1
+guwu/juguang0005
+  rotate: false
+  xy: 110, 55
+  size: 7, 5
+  orig: 24, 30
+  offset: 6, 24
+  index: -1
+guwu/juguang0006
+  rotate: false
+  xy: 2, 15
+  size: 43, 45
+  orig: 47, 47
+  offset: 2, 0
+  index: -1
+guwu/juguangtiao
+  rotate: false
+  xy: 77, 29
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
