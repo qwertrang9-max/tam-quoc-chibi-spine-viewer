@@ -1,0 +1,160 @@
+
+ui_shouzhan11.png
+size: 996,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1gun
+  rotate: true
+  xy: 890, 528
+  size: 121, 101
+  orig: 121, 101
+  offset: 0, 0
+  index: -1
+2qu
+  rotate: true
+  xy: 612, 12
+  size: 87, 109
+  orig: 87, 109
+  offset: 0, 0
+  index: -1
+3di
+  rotate: true
+  xy: 827, 224
+  size: 99, 90
+  orig: 99, 90
+  offset: 0, 0
+  index: -1
+4yu
+  rotate: false
+  xy: 495, 12
+  size: 115, 87
+  orig: 115, 87
+  offset: 0, 0
+  index: -1
+5chan
+  rotate: false
+  xy: 723, 4
+  size: 114, 101
+  orig: 114, 101
+  offset: 0, 0
+  index: -1
+6hui
+  rotate: false
+  xy: 827, 325
+  size: 91, 101
+  orig: 91, 101
+  offset: 0, 0
+  index: -1
+7ba
+  rotate: true
+  xy: 827, 118
+  size: 104, 85
+  orig: 104, 85
+  offset: 0, 0
+  index: -1
+8gth
+  rotate: false
+  xy: 940, 439
+  size: 38, 87
+  orig: 38, 87
+  offset: 0, 0
+  index: -1
+_di1
+  rotate: false
+  xy: 764, 800
+  size: 230, 222
+  orig: 230, 222
+  offset: 0, 0
+  index: -1
+b
+  rotate: false
+  xy: 839, 66
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+bg1
+  rotate: false
+  xy: 2, 107
+  size: 823, 400
+  orig: 823, 400
+  offset: 0, 0
+  index: -1
+bg12
+  rotate: false
+  xy: 204, 27
+  size: 148, 72
+  orig: 148, 72
+  offset: 0, 0
+  index: -1
+bg2
+  rotate: false
+  xy: 2, 509
+  size: 760, 513
+  orig: 760, 513
+  offset: 0, 0
+  index: -1
+dd
+  rotate: false
+  xy: 839, 2
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+dd_4
+  rotate: false
+  xy: 839, 14
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ddjg
+  rotate: false
+  xy: 764, 651
+  size: 216, 147
+  orig: 216, 149
+  offset: 0, 2
+  index: -1
+k
+  rotate: false
+  xy: 891, 66
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+light
+  rotate: false
+  xy: 2, 25
+  size: 200, 74
+  orig: 200, 74
+  offset: 0, 0
+  index: -1
+line
+  rotate: true
+  xy: 2, 101
+  size: 4, 664
+  orig: 4, 664
+  offset: 0, 0
+  index: -1
+wudian
+  rotate: false
+  xy: 354, 13
+  size: 139, 86
+  orig: 139, 86
+  offset: 0, 0
+  index: -1
+yx_02
+  rotate: false
+  xy: 827, 428
+  size: 111, 98
+  orig: 111, 98
+  offset: 0, 0
+  index: -1
+yx_04
+  rotate: false
+  xy: 764, 532
+  size: 124, 117
+  orig: 128, 128
+  offset: 1, 6
+  index: -1

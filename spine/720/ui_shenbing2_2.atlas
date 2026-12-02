@@ -1,0 +1,62 @@
+
+ui_shenbing2_2.png
+size: 637,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx05_1
+  rotate: true
+  xy: 2, 2
+  size: 124, 117
+  orig: 128, 128
+  offset: 3, 1
+  index: -1
+fx05_3
+  rotate: true
+  xy: 121, 3
+  size: 123, 116
+  orig: 128, 128
+  offset: 4, 0
+  index: -1
+fx_01
+  rotate: true
+  xy: 239, 22
+  size: 104, 101
+  orig: 110, 110
+  offset: 4, 3
+  index: -1
+fx_01_1
+  rotate: true
+  xy: 342, 23
+  size: 103, 101
+  orig: 110, 110
+  offset: 4, 2
+  index: -1
+fx_02
+  rotate: true
+  xy: 582, 20
+  size: 51, 52
+  orig: 56, 56
+  offset: 1, 3
+  index: -1
+fx_03_1
+  rotate: false
+  xy: 582, 73
+  size: 53, 53
+  orig: 60, 60
+  offset: 4, 3
+  index: -1
+fx_03_4
+  rotate: true
+  xy: 521, 68
+  size: 58, 59
+  orig: 60, 60
+  offset: 1, 0
+  index: -1
+fx_04
+  rotate: false
+  xy: 445, 50
+  size: 74, 76
+  orig: 96, 96
+  offset: 10, 11
+  index: -1

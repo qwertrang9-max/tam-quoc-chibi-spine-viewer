@@ -1,0 +1,153 @@
+
+ui_jusedazhao2.png
+size: 990,249
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+db
+  rotate: false
+  xy: 304, 3
+  size: 255, 208
+  orig: 255, 208
+  offset: 0, 0
+  index: -1
+gg_0
+  rotate: false
+  xy: 705, 95
+  size: 113, 112
+  orig: 120, 120
+  offset: 4, 4
+  index: -1
+guangdian02
+  rotate: false
+  xy: 247, 6
+  size: 34, 34
+  orig: 37, 37
+  offset: 1, 2
+  index: -1
+guangxian
+  rotate: false
+  xy: 2, 213
+  size: 478, 34
+  orig: 478, 34
+  offset: 0, 0
+  index: -1
+guangxian05
+  rotate: false
+  xy: 2, 42
+  size: 300, 169
+  orig: 300, 169
+  offset: 0, 0
+  index: -1
+sdi_0
+  rotate: false
+  xy: 890, 44
+  size: 61, 23
+  orig: 500, 48
+  offset: 8, 16
+  index: -1
+sdi_1
+  rotate: false
+  xy: 705, 60
+  size: 105, 33
+  orig: 500, 48
+  offset: 19, 8
+  index: -1
+sdi_10
+  rotate: false
+  xy: 2, 2
+  size: 243, 38
+  orig: 500, 48
+  offset: 251, 4
+  index: -1
+sdi_11
+  rotate: false
+  xy: 734, 209
+  size: 243, 38
+  orig: 500, 48
+  offset: 252, 4
+  index: -1
+sdi_12
+  rotate: false
+  xy: 820, 101
+  size: 140, 38
+  orig: 500, 48
+  offset: 350, 4
+  index: -1
+sdi_13
+  rotate: false
+  xy: 705, 21
+  size: 79, 37
+  orig: 500, 48
+  offset: 409, 3
+  index: -1
+sdi_14
+  rotate: false
+  xy: 812, 31
+  size: 76, 36
+  orig: 500, 48
+  offset: 411, 3
+  index: -1
+sdi_15
+  rotate: false
+  xy: 890, 25
+  size: 51, 17
+  orig: 500, 48
+  offset: 421, 7
+  index: -1
+sdi_2
+  rotate: false
+  xy: 820, 69
+  size: 144, 30
+  orig: 500, 48
+  offset: 22, 8
+  index: -1
+sdi_3
+  rotate: false
+  xy: 820, 175
+  size: 167, 32
+  orig: 500, 48
+  offset: 24, 8
+  index: -1
+sdi_4
+  rotate: true
+  xy: 635, 11
+  size: 201, 33
+  orig: 500, 48
+  offset: 25, 7
+  index: -1
+sdi_5
+  rotate: true
+  xy: 561, 8
+  size: 204, 33
+  orig: 500, 48
+  offset: 84, 7
+  index: -1
+sdi_6
+  rotate: false
+  xy: 482, 214
+  size: 250, 33
+  orig: 500, 48
+  offset: 85, 7
+  index: -1
+sdi_7
+  rotate: false
+  xy: 820, 141
+  size: 168, 32
+  orig: 500, 48
+  offset: 190, 8
+  index: -1
+sdi_8
+  rotate: true
+  xy: 670, 16
+  size: 196, 33
+  orig: 500, 48
+  offset: 192, 7
+  index: -1
+sdi_9
+  rotate: true
+  xy: 596, 12
+  size: 200, 37
+  orig: 500, 48
+  offset: 250, 6
+  index: -1

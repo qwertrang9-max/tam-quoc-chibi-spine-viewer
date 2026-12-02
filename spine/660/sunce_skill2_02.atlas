@@ -1,0 +1,34 @@
+
+sunce_skill2_02.png
+size: 233,301
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_gx_00001
+  rotate: true
+  xy: 155, 134
+  size: 165, 76
+  orig: 165, 76
+  offset: 0, 0
+  index: -1
+TX_gy_00001
+  rotate: false
+  xy: 128, 49
+  size: 74, 76
+  orig: 74, 76
+  offset: 0, 0
+  index: -1
+TX_lz_00001
+  rotate: true
+  xy: 2, 127
+  size: 172, 151
+  orig: 173, 151
+  offset: 0, 0
+  index: -1
+TX_sg01_00001
+  rotate: true
+  xy: 2, 2
+  size: 123, 124
+  orig: 125, 124
+  offset: 2, 0
+  index: -1

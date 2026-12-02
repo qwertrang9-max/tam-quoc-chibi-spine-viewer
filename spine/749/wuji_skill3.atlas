@@ -1,0 +1,111 @@
+
+wuji_skill3.png
+size: 389,167
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wuji_skill3_01
+  rotate: false
+  xy: 181, 2
+  size: 48, 54
+  orig: 100, 100
+  offset: 27, 26
+  index: -1
+wuji_skill3_02
+  rotate: false
+  xy: 333, 100
+  size: 54, 65
+  orig: 100, 100
+  offset: 22, 21
+  index: -1
+wuji_skill3_03
+  rotate: false
+  xy: 60, 24
+  size: 64, 70
+  orig: 100, 100
+  offset: 14, 21
+  index: -1
+wuji_skill3_04
+  rotate: false
+  xy: 86, 97
+  size: 74, 68
+  orig: 100, 100
+  offset: 8, 22
+  index: -1
+wuji_skill3_05
+  rotate: false
+  xy: 2, 96
+  size: 82, 69
+  orig: 100, 100
+  offset: 4, 21
+  index: -1
+wuji_skill3_06
+  rotate: false
+  xy: 251, 108
+  size: 80, 57
+  orig: 100, 100
+  offset: 5, 21
+  index: -1
+wuji_skill3_07
+  rotate: false
+  xy: 162, 112
+  size: 87, 53
+  orig: 100, 100
+  offset: 4, 21
+  index: -1
+wuji_skill3_08
+  rotate: true
+  xy: 2, 5
+  size: 89, 56
+  orig: 100, 100
+  offset: 4, 22
+  index: -1
+wuji_skill3_09
+  rotate: true
+  xy: 126, 26
+  size: 69, 53
+  orig: 100, 100
+  offset: 21, 23
+  index: -1
+wuji_skill3_10
+  rotate: false
+  xy: 181, 58
+  size: 62, 52
+  orig: 100, 100
+  offset: 27, 24
+  index: -1
+wuji_skill3_11
+  rotate: false
+  xy: 245, 56
+  size: 63, 50
+  orig: 100, 100
+  offset: 26, 25
+  index: -1
+wuji_skill3_12
+  rotate: false
+  xy: 231, 10
+  size: 48, 44
+  orig: 100, 100
+  offset: 26, 29
+  index: -1
+wuji_skill3_13
+  rotate: false
+  xy: 281, 4
+  size: 42, 50
+  orig: 100, 100
+  offset: 27, 30
+  index: -1
+wuji_skill3_14
+  rotate: true
+  xy: 310, 62
+  size: 36, 56
+  orig: 100, 100
+  offset: 27, 30
+  index: -1
+wuji_skill3_15
+  rotate: false
+  xy: 325, 9
+  size: 34, 51
+  orig: 100, 100
+  offset: 29, 35
+  index: -1

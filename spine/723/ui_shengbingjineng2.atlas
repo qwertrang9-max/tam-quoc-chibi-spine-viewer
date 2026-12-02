@@ -1,0 +1,27 @@
+
+ui_shengbingjineng2.png
+size: 516,202
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s2_8
+  rotate: false
+  xy: 2, 2
+  size: 199, 198
+  orig: 200, 200
+  offset: 1, 0
+  index: -1
+s31_8
+  rotate: false
+  xy: 385, 71
+  size: 129, 129
+  orig: 200, 200
+  offset: 38, 33
+  index: -1
+s3_5
+  rotate: false
+  xy: 203, 16
+  size: 180, 184
+  orig: 200, 200
+  offset: 13, 6
+  index: -1

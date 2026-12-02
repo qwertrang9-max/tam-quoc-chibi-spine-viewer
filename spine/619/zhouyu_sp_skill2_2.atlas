@@ -1,0 +1,132 @@
+
+zhouyu_sp_skill2_2.png
+size: 290,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bx2
+  rotate: false
+  xy: 152, 110
+  size: 130, 125
+  orig: 150, 150
+  offset: 11, 9
+  index: -1
+ef/dd
+  rotate: false
+  xy: 170, 58
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/tl0019
+  rotate: false
+  xy: 244, 60
+  size: 44, 48
+  orig: 150, 99
+  offset: 92, 41
+  index: -1
+ef/tl0020
+  rotate: false
+  xy: 2, 112
+  size: 116, 71
+  orig: 150, 99
+  offset: 22, 17
+  index: -1
+ef/tl0021
+  rotate: true
+  xy: 204, 313
+  size: 119, 73
+  orig: 150, 99
+  offset: 19, 15
+  index: -1
+ef/tl0022
+  rotate: false
+  xy: 2, 52
+  size: 114, 58
+  orig: 150, 99
+  offset: 19, 13
+  index: -1
+ef/tl0023
+  rotate: true
+  xy: 152, 237
+  size: 91, 50
+  orig: 150, 99
+  offset: 18, 13
+  index: -1
+ef/tl0024
+  rotate: false
+  xy: 71, 2
+  size: 65, 48
+  orig: 150, 99
+  offset: 17, 13
+  index: -1
+ef/tl0025
+  rotate: true
+  xy: 118, 54
+  size: 54, 50
+  orig: 150, 99
+  offset: 17, 14
+  index: -1
+ef/tx_baodian02
+  rotate: true
+  xy: 204, 434
+  size: 45, 74
+  orig: 50, 100
+  offset: 1, 1
+  index: -1
+ef/tx_baodian03
+  rotate: true
+  xy: 204, 481
+  size: 49, 80
+  orig: 50, 100
+  offset: 0, 10
+  index: -1
+ef/tx_baodian04
+  rotate: false
+  xy: 204, 238
+  size: 50, 73
+  orig: 50, 100
+  offset: 0, 23
+  index: -1
+ef/tx_baodian05
+  rotate: true
+  xy: 2, 2
+  size: 48, 67
+  orig: 50, 100
+  offset: 2, 33
+  index: -1
+ef/tx_baodian06
+  rotate: true
+  xy: 138, 2
+  size: 50, 57
+  orig: 50, 100
+  offset: 0, 43
+  index: -1
+ef/tx_baodian07
+  rotate: true
+  xy: 197, 6
+  size: 50, 45
+  orig: 50, 100
+  offset: 0, 55
+  index: -1
+ef/tx_baodian08
+  rotate: true
+  xy: 244, 11
+  size: 47, 38
+  orig: 50, 100
+  offset: 1, 62
+  index: -1
+ef/tx_baoz
+  rotate: false
+  xy: 2, 330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ef/yinfual
+  rotate: true
+  xy: 2, 185
+  size: 143, 148
+  orig: 143, 148
+  offset: 0, 0
+  index: -1

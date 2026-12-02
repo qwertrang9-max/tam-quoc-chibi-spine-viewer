@@ -1,0 +1,48 @@
+
+taipingyaoshu_1.png
+size: 685,202
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd_4
+  rotate: false
+  xy: 633, 63
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+quan26
+  rotate: false
+  xy: 202, 21
+  size: 179, 179
+  orig: 200, 200
+  offset: 11, 10
+  index: -1
+quan29
+  rotate: false
+  xy: 2, 2
+  size: 198, 198
+  orig: 200, 200
+  offset: 0, 2
+  index: -1
+tpys
+  rotate: false
+  xy: 559, 115
+  size: 100, 85
+  orig: 100, 85
+  offset: 0, 0
+  index: -1
+tpystx
+  rotate: true
+  xy: 559, 13
+  size: 100, 72
+  orig: 100, 72
+  offset: 0, 0
+  index: -1
+tx_xlh
+  rotate: false
+  xy: 383, 16
+  size: 174, 184
+  orig: 216, 195
+  offset: 21, 0
+  index: -1

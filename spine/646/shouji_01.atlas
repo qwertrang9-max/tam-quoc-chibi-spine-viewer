@@ -1,0 +1,62 @@
+
+shouji_01.png
+size: 610,317
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha0001
+  rotate: true
+  xy: 2, 22
+  size: 117, 149
+  orig: 200, 185
+  offset: 53, 18
+  index: -1
+baozha0002
+  rotate: true
+  xy: 2, 141
+  size: 174, 166
+  orig: 200, 185
+  offset: 13, 10
+  index: -1
+baozha0003
+  rotate: false
+  xy: 170, 152
+  size: 176, 163
+  orig: 200, 185
+  offset: 13, 10
+  index: -1
+baozha0004
+  rotate: false
+  xy: 348, 157
+  size: 174, 158
+  orig: 200, 185
+  offset: 14, 13
+  index: -1
+baozha0005
+  rotate: false
+  xy: 430, 2
+  size: 152, 153
+  orig: 200, 185
+  offset: 32, 16
+  index: -1
+baozha0006
+  rotate: false
+  xy: 273, 5
+  size: 155, 145
+  orig: 200, 185
+  offset: 26, 24
+  index: -1
+guangdian
+  rotate: true
+  xy: 524, 210
+  size: 105, 84
+  orig: 110, 90
+  offset: 2, 2
+  index: -1
+guangqiu
+  rotate: false
+  xy: 153, 21
+  size: 118, 118
+  orig: 120, 120
+  offset: 1, 1
+  index: -1

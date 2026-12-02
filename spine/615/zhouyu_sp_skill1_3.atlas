@@ -1,0 +1,111 @@
+
+zhouyu_sp_skill1_3.png
+size: 779,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/TX_sg_0000
+  rotate: false
+  xy: 204, 54
+  size: 182, 148
+  orig: 200, 171
+  offset: 8, 9
+  index: -1
+ef/bx2
+  rotate: false
+  xy: 565, 77
+  size: 130, 125
+  orig: 150, 150
+  offset: 11, 9
+  index: -1
+ef/dd
+  rotate: false
+  xy: 361, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/quan2
+  rotate: false
+  xy: 388, 59
+  size: 175, 143
+  orig: 200, 200
+  offset: 13, 45
+  index: -1
+ef/tx_baodian02
+  rotate: true
+  xy: 697, 75
+  size: 45, 74
+  orig: 50, 100
+  offset: 1, 1
+  index: -1
+ef/tx_baodian03
+  rotate: true
+  xy: 204, 3
+  size: 49, 80
+  orig: 50, 100
+  offset: 0, 10
+  index: -1
+ef/tx_baodian04
+  rotate: true
+  xy: 286, 2
+  size: 50, 73
+  orig: 50, 100
+  offset: 0, 23
+  index: -1
+ef/tx_baodian05
+  rotate: false
+  xy: 647, 8
+  size: 48, 67
+  orig: 50, 100
+  offset: 2, 33
+  index: -1
+ef/tx_baodian06
+  rotate: true
+  xy: 413, 7
+  size: 50, 57
+  orig: 50, 100
+  offset: 0, 43
+  index: -1
+ef/tx_baodian07
+  rotate: false
+  xy: 472, 12
+  size: 50, 45
+  orig: 50, 100
+  offset: 0, 55
+  index: -1
+ef/tx_baodian08
+  rotate: true
+  xy: 524, 10
+  size: 47, 38
+  orig: 50, 100
+  offset: 1, 62
+  index: -1
+ef/tx_baoz
+  rotate: false
+  xy: 2, 2
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ef/yinfu11
+  rotate: true
+  xy: 565, 33
+  size: 42, 80
+  orig: 42, 80
+  offset: 0, 0
+  index: -1
+ef/yinfu12
+  rotate: true
+  xy: 697, 19
+  size: 54, 80
+  orig: 54, 80
+  offset: 0, 0
+  index: -1
+ef/yinfu13
+  rotate: false
+  xy: 697, 122
+  size: 69, 80
+  orig: 69, 80
+  offset: 0, 0
+  index: -1

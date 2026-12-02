@@ -1,0 +1,118 @@
+
+pingjia1.png
+size: 722,769
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ba_193
+  rotate: true
+  xy: 299, 79
+  size: 161, 87
+  orig: 168, 87
+  offset: 4, 0
+  index: -1
+ba_194
+  rotate: true
+  xy: 619, 32
+  size: 165, 87
+  orig: 168, 87
+  offset: 2, 0
+  index: -1
+ba_195
+  rotate: false
+  xy: 296, 3
+  size: 147, 74
+  orig: 168, 87
+  offset: 11, 9
+  index: -1
+go_4
+  rotate: false
+  xy: 388, 95
+  size: 229, 102
+  orig: 240, 107
+  offset: 6, 5
+  index: -1
+go_5
+  rotate: false
+  xy: 436, 379
+  size: 240, 104
+  orig: 240, 107
+  offset: 0, 3
+  index: -1
+go_6
+  rotate: false
+  xy: 506, 687
+  size: 214, 80
+  orig: 240, 107
+  offset: 13, 19
+  index: -1
+gr_4
+  rotate: false
+  xy: 2, 2
+  size: 292, 118
+  orig: 295, 118
+  offset: 3, 0
+  index: -1
+gr_5
+  rotate: false
+  xy: 2, 122
+  size: 295, 118
+  orig: 295, 118
+  offset: 0, 0
+  index: -1
+gr_6
+  rotate: false
+  xy: 436, 300
+  size: 239, 77
+  orig: 295, 118
+  offset: 32, 22
+  index: -1
+pe_4
+  rotate: false
+  xy: 2, 345
+  size: 432, 144
+  orig: 476, 181
+  offset: 30, 23
+  index: -1
+pe_5
+  rotate: false
+  xy: 2, 491
+  size: 444, 146
+  orig: 476, 181
+  offset: 24, 22
+  index: -1
+pe_6
+  rotate: false
+  xy: 2, 242
+  size: 396, 101
+  orig: 476, 181
+  offset: 49, 45
+  index: -1
+pingjia01
+  rotate: false
+  xy: 506, 586
+  size: 200, 99
+  orig: 200, 99
+  offset: 0, 0
+  index: -1
+pingjia02
+  rotate: false
+  xy: 448, 485
+  size: 259, 99
+  orig: 259, 99
+  offset: 0, 0
+  index: -1
+pingjia03
+  rotate: false
+  xy: 400, 199
+  size: 314, 99
+  orig: 314, 99
+  offset: 0, 0
+  index: -1
+pingjia04
+  rotate: false
+  xy: 2, 639
+  size: 502, 128
+  orig: 502, 128
+  offset: 0, 0
+  index: -1

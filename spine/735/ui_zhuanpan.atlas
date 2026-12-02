@@ -1,0 +1,13 @@
+
+ui_zhuanpan.png
+size: 126,117
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuanpan02
+  rotate: false
+  xy: 2, 2
+  size: 122, 113
+  orig: 130, 130
+  offset: 3, 8
+  index: -1

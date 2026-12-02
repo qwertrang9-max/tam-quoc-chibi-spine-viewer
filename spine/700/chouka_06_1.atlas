@@ -1,0 +1,62 @@
+
+chouka_06_1.png
+size: 804,158
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chibang02
+  rotate: false
+  xy: 677, 13
+  size: 125, 143
+  orig: 170, 170
+  offset: 30, 17
+  index: -1
+chibang03
+  rotate: false
+  xy: 2, 2
+  size: 136, 154
+  orig: 170, 170
+  offset: 19, 6
+  index: -1
+guangxian
+  rotate: false
+  xy: 140, 52
+  size: 478, 34
+  orig: 478, 34
+  offset: 0, 0
+  index: -1
+title0
+  rotate: false
+  xy: 140, 13
+  size: 226, 37
+  orig: 324, 38
+  offset: 48, 0
+  index: -1
+title1
+  rotate: false
+  xy: 140, 13
+  size: 226, 37
+  orig: 324, 38
+  offset: 48, 0
+  index: -1
+title05
+  rotate: false
+  xy: 368, 13
+  size: 194, 37
+  orig: 324, 38
+  offset: 64, 0
+  index: -1
+title2
+  rotate: false
+  xy: 140, 88
+  size: 290, 68
+  orig: 290, 68
+  offset: 0, 0
+  index: -1
+title3
+  rotate: false
+  xy: 432, 95
+  size: 243, 61
+  orig: 244, 62
+  offset: 0, 1
+  index: -1

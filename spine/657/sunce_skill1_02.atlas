@@ -1,0 +1,132 @@
+
+sunce_skill1_02.png
+size: 690,549
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_cr01_00000
+  rotate: true
+  xy: 105, 149
+  size: 196, 72
+  orig: 206, 98
+  offset: 5, 15
+  index: -1
+TX_cr01_00004
+  rotate: true
+  xy: 179, 150
+  size: 195, 94
+  orig: 206, 98
+  offset: 5, 0
+  index: -1
+TX_cr01_00008
+  rotate: true
+  xy: 98, 347
+  size: 200, 87
+  orig: 206, 98
+  offset: 3, 7
+  index: -1
+TX_fsx_00002
+  rotate: true
+  xy: 2, 113
+  size: 212, 101
+  orig: 222, 101
+  offset: 10, 0
+  index: -1
+TX_fsx_00004
+  rotate: true
+  xy: 2, 327
+  size: 220, 94
+  orig: 222, 101
+  offset: 0, 0
+  index: -1
+TX_fsx_00006
+  rotate: false
+  xy: 2, 14
+  size: 202, 97
+  orig: 222, 101
+  offset: 0, 4
+  index: -1
+TX_ljf_00000
+  rotate: true
+  xy: 338, 356
+  size: 191, 141
+  orig: 206, 161
+  offset: 6, 10
+  index: -1
+TX_ljf_00002
+  rotate: false
+  xy: 206, 2
+  size: 191, 146
+  orig: 206, 161
+  offset: 7, 6
+  index: -1
+TX_ljf_00004
+  rotate: true
+  xy: 481, 360
+  size: 187, 151
+  orig: 206, 161
+  offset: 11, 1
+  index: -1
+TX_ljf_00006
+  rotate: true
+  xy: 187, 353
+  size: 194, 149
+  orig: 206, 161
+  offset: 6, 3
+  index: -1
+TX_ljf_00008
+  rotate: true
+  xy: 275, 159
+  size: 192, 143
+  orig: 206, 161
+  offset: 6, 7
+  index: -1
+TX_ljf_00010
+  rotate: true
+  xy: 420, 163
+  size: 191, 139
+  orig: 206, 161
+  offset: 7, 7
+  index: -1
+TX_sg_00001
+  rotate: true
+  xy: 561, 242
+  size: 116, 120
+  orig: 116, 120
+  offset: 0, 0
+  index: -1
+TX_sj_00003
+  rotate: true
+  xy: 561, 174
+  size: 66, 116
+  orig: 67, 168
+  offset: 0, 1
+  index: -1
+TX_sj_00004
+  rotate: true
+  xy: 537, 94
+  size: 67, 139
+  orig: 67, 168
+  offset: 0, 0
+  index: -1
+TX_sj_00005
+  rotate: false
+  xy: 468, 17
+  size: 67, 144
+  orig: 67, 168
+  offset: 0, 0
+  index: -1
+TX_sj_00006
+  rotate: false
+  xy: 399, 4
+  size: 67, 153
+  orig: 67, 168
+  offset: 0, 2
+  index: -1
+TX_sj_00007
+  rotate: false
+  xy: 634, 380
+  size: 54, 167
+  orig: 67, 168
+  offset: 13, 1
+  index: -1

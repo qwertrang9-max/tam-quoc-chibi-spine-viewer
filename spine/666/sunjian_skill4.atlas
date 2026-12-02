@@ -1,0 +1,132 @@
+
+sunjian_skill4.png
+size: 339,530
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_skill1_guangquan_0001
+  rotate: true
+  xy: 120, 65
+  size: 109, 110
+  orig: 115, 115
+  offset: 3, 3
+  index: -1
+TX_skill1_qiu_0001
+  rotate: false
+  xy: 256, 343
+  size: 78, 78
+  orig: 102, 102
+  offset: 12, 12
+  index: -1
+tx_gchd3
+  rotate: false
+  xy: 2, 395
+  size: 134, 133
+  orig: 134, 133
+  offset: 0, 0
+  index: -1
+tx_gd2
+  rotate: true
+  xy: 256, 267
+  size: 74, 76
+  orig: 74, 76
+  offset: 0, 0
+  index: -1
+tx_guangdian
+  rotate: false
+  xy: 2, 69
+  size: 96, 88
+  orig: 96, 88
+  offset: 0, 0
+  index: -1
+tx_quanxiao01
+  rotate: false
+  xy: 138, 412
+  size: 116, 116
+  orig: 130, 130
+  offset: 7, 7
+  index: -1
+tx_quanxiao02
+  rotate: false
+  xy: 138, 294
+  size: 116, 116
+  orig: 130, 130
+  offset: 7, 7
+  index: -1
+tx_quanxiao03
+  rotate: false
+  xy: 2, 277
+  size: 116, 116
+  orig: 130, 130
+  offset: 7, 7
+  index: -1
+tx_quanxiao04
+  rotate: false
+  xy: 120, 176
+  size: 116, 116
+  orig: 130, 130
+  offset: 7, 7
+  index: -1
+tx_quanxiao05
+  rotate: false
+  xy: 2, 159
+  size: 116, 116
+  orig: 130, 130
+  offset: 7, 7
+  index: -1
+tx_quanxiao06
+  rotate: true
+  xy: 232, 43
+  size: 114, 102
+  orig: 130, 130
+  offset: 8, 21
+  index: -1
+tx_quanxiao07
+  rotate: true
+  xy: 238, 159
+  size: 106, 97
+  orig: 130, 130
+  offset: 13, 26
+  index: -1
+tx_ssq02
+  rotate: false
+  xy: 230, 12
+  size: 44, 29
+  orig: 112, 125
+  offset: 14, 4
+  index: -1
+tx_ssq03
+  rotate: false
+  xy: 74, 13
+  size: 44, 54
+  orig: 112, 125
+  offset: 2, 8
+  index: -1
+tx_ssq05
+  rotate: true
+  xy: 256, 423
+  size: 105, 81
+  orig: 112, 125
+  offset: 3, 22
+  index: -1
+tx_ssq07
+  rotate: false
+  xy: 120, 3
+  size: 50, 60
+  orig: 112, 125
+  offset: 58, 60
+  index: -1
+tx_ssq09
+  rotate: false
+  xy: 172, 23
+  size: 56, 40
+  orig: 112, 125
+  offset: 50, 80
+  index: -1
+wu
+  rotate: true
+  xy: 2, 2
+  size: 65, 70
+  orig: 65, 70
+  offset: 0, 0
+  index: -1

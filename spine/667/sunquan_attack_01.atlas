@@ -1,0 +1,20 @@
+
+sunquan_attack_01.png
+size: 498,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_guangjian_0001
+  rotate: false
+  xy: 2, 2
+  size: 276, 60
+  orig: 280, 88
+  offset: 1, 16
+  index: -1
+TX_yishan_0001
+  rotate: false
+  xy: 280, 15
+  size: 216, 47
+  orig: 286, 60
+  offset: 36, 8
+  index: -1

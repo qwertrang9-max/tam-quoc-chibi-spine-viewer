@@ -1,0 +1,139 @@
+
+simayi_2_skill1_1.png
+size: 738,233
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bbzi_01_01
+  rotate: true
+  xy: 534, 7
+  size: 87, 84
+  orig: 120, 101
+  offset: 17, 5
+  index: -1
+ef/bbzi_01_02
+  rotate: true
+  xy: 620, 12
+  size: 84, 81
+  orig: 120, 101
+  offset: 16, 10
+  index: -1
+ef/bbzi_01_03
+  rotate: false
+  xy: 295, 2
+  size: 81, 80
+  orig: 120, 101
+  offset: 16, 11
+  index: -1
+ef/bbzi_01_04
+  rotate: false
+  xy: 378, 5
+  size: 76, 77
+  orig: 120, 101
+  offset: 15, 13
+  index: -1
+ef/bbzi_01_05
+  rotate: true
+  xy: 456, 5
+  size: 77, 76
+  orig: 120, 101
+  offset: 15, 15
+  index: -1
+ef/bbzi_01_06
+  rotate: false
+  xy: 559, 98
+  size: 65, 71
+  orig: 120, 101
+  offset: 15, 20
+  index: -1
+ef/dd
+  rotate: false
+  xy: 559, 181
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/tx_sds03
+  rotate: false
+  xy: 120, 64
+  size: 59, 167
+  orig: 60, 180
+  offset: 1, 6
+  index: -1
+ef/tx_sds04
+  rotate: false
+  xy: 59, 60
+  size: 59, 171
+  orig: 60, 180
+  offset: 1, 4
+  index: -1
+ef/tx_sds05
+  rotate: false
+  xy: 2, 58
+  size: 55, 173
+  orig: 60, 180
+  offset: 4, 3
+  index: -1
+ef/tx_sds06
+  rotate: true
+  xy: 2, 3
+  size: 53, 170
+  orig: 60, 180
+  offset: 7, 4
+  index: -1
+ef/tx_sds07
+  rotate: false
+  xy: 444, 84
+  size: 52, 147
+  orig: 60, 180
+  offset: 8, 22
+  index: -1
+ef/tx_sds08
+  rotate: false
+  xy: 387, 84
+  size: 55, 147
+  orig: 60, 180
+  offset: 4, 19
+  index: -1
+ef/tx_sds09
+  rotate: false
+  xy: 181, 82
+  size: 59, 149
+  orig: 60, 180
+  offset: 1, 16
+  index: -1
+ef/tx_sds10
+  rotate: false
+  xy: 498, 96
+  size: 59, 135
+  orig: 60, 180
+  offset: 0, 18
+  index: -1
+ef/tx_sds11
+  rotate: true
+  xy: 174, 2
+  size: 60, 119
+  orig: 60, 180
+  offset: 0, 36
+  index: -1
+ef/tx_sds12
+  rotate: true
+  xy: 620, 171
+  size: 60, 116
+  orig: 60, 180
+  offset: 0, 40
+  index: -1
+ef/tx_sds13
+  rotate: true
+  xy: 626, 109
+  size: 60, 108
+  orig: 60, 180
+  offset: 0, 45
+  index: -1
+ef/xingxing5
+  rotate: true
+  xy: 242, 84
+  size: 147, 143
+  orig: 150, 156
+  offset: 0, 7
+  index: -1

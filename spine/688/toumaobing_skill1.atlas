@@ -1,0 +1,55 @@
+
+toumaobing_skill1.png
+size: 94,147
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jian
+  rotate: false
+  xy: 2, 74
+  size: 60, 21
+  orig: 60, 30
+  offset: 0, 5
+  index: -1
+jianquan0001
+  rotate: false
+  xy: 2, 43
+  size: 46, 29
+  orig: 50, 30
+  offset: 3, 0
+  index: -1
+jianquan0002
+  rotate: false
+  xy: 50, 35
+  size: 31, 27
+  orig: 50, 30
+  offset: 6, 1
+  index: -1
+jianquan0003
+  rotate: true
+  xy: 50, 2
+  size: 31, 26
+  orig: 50, 30
+  offset: 10, 1
+  index: -1
+jianquan0004
+  rotate: true
+  xy: 64, 64
+  size: 31, 28
+  orig: 50, 30
+  offset: 14, 0
+  index: -1
+jianquan0005
+  rotate: false
+  xy: 2, 12
+  size: 46, 29
+  orig: 50, 30
+  offset: 3, 0
+  index: -1
+jiantou
+  rotate: false
+  xy: 2, 97
+  size: 71, 48
+  orig: 80, 50
+  offset: 5, 2
+  index: -1

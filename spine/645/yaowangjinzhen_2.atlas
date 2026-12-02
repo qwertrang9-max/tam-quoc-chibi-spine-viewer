@@ -1,0 +1,34 @@
+
+yaowangjinzhen_2.png
+size: 492,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd_4
+  rotate: false
+  xy: 402, 19
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+g1
+  rotate: false
+  xy: 402, 71
+  size: 88, 139
+  orig: 100, 147
+  offset: 6, 8
+  index: -1
+qqq
+  rotate: true
+  xy: 204, 12
+  size: 198, 196
+  orig: 200, 200
+  offset: 1, 2
+  index: -1
+xingxing5
+  rotate: false
+  xy: 2, 2
+  size: 200, 208
+  orig: 200, 208
+  offset: 0, 0
+  index: -1

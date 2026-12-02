@@ -1,0 +1,160 @@
+
+xuchu_2_skill1.png
+size: 978,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/da1
+  rotate: true
+  xy: 900, 183
+  size: 115, 76
+  orig: 120, 120
+  offset: 4, 0
+  index: -1
+ef/da2
+  rotate: false
+  xy: 779, 185
+  size: 119, 113
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+ef/da3
+  rotate: false
+  xy: 518, 49
+  size: 117, 113
+  orig: 120, 120
+  offset: 1, 0
+  index: -1
+ef/da4
+  rotate: false
+  xy: 745, 71
+  size: 112, 112
+  orig: 120, 120
+  offset: 1, 1
+  index: -1
+ef/da5
+  rotate: true
+  xy: 859, 70
+  size: 111, 112
+  orig: 120, 120
+  offset: 1, 1
+  index: -1
+ef/da6
+  rotate: false
+  xy: 637, 49
+  size: 106, 113
+  orig: 120, 120
+  offset: 2, 0
+  index: -1
+ef/dag
+  rotate: false
+  xy: 304, 93
+  size: 212, 205
+  orig: 218, 218
+  offset: 6, 0
+  index: -1
+ef/dd_4
+  rotate: false
+  xy: 922, 18
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/dilie025
+  rotate: false
+  xy: 2, 157
+  size: 300, 141
+  orig: 300, 142
+  offset: 0, 1
+  index: -1
+ef/quan12
+  rotate: false
+  xy: 2, 24
+  size: 147, 131
+  orig: 150, 150
+  offset: 2, 1
+  index: -1
+ef/quan33
+  rotate: false
+  xy: 151, 26
+  size: 134, 129
+  orig: 150, 150
+  offset: 8, 8
+  index: -1
+ef/quan33 (2)
+  rotate: false
+  xy: 518, 164
+  size: 134, 134
+  orig: 150, 150
+  offset: 8, 8
+  index: -1
+ef/shit
+  rotate: false
+  xy: 385, 14
+  size: 80, 77
+  orig: 80, 77
+  offset: 0, 0
+  index: -1
+ef/suishi (2)
+  rotate: false
+  xy: 287, 4
+  size: 96, 87
+  orig: 96, 88
+  offset: 0, 1
+  index: -1
+ef/tx_hb02
+  rotate: true
+  xy: 518, 2
+  size: 45, 74
+  orig: 50, 100
+  offset: 1, 1
+  index: -1
+ef/tx_hb03
+  rotate: false
+  xy: 467, 11
+  size: 49, 80
+  orig: 50, 100
+  offset: 0, 10
+  index: -1
+ef/tx_hb04
+  rotate: true
+  xy: 847, 18
+  size: 50, 73
+  orig: 50, 100
+  offset: 0, 23
+  index: -1
+ef/tx_hb05
+  rotate: false
+  xy: 745, 2
+  size: 48, 67
+  orig: 50, 100
+  offset: 2, 33
+  index: -1
+ef/tx_hb06
+  rotate: false
+  xy: 795, 12
+  size: 50, 57
+  orig: 50, 100
+  offset: 0, 43
+  index: -1
+ef/tx_hb07
+  rotate: false
+  xy: 594, 2
+  size: 50, 45
+  orig: 50, 100
+  offset: 0, 55
+  index: -1
+ef/tx_hb08
+  rotate: false
+  xy: 646, 9
+  size: 47, 38
+  orig: 50, 100
+  offset: 1, 62
+  index: -1
+ef/tx_xlh
+  rotate: false
+  xy: 654, 187
+  size: 123, 111
+  orig: 150, 131
+  offset: 8, 15
+  index: -1

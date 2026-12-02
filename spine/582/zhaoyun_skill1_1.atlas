@@ -1,0 +1,118 @@
+
+zhaoyun_skill1_1.png
+size: 787,155
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Mask_5091
+  rotate: false
+  xy: 729, 53
+  size: 56, 100
+  orig: 56, 100
+  offset: 0, 0
+  index: -1
+TX_gy_0021
+  rotate: false
+  xy: 736, 12
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+baod003411
+  rotate: false
+  xy: 148, 11
+  size: 98, 95
+  orig: 100, 100
+  offset: 2, 4
+  index: -1
+daoguang0801
+  rotate: true
+  xy: 617, 5
+  size: 68, 85
+  orig: 100, 100
+  offset: 5, 9
+  index: -1
+pp_1
+  rotate: false
+  xy: 148, 108
+  size: 163, 45
+  orig: 173, 50
+  offset: 6, 3
+  index: -1
+quanquanjx0241
+  rotate: false
+  xy: 2, 11
+  size: 144, 142
+  orig: 150, 150
+  offset: 1, 4
+  index: -1
+shuxian
+  rotate: true
+  xy: 428, 4
+  size: 15, 38
+  orig: 15, 38
+  offset: 0, 0
+  index: -1
+yan0001
+  rotate: false
+  xy: 428, 21
+  size: 97, 54
+  orig: 135, 88
+  offset: 4, 3
+  index: -1
+yan0003
+  rotate: false
+  xy: 324, 15
+  size: 102, 59
+  orig: 135, 88
+  offset: 17, 4
+  index: -1
+yan0005
+  rotate: false
+  xy: 526, 85
+  size: 105, 68
+  orig: 135, 88
+  offset: 22, 3
+  index: -1
+yan0007
+  rotate: true
+  xy: 248, 10
+  size: 96, 74
+  orig: 135, 88
+  offset: 32, 4
+  index: -1
+yan0009
+  rotate: false
+  xy: 324, 76
+  size: 100, 77
+  orig: 135, 88
+  offset: 31, 5
+  index: -1
+yan0011
+  rotate: false
+  xy: 426, 77
+  size: 98, 76
+  orig: 135, 88
+  offset: 33, 8
+  index: -1
+yan0013
+  rotate: false
+  xy: 633, 75
+  size: 94, 78
+  orig: 135, 88
+  offset: 35, 8
+  index: -1
+yan0015
+  rotate: false
+  xy: 527, 7
+  size: 88, 76
+  orig: 135, 88
+  offset: 40, 9
+  index: -1
+yan0017
+  rotate: true
+  xy: 704, 2
+  size: 49, 30
+  orig: 135, 88
+  offset: 47, 54
+  index: -1

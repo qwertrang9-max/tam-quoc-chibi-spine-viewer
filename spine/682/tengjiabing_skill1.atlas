@@ -1,0 +1,55 @@
+
+tengjiabing_skill1.png
+size: 338,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shang_chunaziguang
+  rotate: false
+  xy: 284, 100
+  size: 40, 35
+  orig: 40, 35
+  offset: 0, 0
+  index: -1
+shang_huiji_guangdian
+  rotate: false
+  xy: 235, 4
+  size: 10, 12
+  orig: 10, 12
+  offset: 0, 0
+  index: -1
+shang_huiji_guangquan
+  rotate: false
+  xy: 2, 12
+  size: 174, 174
+  orig: 180, 180
+  offset: 4, 2
+  index: -1
+shang_huiji_shan
+  rotate: false
+  xy: 178, 81
+  size: 104, 105
+  orig: 108, 108
+  offset: 2, 2
+  index: -1
+shang_huiji_zhongxinguang
+  rotate: false
+  xy: 284, 137
+  size: 52, 49
+  orig: 53, 53
+  offset: 1, 2
+  index: -1
+shang_shangshengguangxian
+  rotate: true
+  xy: 178, 2
+  size: 14, 55
+  orig: 15, 58
+  offset: 1, 3
+  index: -1
+shang_shangshengguangzhu
+  rotate: true
+  xy: 178, 18
+  size: 61, 143
+  orig: 65, 145
+  offset: 1, 1
+  index: -1

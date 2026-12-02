@@ -1,0 +1,160 @@
+
+zhangliao_sp_skill4.png
+size: 709,207
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/_0043_weapon11
+  rotate: false
+  xy: 2, 107
+  size: 221, 98
+  orig: 221, 98
+  offset: 0, 0
+  index: -1
+ef/dd
+  rotate: false
+  xy: 458, 15
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/gq3
+  rotate: false
+  xy: 225, 53
+  size: 156, 152
+  orig: 156, 156
+  offset: 0, 0
+  index: -1
+ef/tx_baodian02
+  rotate: true
+  xy: 234, 6
+  size: 45, 74
+  orig: 50, 100
+  offset: 1, 1
+  index: -1
+ef/tx_baodian03
+  rotate: true
+  xy: 152, 2
+  size: 49, 80
+  orig: 50, 100
+  offset: 0, 10
+  index: -1
+ef/tx_baodian04
+  rotate: true
+  xy: 383, 15
+  size: 50, 73
+  orig: 50, 100
+  offset: 0, 23
+  index: -1
+ef/tx_baodian05
+  rotate: true
+  xy: 152, 57
+  size: 48, 67
+  orig: 50, 100
+  offset: 2, 33
+  index: -1
+ef/tx_baodian06
+  rotate: true
+  xy: 510, 20
+  size: 50, 57
+  orig: 50, 100
+  offset: 0, 43
+  index: -1
+ef/tx_baodian07
+  rotate: true
+  xy: 660, 115
+  size: 50, 45
+  orig: 50, 100
+  offset: 0, 55
+  index: -1
+ef/tx_baodian08
+  rotate: false
+  xy: 660, 167
+  size: 47, 38
+  orig: 50, 100
+  offset: 1, 62
+  index: -1
+ef/tx_bq1
+  rotate: false
+  xy: 574, 68
+  size: 84, 137
+  orig: 102, 150
+  offset: 8, 8
+  index: -1
+ef/tx_bq2
+  rotate: false
+  xy: 478, 72
+  size: 94, 133
+  orig: 102, 150
+  offset: 4, 9
+  index: -1
+ef/tx_bq3
+  rotate: true
+  xy: 2, 3
+  size: 102, 148
+  orig: 102, 150
+  offset: 0, 2
+  index: -1
+ef/tx_bq4
+  rotate: false
+  xy: 383, 67
+  size: 93, 138
+  orig: 102, 150
+  offset: 3, 8
+  index: -1
+ef/tx_huo01
+  rotate: false
+  xy: 356, 22
+  size: 25, 29
+  orig: 50, 50
+  offset: 11, 0
+  index: -1
+ef/tx_huo03
+  rotate: false
+  xy: 569, 21
+  size: 36, 45
+  orig: 50, 50
+  offset: 6, 1
+  index: -1
+ef/tx_huo05
+  rotate: false
+  xy: 660, 68
+  size: 39, 45
+  orig: 50, 50
+  offset: 5, 5
+  index: -1
+ef/tx_huo07
+  rotate: false
+  xy: 310, 9
+  size: 44, 42
+  orig: 50, 50
+  offset: 3, 8
+  index: -1
+ef/tx_huo09
+  rotate: false
+  xy: 607, 28
+  size: 42, 38
+  orig: 50, 50
+  offset: 5, 12
+  index: -1
+ef/tx_huo11
+  rotate: false
+  xy: 651, 32
+  size: 41, 34
+  orig: 50, 50
+  offset: 6, 15
+  index: -1
+ef/tx_huo13
+  rotate: false
+  xy: 607, 2
+  size: 15, 24
+  orig: 50, 50
+  offset: 32, 25
+  index: -1
+ef/tx_huo15
+  rotate: false
+  xy: 356, 2
+  size: 12, 18
+  orig: 50, 50
+  offset: 34, 29
+  index: -1

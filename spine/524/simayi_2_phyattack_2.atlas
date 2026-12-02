@@ -1,0 +1,34 @@
+
+simayi_2_phyattack_2.png
+size: 198,118
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_2 (2)
+  rotate: false
+  xy: 114, 18
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/g3
+  rotate: true
+  xy: 114, 70
+  size: 46, 69
+  orig: 50, 73
+  offset: 2, 4
+  index: -1
+ef/jiahao1
+  rotate: false
+  xy: 166, 38
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+ef/quan3 (3)
+  rotate: true
+  xy: 2, 2
+  size: 114, 110
+  orig: 120, 120
+  offset: 4, 3
+  index: -1

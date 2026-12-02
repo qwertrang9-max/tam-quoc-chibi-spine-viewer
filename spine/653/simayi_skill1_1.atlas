@@ -1,0 +1,41 @@
+
+simayi_skill1_1.png
+size: 406,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fxsk101_0019
+  rotate: false
+  xy: 233, 55
+  size: 127, 91
+  orig: 127, 91
+  offset: 0, 0
+  index: -1
+fxsk102_0001
+  rotate: false
+  xy: 2, 2
+  size: 229, 144
+  orig: 229, 144
+  offset: 0, 0
+  index: -1
+fxsk102_0002
+  rotate: false
+  xy: 362, 59
+  size: 42, 87
+  orig: 42, 87
+  offset: 0, 0
+  index: -1
+fxsk102_0003
+  rotate: true
+  xy: 233, 19
+  size: 34, 87
+  orig: 34, 87
+  offset: 0, 0
+  index: -1
+fxsk102_0004
+  rotate: false
+  xy: 322, 13
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+sunce_phyattack.png
+size: 856,286
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx101_1
+  rotate: false
+  xy: 2, 233
+  size: 465, 51
+  orig: 465, 51
+  offset: 0, 0
+  index: -1
+fx101_10
+  rotate: true
+  xy: 194, 20
+  size: 79, 150
+  orig: 79, 150
+  offset: 0, 0
+  index: -1
+fx101_11
+  rotate: false
+  xy: 342, 102
+  size: 64, 129
+  orig: 64, 129
+  offset: 0, 0
+  index: -1
+fx101_12
+  rotate: false
+  xy: 408, 156
+  size: 54, 75
+  orig: 54, 75
+  offset: 0, 0
+  index: -1
+fx101_13
+  rotate: false
+  xy: 771, 2
+  size: 44, 39
+  orig: 44, 39
+  offset: 0, 0
+  index: -1
+fx101_2
+  rotate: false
+  xy: 2, 101
+  size: 338, 130
+  orig: 338, 130
+  offset: 0, 0
+  index: -1
+fx101_3
+  rotate: false
+  xy: 469, 153
+  size: 218, 131
+  orig: 218, 131
+  offset: 0, 0
+  index: -1
+fx101_4
+  rotate: false
+  xy: 595, 5
+  size: 174, 132
+  orig: 174, 132
+  offset: 0, 0
+  index: -1
+fx101_5
+  rotate: false
+  xy: 408, 24
+  size: 185, 127
+  orig: 185, 127
+  offset: 0, 0
+  index: -1
+fx101_6
+  rotate: true
+  xy: 771, 43
+  size: 94, 53
+  orig: 94, 53
+  offset: 0, 0
+  index: -1
+fx101_7
+  rotate: false
+  xy: 346, 55
+  size: 56, 45
+  orig: 56, 45
+  offset: 0, 0
+  index: -1
+fx101_8
+  rotate: false
+  xy: 2, 13
+  size: 190, 86
+  orig: 190, 86
+  offset: 0, 0
+  index: -1
+fx101_9
+  rotate: true
+  xy: 689, 139
+  size: 145, 165
+  orig: 145, 165
+  offset: 0, 0
+  index: -1

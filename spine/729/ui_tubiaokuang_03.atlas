@@ -1,0 +1,13 @@
+
+ui_tubiaokuang_03.png
+size: 134,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangquan1
+  rotate: false
+  xy: 2, 2
+  size: 130, 132
+  orig: 140, 140
+  offset: 5, 4
+  index: -1

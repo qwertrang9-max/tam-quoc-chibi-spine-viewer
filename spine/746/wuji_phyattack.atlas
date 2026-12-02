@@ -1,0 +1,69 @@
+
+wuji_phyattack.png
+size: 262,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wuji_phyattack_01
+  rotate: false
+  xy: 2, 54
+  size: 52, 52
+  orig: 75, 75
+  offset: 7, 13
+  index: -1
+wuji_phyattack_02
+  rotate: false
+  xy: 2, 2
+  size: 53, 50
+  orig: 75, 75
+  offset: 8, 14
+  index: -1
+wuji_phyattack_03
+  rotate: true
+  xy: 163, 57
+  size: 49, 50
+  orig: 75, 75
+  offset: 9, 13
+  index: -1
+wuji_phyattack_04
+  rotate: true
+  xy: 214, 4
+  size: 51, 46
+  orig: 75, 75
+  offset: 8, 14
+  index: -1
+wuji_phyattack_05
+  rotate: false
+  xy: 163, 6
+  size: 49, 49
+  orig: 75, 75
+  offset: 8, 13
+  index: -1
+wuji_phyattack_06
+  rotate: false
+  xy: 56, 54
+  size: 52, 52
+  orig: 75, 75
+  offset: 7, 13
+  index: -1
+wuji_phyattack_07
+  rotate: false
+  xy: 57, 2
+  size: 53, 50
+  orig: 75, 75
+  offset: 8, 14
+  index: -1
+wuji_phyattack_08
+  rotate: false
+  xy: 112, 5
+  size: 49, 50
+  orig: 75, 75
+  offset: 9, 13
+  index: -1
+wuji_phyattack_09
+  rotate: false
+  xy: 110, 57
+  size: 51, 49
+  orig: 75, 75
+  offset: 8, 14
+  index: -1

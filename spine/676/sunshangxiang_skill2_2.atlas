@@ -1,0 +1,90 @@
+
+sunshangxiang_skill2_2.png
+size: 332,279
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yuelunzhan/baoguangdian
+  rotate: false
+  xy: 2, 7
+  size: 61, 61
+  orig: 61, 61
+  offset: 0, 0
+  index: -1
+yuelunzhan/chongjibo0001
+  rotate: true
+  xy: 157, 3
+  size: 97, 57
+  orig: 98, 57
+  offset: 1, 0
+  index: -1
+yuelunzhan/chongjibo0002
+  rotate: false
+  xy: 76, 33
+  size: 79, 67
+  orig: 79, 67
+  offset: 0, 0
+  index: -1
+yuelunzhan/chongjibo0003
+  rotate: false
+  xy: 2, 70
+  size: 72, 70
+  orig: 78, 70
+  offset: 0, 0
+  index: -1
+yuelunzhan/chongjibo0004
+  rotate: true
+  xy: 216, 20
+  size: 74, 61
+  orig: 74, 61
+  offset: 0, 0
+  index: -1
+yuelunzhan/guangzhu
+  rotate: false
+  xy: 2, 185
+  size: 285, 45
+  orig: 285, 45
+  offset: 0, 0
+  index: -1
+yuelunzhan/guangzhu1
+  rotate: false
+  xy: 2, 232
+  size: 293, 45
+  orig: 293, 45
+  offset: 0, 0
+  index: -1
+yuelunzhan/sankaiquanquan
+  rotate: false
+  xy: 76, 102
+  size: 155, 37
+  orig: 155, 37
+  offset: 0, 0
+  index: -1
+yuelunzhan/thunder4
+  rotate: true
+  xy: 2, 142
+  size: 41, 232
+  orig: 41, 232
+  offset: 0, 0
+  index: -1
+yuelunzhan/thunder5
+  rotate: false
+  xy: 289, 2
+  size: 41, 228
+  orig: 41, 228
+  offset: 0, 0
+  index: -1
+yuelunzhan/yuelunzhaun
+  rotate: true
+  xy: 233, 96
+  size: 43, 34
+  orig: 45, 36
+  offset: 1, 1
+  index: -1
+yuelunzhan/yuelunzhaun1
+  rotate: true
+  xy: 236, 141
+  size: 42, 41
+  orig: 42, 43
+  offset: 0, 1
+  index: -1

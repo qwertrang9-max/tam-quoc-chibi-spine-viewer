@@ -1,0 +1,90 @@
+
+zhaoyun_2_skill3_1.png
+size: 730,209
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bdlan01
+  rotate: true
+  xy: 393, 8
+  size: 32, 48
+  orig: 60, 120
+  offset: 13, 0
+  index: -1
+ef/bdlan02
+  rotate: false
+  xy: 675, 119
+  size: 53, 88
+  orig: 60, 120
+  offset: 2, 1
+  index: -1
+ef/bdlan03
+  rotate: false
+  xy: 553, 111
+  size: 59, 96
+  orig: 60, 120
+  offset: 0, 12
+  index: -1
+ef/bdlan04
+  rotate: false
+  xy: 614, 119
+  size: 59, 88
+  orig: 60, 120
+  offset: 1, 26
+  index: -1
+ef/bdlan05
+  rotate: false
+  xy: 553, 32
+  size: 59, 77
+  orig: 60, 120
+  offset: 1, 40
+  index: -1
+ef/bdlan06
+  rotate: false
+  xy: 614, 49
+  size: 58, 68
+  orig: 60, 120
+  offset: 2, 52
+  index: -1
+ef/bdlan07
+  rotate: true
+  xy: 674, 59
+  size: 58, 54
+  orig: 60, 120
+  offset: 2, 66
+  index: -1
+ef/bdlan08
+  rotate: false
+  xy: 614, 2
+  size: 55, 45
+  orig: 60, 120
+  offset: 2, 75
+  index: -1
+ef/dd
+  rotate: false
+  xy: 674, 7
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/quan21
+  rotate: false
+  xy: 204, 20
+  size: 187, 187
+  orig: 200, 200
+  offset: 7, 6
+  index: -1
+ef/quan33
+  rotate: false
+  xy: 393, 42
+  size: 158, 165
+  orig: 200, 200
+  offset: 25, 17
+  index: -1
+ef/tx_baoz3
+  rotate: false
+  xy: 2, 7
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1

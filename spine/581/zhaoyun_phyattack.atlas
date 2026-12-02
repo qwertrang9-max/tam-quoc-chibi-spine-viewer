@@ -1,0 +1,55 @@
+
+zhaoyun_phyattack.png
+size: 378,207
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_gy_0021
+  rotate: false
+  xy: 324, 15
+  size: 39, 39
+  orig: 39, 39
+  offset: 0, 0
+  index: -1
+tx_dg
+  rotate: true
+  xy: 2, 12
+  size: 193, 194
+  orig: 200, 200
+  offset: 7, 0
+  index: -1
+tx_xbd
+  rotate: true
+  xy: 198, 56
+  size: 149, 134
+  orig: 150, 150
+  offset: 0, 16
+  index: -1
+tx_xbq02
+  rotate: false
+  xy: 334, 139
+  size: 42, 66
+  orig: 100, 100
+  offset: 26, 14
+  index: -1
+tx_xbq04
+  rotate: true
+  xy: 198, 2
+  size: 52, 64
+  orig: 100, 100
+  offset: 25, 33
+  index: -1
+tx_xbq06
+  rotate: true
+  xy: 264, 2
+  size: 52, 58
+  orig: 100, 100
+  offset: 25, 39
+  index: -1
+tx_xbq08
+  rotate: true
+  xy: 334, 111
+  size: 26, 19
+  orig: 100, 100
+  offset: 33, 69
+  index: -1

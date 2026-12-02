@@ -1,0 +1,27 @@
+
+simayi_2_skill1_3.png
+size: 132,54
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/d (13)
+  rotate: false
+  xy: 104, 25
+  size: 26, 27
+  orig: 30, 30
+  offset: 2, 2
+  index: -1
+ef/dd
+  rotate: false
+  xy: 2, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/y
+  rotate: false
+  xy: 54, 3
+  size: 48, 49
+  orig: 50, 50
+  offset: 2, 0
+  index: -1

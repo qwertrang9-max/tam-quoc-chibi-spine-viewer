@@ -1,0 +1,41 @@
+
+ui_nuqizhiman.png
+size: 477,123
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fangshexian
+  rotate: true
+  xy: 230, 23
+  size: 98, 97
+  orig: 100, 100
+  offset: 1, 2
+  index: -1
+guang1
+  rotate: false
+  xy: 2, 2
+  size: 118, 119
+  orig: 120, 120
+  offset: 2, 1
+  index: -1
+guang2
+  rotate: false
+  xy: 122, 14
+  size: 106, 107
+  orig: 120, 120
+  offset: 6, 8
+  index: -1
+kuosan
+  rotate: false
+  xy: 425, 4
+  size: 50, 117
+  orig: 60, 120
+  offset: 4, 2
+  index: -1
+neiquan
+  rotate: false
+  xy: 329, 24
+  size: 94, 97
+  orig: 100, 100
+  offset: 3, 1
+  index: -1

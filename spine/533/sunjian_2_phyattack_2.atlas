@@ -1,0 +1,76 @@
+
+sunjian_2_phyattack_2.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/TX_sg_0000
+  rotate: true
+  xy: 2, 70
+  size: 93, 76
+  orig: 100, 86
+  offset: 3, 4
+  index: -1
+ef/bx
+  rotate: false
+  xy: 2, 165
+  size: 86, 86
+  orig: 100, 100
+  offset: 7, 7
+  index: -1
+ef/dd
+  rotate: false
+  xy: 90, 201
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/tx_baodian02
+  rotate: false
+  xy: 42, 11
+  size: 35, 57
+  orig: 38, 76
+  offset: 0, 0
+  index: -1
+ef/tx_baodian03
+  rotate: false
+  xy: 2, 6
+  size: 38, 62
+  orig: 38, 76
+  offset: 0, 7
+  index: -1
+ef/tx_baodian04
+  rotate: true
+  xy: 142, 213
+  size: 38, 56
+  orig: 38, 76
+  offset: 0, 17
+  index: -1
+ef/tx_baodian05
+  rotate: true
+  xy: 200, 214
+  size: 37, 51
+  orig: 38, 76
+  offset: 1, 25
+  index: -1
+ef/tx_baodian06
+  rotate: true
+  xy: 90, 161
+  size: 38, 44
+  orig: 38, 76
+  offset: 0, 32
+  index: -1
+ef/tx_baodian07
+  rotate: false
+  xy: 80, 124
+  size: 38, 35
+  orig: 38, 76
+  offset: 0, 41
+  index: -1
+ef/tx_baodian08
+  rotate: false
+  xy: 80, 93
+  size: 37, 29
+  orig: 38, 76
+  offset: 0, 47
+  index: -1

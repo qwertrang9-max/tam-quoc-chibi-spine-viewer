@@ -1,0 +1,90 @@
+
+toushiche_skill1.png
+size: 583,295
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangquan
+  rotate: false
+  xy: 512, 14
+  size: 63, 63
+  orig: 75, 75
+  offset: 6, 4
+  index: -1
+xishou0001
+  rotate: true
+  xy: 154, 140
+  size: 153, 147
+  orig: 180, 150
+  offset: 0, 0
+  index: -1
+xishou0002
+  rotate: false
+  xy: 372, 8
+  size: 138, 138
+  orig: 180, 150
+  offset: 6, 0
+  index: -1
+xishou0003
+  rotate: true
+  xy: 2, 2
+  size: 126, 130
+  orig: 180, 150
+  offset: 18, 5
+  index: -1
+xishou0004
+  rotate: true
+  xy: 2, 130
+  size: 163, 150
+  orig: 180, 150
+  offset: 9, 0
+  index: -1
+xishou0005
+  rotate: true
+  xy: 303, 148
+  size: 145, 142
+  orig: 180, 150
+  offset: 18, 0
+  index: -1
+xishou0006
+  rotate: true
+  xy: 134, 2
+  size: 126, 127
+  orig: 180, 150
+  offset: 27, 5
+  index: -1
+xishou0007
+  rotate: false
+  xy: 263, 30
+  size: 107, 108
+  orig: 180, 150
+  offset: 36, 15
+  index: -1
+xishou0008
+  rotate: true
+  xy: 447, 206
+  size: 87, 89
+  orig: 180, 150
+  offset: 45, 25
+  index: -1
+xishou0009
+  rotate: false
+  xy: 512, 79
+  size: 69, 70
+  orig: 180, 150
+  offset: 54, 35
+  index: -1
+xishou0010
+  rotate: false
+  xy: 513, 153
+  size: 50, 51
+  orig: 180, 150
+  offset: 63, 45
+  index: -1
+yingzi0001
+  rotate: false
+  xy: 447, 151
+  size: 64, 53
+  orig: 80, 80
+  offset: 11, 11
+  index: -1

@@ -1,0 +1,118 @@
+
+lvbu_3effect1_1.png
+size: 479,282
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect1_1_00000
+  rotate: true
+  xy: 147, 55
+  size: 74, 34
+  orig: 150, 66
+  offset: 39, 17
+  index: -1
+effect1_1_00001
+  rotate: true
+  xy: 105, 32
+  size: 97, 40
+  orig: 150, 66
+  offset: 28, 13
+  index: -1
+effect1_1_00002
+  rotate: true
+  xy: 56, 13
+  size: 115, 47
+  orig: 150, 66
+  offset: 18, 8
+  index: -1
+effect1_1_00003
+  rotate: true
+  xy: 2, 2
+  size: 126, 52
+  orig: 150, 66
+  offset: 13, 5
+  index: -1
+effect1_1_00004
+  rotate: true
+  xy: 419, 143
+  size: 137, 58
+  orig: 150, 66
+  offset: 7, 2
+  index: -1
+effect1_1_00005
+  rotate: true
+  xy: 357, 141
+  size: 139, 60
+  orig: 150, 66
+  offset: 6, 1
+  index: -1
+effect1_1_00006
+  rotate: false
+  xy: 332, 70
+  size: 142, 61
+  orig: 150, 66
+  offset: 5, 0
+  index: -1
+effect1_1_00007
+  rotate: false
+  xy: 330, 5
+  size: 144, 61
+  orig: 150, 66
+  offset: 4, 0
+  index: -1
+effect1_1_00008
+  rotate: false
+  xy: 183, 5
+  size: 145, 61
+  orig: 150, 66
+  offset: 3, 0
+  index: -1
+effect1_1_00009
+  rotate: false
+  xy: 183, 68
+  size: 147, 61
+  orig: 150, 66
+  offset: 2, 0
+  index: -1
+effect1_1_00010
+  rotate: true
+  xy: 61, 131
+  size: 149, 61
+  orig: 150, 66
+  offset: 1, 0
+  index: -1
+effect1_1_00011
+  rotate: true
+  xy: 124, 131
+  size: 149, 60
+  orig: 150, 66
+  offset: 1, 0
+  index: -1
+effect1_1_00012
+  rotate: true
+  xy: 186, 131
+  size: 149, 59
+  orig: 150, 66
+  offset: 1, 0
+  index: -1
+effect1_1_00013
+  rotate: true
+  xy: 2, 130
+  size: 150, 57
+  orig: 150, 66
+  offset: 0, 0
+  index: -1
+effect1_1_00014
+  rotate: true
+  xy: 247, 131
+  size: 149, 54
+  orig: 150, 66
+  offset: 1, 0
+  index: -1
+effect1_1_00015
+  rotate: true
+  xy: 303, 133
+  size: 147, 52
+  orig: 150, 66
+  offset: 1, 0
+  index: -1

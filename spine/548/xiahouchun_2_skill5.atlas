@@ -1,0 +1,34 @@
+
+xiahouchun_2_skill5.png
+size: 366,154
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_4
+  rotate: false
+  xy: 267, 5
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/quan3
+  rotate: false
+  xy: 2, 2
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+ef/tx_xlh
+  rotate: true
+  xy: 154, 29
+  size: 123, 111
+  orig: 150, 131
+  offset: 8, 15
+  index: -1
+ef/yy
+  rotate: false
+  xy: 267, 57
+  size: 97, 95
+  orig: 100, 100
+  offset: 3, 4
+  index: -1

@@ -1,0 +1,125 @@
+
+xuchu_2_skill4.png
+size: 703,285
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/da1
+  rotate: true
+  xy: 457, 168
+  size: 115, 76
+  orig: 120, 120
+  offset: 4, 0
+  index: -1
+ef/da2
+  rotate: true
+  xy: 342, 164
+  size: 119, 113
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+ef/da3
+  rotate: true
+  xy: 367, 45
+  size: 117, 113
+  orig: 120, 120
+  offset: 1, 0
+  index: -1
+ef/da4
+  rotate: false
+  xy: 535, 171
+  size: 112, 112
+  orig: 120, 120
+  offset: 1, 1
+  index: -1
+ef/da5
+  rotate: false
+  xy: 590, 57
+  size: 111, 112
+  orig: 120, 120
+  offset: 1, 1
+  index: -1
+ef/da6
+  rotate: false
+  xy: 482, 53
+  size: 106, 113
+  orig: 120, 120
+  offset: 2, 0
+  index: -1
+ef/dag
+  rotate: true
+  xy: 2, 71
+  size: 212, 205
+  orig: 218, 218
+  offset: 6, 0
+  index: -1
+ef/dd_4
+  rotate: false
+  xy: 179, 19
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/quan12
+  rotate: true
+  xy: 209, 136
+  size: 147, 131
+  orig: 150, 150
+  offset: 2, 1
+  index: -1
+ef/quan33
+  rotate: false
+  xy: 231, 5
+  size: 134, 129
+  orig: 150, 150
+  offset: 8, 8
+  index: -1
+ef/tx_hb02
+  rotate: true
+  xy: 564, 6
+  size: 45, 74
+  orig: 50, 100
+  offset: 1, 1
+  index: -1
+ef/tx_hb03
+  rotate: true
+  xy: 482, 2
+  size: 49, 80
+  orig: 50, 100
+  offset: 0, 10
+  index: -1
+ef/tx_hb04
+  rotate: true
+  xy: 104, 19
+  size: 50, 73
+  orig: 50, 100
+  offset: 0, 23
+  index: -1
+ef/tx_hb05
+  rotate: false
+  xy: 2, 2
+  size: 48, 67
+  orig: 50, 100
+  offset: 2, 33
+  index: -1
+ef/tx_hb06
+  rotate: false
+  xy: 52, 12
+  size: 50, 57
+  orig: 50, 100
+  offset: 0, 43
+  index: -1
+ef/tx_hb07
+  rotate: true
+  xy: 640, 5
+  size: 50, 45
+  orig: 50, 100
+  offset: 0, 55
+  index: -1
+ef/tx_hb08
+  rotate: false
+  xy: 367, 5
+  size: 47, 38
+  orig: 50, 100
+  offset: 1, 62
+  index: -1

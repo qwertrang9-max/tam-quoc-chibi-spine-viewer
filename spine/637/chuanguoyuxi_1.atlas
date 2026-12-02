@@ -1,0 +1,111 @@
+
+chuanguoyuxi_1.png
+size: 439,538
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cgyx2
+  rotate: false
+  xy: 2, 2
+  size: 120, 128
+  orig: 120, 128
+  offset: 0, 0
+  index: -1
+dd_4
+  rotate: false
+  xy: 381, 174
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+gdd
+  rotate: false
+  xy: 204, 207
+  size: 150, 139
+  orig: 150, 150
+  offset: 0, 11
+  index: -1
+qq
+  rotate: false
+  xy: 2, 132
+  size: 194, 194
+  orig: 200, 200
+  offset: 4, 2
+  index: -1
+tx_xlh (2)
+  rotate: false
+  xy: 204, 348
+  size: 166, 188
+  orig: 200, 200
+  offset: 17, 12
+  index: -1
+xingxing5
+  rotate: false
+  xy: 2, 328
+  size: 200, 208
+  orig: 200, 208
+  offset: 0, 0
+  index: -1
+xz_01
+  rotate: false
+  xy: 372, 352
+  size: 57, 62
+  orig: 150, 150
+  offset: 15, 38
+  index: -1
+xz_02
+  rotate: false
+  xy: 320, 15
+  size: 101, 70
+  orig: 150, 150
+  offset: 14, 30
+  index: -1
+xz_03
+  rotate: true
+  xy: 124, 12
+  size: 118, 67
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_04
+  rotate: true
+  xy: 372, 416
+  size: 120, 65
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_05
+  rotate: false
+  xy: 198, 141
+  size: 120, 64
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_06
+  rotate: true
+  xy: 356, 226
+  size: 120, 63
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_08
+  rotate: false
+  xy: 198, 79
+  size: 120, 60
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_10
+  rotate: false
+  xy: 193, 19
+  size: 120, 58
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_13
+  rotate: true
+  xy: 320, 87
+  size: 118, 59
+  orig: 150, 150
+  offset: 17, 31
+  index: -1

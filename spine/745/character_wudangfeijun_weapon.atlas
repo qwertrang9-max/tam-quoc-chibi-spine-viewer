@@ -1,0 +1,13 @@
+
+character_wudangfeijun_weapon.png
+size: 71,23
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0037_arrow
+  rotate: false
+  xy: 2, 2
+  size: 67, 19
+  orig: 67, 19
+  offset: 0, 0
+  index: -1

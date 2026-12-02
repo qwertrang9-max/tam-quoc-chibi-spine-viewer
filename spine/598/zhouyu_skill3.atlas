@@ -1,0 +1,83 @@
+
+zhouyu_skill3.png
+size: 665,154
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/tx_bq1
+  rotate: true
+  xy: 297, 68
+  size: 84, 139
+  orig: 102, 150
+  offset: 8, 6
+  index: -1
+ef/tx_bq2
+  rotate: false
+  xy: 201, 18
+  size: 94, 134
+  orig: 102, 150
+  offset: 4, 8
+  index: -1
+ef/tx_bq3
+  rotate: false
+  xy: 2, 2
+  size: 102, 150
+  orig: 102, 150
+  offset: 0, 0
+  index: -1
+ef/tx_bq4
+  rotate: false
+  xy: 106, 12
+  size: 93, 140
+  orig: 102, 150
+  offset: 3, 6
+  index: -1
+ef/tx_bq5
+  rotate: true
+  xy: 438, 64
+  size: 88, 135
+  orig: 102, 150
+  offset: 6, 6
+  index: -1
+ef/tx_diqz01
+  rotate: false
+  xy: 497, 33
+  size: 65, 29
+  orig: 100, 50
+  offset: 12, 1
+  index: -1
+ef/tx_diqz02
+  rotate: false
+  xy: 297, 21
+  size: 100, 45
+  orig: 100, 50
+  offset: 0, 2
+  index: -1
+ef/tx_diqz03
+  rotate: true
+  xy: 575, 52
+  size: 100, 45
+  orig: 100, 50
+  offset: 0, 2
+  index: -1
+ef/tx_diqz04
+  rotate: true
+  xy: 622, 52
+  size: 100, 41
+  orig: 100, 50
+  offset: 0, 2
+  index: -1
+ef/tx_diqz05
+  rotate: false
+  xy: 399, 19
+  size: 96, 43
+  orig: 100, 50
+  offset: 2, 2
+  index: -1
+ef/tx_diqz06
+  rotate: false
+  xy: 564, 5
+  size: 82, 45
+  orig: 100, 50
+  offset: 8, 1
+  index: -1

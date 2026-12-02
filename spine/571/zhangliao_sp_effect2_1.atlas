@@ -1,0 +1,62 @@
+
+zhangliao_sp_effect2_1.png
+size: 253,282
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/6_001
+  rotate: false
+  xy: 85, 2
+  size: 56, 37
+  orig: 110, 155
+  offset: 2, 3
+  index: -1
+ef/6_003
+  rotate: false
+  xy: 169, 191
+  size: 82, 89
+  orig: 110, 155
+  offset: 9, 6
+  index: -1
+ef/6_005
+  rotate: false
+  xy: 2, 19
+  size: 81, 128
+  orig: 110, 155
+  offset: 17, 8
+  index: -1
+ef/6_007
+  rotate: false
+  xy: 2, 149
+  size: 80, 131
+  orig: 110, 155
+  offset: 19, 10
+  index: -1
+ef/6_009
+  rotate: false
+  xy: 84, 153
+  size: 83, 127
+  orig: 110, 155
+  offset: 18, 17
+  index: -1
+ef/6_011
+  rotate: false
+  xy: 85, 41
+  size: 83, 110
+  orig: 110, 155
+  offset: 14, 34
+  index: -1
+ef/6_013
+  rotate: false
+  xy: 170, 49
+  size: 59, 58
+  orig: 110, 155
+  offset: 31, 86
+  index: -1
+ef/y2
+  rotate: false
+  xy: 170, 109
+  size: 78, 80
+  orig: 80, 80
+  offset: 2, 0
+  index: -1

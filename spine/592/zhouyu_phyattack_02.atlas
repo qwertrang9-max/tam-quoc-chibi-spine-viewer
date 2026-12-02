@@ -1,0 +1,62 @@
+
+zhouyu_phyattack_02.png
+size: 808,187
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/3_02
+  rotate: false
+  xy: 2, 5
+  size: 256, 180
+  orig: 256, 202
+  offset: 0, 12
+  index: -1
+ef/3_04
+  rotate: false
+  xy: 260, 5
+  size: 256, 180
+  orig: 256, 202
+  offset: 0, 12
+  index: -1
+ef/dy0001
+  rotate: true
+  xy: 714, 2
+  size: 183, 45
+  orig: 200, 71
+  offset: 15, 12
+  index: -1
+ef/dy0002
+  rotate: true
+  xy: 761, 2
+  size: 183, 45
+  orig: 200, 71
+  offset: 15, 12
+  index: -1
+ef/dy0003
+  rotate: false
+  xy: 518, 93
+  size: 185, 45
+  orig: 200, 71
+  offset: 11, 12
+  index: -1
+ef/dy0004
+  rotate: false
+  xy: 518, 46
+  size: 185, 45
+  orig: 200, 71
+  offset: 11, 12
+  index: -1
+ef/dy0005
+  rotate: false
+  xy: 518, 10
+  size: 194, 34
+  orig: 200, 71
+  offset: 4, 12
+  index: -1
+ef/dy0006
+  rotate: false
+  xy: 518, 140
+  size: 194, 45
+  orig: 200, 71
+  offset: 4, 12
+  index: -1

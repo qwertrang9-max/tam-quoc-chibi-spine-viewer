@@ -1,0 +1,20 @@
+
+liuchan_phyattack_01.png
+size: 90,278
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+at_baozi
+  rotate: false
+  xy: 2, 2
+  size: 78, 74
+  orig: 80, 75
+  offset: 2, 1
+  index: -1
+at_fxxian
+  rotate: false
+  xy: 2, 78
+  size: 86, 198
+  orig: 92, 200
+  offset: 2, 0
+  index: -1

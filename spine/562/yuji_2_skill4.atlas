@@ -1,0 +1,118 @@
+
+yuji_2_skill4.png
+size: 1231,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_2 (2)
+  rotate: false
+  xy: 1179, 52
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/g2
+  rotate: false
+  xy: 930, 9
+  size: 59, 93
+  orig: 67, 98
+  offset: 4, 5
+  index: -1
+ef/gq
+  rotate: true
+  xy: 401, 2
+  size: 100, 95
+  orig: 104, 104
+  offset: 2, 2
+  index: -1
+ef/sd_04
+  rotate: false
+  xy: 498, 2
+  size: 95, 100
+  orig: 100, 100
+  offset: 5, 0
+  index: -1
+ef/sd_05
+  rotate: false
+  xy: 104, 3
+  size: 98, 99
+  orig: 100, 100
+  offset: 2, 0
+  index: -1
+ef/sd_06
+  rotate: true
+  xy: 855, 8
+  size: 94, 73
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ef/sd_07
+  rotate: true
+  xy: 1123, 41
+  size: 61, 54
+  orig: 100, 100
+  offset: 12, 8
+  index: -1
+ef/sd_08
+  rotate: false
+  xy: 204, 2
+  size: 97, 100
+  orig: 100, 100
+  offset: 3, 0
+  index: -1
+ef/sd_09
+  rotate: false
+  xy: 772, 2
+  size: 81, 100
+  orig: 100, 100
+  offset: 4, 0
+  index: -1
+ef/sd_10
+  rotate: false
+  xy: 1058, 29
+  size: 63, 73
+  orig: 100, 100
+  offset: 6, 0
+  index: -1
+ef/sd_11
+  rotate: false
+  xy: 303, 2
+  size: 96, 100
+  orig: 100, 100
+  offset: 4, 0
+  index: -1
+ef/sd_12
+  rotate: true
+  xy: 685, 2
+  size: 100, 85
+  orig: 100, 100
+  offset: 0, 15
+  index: -1
+ef/sd_13
+  rotate: false
+  xy: 991, 22
+  size: 65, 80
+  orig: 100, 100
+  offset: 35, 20
+  index: -1
+ef/sd_14
+  rotate: false
+  xy: 2, 2
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ef/sd_15
+  rotate: false
+  xy: 595, 5
+  size: 88, 97
+  orig: 100, 100
+  offset: 2, 3
+  index: -1
+ef/sd_16
+  rotate: true
+  xy: 1179, 7
+  size: 43, 42
+  orig: 100, 100
+  offset: 4, 5
+  index: -1

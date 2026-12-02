@@ -1,0 +1,118 @@
+
+yaowangjinzhen_1.png
+size: 972,263
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0051_stage42
+  rotate: true
+  xy: 726, 199
+  size: 62, 101
+  orig: 62, 103
+  offset: 0, 2
+  index: -1
+cgyx2
+  rotate: false
+  xy: 726, 98
+  size: 117, 96
+  orig: 120, 128
+  offset: 2, 14
+  index: -1
+dd_4
+  rotate: false
+  xy: 268, 9
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+qq
+  rotate: false
+  xy: 377, 63
+  size: 198, 198
+  orig: 200, 200
+  offset: 1, 2
+  index: -1
+tx_gdqun
+  rotate: true
+  xy: 577, 97
+  size: 164, 147
+  orig: 200, 175
+  offset: 11, 21
+  index: -1
+tx_xlh (2)
+  rotate: false
+  xy: 204, 61
+  size: 171, 200
+  orig: 200, 200
+  offset: 16, 0
+  index: -1
+xingxing5
+  rotate: false
+  xy: 2, 53
+  size: 200, 208
+  orig: 200, 208
+  offset: 0, 0
+  index: -1
+xz_01
+  rotate: true
+  xy: 204, 2
+  size: 57, 62
+  orig: 150, 150
+  offset: 15, 38
+  index: -1
+xz_02
+  rotate: false
+  xy: 619, 25
+  size: 101, 70
+  orig: 150, 150
+  offset: 14, 30
+  index: -1
+xz_03
+  rotate: false
+  xy: 722, 28
+  size: 118, 67
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_04
+  rotate: false
+  xy: 842, 196
+  size: 120, 65
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_05
+  rotate: false
+  xy: 845, 130
+  size: 120, 64
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_06
+  rotate: true
+  xy: 845, 8
+  size: 120, 63
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_08
+  rotate: true
+  xy: 910, 8
+  size: 120, 60
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_10
+  rotate: false
+  xy: 497, 3
+  size: 120, 58
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_13
+  rotate: false
+  xy: 377, 2
+  size: 118, 59
+  orig: 150, 150
+  offset: 17, 31
+  index: -1

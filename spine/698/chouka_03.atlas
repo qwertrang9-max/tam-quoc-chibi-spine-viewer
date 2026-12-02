@@ -1,0 +1,62 @@
+
+chouka_03.png
+size: 740,333
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian01
+  rotate: false
+  xy: 173, 147
+  size: 176, 184
+  orig: 200, 200
+  offset: 12, 7
+  index: -1
+guangdian02
+  rotate: false
+  xy: 2, 2
+  size: 25, 27
+  orig: 40, 40
+  offset: 7, 7
+  index: -1
+guangdian03
+  rotate: false
+  xy: 575, 30
+  size: 163, 168
+  orig: 180, 180
+  offset: 9, 4
+  index: -1
+guangdian04
+  rotate: false
+  xy: 173, 9
+  size: 180, 136
+  orig: 200, 156
+  offset: 9, 9
+  index: -1
+guangdian06
+  rotate: false
+  xy: 401, 20
+  size: 172, 178
+  orig: 200, 200
+  offset: 14, 12
+  index: -1
+guangxian03
+  rotate: true
+  xy: 2, 31
+  size: 300, 169
+  orig: 300, 169
+  offset: 0, 0
+  index: -1
+guangzhu01
+  rotate: false
+  xy: 351, 200
+  size: 384, 131
+  orig: 410, 160
+  offset: 20, 15
+  index: -1
+xingxing02
+  rotate: false
+  xy: 351, 150
+  size: 48, 48
+  orig: 60, 60
+  offset: 6, 5
+  index: -1

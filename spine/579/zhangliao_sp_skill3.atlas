@@ -1,0 +1,97 @@
+
+zhangliao_sp_skill3.png
+size: 718,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd
+  rotate: false
+  xy: 310, 8
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/gq3
+  rotate: false
+  xy: 2, 2
+  size: 156, 152
+  orig: 156, 156
+  offset: 0, 0
+  index: -1
+ef/tx_baodian02
+  rotate: true
+  xy: 229, 5
+  size: 45, 74
+  orig: 50, 100
+  offset: 1, 1
+  index: -1
+ef/tx_baodian03
+  rotate: true
+  xy: 362, 9
+  size: 49, 80
+  orig: 50, 100
+  offset: 0, 10
+  index: -1
+ef/tx_baodian04
+  rotate: true
+  xy: 445, 9
+  size: 50, 73
+  orig: 50, 100
+  offset: 0, 23
+  index: -1
+ef/tx_baodian05
+  rotate: true
+  xy: 160, 2
+  size: 48, 67
+  orig: 50, 100
+  offset: 2, 33
+  index: -1
+ef/tx_baodian06
+  rotate: false
+  xy: 520, 2
+  size: 50, 57
+  orig: 50, 100
+  offset: 0, 43
+  index: -1
+ef/tx_baodian07
+  rotate: true
+  xy: 671, 104
+  size: 50, 45
+  orig: 50, 100
+  offset: 0, 55
+  index: -1
+ef/tx_baodian08
+  rotate: true
+  xy: 671, 55
+  size: 47, 38
+  orig: 50, 100
+  offset: 1, 62
+  index: -1
+ef/tx_bq1
+  rotate: false
+  xy: 585, 17
+  size: 84, 137
+  orig: 102, 150
+  offset: 8, 8
+  index: -1
+ef/tx_bq2
+  rotate: true
+  xy: 310, 60
+  size: 94, 133
+  orig: 102, 150
+  offset: 4, 9
+  index: -1
+ef/tx_bq3
+  rotate: true
+  xy: 160, 52
+  size: 102, 148
+  orig: 102, 150
+  offset: 0, 2
+  index: -1
+ef/tx_bq4
+  rotate: true
+  xy: 445, 61
+  size: 93, 138
+  orig: 102, 150
+  offset: 3, 8
+  index: -1

@@ -1,0 +1,55 @@
+
+simayi_phyattack_1.png
+size: 757,149
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fxpa_01
+  rotate: false
+  xy: 2, 10
+  size: 163, 137
+  orig: 163, 137
+  offset: 0, 0
+  index: -1
+fxpa_02_1
+  rotate: false
+  xy: 167, 65
+  size: 218, 82
+  orig: 218, 82
+  offset: 0, 0
+  index: -1
+fxpa_02_2
+  rotate: false
+  xy: 387, 79
+  size: 240, 68
+  orig: 240, 68
+  offset: 0, 0
+  index: -1
+fxpa_02_3
+  rotate: false
+  xy: 167, 2
+  size: 184, 61
+  orig: 184, 61
+  offset: 0, 0
+  index: -1
+fxpa_02_4
+  rotate: false
+  xy: 353, 3
+  size: 185, 60
+  orig: 185, 60
+  offset: 0, 0
+  index: -1
+fxpa_02_5
+  rotate: false
+  xy: 540, 15
+  size: 168, 62
+  orig: 168, 62
+  offset: 0, 0
+  index: -1
+fxpa_02_6
+  rotate: false
+  xy: 629, 88
+  size: 126, 59
+  orig: 126, 59
+  offset: 0, 0
+  index: -1

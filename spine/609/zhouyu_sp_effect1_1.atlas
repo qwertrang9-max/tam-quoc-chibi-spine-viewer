@@ -1,0 +1,76 @@
+
+zhouyu_sp_effect1_1.png
+size: 188,125
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd
+  rotate: false
+  xy: 122, 73
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/q
+  rotate: false
+  xy: 2, 5
+  size: 118, 118
+  orig: 150, 150
+  offset: 15, 17
+  index: -1
+ef/tx_huo01
+  rotate: true
+  xy: 122, 4
+  size: 13, 18
+  orig: 30, 30
+  offset: 7, 0
+  index: -1
+ef/tx_huo03
+  rotate: false
+  xy: 122, 19
+  size: 21, 26
+  orig: 30, 30
+  offset: 4, 1
+  index: -1
+ef/tx_huo05
+  rotate: true
+  xy: 148, 49
+  size: 22, 26
+  orig: 30, 30
+  offset: 4, 3
+  index: -1
+ef/tx_huo07
+  rotate: false
+  xy: 122, 47
+  size: 24, 24
+  orig: 30, 30
+  offset: 3, 6
+  index: -1
+ef/tx_huo09
+  rotate: false
+  xy: 148, 24
+  size: 24, 23
+  orig: 30, 30
+  offset: 4, 7
+  index: -1
+ef/tx_huo11
+  rotate: false
+  xy: 145, 2
+  size: 23, 20
+  orig: 30, 30
+  offset: 5, 9
+  index: -1
+ef/tx_huo13
+  rotate: false
+  xy: 174, 109
+  size: 7, 14
+  orig: 30, 30
+  offset: 20, 15
+  index: -1
+ef/tx_huo15
+  rotate: true
+  xy: 174, 101
+  size: 6, 12
+  orig: 30, 30
+  offset: 21, 17
+  index: -1

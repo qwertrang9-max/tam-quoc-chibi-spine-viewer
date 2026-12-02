@@ -1,0 +1,104 @@
+
+taishici_2_phyattack_3.png
+size: 504,127
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/TX_lq
+  rotate: true
+  xy: 2, 27
+  size: 98, 97
+  orig: 100, 99
+  offset: 0, 1
+  index: -1
+ef/dd_2
+  rotate: false
+  xy: 382, 5
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/qshsd (1)
+  rotate: false
+  xy: 340, 57
+  size: 55, 68
+  orig: 77, 77
+  offset: 9, 6
+  index: -1
+ef/qshsd (2)
+  rotate: false
+  xy: 446, 62
+  size: 56, 63
+  orig: 77, 77
+  offset: 10, 8
+  index: -1
+ef/qshsd (3)
+  rotate: false
+  xy: 185, 50
+  size: 60, 75
+  orig: 77, 77
+  offset: 8, 1
+  index: -1
+ef/qshsd (4)
+  rotate: false
+  xy: 247, 50
+  size: 50, 75
+  orig: 77, 77
+  offset: 18, 1
+  index: -1
+ef/tx_baoz4 (4)
+  rotate: true
+  xy: 101, 41
+  size: 84, 82
+  orig: 100, 100
+  offset: 6, 12
+  index: -1
+ef/tx_bdb02
+  rotate: false
+  xy: 101, 6
+  size: 67, 33
+  orig: 115, 67
+  offset: 10, 15
+  index: -1
+ef/tx_bdb03
+  rotate: true
+  xy: 299, 52
+  size: 73, 39
+  orig: 115, 67
+  offset: 19, 11
+  index: -1
+ef/tx_bdb04
+  rotate: false
+  xy: 239, 6
+  size: 71, 42
+  orig: 115, 67
+  offset: 29, 10
+  index: -1
+ef/tx_bdb05
+  rotate: false
+  xy: 312, 3
+  size: 68, 47
+  orig: 115, 67
+  offset: 39, 8
+  index: -1
+ef/tx_bdb06
+  rotate: true
+  xy: 397, 57
+  size: 68, 47
+  orig: 115, 67
+  offset: 41, 8
+  index: -1
+ef/tx_bdb07
+  rotate: false
+  xy: 434, 8
+  size: 61, 47
+  orig: 115, 67
+  offset: 49, 8
+  index: -1
+ef/tx_bdb08
+  rotate: false
+  xy: 185, 2
+  size: 52, 46
+  orig: 115, 67
+  offset: 60, 9
+  index: -1

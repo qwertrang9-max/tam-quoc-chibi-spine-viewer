@@ -1,0 +1,48 @@
+
+qte1.png
+size: 456,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+import/dq_164
+  rotate: false
+  xy: 2, 73
+  size: 193, 193
+  orig: 200, 200
+  offset: 4, 1
+  index: -1
+import/ld_171
+  rotate: false
+  xy: 197, 132
+  size: 133, 134
+  orig: 136, 136
+  offset: 3, 0
+  index: -1
+import/maozhua
+  rotate: false
+  xy: 2, 2
+  size: 70, 69
+  orig: 70, 69
+  offset: 0, 0
+  index: -1
+import/maozhua2
+  rotate: false
+  xy: 332, 144
+  size: 122, 122
+  orig: 122, 122
+  offset: 0, 0
+  index: -1
+import/nq_165
+  rotate: false
+  xy: 197, 3
+  size: 128, 127
+  orig: 130, 130
+  offset: 2, 1
+  index: -1
+import/z_11
+  rotate: false
+  xy: 332, 27
+  size: 119, 115
+  orig: 128, 128
+  offset: 6, 2
+  index: -1

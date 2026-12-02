@@ -1,0 +1,55 @@
+
+weiyan_skill1_2.png
+size: 471,320
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha0001
+  rotate: true
+  xy: 158, 2
+  size: 130, 105
+  orig: 200, 167
+  offset: 65, 0
+  index: -1
+baozha0002
+  rotate: false
+  xy: 2, 6
+  size: 154, 126
+  orig: 200, 167
+  offset: 41, 0
+  index: -1
+baozha0003
+  rotate: true
+  xy: 318, 138
+  size: 180, 151
+  orig: 200, 167
+  offset: 14, 0
+  index: -1
+baozha0004
+  rotate: true
+  xy: 2, 134
+  size: 184, 158
+  orig: 200, 167
+  offset: 10, 1
+  index: -1
+baozha0005
+  rotate: true
+  xy: 162, 136
+  size: 182, 154
+  orig: 200, 167
+  offset: 1, 13
+  index: -1
+baozha0006
+  rotate: true
+  xy: 265, 15
+  size: 119, 89
+  orig: 200, 167
+  offset: 59, 16
+  index: -1
+baozha0007
+  rotate: true
+  xy: 356, 19
+  size: 117, 85
+  orig: 200, 167
+  offset: 58, 21
+  index: -1

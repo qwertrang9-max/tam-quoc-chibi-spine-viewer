@@ -1,0 +1,41 @@
+
+ui_fight.png
+size: 184,72
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ddd
+  rotate: true
+  xy: 101, 11
+  size: 33, 43
+  orig: 33, 43
+  offset: 0, 0
+  index: -1
+gz
+  rotate: true
+  xy: 101, 62
+  size: 8, 81
+  orig: 10, 83
+  offset: 2, 2
+  index: -1
+gz1
+  rotate: true
+  xy: 101, 46
+  size: 14, 76
+  orig: 18, 78
+  offset: 0, 2
+  index: -1
+gz2
+  rotate: true
+  xy: 101, 2
+  size: 7, 64
+  orig: 7, 64
+  offset: 0, 0
+  index: -1
+gzz
+  rotate: false
+  xy: 2, 4
+  size: 97, 66
+  orig: 97, 66
+  offset: 0, 0
+  index: -1

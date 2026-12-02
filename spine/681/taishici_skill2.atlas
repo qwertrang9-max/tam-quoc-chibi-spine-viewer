@@ -1,0 +1,41 @@
+
+taishici_skill2.png
+size: 183,275
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fxsk301
+  rotate: true
+  xy: 2, 113
+  size: 160, 110
+  orig: 160, 110
+  offset: 0, 0
+  index: -1
+fxsk302
+  rotate: false
+  xy: 2, 25
+  size: 123, 86
+  orig: 144, 104
+  offset: 9, 11
+  index: -1
+fxsk303
+  rotate: false
+  xy: 114, 180
+  size: 63, 93
+  orig: 63, 104
+  offset: 0, 0
+  index: -1
+fxsk304
+  rotate: true
+  xy: 127, 52
+  size: 126, 54
+  orig: 131, 58
+  offset: 1, 3
+  index: -1
+fxsk305
+  rotate: false
+  xy: 127, 2
+  size: 48, 48
+  orig: 59, 59
+  offset: 6, 5
+  index: -1

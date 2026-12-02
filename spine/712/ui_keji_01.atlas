@@ -1,0 +1,27 @@
+
+ui_keji_01.png
+size: 580,187
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangdian01
+  rotate: true
+  xy: 390, 2
+  size: 183, 188
+  orig: 200, 200
+  offset: 6, 3
+  index: -1
+guangdian02
+  rotate: false
+  xy: 2, 25
+  size: 26, 28
+  orig: 40, 40
+  offset: 7, 5
+  index: -1
+guangzhu01
+  rotate: false
+  xy: 2, 55
+  size: 386, 130
+  orig: 420, 170
+  offset: 21, 18
+  index: -1

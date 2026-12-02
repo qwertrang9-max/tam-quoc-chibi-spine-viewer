@@ -1,0 +1,69 @@
+
+sunquan_skill1_01.png
+size: 433,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_beijingshuaxiao_0001
+  rotate: false
+  xy: 2, 323
+  size: 380, 207
+  orig: 390, 218
+  offset: 0, 4
+  index: -1
+TX_dajian_0001
+  rotate: false
+  xy: 2, 258
+  size: 343, 63
+  orig: 350, 90
+  offset: 0, 15
+  index: -1
+TX_shanguang_0001
+  rotate: true
+  xy: 347, 246
+  size: 66, 69
+  orig: 92, 90
+  offset: 13, 11
+  index: -1
+TX_shouji_0001
+  rotate: false
+  xy: 2, 63
+  size: 114, 181
+  orig: 150, 204
+  offset: 18, 11
+  index: -1
+TX_shouji_0003
+  rotate: true
+  xy: 118, 144
+  size: 112, 180
+  orig: 150, 204
+  offset: 19, 12
+  index: -1
+TX_shouji_0005
+  rotate: true
+  xy: 246, 10
+  size: 117, 157
+  orig: 150, 204
+  offset: 17, 23
+  index: -1
+TX_shouji_0007
+  rotate: false
+  xy: 118, 2
+  size: 126, 140
+  orig: 150, 204
+  offset: 10, 28
+  index: -1
+TX_shouji_0009
+  rotate: false
+  xy: 300, 129
+  size: 118, 115
+  orig: 150, 204
+  offset: 16, 39
+  index: -1
+TX_yishan_0001
+  rotate: true
+  xy: 384, 314
+  size: 216, 47
+  orig: 286, 60
+  offset: 36, 8
+  index: -1

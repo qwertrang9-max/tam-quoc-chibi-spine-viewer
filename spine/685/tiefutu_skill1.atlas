@@ -1,0 +1,76 @@
+
+tiefutu_skill1.png
+size: 699,125
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang
+  rotate: false
+  xy: 571, 3
+  size: 99, 50
+  orig: 100, 50
+  offset: 0, 0
+  index: -1
+guang
+  rotate: false
+  xy: 122, 3
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+guangdian
+  rotate: false
+  xy: 350, 9
+  size: 112, 114
+  orig: 130, 130
+  offset: 11, 6
+  index: -1
+guangquan
+  rotate: false
+  xy: 2, 2
+  size: 118, 121
+  orig: 150, 150
+  offset: 16, 14
+  index: -1
+tuoying0001
+  rotate: false
+  xy: 571, 92
+  size: 126, 31
+  orig: 130, 50
+  offset: 3, 11
+  index: -1
+tuoying0002
+  rotate: true
+  xy: 244, 3
+  size: 120, 35
+  orig: 130, 50
+  offset: 0, 10
+  index: -1
+tuoying0003
+  rotate: true
+  xy: 464, 11
+  size: 112, 34
+  orig: 130, 50
+  offset: 2, 9
+  index: -1
+tuoying0004
+  rotate: false
+  xy: 571, 55
+  size: 102, 35
+  orig: 130, 50
+  offset: 12, 9
+  index: -1
+yingzi0001
+  rotate: true
+  xy: 500, 15
+  size: 108, 69
+  orig: 150, 100
+  offset: 15, 13
+  index: -1
+yingzi0002
+  rotate: true
+  xy: 281, 5
+  size: 118, 67
+  orig: 150, 100
+  offset: 29, 13
+  index: -1

@@ -1,0 +1,83 @@
+
+taishici_2_phyattack_2.png
+size: 156,278
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/hqq_01
+  rotate: false
+  xy: 2, 29
+  size: 87, 28
+  orig: 100, 75
+  offset: 7, 25
+  index: -1
+ef/hqq_02
+  rotate: true
+  xy: 98, 122
+  size: 84, 27
+  orig: 100, 75
+  offset: 9, 25
+  index: -1
+ef/hqq_03
+  rotate: true
+  xy: 127, 119
+  size: 87, 27
+  orig: 100, 75
+  offset: 8, 25
+  index: -1
+ef/hqq_04
+  rotate: true
+  xy: 94, 35
+  size: 85, 26
+  orig: 100, 75
+  offset: 9, 26
+  index: -1
+ef/hqq_05
+  rotate: false
+  xy: 2, 2
+  size: 84, 25
+  orig: 100, 75
+  offset: 10, 27
+  index: -1
+ef/hqq_06
+  rotate: true
+  xy: 122, 36
+  size: 81, 26
+  orig: 100, 75
+  offset: 9, 27
+  index: -1
+ef/qshsd (1)
+  rotate: false
+  xy: 98, 208
+  size: 55, 68
+  orig: 77, 77
+  offset: 9, 6
+  index: -1
+ef/qshsd (2)
+  rotate: false
+  xy: 36, 59
+  size: 56, 63
+  orig: 77, 77
+  offset: 10, 8
+  index: -1
+ef/qshsd (3)
+  rotate: false
+  xy: 36, 201
+  size: 60, 75
+  orig: 77, 77
+  offset: 8, 1
+  index: -1
+ef/qshsd (4)
+  rotate: false
+  xy: 36, 124
+  size: 50, 75
+  orig: 77, 77
+  offset: 18, 1
+  index: -1
+ef/xccl_03
+  rotate: true
+  xy: 2, 76
+  size: 200, 32
+  orig: 200, 32
+  offset: 0, 0
+  index: -1

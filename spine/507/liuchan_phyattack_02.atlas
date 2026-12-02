@@ -1,0 +1,76 @@
+
+liuchan_phyattack_02.png
+size: 600,299
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+at_shanguang
+  rotate: true
+  xy: 498, 17
+  size: 63, 66
+  orig: 90, 88
+  offset: 14, 11
+  index: -1
+at_shouji_0037
+  rotate: false
+  xy: 485, 181
+  size: 113, 116
+  orig: 131, 134
+  offset: 13, 5
+  index: -1
+at_shouji_0038
+  rotate: false
+  xy: 133, 3
+  size: 119, 126
+  orig: 131, 134
+  offset: 8, 4
+  index: -1
+at_shouji_0039
+  rotate: false
+  xy: 378, 26
+  size: 118, 120
+  orig: 131, 134
+  offset: 10, 3
+  index: -1
+at_shouji_0041
+  rotate: true
+  xy: 254, 10
+  size: 123, 122
+  orig: 131, 134
+  offset: 7, 2
+  index: -1
+at_shoujiyan_00003
+  rotate: false
+  xy: 2, 2
+  size: 129, 127
+  orig: 200, 200
+  offset: 27, 31
+  index: -1
+at_shoujiyan_00005
+  rotate: false
+  xy: 334, 148
+  size: 149, 149
+  orig: 200, 200
+  offset: 19, 19
+  index: -1
+at_shoujiyan_00008
+  rotate: false
+  xy: 169, 135
+  size: 163, 162
+  orig: 200, 200
+  offset: 14, 10
+  index: -1
+at_shoujiyan_00010
+  rotate: false
+  xy: 2, 131
+  size: 165, 166
+  orig: 200, 200
+  offset: 13, 8
+  index: -1
+at_yan
+  rotate: false
+  xy: 498, 82
+  size: 99, 97
+  orig: 102, 100
+  offset: 1, 1
+  index: -1

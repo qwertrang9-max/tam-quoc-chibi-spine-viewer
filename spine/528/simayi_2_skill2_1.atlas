@@ -1,0 +1,104 @@
+
+simayi_2_skill2_1.png
+size: 855,185
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd
+  rotate: false
+  xy: 803, 23
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/jx (5)
+  rotate: false
+  xy: 2, 2
+  size: 185, 181
+  orig: 200, 200
+  offset: 8, 11
+  index: -1
+ef/quan21
+  rotate: false
+  xy: 189, 60
+  size: 123, 123
+  orig: 150, 150
+  offset: 14, 13
+  index: -1
+ef/tx_sds03
+  rotate: true
+  xy: 314, 63
+  size: 59, 167
+  orig: 60, 180
+  offset: 1, 6
+  index: -1
+ef/tx_sds04
+  rotate: true
+  xy: 314, 124
+  size: 59, 171
+  orig: 60, 180
+  offset: 1, 4
+  index: -1
+ef/tx_sds05
+  rotate: true
+  xy: 189, 3
+  size: 55, 173
+  orig: 60, 180
+  offset: 4, 3
+  index: -1
+ef/tx_sds06
+  rotate: true
+  xy: 364, 8
+  size: 53, 170
+  orig: 60, 180
+  offset: 7, 4
+  index: -1
+ef/tx_sds07
+  rotate: true
+  xy: 624, 131
+  size: 52, 147
+  orig: 60, 180
+  offset: 8, 22
+  index: -1
+ef/tx_sds08
+  rotate: true
+  xy: 536, 6
+  size: 55, 147
+  orig: 60, 180
+  offset: 4, 19
+  index: -1
+ef/tx_sds09
+  rotate: true
+  xy: 483, 63
+  size: 59, 149
+  orig: 60, 180
+  offset: 1, 16
+  index: -1
+ef/tx_sds10
+  rotate: true
+  xy: 487, 124
+  size: 59, 135
+  orig: 60, 180
+  offset: 0, 18
+  index: -1
+ef/tx_sds11
+  rotate: true
+  xy: 634, 69
+  size: 60, 119
+  orig: 60, 180
+  offset: 0, 36
+  index: -1
+ef/tx_sds12
+  rotate: true
+  xy: 685, 7
+  size: 60, 116
+  orig: 60, 180
+  offset: 0, 40
+  index: -1
+ef/tx_sds13
+  rotate: false
+  xy: 773, 75
+  size: 60, 108
+  orig: 60, 180
+  offset: 0, 45
+  index: -1

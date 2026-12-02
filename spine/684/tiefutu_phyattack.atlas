@@ -1,0 +1,62 @@
+
+tiefutu_phyattack.png
+size: 496,312
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang0001
+  rotate: true
+  xy: 409, 37
+  size: 119, 79
+  orig: 220, 185
+  offset: 101, 68
+  index: -1
+daoguang0002
+  rotate: false
+  xy: 2, 2
+  size: 132, 127
+  orig: 220, 185
+  offset: 66, 23
+  index: -1
+daoguang0003
+  rotate: false
+  xy: 247, 149
+  size: 160, 161
+  orig: 220, 185
+  offset: 36, 14
+  index: -1
+daoguang0004
+  rotate: false
+  xy: 2, 131
+  size: 127, 179
+  orig: 220, 185
+  offset: 13, 4
+  index: -1
+daoguang0005
+  rotate: true
+  xy: 136, 16
+  size: 120, 171
+  orig: 220, 185
+  offset: 12, 3
+  index: -1
+daoguang0006
+  rotate: false
+  xy: 131, 138
+  size: 114, 172
+  orig: 220, 185
+  offset: 9, 0
+  index: -1
+daoguang0007
+  rotate: false
+  xy: 409, 158
+  size: 85, 152
+  orig: 220, 185
+  offset: 4, 3
+  index: -1
+daoguang0008
+  rotate: true
+  xy: 309, 74
+  size: 73, 94
+  orig: 220, 185
+  offset: 1, 17
+  index: -1

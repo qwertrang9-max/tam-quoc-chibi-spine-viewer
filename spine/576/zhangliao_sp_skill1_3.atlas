@@ -1,0 +1,41 @@
+
+zhangliao_sp_skill1_3.png
+size: 966,161
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/1002_SwordWave_0
+  rotate: false
+  xy: 2, 3
+  size: 233, 156
+  orig: 235, 160
+  offset: 2, 2
+  index: -1
+ef/1002_SwordWave_1
+  rotate: false
+  xy: 691, 3
+  size: 221, 156
+  orig: 225, 160
+  offset: 2, 2
+  index: -1
+ef/1002_SwordWave_2
+  rotate: false
+  xy: 465, 3
+  size: 224, 156
+  orig: 226, 160
+  offset: 2, 2
+  index: -1
+ef/1002_SwordWave_3
+  rotate: false
+  xy: 237, 2
+  size: 226, 157
+  orig: 228, 161
+  offset: 2, 2
+  index: -1
+ef/dd
+  rotate: false
+  xy: 914, 109
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1

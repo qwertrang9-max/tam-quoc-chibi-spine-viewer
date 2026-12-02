@@ -1,0 +1,209 @@
+
+luxun_2_phyattack_1.png
+size: 677,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/baoh_01
+  rotate: false
+  xy: 634, 13
+  size: 41, 41
+  orig: 77, 77
+  offset: 0, 1
+  index: -1
+ef/baoh_02
+  rotate: false
+  xy: 238, 5
+  size: 60, 55
+  orig: 77, 77
+  offset: 1, 4
+  index: -1
+ef/baoh_03
+  rotate: true
+  xy: 531, 5
+  size: 64, 59
+  orig: 77, 77
+  offset: 2, 7
+  index: -1
+ef/baoh_04
+  rotate: true
+  xy: 488, 71
+  size: 68, 62
+  orig: 77, 77
+  offset: 3, 9
+  index: -1
+ef/baoh_05
+  rotate: true
+  xy: 361, 68
+  size: 71, 63
+  orig: 77, 77
+  offset: 4, 11
+  index: -1
+ef/baoh_06
+  rotate: true
+  xy: 426, 70
+  size: 69, 60
+  orig: 77, 77
+  offset: 6, 15
+  index: -1
+ef/baoh_07
+  rotate: false
+  xy: 167, 3
+  size: 69, 57
+  orig: 77, 77
+  offset: 8, 19
+  index: -1
+ef/baoh_08
+  rotate: false
+  xy: 346, 7
+  size: 43, 53
+  orig: 77, 77
+  offset: 33, 23
+  index: -1
+ef/baoh_09
+  rotate: false
+  xy: 2, 3
+  size: 39, 26
+  orig: 77, 77
+  offset: 36, 25
+  index: -1
+ef/baoh_10
+  rotate: true
+  xy: 645, 107
+  size: 32, 24
+  orig: 77, 77
+  offset: 43, 26
+  index: -1
+ef/baoh_11
+  rotate: false
+  xy: 644, 71
+  size: 18, 16
+  orig: 77, 77
+  offset: 56, 33
+  index: -1
+ef/baoh_12
+  rotate: false
+  xy: 108, 48
+  size: 13, 12
+  orig: 77, 77
+  offset: 60, 36
+  index: -1
+ef/dd3
+  rotate: false
+  xy: 593, 89
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/huoyanxx01
+  rotate: true
+  xy: 43, 3
+  size: 26, 30
+  orig: 77, 77
+  offset: 4, 9
+  index: -1
+ef/huoyanxx02
+  rotate: false
+  xy: 592, 9
+  size: 40, 45
+  orig: 77, 77
+  offset: 4, 4
+  index: -1
+ef/huoyanxx03
+  rotate: true
+  xy: 125, 2
+  size: 58, 40
+  orig: 77, 77
+  offset: 0, 9
+  index: -1
+ef/huoyanxx04
+  rotate: true
+  xy: 310, 62
+  size: 77, 49
+  orig: 77, 77
+  offset: 0, 0
+  index: -1
+ef/huoyanxx05
+  rotate: true
+  xy: 178, 62
+  size: 77, 64
+  orig: 77, 77
+  offset: 0, 0
+  index: -1
+ef/huoyanxx06
+  rotate: true
+  xy: 108, 62
+  size: 77, 68
+  orig: 77, 77
+  offset: 0, 0
+  index: -1
+ef/huoyanxx07
+  rotate: true
+  xy: 244, 62
+  size: 77, 64
+  orig: 77, 77
+  offset: 0, 9
+  index: -1
+ef/huoyanxx08
+  rotate: false
+  xy: 391, 2
+  size: 68, 64
+  orig: 77, 77
+  offset: 0, 9
+  index: -1
+ef/huoyanxx09
+  rotate: true
+  xy: 461, 4
+  size: 64, 68
+  orig: 77, 77
+  offset: 4, 9
+  index: -1
+ef/huoyanxx10
+  rotate: true
+  xy: 300, 5
+  size: 55, 44
+  orig: 77, 77
+  offset: 13, 33
+  index: -1
+ef/huoyanxx11
+  rotate: true
+  xy: 552, 88
+  size: 51, 39
+  orig: 77, 77
+  offset: 13, 38
+  index: -1
+ef/huoyanxx12
+  rotate: false
+  xy: 593, 56
+  size: 49, 31
+  orig: 77, 77
+  offset: 9, 43
+  index: -1
+ef/huoyanxx13
+  rotate: true
+  xy: 102, 4
+  size: 25, 21
+  orig: 77, 77
+  offset: 9, 47
+  index: -1
+ef/huoyanxx14
+  rotate: false
+  xy: 75, 3
+  size: 25, 26
+  orig: 77, 77
+  offset: 9, 47
+  index: -1
+ef/huoyanxx15
+  rotate: false
+  xy: 645, 89
+  size: 21, 16
+  orig: 77, 77
+  offset: 9, 52
+  index: -1
+ef/qq
+  rotate: true
+  xy: 2, 31
+  size: 108, 104
+  orig: 120, 120
+  offset: 6, 6
+  index: -1

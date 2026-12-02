@@ -1,0 +1,97 @@
+
+zhouyu_sp_effect2_1.png
+size: 837,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/f13_000
+  rotate: false
+  xy: 638, 8
+  size: 54, 36
+  orig: 107, 150
+  offset: 51, 111
+  index: -1
+ef/f13_002
+  rotate: true
+  xy: 769, 48
+  size: 78, 66
+  orig: 107, 150
+  offset: 24, 79
+  index: -1
+ef/f13_004
+  rotate: false
+  xy: 499, 39
+  size: 80, 87
+  orig: 107, 150
+  offset: 18, 58
+  index: -1
+ef/f13_006
+  rotate: false
+  xy: 248, 12
+  size: 82, 114
+  orig: 107, 150
+  offset: 13, 30
+  index: -1
+ef/f13_008
+  rotate: false
+  xy: 2, 2
+  size: 80, 124
+  orig: 107, 150
+  offset: 11, 18
+  index: -1
+ef/f13_010
+  rotate: true
+  xy: 641, 48
+  size: 78, 126
+  orig: 107, 150
+  offset: 10, 14
+  index: -1
+ef/f13_012
+  rotate: false
+  xy: 84, 2
+  size: 78, 124
+  orig: 107, 150
+  offset: 9, 12
+  index: -1
+ef/f13_014
+  rotate: false
+  xy: 164, 4
+  size: 82, 122
+  orig: 107, 150
+  offset: 9, 10
+  index: -1
+ef/f13_016
+  rotate: false
+  xy: 332, 19
+  size: 82, 107
+  orig: 107, 150
+  offset: 11, 11
+  index: -1
+ef/f13_018
+  rotate: false
+  xy: 416, 20
+  size: 81, 106
+  orig: 107, 150
+  offset: 13, 10
+  index: -1
+ef/f13_020
+  rotate: false
+  xy: 581, 46
+  size: 58, 80
+  orig: 107, 150
+  offset: 18, 10
+  index: -1
+ef/f13_022
+  rotate: false
+  xy: 581, 2
+  size: 55, 42
+  orig: 107, 150
+  offset: 22, 11
+  index: -1
+ef/f13_024
+  rotate: false
+  xy: 499, 2
+  size: 41, 35
+  orig: 107, 150
+  offset: 24, 12
+  index: -1

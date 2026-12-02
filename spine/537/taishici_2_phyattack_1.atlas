@@ -1,0 +1,160 @@
+
+taishici_2_phyattack_1.png
+size: 641,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dashandians04
+  rotate: false
+  xy: 436, 64
+  size: 28, 90
+  orig: 77, 116
+  offset: 24, 10
+  index: -1
+ef/dashandians05
+  rotate: false
+  xy: 205, 55
+  size: 49, 99
+  orig: 77, 116
+  offset: 11, 3
+  index: -1
+ef/dashandians08
+  rotate: false
+  xy: 2, 46
+  size: 63, 108
+  orig: 77, 116
+  offset: 6, 3
+  index: -1
+ef/dashandians09
+  rotate: false
+  xy: 67, 47
+  size: 65, 107
+  orig: 77, 116
+  offset: 6, 3
+  index: -1
+ef/dashandians10
+  rotate: false
+  xy: 134, 50
+  size: 69, 104
+  orig: 77, 116
+  offset: 5, 3
+  index: -1
+ef/dashandians12
+  rotate: false
+  xy: 256, 56
+  size: 58, 98
+  orig: 77, 116
+  offset: 17, 4
+  index: -1
+ef/dashandians13
+  rotate: false
+  xy: 316, 58
+  size: 57, 96
+  orig: 77, 116
+  offset: 6, 3
+  index: -1
+ef/dashandians17
+  rotate: false
+  xy: 375, 64
+  size: 59, 90
+  orig: 77, 116
+  offset: 13, 6
+  index: -1
+ef/dashandians18
+  rotate: true
+  xy: 75, 4
+  size: 41, 67
+  orig: 77, 116
+  offset: 13, 6
+  index: -1
+ef/dashandians21
+  rotate: true
+  xy: 591, 35
+  size: 26, 29
+  orig: 77, 116
+  offset: 14, 40
+  index: -1
+ef/dd_2
+  rotate: false
+  xy: 350, 6
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/qshsd (1)
+  rotate: false
+  xy: 466, 86
+  size: 55, 68
+  orig: 77, 77
+  offset: 9, 6
+  index: -1
+ef/qshsd (2)
+  rotate: true
+  xy: 572, 63
+  size: 56, 63
+  orig: 77, 77
+  offset: 10, 8
+  index: -1
+ef/qshsd (3)
+  rotate: true
+  xy: 402, 2
+  size: 60, 75
+  orig: 77, 77
+  offset: 8, 1
+  index: -1
+ef/qshsd (4)
+  rotate: true
+  xy: 273, 4
+  size: 50, 75
+  orig: 77, 77
+  offset: 18, 1
+  index: -1
+ef/tx_bdb02
+  rotate: false
+  xy: 572, 121
+  size: 67, 33
+  orig: 115, 67
+  offset: 10, 15
+  index: -1
+ef/tx_bdb03
+  rotate: false
+  xy: 198, 9
+  size: 73, 39
+  orig: 115, 67
+  offset: 19, 11
+  index: -1
+ef/tx_bdb04
+  rotate: false
+  xy: 2, 2
+  size: 71, 42
+  orig: 115, 67
+  offset: 29, 10
+  index: -1
+ef/tx_bdb05
+  rotate: true
+  xy: 479, 16
+  size: 68, 47
+  orig: 115, 67
+  offset: 39, 8
+  index: -1
+ef/tx_bdb06
+  rotate: true
+  xy: 523, 86
+  size: 68, 47
+  orig: 115, 67
+  offset: 41, 8
+  index: -1
+ef/tx_bdb07
+  rotate: false
+  xy: 528, 14
+  size: 61, 47
+  orig: 115, 67
+  offset: 49, 8
+  index: -1
+ef/tx_bdb08
+  rotate: false
+  xy: 144, 2
+  size: 52, 46
+  orig: 115, 67
+  offset: 60, 9
+  index: -1

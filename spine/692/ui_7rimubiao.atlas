@@ -1,0 +1,27 @@
+
+ui_7rimubiao.png
+size: 86,54
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd3
+  rotate: false
+  xy: 2, 2
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+qq
+  rotate: false
+  xy: 54, 2
+  size: 17, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+xx
+  rotate: false
+  xy: 54, 22
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1

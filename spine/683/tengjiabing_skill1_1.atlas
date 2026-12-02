@@ -1,0 +1,62 @@
+
+tengjiabing_skill1_1.png
+size: 615,274
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xia_daoguang0001
+  rotate: false
+  xy: 485, 147
+  size: 122, 125
+  orig: 125, 125
+  offset: 3, 0
+  index: -1
+xia_daoguang0002
+  rotate: false
+  xy: 2, 29
+  size: 190, 121
+  orig: 190, 130
+  offset: 0, 9
+  index: -1
+xia_diquan
+  rotate: false
+  xy: 2, 2
+  size: 90, 25
+  orig: 90, 25
+  offset: 0, 0
+  index: -1
+xia_zhen_diquan
+  rotate: false
+  xy: 194, 76
+  size: 283, 74
+  orig: 290, 75
+  offset: 2, 1
+  index: -1
+xia_zhen_zha0001
+  rotate: true
+  xy: 584, 37
+  size: 108, 29
+  orig: 115, 34
+  offset: 7, 3
+  index: -1
+xia_zhen_zha0002
+  rotate: false
+  xy: 401, 20
+  size: 181, 54
+  orig: 183, 58
+  offset: 0, 1
+  index: -1
+xia_zhen_zha0003
+  rotate: false
+  xy: 194, 14
+  size: 205, 60
+  orig: 209, 63
+  offset: 3, 1
+  index: -1
+xia_zhen_zha0004
+  rotate: false
+  xy: 2, 152
+  size: 481, 120
+  orig: 490, 134
+  offset: 0, 9
+  index: -1

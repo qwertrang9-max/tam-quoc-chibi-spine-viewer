@@ -1,0 +1,118 @@
+
+weiyan_skill1_1.png
+size: 490,529
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang
+  rotate: false
+  xy: 336, 106
+  size: 130, 79
+  orig: 140, 84
+  offset: 3, 2
+  index: -1
+dilie
+  rotate: true
+  xy: 294, 15
+  size: 176, 40
+  orig: 180, 47
+  offset: 2, 4
+  index: -1
+guangdian
+  rotate: true
+  xy: 336, 30
+  size: 74, 73
+  orig: 80, 80
+  offset: 3, 3
+  index: -1
+guangxian
+  rotate: false
+  xy: 139, 83
+  size: 18, 109
+  orig: 30, 120
+  offset: 6, 6
+  index: -1
+juguangdian
+  rotate: false
+  xy: 2, 2
+  size: 57, 60
+  orig: 60, 60
+  offset: 1, 0
+  index: -1
+juguangdian02
+  rotate: false
+  xy: 411, 32
+  size: 72, 72
+  orig: 80, 80
+  offset: 4, 4
+  index: -1
+wo0001
+  rotate: false
+  xy: 159, 72
+  size: 133, 119
+  orig: 180, 180
+  offset: 25, 6
+  index: -1
+wo0003
+  rotate: false
+  xy: 2, 194
+  size: 167, 159
+  orig: 180, 180
+  offset: 3, 6
+  index: -1
+wo0005
+  rotate: true
+  xy: 2, 355
+  size: 172, 174
+  orig: 180, 180
+  offset: 1, 0
+  index: -1
+wo0007
+  rotate: true
+  xy: 178, 364
+  size: 163, 164
+  orig: 180, 180
+  offset: 9, 1
+  index: -1
+wo0009
+  rotate: false
+  xy: 178, 193
+  size: 158, 169
+  orig: 180, 180
+  offset: 11, 0
+  index: -1
+wo0011
+  rotate: true
+  xy: 344, 356
+  size: 171, 142
+  orig: 180, 180
+  offset: 8, 9
+  index: -1
+wo0013
+  rotate: false
+  xy: 2, 64
+  size: 135, 128
+  orig: 180, 180
+  offset: 17, 14
+  index: -1
+wo0015
+  rotate: false
+  xy: 139, 31
+  size: 135, 39
+  orig: 180, 180
+  offset: 17, 14
+  index: -1
+xingxing
+  rotate: false
+  xy: 61, 24
+  size: 38, 38
+  orig: 50, 50
+  offset: 6, 6
+  index: -1
+xuying
+  rotate: false
+  xy: 338, 187
+  size: 150, 167
+  orig: 150, 167
+  offset: 0, 0
+  index: -1

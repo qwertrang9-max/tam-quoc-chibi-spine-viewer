@@ -1,0 +1,118 @@
+
+xuanwupifeng_1.png
+size: 842,285
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_0051_stage42
+  rotate: true
+  xy: 399, 2
+  size: 62, 97
+  orig: 62, 103
+  offset: 0, 0
+  index: -1
+cgyx2
+  rotate: false
+  xy: 568, 16
+  size: 119, 115
+  orig: 120, 128
+  offset: 1, 6
+  index: -1
+dd_4
+  rotate: false
+  xy: 347, 34
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+gdd
+  rotate: false
+  xy: 568, 133
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+qq
+  rotate: false
+  xy: 204, 86
+  size: 197, 197
+  orig: 200, 200
+  offset: 2, 1
+  index: -1
+tx_xlh (2)
+  rotate: false
+  xy: 403, 128
+  size: 163, 155
+  orig: 200, 200
+  offset: 25, 19
+  index: -1
+xingxing5
+  rotate: false
+  xy: 2, 75
+  size: 200, 208
+  orig: 200, 208
+  offset: 0, 0
+  index: -1
+xz_01
+  rotate: false
+  xy: 498, 2
+  size: 57, 62
+  orig: 150, 150
+  offset: 15, 38
+  index: -1
+xz_02
+  rotate: false
+  xy: 122, 3
+  size: 101, 70
+  orig: 150, 150
+  offset: 14, 30
+  index: -1
+xz_03
+  rotate: false
+  xy: 2, 6
+  size: 118, 67
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_04
+  rotate: false
+  xy: 720, 218
+  size: 120, 65
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_05
+  rotate: false
+  xy: 720, 152
+  size: 120, 64
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_06
+  rotate: false
+  xy: 720, 87
+  size: 120, 63
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_08
+  rotate: false
+  xy: 403, 66
+  size: 120, 60
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_10
+  rotate: false
+  xy: 225, 26
+  size: 120, 58
+  orig: 150, 150
+  offset: 15, 30
+  index: -1
+xz_13
+  rotate: false
+  xy: 689, 26
+  size: 118, 59
+  orig: 150, 150
+  offset: 17, 31
+  index: -1

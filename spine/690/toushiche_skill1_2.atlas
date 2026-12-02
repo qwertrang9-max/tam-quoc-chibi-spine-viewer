@@ -1,0 +1,62 @@
+
+toushiche_skill1_2.png
+size: 315,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shitou0001
+  rotate: false
+  xy: 84, 8
+  size: 76, 46
+  orig: 80, 60
+  offset: 0, 5
+  index: -1
+shitou0002
+  rotate: false
+  xy: 162, 5
+  size: 76, 49
+  orig: 80, 60
+  offset: 0, 5
+  index: -1
+shitou0003
+  rotate: false
+  xy: 166, 56
+  size: 78, 46
+  orig: 80, 60
+  offset: 0, 5
+  index: -1
+shitou0004
+  rotate: false
+  xy: 2, 2
+  size: 78, 49
+  orig: 80, 60
+  offset: 0, 5
+  index: -1
+shitou0005
+  rotate: false
+  xy: 84, 56
+  size: 80, 46
+  orig: 80, 60
+  offset: 0, 5
+  index: -1
+shitou0006
+  rotate: false
+  xy: 2, 53
+  size: 80, 49
+  orig: 80, 60
+  offset: 0, 5
+  index: -1
+shitou0007
+  rotate: false
+  xy: 246, 56
+  size: 67, 46
+  orig: 80, 60
+  offset: 0, 5
+  index: -1
+shitou0008
+  rotate: false
+  xy: 240, 5
+  size: 67, 49
+  orig: 80, 60
+  offset: 0, 5
+  index: -1

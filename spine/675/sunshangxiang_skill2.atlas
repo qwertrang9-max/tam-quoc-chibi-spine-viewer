@@ -1,0 +1,97 @@
+
+sunshangxiang_skill2.png
+size: 597,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yuelunzhan/a
+  rotate: false
+  xy: 2, 2
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+yuelunzhan/b
+  rotate: false
+  xy: 204, 90
+  size: 117, 112
+  orig: 117, 112
+  offset: 0, 0
+  index: -1
+yuelunzhan/baoguangdian
+  rotate: false
+  xy: 517, 36
+  size: 61, 61
+  orig: 61, 61
+  offset: 0, 0
+  index: -1
+yuelunzhan/feichu_texiao/feichu01
+  rotate: true
+  xy: 546, 130
+  size: 72, 32
+  orig: 73, 32
+  offset: 1, 0
+  index: -1
+yuelunzhan/feichu_texiao/feichu02
+  rotate: false
+  xy: 360, 29
+  size: 69, 71
+  orig: 83, 84
+  offset: 0, 13
+  index: -1
+yuelunzhan/feichu_texiao/feichu03
+  rotate: false
+  xy: 289, 4
+  size: 69, 84
+  orig: 83, 84
+  offset: 0, 0
+  index: -1
+yuelunzhan/feichu_texiao/feichu04
+  rotate: false
+  xy: 204, 4
+  size: 83, 84
+  orig: 83, 84
+  offset: 0, 0
+  index: -1
+yuelunzhan/feichu_texiao/feichu05
+  rotate: true
+  xy: 431, 14
+  size: 83, 84
+  orig: 83, 84
+  offset: 0, 0
+  index: -1
+yuelunzhan/juguang
+  rotate: false
+  xy: 441, 99
+  size: 103, 103
+  orig: 103, 103
+  offset: 0, 0
+  index: -1
+yuelunzhan/juguangtiao
+  rotate: false
+  xy: 323, 102
+  size: 116, 100
+  orig: 116, 100
+  offset: 0, 0
+  index: -1
+yuelunzhan/shouhui_texiao/shouhui_01
+  rotate: true
+  xy: 580, 131
+  size: 71, 15
+  orig: 71, 16
+  offset: 0, 0
+  index: -1
+yuelunzhan/shouhui_texiao/shouhui_02
+  rotate: false
+  xy: 517, 19
+  size: 50, 15
+  orig: 55, 15
+  offset: 5, 0
+  index: -1
+yuelunzhan/shouhui_texiao/shouhui_03
+  rotate: false
+  xy: 360, 13
+  size: 54, 14
+  orig: 54, 14
+  offset: 0, 0
+  index: -1

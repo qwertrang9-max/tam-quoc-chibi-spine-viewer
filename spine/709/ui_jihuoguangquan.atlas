@@ -1,0 +1,27 @@
+
+ui_jihuoguangquan.png
+size: 178,113
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 100, 2
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+02
+  rotate: false
+  xy: 100, 34
+  size: 76, 77
+  orig: 76, 77
+  offset: 0, 0
+  index: -1
+03
+  rotate: false
+  xy: 2, 15
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1

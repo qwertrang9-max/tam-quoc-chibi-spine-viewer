@@ -1,0 +1,111 @@
+
+sunce_skill2_01.png
+size: 709,294
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_cr01_00000
+  rotate: true
+  xy: 177, 96
+  size: 196, 72
+  orig: 206, 98
+  offset: 5, 15
+  index: -1
+TX_cr01_00002
+  rotate: false
+  xy: 2, 5
+  size: 196, 85
+  orig: 206, 98
+  offset: 4, 8
+  index: -1
+TX_cr01_00004
+  rotate: true
+  xy: 251, 97
+  size: 195, 94
+  orig: 206, 98
+  offset: 5, 0
+  index: -1
+TX_cr01_00006
+  rotate: false
+  xy: 276, 2
+  size: 193, 93
+  orig: 206, 98
+  offset: 8, 1
+  index: -1
+TX_cr01_00008
+  rotate: true
+  xy: 2, 92
+  size: 200, 87
+  orig: 206, 98
+  offset: 3, 7
+  index: -1
+TX_cr01_00010
+  rotate: true
+  xy: 91, 94
+  size: 198, 84
+  orig: 206, 98
+  offset: 3, 8
+  index: -1
+TX_fsx_00002
+  rotate: true
+  xy: 633, 18
+  size: 142, 67
+  orig: 148, 67
+  offset: 6, 0
+  index: -1
+TX_fsx_00004
+  rotate: true
+  xy: 516, 145
+  size: 147, 63
+  orig: 148, 67
+  offset: 0, 0
+  index: -1
+TX_fsx_00006
+  rotate: true
+  xy: 471, 5
+  size: 135, 65
+  orig: 148, 67
+  offset: 0, 2
+  index: -1
+TX_gy_00001
+  rotate: false
+  xy: 200, 18
+  size: 74, 76
+  orig: 74, 76
+  offset: 0, 0
+  index: -1
+TX_sg_00001
+  rotate: false
+  xy: 581, 162
+  size: 126, 130
+  orig: 126, 130
+  offset: 0, 0
+  index: -1
+TX_xsx_00000
+  rotate: true
+  xy: 581, 16
+  size: 144, 50
+  orig: 165, 58
+  offset: 11, 4
+  index: -1
+TX_xsx_00002
+  rotate: true
+  xy: 461, 142
+  size: 150, 53
+  orig: 165, 58
+  offset: 8, 3
+  index: -1
+TX_xsx_00004
+  rotate: true
+  xy: 405, 137
+  size: 155, 54
+  orig: 165, 58
+  offset: 5, 2
+  index: -1
+TX_xsx_00006
+  rotate: true
+  xy: 347, 132
+  size: 160, 56
+  orig: 165, 58
+  offset: 2, 0
+  index: -1

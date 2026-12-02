@@ -1,0 +1,20 @@
+
+liuchan_skill1_08.png
+size: 309,175
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+at_shanguang
+  rotate: false
+  xy: 180, 42
+  size: 127, 131
+  orig: 179, 175
+  offset: 25, 22
+  index: -1
+effect1_1
+  rotate: false
+  xy: 2, 2
+  size: 176, 171
+  orig: 200, 192
+  offset: 14, 8
+  index: -1

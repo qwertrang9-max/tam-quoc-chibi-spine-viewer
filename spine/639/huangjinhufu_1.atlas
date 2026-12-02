@@ -1,0 +1,41 @@
+
+huangjinhufu_1.png
+size: 747,202
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd_4
+  rotate: false
+  xy: 595, 19
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+huangjinhufu
+  rotate: false
+  xy: 595, 71
+  size: 150, 129
+  orig: 150, 129
+  offset: 0, 0
+  index: -1
+quan26
+  rotate: false
+  xy: 399, 6
+  size: 194, 194
+  orig: 200, 200
+  offset: 4, 2
+  index: -1
+quan29
+  rotate: false
+  xy: 2, 2
+  size: 198, 198
+  orig: 200, 200
+  offset: 1, 1
+  index: -1
+tx_xlh
+  rotate: false
+  xy: 202, 5
+  size: 195, 195
+  orig: 216, 195
+  offset: 10, 0
+  index: -1

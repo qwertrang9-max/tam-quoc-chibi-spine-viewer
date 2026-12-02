@@ -1,0 +1,27 @@
+
+ui_shenbing1.png
+size: 510,207
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang1
+  rotate: false
+  xy: 393, 91
+  size: 115, 114
+  orig: 120, 120
+  offset: 3, 4
+  index: -1
+quan1
+  rotate: true
+  xy: 2, 2
+  size: 203, 217
+  orig: 240, 240
+  offset: 17, 17
+  index: -1
+qun2
+  rotate: false
+  xy: 221, 35
+  size: 170, 170
+  orig: 180, 180
+  offset: 5, 8
+  index: -1

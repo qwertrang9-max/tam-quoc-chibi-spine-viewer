@@ -1,0 +1,97 @@
+
+zuoci_2_phyattack_2.png
+size: 492,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/fuwen1
+  rotate: false
+  xy: 2, 57
+  size: 105, 41
+  orig: 105, 41
+  offset: 0, 0
+  index: -1
+ef/huoqiu01
+  rotate: true
+  xy: 132, 5
+  size: 47, 66
+  orig: 60, 80
+  offset: 7, 1
+  index: -1
+ef/huoqiu02
+  rotate: true
+  xy: 186, 54
+  size: 44, 66
+  orig: 60, 80
+  offset: 8, 2
+  index: -1
+ef/huoqiu03
+  rotate: true
+  xy: 328, 53
+  size: 45, 66
+  orig: 60, 80
+  offset: 7, 2
+  index: -1
+ef/huoqiu04
+  rotate: true
+  xy: 200, 5
+  size: 47, 67
+  orig: 60, 80
+  offset: 5, 2
+  index: -1
+ef/huoqiu05
+  rotate: true
+  xy: 396, 53
+  size: 45, 67
+  orig: 60, 80
+  offset: 7, 1
+  index: -1
+ef/huoqiu06
+  rotate: true
+  xy: 254, 54
+  size: 44, 72
+  orig: 60, 80
+  offset: 10, 1
+  index: -1
+ef/huoqiu07
+  rotate: true
+  xy: 109, 56
+  size: 42, 75
+  orig: 60, 80
+  offset: 10, 2
+  index: -1
+ef/huoqiu08
+  rotate: true
+  xy: 269, 2
+  size: 49, 74
+  orig: 60, 80
+  offset: 7, 3
+  index: -1
+ef/huoqiu09
+  rotate: true
+  xy: 345, 2
+  size: 49, 75
+  orig: 60, 80
+  offset: 7, 2
+  index: -1
+ef/huoqiu10
+  rotate: true
+  xy: 422, 2
+  size: 49, 68
+  orig: 60, 80
+  offset: 5, 2
+  index: -1
+ef/huoqiu11
+  rotate: true
+  xy: 2, 9
+  size: 46, 62
+  orig: 60, 80
+  offset: 6, 3
+  index: -1
+ef/huoqiu12
+  rotate: true
+  xy: 66, 8
+  size: 46, 64
+  orig: 60, 80
+  offset: 7, 2
+  index: -1

@@ -1,0 +1,104 @@
+
+lvbu_3_skill2_01.png
+size: 778,271
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_00000
+  rotate: true
+  xy: 2, 85
+  size: 184, 100
+  orig: 186, 100
+  offset: 0, 0
+  index: -1
+1_00001
+  rotate: true
+  xy: 308, 87
+  size: 182, 100
+  orig: 186, 100
+  offset: 0, 0
+  index: -1
+1_00002
+  rotate: true
+  xy: 614, 93
+  size: 176, 100
+  orig: 186, 100
+  offset: 0, 0
+  index: -1
+1_00003
+  rotate: true
+  xy: 410, 89
+  size: 180, 100
+  orig: 186, 100
+  offset: 0, 0
+  index: -1
+1_00004
+  rotate: true
+  xy: 104, 86
+  size: 183, 100
+  orig: 186, 100
+  offset: 0, 0
+  index: -1
+1_00005
+  rotate: true
+  xy: 206, 86
+  size: 183, 100
+  orig: 186, 100
+  offset: 0, 0
+  index: -1
+1_00006
+  rotate: true
+  xy: 512, 90
+  size: 179, 100
+  orig: 186, 100
+  offset: 0, 0
+  index: -1
+effect0_4_0001
+  rotate: true
+  xy: 383, 12
+  size: 73, 126
+  orig: 82, 126
+  offset: 2, 0
+  index: -1
+effect0_4_0002
+  rotate: true
+  xy: 2, 2
+  size: 81, 126
+  orig: 82, 126
+  offset: 1, 0
+  index: -1
+effect0_4_0003
+  rotate: true
+  xy: 255, 9
+  size: 75, 126
+  orig: 82, 126
+  offset: 5, 0
+  index: -1
+effect0_4_0004
+  rotate: true
+  xy: 511, 15
+  size: 72, 122
+  orig: 82, 126
+  offset: 10, 0
+  index: -1
+effect0_4_0005
+  rotate: true
+  xy: 635, 21
+  size: 70, 126
+  orig: 82, 126
+  offset: 11, 0
+  index: -1
+effect0_4_0006
+  rotate: false
+  xy: 716, 156
+  size: 60, 113
+  orig: 82, 126
+  offset: 11, 0
+  index: -1
+effect0_4_0007
+  rotate: true
+  xy: 130, 7
+  size: 77, 123
+  orig: 82, 126
+  offset: 2, 0
+  index: -1

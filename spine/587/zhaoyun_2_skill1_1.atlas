@@ -1,0 +1,167 @@
+
+zhaoyun_2_skill1_1.png
+size: 821,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bdlan01
+  rotate: true
+  xy: 763, 142
+  size: 32, 48
+  orig: 60, 120
+  offset: 13, 0
+  index: -1
+ef/bdlan02
+  rotate: true
+  xy: 477, 23
+  size: 53, 88
+  orig: 60, 120
+  offset: 2, 1
+  index: -1
+ef/bdlan03
+  rotate: true
+  xy: 2, 4
+  size: 59, 96
+  orig: 60, 120
+  offset: 0, 12
+  index: -1
+ef/bdlan04
+  rotate: true
+  xy: 100, 4
+  size: 59, 88
+  orig: 60, 120
+  offset: 1, 26
+  index: -1
+ef/bdlan05
+  rotate: true
+  xy: 190, 4
+  size: 59, 77
+  orig: 60, 120
+  offset: 1, 40
+  index: -1
+ef/bdlan06
+  rotate: true
+  xy: 269, 5
+  size: 58, 68
+  orig: 60, 120
+  offset: 2, 52
+  index: -1
+ef/bdlan07
+  rotate: true
+  xy: 339, 5
+  size: 58, 54
+  orig: 60, 120
+  offset: 2, 66
+  index: -1
+ef/bdlan08
+  rotate: true
+  xy: 395, 8
+  size: 55, 45
+  orig: 60, 120
+  offset: 2, 75
+  index: -1
+ef/dd
+  rotate: false
+  xy: 567, 26
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/dpuy_01
+  rotate: true
+  xy: 595, 104
+  size: 161, 123
+  orig: 161, 123
+  offset: 0, 0
+  index: -1
+ef/gz
+  rotate: true
+  xy: 619, 2
+  size: 100, 99
+  orig: 100, 100
+  offset: 0, 1
+  index: -1
+ef/jian
+  rotate: true
+  xy: 720, 18
+  size: 156, 41
+  orig: 173, 50
+  offset: 8, 1
+  index: -1
+ef/liu_01
+  rotate: true
+  xy: 465, 6
+  size: 70, 10
+  orig: 128, 32
+  offset: 4, 17
+  index: -1
+ef/liu_03
+  rotate: true
+  xy: 763, 32
+  size: 108, 24
+  orig: 128, 32
+  offset: 13, 5
+  index: -1
+ef/liu_05
+  rotate: false
+  xy: 720, 237
+  size: 99, 28
+  orig: 128, 32
+  offset: 24, 2
+  index: -1
+ef/liu_07
+  rotate: false
+  xy: 720, 205
+  size: 95, 30
+  orig: 128, 32
+  offset: 31, 1
+  index: -1
+ef/liu_09
+  rotate: false
+  xy: 720, 176
+  size: 87, 27
+  orig: 128, 32
+  offset: 38, 3
+  index: -1
+ef/liu_11
+  rotate: true
+  xy: 789, 60
+  size: 80, 24
+  orig: 128, 32
+  offset: 44, 4
+  index: -1
+ef/liu_13
+  rotate: true
+  xy: 442, 2
+  size: 74, 21
+  orig: 128, 32
+  offset: 50, 6
+  index: -1
+ef/liu_15
+  rotate: false
+  xy: 477, 4
+  size: 46, 17
+  orig: 128, 32
+  offset: 77, 10
+  index: -1
+ef/quan21
+  rotate: false
+  xy: 406, 78
+  size: 187, 187
+  orig: 200, 200
+  offset: 7, 6
+  index: -1
+ef/quan22
+  rotate: false
+  xy: 2, 65
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ef/tx_baoz3
+  rotate: false
+  xy: 204, 65
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,41 @@
+
+ui_tequandingyue.png
+size: 775,189
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gqq
+  rotate: true
+  xy: 340, 22
+  size: 165, 149
+  orig: 171, 152
+  offset: 3, 2
+  index: -1
+guang
+  rotate: true
+  xy: 2, 2
+  size: 185, 184
+  orig: 200, 200
+  offset: 7, 8
+  index: -1
+guangq
+  rotate: true
+  xy: 188, 22
+  size: 165, 150
+  orig: 169, 151
+  offset: 2, 1
+  index: -1
+tb
+  rotate: true
+  xy: 491, 28
+  size: 159, 146
+  orig: 159, 146
+  offset: 0, 0
+  index: -1
+tbg
+  rotate: true
+  xy: 639, 45
+  size: 142, 134
+  orig: 148, 139
+  offset: 2, 2
+  index: -1

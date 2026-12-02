@@ -1,0 +1,146 @@
+
+huangyueying_2_skill4.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_4
+  rotate: false
+  xy: 2, 78
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/g2
+  rotate: false
+  xy: 2, 266
+  size: 139, 88
+  orig: 147, 100
+  offset: 0, 6
+  index: -1
+ef/hb
+  rotate: false
+  xy: 2, 356
+  size: 150, 145
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+ef/liu_01
+  rotate: true
+  xy: 143, 300
+  size: 54, 9
+  orig: 98, 25
+  offset: 3, 13
+  index: -1
+ef/liu_03
+  rotate: false
+  xy: 317, 481
+  size: 84, 20
+  orig: 98, 25
+  offset: 9, 3
+  index: -1
+ef/liu_05
+  rotate: true
+  xy: 198, 377
+  size: 77, 23
+  orig: 98, 25
+  offset: 18, 1
+  index: -1
+ef/liu_07
+  rotate: true
+  xy: 2, 2
+  size: 74, 25
+  orig: 98, 25
+  offset: 23, 0
+  index: -1
+ef/liu_09
+  rotate: true
+  xy: 29, 9
+  size: 67, 22
+  orig: 98, 25
+  offset: 29, 2
+  index: -1
+ef/liu_11
+  rotate: false
+  xy: 403, 482
+  size: 62, 19
+  orig: 98, 25
+  offset: 33, 3
+  index: -1
+ef/liu_13
+  rotate: false
+  xy: 317, 461
+  size: 57, 18
+  orig: 98, 25
+  offset: 38, 4
+  index: -1
+ef/liu_15
+  rotate: true
+  xy: 125, 227
+  size: 37, 15
+  orig: 98, 25
+  offset: 58, 7
+  index: -1
+ef/xz_01
+  rotate: false
+  xy: 154, 331
+  size: 38, 41
+  orig: 100, 100
+  offset: 10, 26
+  index: -1
+ef/xz_02
+  rotate: false
+  xy: 2, 130
+  size: 68, 47
+  orig: 100, 100
+  offset: 9, 20
+  index: -1
+ef/xz_03
+  rotate: false
+  xy: 154, 456
+  size: 79, 45
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_04
+  rotate: false
+  xy: 2, 220
+  size: 80, 44
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_06
+  rotate: true
+  xy: 154, 374
+  size: 80, 42
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_08
+  rotate: false
+  xy: 2, 179
+  size: 80, 39
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_10
+  rotate: true
+  xy: 84, 184
+  size: 80, 39
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_12
+  rotate: false
+  xy: 235, 461
+  size: 80, 40
+  orig: 100, 100
+  offset: 10, 20
+  index: -1
+ef/xz_14
+  rotate: false
+  xy: 154, 304
+  size: 22, 25
+  orig: 100, 100
+  offset: 68, 25
+  index: -1

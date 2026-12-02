@@ -1,0 +1,90 @@
+
+ui_zhujiemiantishi1.png
+size: 125,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 2, 80
+  size: 89, 138
+  orig: 89, 138
+  offset: 0, 0
+  index: -1
+02
+  rotate: true
+  xy: 2, 220
+  size: 298, 70
+  orig: 298, 70
+  offset: 0, 0
+  index: -1
+03
+  rotate: false
+  xy: 2, 9
+  size: 57, 69
+  orig: 57, 69
+  offset: 0, 0
+  index: -1
+yanwusan_01
+  rotate: true
+  xy: 61, 2
+  size: 31, 29
+  orig: 50, 50
+  offset: 9, 9
+  index: -1
+yanwusan_02
+  rotate: false
+  xy: 61, 35
+  size: 41, 43
+  orig: 50, 49
+  offset: 5, 2
+  index: -1
+yanwusan_03
+  rotate: false
+  xy: 74, 322
+  size: 48, 47
+  orig: 50, 50
+  offset: 1, 0
+  index: -1
+yanwusan_04
+  rotate: false
+  xy: 74, 470
+  size: 49, 48
+  orig: 50, 51
+  offset: 0, 1
+  index: -1
+yanwusan_05
+  rotate: false
+  xy: 74, 273
+  size: 48, 47
+  orig: 50, 50
+  offset: 1, 1
+  index: -1
+yanwusan_06
+  rotate: false
+  xy: 74, 420
+  size: 49, 48
+  orig: 50, 51
+  offset: 0, 1
+  index: -1
+yanwusan_07
+  rotate: false
+  xy: 74, 371
+  size: 49, 47
+  orig: 50, 50
+  offset: 0, 1
+  index: -1
+yanwusan_08
+  rotate: false
+  xy: 74, 227
+  size: 47, 44
+  orig: 50, 49
+  offset: 2, 1
+  index: -1
+yanwusan_09
+  rotate: false
+  xy: 2, 2
+  size: 46, 5
+  orig: 50, 50
+  offset: 2, 28
+  index: -1

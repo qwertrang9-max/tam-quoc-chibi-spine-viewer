@@ -1,0 +1,237 @@
+
+taishici_2_skill1.png
+size: 562,282
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/TX_lq
+  rotate: true
+  xy: 234, 2
+  size: 98, 97
+  orig: 100, 99
+  offset: 0, 1
+  index: -1
+ef/dashandians02
+  rotate: true
+  xy: 453, 20
+  size: 46, 45
+  orig: 77, 116
+  offset: 21, 68
+  index: -1
+ef/dashandians04
+  rotate: false
+  xy: 435, 190
+  size: 28, 90
+  orig: 77, 116
+  offset: 24, 10
+  index: -1
+ef/dashandians05
+  rotate: false
+  xy: 291, 181
+  size: 49, 99
+  orig: 77, 116
+  offset: 11, 3
+  index: -1
+ef/dashandians08
+  rotate: false
+  xy: 128, 172
+  size: 63, 108
+  orig: 77, 116
+  offset: 6, 3
+  index: -1
+ef/dashandians09
+  rotate: false
+  xy: 193, 173
+  size: 65, 107
+  orig: 77, 116
+  offset: 6, 3
+  index: -1
+ef/dashandians10
+  rotate: true
+  xy: 206, 102
+  size: 69, 104
+  orig: 77, 116
+  offset: 5, 3
+  index: -1
+ef/dashandians12
+  rotate: false
+  xy: 342, 182
+  size: 58, 98
+  orig: 77, 116
+  offset: 17, 4
+  index: -1
+ef/dashandians13
+  rotate: false
+  xy: 333, 13
+  size: 57, 96
+  orig: 77, 116
+  offset: 6, 3
+  index: -1
+ef/dashandians17
+  rotate: false
+  xy: 392, 20
+  size: 59, 90
+  orig: 77, 116
+  offset: 13, 6
+  index: -1
+ef/dashandians18
+  rotate: false
+  xy: 465, 213
+  size: 41, 67
+  orig: 77, 116
+  offset: 13, 6
+  index: -1
+ef/dashandians21
+  rotate: true
+  xy: 467, 116
+  size: 26, 29
+  orig: 77, 116
+  offset: 14, 40
+  index: -1
+ef/dd_2
+  rotate: false
+  xy: 508, 182
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/qshsd (1)
+  rotate: false
+  xy: 312, 111
+  size: 55, 68
+  orig: 77, 77
+  offset: 9, 6
+  index: -1
+ef/qshsd (2)
+  rotate: false
+  xy: 502, 117
+  size: 56, 63
+  orig: 77, 77
+  offset: 10, 8
+  index: -1
+ef/qshsd (3)
+  rotate: false
+  xy: 2, 3
+  size: 60, 75
+  orig: 77, 77
+  offset: 8, 1
+  index: -1
+ef/qshsd (4)
+  rotate: false
+  xy: 64, 4
+  size: 50, 75
+  orig: 77, 77
+  offset: 18, 1
+  index: -1
+ef/sdq
+  rotate: true
+  xy: 36, 81
+  size: 78, 84
+  orig: 100, 100
+  offset: 12, 10
+  index: -1
+ef/tx_baoz4 (4)
+  rotate: true
+  xy: 122, 85
+  size: 84, 82
+  orig: 100, 100
+  offset: 6, 12
+  index: -1
+ef/tx_bdb02
+  rotate: true
+  xy: 467, 144
+  size: 67, 33
+  orig: 115, 67
+  offset: 10, 15
+  index: -1
+ef/tx_bdb03
+  rotate: true
+  xy: 116, 6
+  size: 73, 39
+  orig: 115, 67
+  offset: 19, 11
+  index: -1
+ef/tx_bdb04
+  rotate: true
+  xy: 190, 12
+  size: 71, 42
+  orig: 115, 67
+  offset: 29, 10
+  index: -1
+ef/tx_bdb05
+  rotate: true
+  xy: 369, 112
+  size: 68, 47
+  orig: 115, 67
+  offset: 39, 8
+  index: -1
+ef/tx_bdb06
+  rotate: true
+  xy: 418, 116
+  size: 68, 47
+  orig: 115, 67
+  offset: 41, 8
+  index: -1
+ef/tx_bdb07
+  rotate: false
+  xy: 498, 68
+  size: 61, 47
+  orig: 115, 67
+  offset: 49, 8
+  index: -1
+ef/tx_bdb08
+  rotate: false
+  xy: 508, 234
+  size: 52, 46
+  orig: 115, 67
+  offset: 60, 9
+  index: -1
+ef/tx_lshd02
+  rotate: false
+  xy: 99, 171
+  size: 27, 109
+  orig: 31, 124
+  offset: 3, 9
+  index: -1
+ef/tx_lshd04
+  rotate: false
+  xy: 36, 161
+  size: 31, 119
+  orig: 31, 124
+  offset: 0, 2
+  index: -1
+ef/tx_lshd06
+  rotate: false
+  xy: 69, 162
+  size: 28, 118
+  orig: 31, 124
+  offset: 3, 3
+  index: -1
+ef/tx_lshd08
+  rotate: false
+  xy: 260, 177
+  size: 29, 103
+  orig: 31, 124
+  offset: 2, 12
+  index: -1
+ef/tx_lshd10
+  rotate: false
+  xy: 402, 186
+  size: 31, 94
+  orig: 31, 124
+  offset: 0, 12
+  index: -1
+ef/tx_lshd12
+  rotate: false
+  xy: 157, 2
+  size: 31, 81
+  orig: 31, 124
+  offset: 0, 27
+  index: -1
+ef/xccl_03
+  rotate: true
+  xy: 2, 80
+  size: 200, 32
+  orig: 200, 32
+  offset: 0, 0
+  index: -1

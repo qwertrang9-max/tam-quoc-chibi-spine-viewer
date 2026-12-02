@@ -1,0 +1,13 @@
+
+ui_mainsign.png
+size: 84,59
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yb
+  rotate: false
+  xy: 2, 2
+  size: 80, 55
+  orig: 100, 101
+  offset: 9, 8
+  index: -1

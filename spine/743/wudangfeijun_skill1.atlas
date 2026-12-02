@@ -1,0 +1,83 @@
+
+wudangfeijun_skill1.png
+size: 345,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+30001
+  rotate: true
+  xy: 2, 2
+  size: 49, 226
+  orig: 84, 247
+  offset: 19, 17
+  index: -1
+30003
+  rotate: true
+  xy: 2, 53
+  size: 69, 243
+  orig: 84, 247
+  offset: 9, 0
+  index: -1
+40001
+  rotate: false
+  xy: 143, 130
+  size: 128, 144
+  orig: 155, 155
+  offset: 7, 8
+  index: -1
+40003
+  rotate: false
+  xy: 2, 124
+  size: 139, 150
+  orig: 155, 155
+  offset: 5, 0
+  index: -1
+40005
+  rotate: false
+  xy: 273, 177
+  size: 70, 97
+  orig: 76, 104
+  offset: 1, 5
+  index: -1
+40007
+  rotate: false
+  xy: 247, 55
+  size: 70, 73
+  orig: 70, 73
+  offset: 0, 0
+  index: -1
+40009
+  rotate: false
+  xy: 230, 9
+  size: 30, 42
+  orig: 45, 59
+  offset: 4, 12
+  index: -1
+50001
+  rotate: true
+  xy: 291, 13
+  size: 40, 26
+  orig: 45, 28
+  offset: 2, 1
+  index: -1
+50003
+  rotate: true
+  xy: 262, 9
+  size: 44, 27
+  orig: 45, 28
+  offset: 0, 1
+  index: -1
+50005
+  rotate: true
+  xy: 273, 138
+  size: 37, 26
+  orig: 45, 28
+  offset: 2, 1
+  index: -1
+6
+  rotate: true
+  xy: 301, 163
+  size: 12, 31
+  orig: 15, 35
+  offset: 2, 2
+  index: -1

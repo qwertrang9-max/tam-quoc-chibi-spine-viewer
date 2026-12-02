@@ -1,0 +1,90 @@
+
+shuangdaobing_phyattack.png
+size: 710,169
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tx_1_0001
+  rotate: false
+  xy: 2, 6
+  size: 173, 161
+  orig: 180, 170
+  offset: 0, 9
+  index: -1
+tx_1_0002
+  rotate: false
+  xy: 177, 8
+  size: 166, 159
+  orig: 180, 170
+  offset: 7, 7
+  index: -1
+tx_1_0003
+  rotate: false
+  xy: 345, 63
+  size: 129, 104
+  orig: 180, 170
+  offset: 10, 37
+  index: -1
+tx_1_0004
+  rotate: false
+  xy: 476, 94
+  size: 90, 73
+  orig: 180, 170
+  offset: 43, 57
+  index: -1
+tx_1_0005
+  rotate: true
+  xy: 568, 80
+  size: 87, 71
+  orig: 180, 170
+  offset: 48, 58
+  index: -1
+tx_1_0006
+  rotate: true
+  xy: 641, 83
+  size: 84, 66
+  orig: 180, 170
+  offset: 49, 61
+  index: -1
+tx_2_0001
+  rotate: true
+  xy: 676, 8
+  size: 73, 32
+  orig: 130, 100
+  offset: 51, 60
+  index: -1
+tx_2_0002
+  rotate: false
+  xy: 565, 7
+  size: 71, 71
+  orig: 130, 100
+  offset: 27, 14
+  index: -1
+tx_2_0003
+  rotate: false
+  xy: 476, 4
+  size: 62, 88
+  orig: 130, 100
+  offset: 25, 9
+  index: -1
+tx_2_0004
+  rotate: true
+  xy: 345, 26
+  size: 35, 87
+  orig: 130, 100
+  offset: 20, 9
+  index: -1
+tx_2_0005
+  rotate: false
+  xy: 641, 2
+  size: 33, 79
+  orig: 130, 100
+  offset: 5, 9
+  index: -1
+tx_2_0006
+  rotate: false
+  xy: 540, 42
+  size: 23, 50
+  orig: 130, 100
+  offset: 3, 8
+  index: -1

@@ -1,0 +1,69 @@
+
+ui_shengbingnengliang.png
+size: 251,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+h1_0
+  rotate: false
+  xy: 183, 145
+  size: 54, 51
+  orig: 98, 98
+  offset: 24, 28
+  index: -1
+h1_10
+  rotate: false
+  xy: 2, 82
+  size: 91, 89
+  orig: 98, 98
+  offset: 4, 1
+  index: -1
+h1_12
+  rotate: false
+  xy: 2, 2
+  size: 78, 78
+  orig: 98, 98
+  offset: 20, 4
+  index: -1
+h1_14
+  rotate: false
+  xy: 239, 192
+  size: 10, 4
+  orig: 98, 98
+  offset: 43, 15
+  index: -1
+h1_2
+  rotate: false
+  xy: 183, 198
+  size: 65, 67
+  orig: 98, 98
+  offset: 16, 19
+  index: -1
+h1_4
+  rotate: false
+  xy: 82, 6
+  size: 72, 74
+  orig: 98, 98
+  offset: 12, 15
+  index: -1
+h1_6
+  rotate: true
+  xy: 96, 94
+  size: 81, 85
+  orig: 98, 98
+  offset: 7, 8
+  index: -1
+h1_8
+  rotate: false
+  xy: 96, 177
+  size: 85, 88
+  orig: 98, 98
+  offset: 7, 3
+  index: -1
+r_6
+  rotate: false
+  xy: 2, 173
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1

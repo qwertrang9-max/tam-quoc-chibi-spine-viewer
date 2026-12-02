@@ -1,0 +1,125 @@
+
+sunquan_attack_02.png
+size: 957,337
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_huohua_0001
+  rotate: false
+  xy: 491, 164
+  size: 160, 171
+  orig: 187, 187
+  offset: 13, 4
+  index: -1
+TX_huohua_0003
+  rotate: false
+  xy: 2, 2
+  size: 177, 146
+  orig: 187, 187
+  offset: 7, 31
+  index: -1
+TX_huohua_0005
+  rotate: true
+  xy: 2, 150
+  size: 185, 129
+  orig: 187, 187
+  offset: 2, 29
+  index: -1
+TX_huohua_0007
+  rotate: true
+  xy: 363, 158
+  size: 177, 126
+  orig: 187, 187
+  offset: 10, 36
+  index: -1
+TX_huohua_0009
+  rotate: true
+  xy: 400, 2
+  size: 154, 118
+  orig: 187, 187
+  offset: 12, 49
+  index: -1
+TX_huohua_0011
+  rotate: true
+  xy: 520, 3
+  size: 159, 121
+  orig: 187, 187
+  offset: 10, 48
+  index: -1
+TX_huohua_0013
+  rotate: false
+  xy: 309, 26
+  size: 89, 127
+  orig: 187, 187
+  offset: 84, 47
+  index: -1
+TX_penshe_0001
+  rotate: false
+  xy: 755, 212
+  size: 99, 123
+  orig: 100, 167
+  offset: 0, 4
+  index: -1
+TX_penshe_0003
+  rotate: false
+  xy: 653, 212
+  size: 100, 123
+  orig: 100, 167
+  offset: 0, 22
+  index: -1
+TX_penshe_0005
+  rotate: false
+  xy: 856, 136
+  size: 86, 118
+  orig: 100, 167
+  offset: 8, 32
+  index: -1
+TX_penshe_0007
+  rotate: true
+  xy: 856, 256
+  size: 79, 99
+  orig: 100, 167
+  offset: 11, 56
+  index: -1
+TX_shanguang_0001
+  rotate: false
+  xy: 762, 141
+  size: 66, 69
+  orig: 92, 90
+  offset: 13, 11
+  index: -1
+TX_shouji_0001
+  rotate: false
+  xy: 133, 154
+  size: 114, 181
+  orig: 150, 204
+  offset: 18, 11
+  index: -1
+TX_shouji_0003
+  rotate: false
+  xy: 249, 155
+  size: 112, 180
+  orig: 150, 204
+  offset: 19, 12
+  index: -1
+TX_shouji_0005
+  rotate: false
+  xy: 643, 5
+  size: 117, 157
+  orig: 150, 204
+  offset: 17, 23
+  index: -1
+TX_shouji_0007
+  rotate: false
+  xy: 181, 12
+  size: 126, 140
+  orig: 150, 204
+  offset: 10, 28
+  index: -1
+TX_shouji_0009
+  rotate: true
+  xy: 762, 16
+  size: 118, 115
+  orig: 150, 204
+  offset: 16, 39
+  index: -1

@@ -1,0 +1,97 @@
+
+sunshangxiang_phyattack.png
+size: 839,109
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pugong/1
+  rotate: false
+  xy: 587, 17
+  size: 63, 90
+  orig: 63, 90
+  offset: 0, 0
+  index: -1
+pugong/2
+  rotate: false
+  xy: 358, 14
+  size: 79, 93
+  orig: 79, 93
+  offset: 0, 0
+  index: -1
+pugong/25
+  rotate: true
+  xy: 277, 5
+  size: 102, 79
+  orig: 102, 79
+  offset: 0, 0
+  index: -1
+pugong/26
+  rotate: true
+  xy: 192, 5
+  size: 102, 83
+  orig: 102, 83
+  offset: 0, 0
+  index: -1
+pugong/27
+  rotate: true
+  xy: 510, 29
+  size: 78, 75
+  orig: 78, 75
+  offset: 0, 0
+  index: -1
+pugong/28
+  rotate: true
+  xy: 652, 40
+  size: 67, 65
+  orig: 67, 65
+  offset: 0, 0
+  index: -1
+pugong/3
+  rotate: true
+  xy: 439, 2
+  size: 105, 69
+  orig: 105, 69
+  offset: 0, 0
+  index: -1
+pugong/4
+  rotate: true
+  xy: 2, 2
+  size: 105, 93
+  orig: 105, 93
+  offset: 0, 0
+  index: -1
+pugong/5
+  rotate: true
+  xy: 97, 2
+  size: 105, 93
+  orig: 105, 93
+  offset: 0, 0
+  index: -1
+pugong/6
+  rotate: false
+  xy: 767, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+pugong/7
+  rotate: false
+  xy: 767, 56
+  size: 70, 51
+  orig: 70, 51
+  offset: 0, 0
+  index: -1
+pugong/8
+  rotate: false
+  xy: 652, 5
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+pugong/9
+  rotate: true
+  xy: 719, 26
+  size: 81, 46
+  orig: 81, 46
+  offset: 0, 0
+  index: -1

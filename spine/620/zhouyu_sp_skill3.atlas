@@ -1,0 +1,55 @@
+
+zhouyu_sp_skill3.png
+size: 512,165
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dd_3
+  rotate: false
+  xy: 460, 41
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/ddq
+  rotate: false
+  xy: 172, 7
+  size: 147, 156
+  orig: 229, 234
+  offset: 40, 42
+  index: -1
+ef/guangzhu1
+  rotate: false
+  xy: 321, 24
+  size: 88, 139
+  orig: 100, 147
+  offset: 6, 8
+  index: -1
+ef/quan9
+  rotate: false
+  xy: 2, 2
+  size: 168, 161
+  orig: 200, 200
+  offset: 17, 15
+  index: -1
+ef/yinfu2
+  rotate: false
+  xy: 473, 93
+  size: 37, 70
+  orig: 37, 70
+  offset: 0, 0
+  index: -1
+ef/yinfu4
+  rotate: false
+  xy: 411, 93
+  size: 60, 70
+  orig: 63, 70
+  offset: 1, 0
+  index: -1
+ef/yinfu5
+  rotate: false
+  xy: 411, 21
+  size: 47, 70
+  orig: 47, 70
+  offset: 0, 0
+  index: -1

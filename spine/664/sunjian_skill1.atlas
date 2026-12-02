@@ -1,0 +1,118 @@
+
+sunjian_skill1.png
+size: 409,531
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TX_gx_00001
+  rotate: false
+  xy: 177, 300
+  size: 165, 76
+  orig: 165, 76
+  offset: 0, 0
+  index: -1
+TX_xsx_00000
+  rotate: true
+  xy: 297, 9
+  size: 144, 50
+  orig: 165, 58
+  offset: 11, 4
+  index: -1
+TX_xsx_00002
+  rotate: false
+  xy: 170, 174
+  size: 150, 53
+  orig: 165, 58
+  offset: 8, 3
+  index: -1
+TX_xsx_00004
+  rotate: false
+  xy: 138, 118
+  size: 155, 54
+  orig: 165, 58
+  offset: 5, 2
+  index: -1
+TX_xsx_00006
+  rotate: true
+  xy: 351, 369
+  size: 160, 56
+  orig: 165, 58
+  offset: 2, 0
+  index: -1
+tx_baoqi03
+  rotate: false
+  xy: 138, 71
+  size: 142, 45
+  orig: 150, 75
+  offset: 1, 2
+  index: -1
+tx_baoqi04
+  rotate: false
+  xy: 150, 14
+  size: 145, 55
+  orig: 150, 75
+  offset: 0, 3
+  index: -1
+tx_baoqi05
+  rotate: false
+  xy: 2, 2
+  size: 146, 64
+  orig: 150, 75
+  offset: 0, 3
+  index: -1
+tx_baoqi06
+  rotate: false
+  xy: 170, 229
+  size: 147, 69
+  orig: 150, 75
+  offset: 0, 6
+  index: -1
+tx_baoqi07
+  rotate: true
+  xy: 344, 231
+  size: 136, 54
+  orig: 150, 75
+  offset: 6, 12
+  index: -1
+tx_baoqi08
+  rotate: true
+  xy: 349, 21
+  size: 132, 49
+  orig: 150, 75
+  offset: 6, 14
+  index: -1
+tx_gchd1
+  rotate: false
+  xy: 2, 68
+  size: 134, 133
+  orig: 134, 133
+  offset: 0, 0
+  index: -1
+tx_gd1
+  rotate: true
+  xy: 322, 155
+  size: 74, 76
+  orig: 74, 76
+  offset: 0, 0
+  index: -1
+tx_gdqq
+  rotate: false
+  xy: 177, 378
+  size: 172, 151
+  orig: 173, 151
+  offset: 0, 0
+  index: -1
+tx_sunjiang
+  rotate: false
+  xy: 2, 365
+  size: 173, 164
+  orig: 173, 164
+  offset: 0, 0
+  index: -1
+tx_xuanz
+  rotate: false
+  xy: 2, 203
+  size: 166, 160
+  orig: 169, 168
+  offset: 3, 3
+  index: -1

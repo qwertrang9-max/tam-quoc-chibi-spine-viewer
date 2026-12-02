@@ -1,0 +1,188 @@
+
+wuji_skill1_3.png
+size: 408,166
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bai
+  rotate: false
+  xy: 53, 20
+  size: 43, 43
+  orig: 50, 50
+  offset: 2, 4
+  index: -1
+kuosan
+  rotate: false
+  xy: 103, 86
+  size: 77, 78
+  orig: 80, 80
+  offset: 1, 1
+  index: -1
+kuosan2
+  rotate: false
+  xy: 2, 14
+  size: 49, 49
+  orig: 50, 50
+  offset: 0, 1
+  index: -1
+kuosan3
+  rotate: false
+  xy: 2, 65
+  size: 99, 99
+  orig: 100, 100
+  offset: 1, 0
+  index: -1
+taoxin
+  rotate: false
+  xy: 182, 118
+  size: 49, 46
+  orig: 50, 50
+  offset: 0, 1
+  index: -1
+xiaotaoxin0001
+  rotate: true
+  xy: 233, 126
+  size: 38, 53
+  orig: 40, 55
+  offset: 2, 0
+  index: -1
+xiaotaoxin0002
+  rotate: true
+  xy: 182, 83
+  size: 33, 50
+  orig: 40, 55
+  offset: 3, 0
+  index: -1
+xiaotaoxin0003
+  rotate: false
+  xy: 281, 9
+  size: 33, 51
+  orig: 40, 55
+  offset: 3, 2
+  index: -1
+xiaotaoxin0004
+  rotate: true
+  xy: 103, 54
+  size: 30, 55
+  orig: 40, 55
+  offset: 5, 0
+  index: -1
+xiaotaoxin0005
+  rotate: false
+  xy: 381, 17
+  size: 25, 51
+  orig: 40, 55
+  offset: 9, 0
+  index: -1
+xiaotaoxin0006
+  rotate: true
+  xy: 345, 104
+  size: 25, 53
+  orig: 40, 55
+  offset: 8, 0
+  index: -1
+xiaotaoxin0007
+  rotate: true
+  xy: 160, 54
+  size: 27, 55
+  orig: 40, 55
+  offset: 7, 0
+  index: -1
+xiaotaoxin0008
+  rotate: true
+  xy: 217, 54
+  size: 27, 51
+  orig: 40, 55
+  offset: 7, 0
+  index: -1
+xiaotaoxin0009
+  rotate: false
+  xy: 316, 9
+  size: 29, 51
+  orig: 40, 55
+  offset: 6, 2
+  index: -1
+xiaotaoxin0010
+  rotate: true
+  xy: 288, 62
+  size: 30, 55
+  orig: 40, 55
+  offset: 5, 0
+  index: -1
+xiaotaoxin0011
+  rotate: false
+  xy: 347, 17
+  size: 32, 51
+  orig: 40, 55
+  offset: 3, 0
+  index: -1
+xiaotaoxin0012
+  rotate: true
+  xy: 345, 70
+  size: 32, 52
+  orig: 40, 55
+  offset: 2, 1
+  index: -1
+xiaotaoxin0013
+  rotate: true
+  xy: 345, 131
+  size: 33, 55
+  orig: 40, 55
+  offset: 1, 0
+  index: -1
+xiaotaoxin0014
+  rotate: false
+  xy: 98, 2
+  size: 35, 50
+  orig: 40, 55
+  offset: 0, 0
+  index: -1
+xiaotaoxin0015
+  rotate: true
+  xy: 234, 89
+  size: 35, 52
+  orig: 40, 55
+  offset: 0, 1
+  index: -1
+xiaotaoxin0016
+  rotate: true
+  xy: 288, 129
+  size: 35, 55
+  orig: 40, 55
+  offset: 0, 0
+  index: -1
+xiaotaoxin0017
+  rotate: false
+  xy: 135, 2
+  size: 34, 50
+  orig: 40, 55
+  offset: 0, 0
+  index: -1
+xiaotaoxin0018
+  rotate: false
+  xy: 171, 2
+  size: 33, 50
+  orig: 40, 55
+  offset: 1, 2
+  index: -1
+xiaotaoxin0019
+  rotate: true
+  xy: 288, 94
+  size: 33, 54
+  orig: 40, 55
+  offset: 2, 0
+  index: -1
+xiaotaoxin0020
+  rotate: false
+  xy: 206, 3
+  size: 35, 49
+  orig: 40, 55
+  offset: 2, 0
+  index: -1
+xiaotaoxin0021
+  rotate: false
+  xy: 243, 3
+  size: 36, 49
+  orig: 40, 55
+  offset: 2, 2
+  index: -1

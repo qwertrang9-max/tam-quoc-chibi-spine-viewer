@@ -1,0 +1,41 @@
+
+zhouyu_sp_skill1_2.png
+size: 473,211
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/dao
+  rotate: false
+  xy: 2, 10
+  size: 373, 199
+  orig: 374, 200
+  offset: 0, 1
+  index: -1
+ef/dd
+  rotate: false
+  xy: 421, 32
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/yinfu11
+  rotate: false
+  xy: 377, 2
+  size: 42, 80
+  orig: 42, 80
+  offset: 0, 0
+  index: -1
+ef/yinfu12
+  rotate: true
+  xy: 377, 84
+  size: 54, 80
+  orig: 54, 80
+  offset: 0, 0
+  index: -1
+ef/yinfu13
+  rotate: true
+  xy: 377, 140
+  size: 69, 80
+  orig: 69, 80
+  offset: 0, 0
+  index: -1

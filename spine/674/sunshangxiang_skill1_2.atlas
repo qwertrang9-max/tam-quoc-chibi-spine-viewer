@@ -1,0 +1,104 @@
+
+sunshangxiang_skill1_2.png
+size: 485,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ri/1
+  rotate: false
+  xy: 417, 25
+  size: 44, 41
+  orig: 44, 41
+  offset: 0, 0
+  index: -1
+ri/2
+  rotate: false
+  xy: 312, 116
+  size: 60, 51
+  orig: 60, 51
+  offset: 0, 0
+  index: -1
+ri/3
+  rotate: false
+  xy: 194, 157
+  size: 99, 125
+  orig: 99, 125
+  offset: 0, 0
+  index: -1
+ri/4
+  rotate: false
+  xy: 96, 136
+  size: 96, 146
+  orig: 96, 146
+  offset: 0, 0
+  index: -1
+ri/5
+  rotate: false
+  xy: 2, 132
+  size: 92, 150
+  orig: 92, 150
+  offset: 0, 0
+  index: -1
+ri/6
+  rotate: false
+  xy: 400, 179
+  size: 83, 103
+  orig: 83, 103
+  offset: 0, 0
+  index: -1
+ri/a
+  rotate: false
+  xy: 295, 169
+  size: 103, 113
+  orig: 103, 113
+  offset: 0, 0
+  index: -1
+ri/c
+  rotate: false
+  xy: 359, 10
+  size: 56, 99
+  orig: 56, 99
+  offset: 0, 0
+  index: -1
+ri/d
+  rotate: false
+  xy: 2, 3
+  size: 99, 127
+  orig: 99, 127
+  offset: 0, 0
+  index: -1
+ri/f
+  rotate: false
+  xy: 103, 2
+  size: 104, 132
+  orig: 104, 132
+  offset: 0, 0
+  index: -1
+ri/s
+  rotate: false
+  xy: 209, 35
+  size: 101, 120
+  orig: 101, 120
+  offset: 0, 0
+  index: -1
+ri/v
+  rotate: false
+  xy: 312, 6
+  size: 45, 103
+  orig: 45, 103
+  offset: 0, 0
+  index: -1
+ri/x
+  rotate: true
+  xy: 400, 111
+  size: 66, 75
+  orig: 66, 75
+  offset: 0, 0
+  index: -1
+ri/z
+  rotate: true
+  xy: 417, 68
+  size: 41, 47
+  orig: 41, 47
+  offset: 0, 0
+  index: -1

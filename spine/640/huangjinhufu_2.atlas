@@ -1,0 +1,104 @@
+
+huangjinhufu_2.png
+size: 555,149
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd_4
+  rotate: false
+  xy: 389, 26
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+dilie026
+  rotate: true
+  xy: 2, 5
+  size: 142, 147
+  orig: 150, 150
+  offset: 6, 3
+  index: -1
+g2
+  rotate: false
+  xy: 299, 8
+  size: 88, 139
+  orig: 100, 147
+  offset: 6, 8
+  index: -1
+quan2
+  rotate: false
+  xy: 151, 6
+  size: 146, 141
+  orig: 150, 150
+  offset: 3, 1
+  index: -1
+suishi
+  rotate: false
+  xy: 502, 41
+  size: 33, 36
+  orig: 33, 36
+  offset: 0, 0
+  index: -1
+tuoweig (9)
+  rotate: false
+  xy: 461, 110
+  size: 92, 37
+  orig: 100, 37
+  offset: 6, 0
+  index: -1
+tx_hb02
+  rotate: false
+  xy: 441, 31
+  size: 27, 45
+  orig: 30, 60
+  offset: 1, 0
+  index: -1
+tx_hb03
+  rotate: true
+  xy: 461, 80
+  size: 28, 48
+  orig: 30, 60
+  offset: 1, 6
+  index: -1
+tx_hb04
+  rotate: false
+  xy: 470, 33
+  size: 30, 45
+  orig: 30, 60
+  offset: 0, 13
+  index: -1
+tx_hb05
+  rotate: true
+  xy: 511, 79
+  size: 29, 41
+  orig: 30, 60
+  offset: 1, 19
+  index: -1
+tx_hb06
+  rotate: true
+  xy: 502, 9
+  size: 30, 35
+  orig: 30, 60
+  offset: 0, 25
+  index: -1
+tx_hb07
+  rotate: false
+  xy: 441, 2
+  size: 30, 27
+  orig: 30, 60
+  offset: 0, 33
+  index: -1
+tx_hb08
+  rotate: true
+  xy: 473, 2
+  size: 29, 23
+  orig: 30, 60
+  offset: 0, 37
+  index: -1
+xingxing5
+  rotate: false
+  xy: 389, 78
+  size: 70, 69
+  orig: 70, 69
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,76 @@
+
+zhangliao_sp_effect1_1.png
+size: 251,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bx
+  rotate: false
+  xy: 2, 4
+  size: 130, 130
+  orig: 150, 150
+  offset: 11, 9
+  index: -1
+ef/dd
+  rotate: false
+  xy: 134, 84
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/tx_huo01
+  rotate: true
+  xy: 220, 62
+  size: 25, 29
+  orig: 50, 50
+  offset: 11, 0
+  index: -1
+ef/tx_huo03
+  rotate: true
+  xy: 134, 2
+  size: 36, 45
+  orig: 50, 50
+  offset: 6, 1
+  index: -1
+ef/tx_huo05
+  rotate: false
+  xy: 186, 89
+  size: 39, 45
+  orig: 50, 50
+  offset: 5, 5
+  index: -1
+ef/tx_huo07
+  rotate: false
+  xy: 134, 40
+  size: 44, 42
+  orig: 50, 50
+  offset: 3, 8
+  index: -1
+ef/tx_huo09
+  rotate: true
+  xy: 180, 40
+  size: 42, 38
+  orig: 50, 50
+  offset: 5, 12
+  index: -1
+ef/tx_huo11
+  rotate: false
+  xy: 181, 4
+  size: 41, 34
+  orig: 50, 50
+  offset: 6, 15
+  index: -1
+ef/tx_huo13
+  rotate: false
+  xy: 227, 110
+  size: 15, 24
+  orig: 50, 50
+  offset: 32, 25
+  index: -1
+ef/tx_huo15
+  rotate: false
+  xy: 220, 42
+  size: 12, 18
+  orig: 50, 50
+  offset: 34, 29
+  index: -1

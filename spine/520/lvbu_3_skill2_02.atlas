@@ -1,0 +1,83 @@
+
+lvbu_3_skill2_02.png
+size: 527,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huohua_0001
+  rotate: true
+  xy: 401, 13
+  size: 129, 81
+  orig: 171, 106
+  offset: 24, 1
+  index: -1
+huohua_0005
+  rotate: false
+  xy: 385, 234
+  size: 140, 80
+  orig: 171, 106
+  offset: 15, 4
+  index: -1
+huohua_0007
+  rotate: true
+  xy: 2, 2
+  size: 151, 84
+  orig: 171, 106
+  offset: 10, 8
+  index: -1
+huohua_0009
+  rotate: true
+  xy: 198, 2
+  size: 155, 87
+  orig: 171, 106
+  offset: 6, 11
+  index: -1
+huohua_0011
+  rotate: true
+  xy: 89, 155
+  size: 159, 84
+  orig: 171, 106
+  offset: 3, 18
+  index: -1
+huohua_0013
+  rotate: true
+  xy: 2, 155
+  size: 159, 85
+  orig: 171, 106
+  offset: 4, 17
+  index: -1
+shanguang
+  rotate: true
+  xy: 401, 144
+  size: 88, 95
+  orig: 100, 100
+  offset: 7, 3
+  index: -1
+skill1_shouji_0001
+  rotate: false
+  xy: 88, 3
+  size: 108, 150
+  orig: 121, 200
+  offset: 3, 0
+  index: -1
+skill1_shouji_0003
+  rotate: false
+  xy: 175, 159
+  size: 114, 155
+  orig: 121, 169
+  offset: 7, 0
+  index: -1
+skill1_shouji_0005
+  rotate: false
+  xy: 287, 12
+  size: 112, 145
+  orig: 121, 169
+  offset: 8, 18
+  index: -1
+skill1_shouji_0007
+  rotate: false
+  xy: 291, 171
+  size: 92, 143
+  orig: 121, 169
+  offset: 18, 26
+  index: -1

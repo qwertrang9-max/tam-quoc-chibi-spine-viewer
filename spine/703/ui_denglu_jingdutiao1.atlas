@@ -1,0 +1,139 @@
+
+ui_denglu_jingdutiao1.png
+size: 961,77
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd
+  rotate: false
+  xy: 73, 14
+  size: 11, 12
+  orig: 15, 15
+  offset: 2, 1
+  index: -1
+flash_blueStar_alpha
+  rotate: true
+  xy: 2, 5
+  size: 70, 69
+  orig: 70, 70
+  offset: 0, 1
+  index: -1
+stt_01
+  rotate: true
+  xy: 275, 8
+  size: 33, 103
+  orig: 50, 128
+  offset: 9, 11
+  index: -1
+stt_02
+  rotate: true
+  xy: 386, 43
+  size: 32, 105
+  orig: 50, 128
+  offset: 10, 11
+  index: -1
+stt_03
+  rotate: true
+  xy: 380, 9
+  size: 32, 106
+  orig: 50, 128
+  offset: 10, 11
+  index: -1
+stt_04
+  rotate: true
+  xy: 275, 43
+  size: 32, 109
+  orig: 50, 128
+  offset: 10, 11
+  index: -1
+stt_05
+  rotate: true
+  xy: 163, 7
+  size: 32, 110
+  orig: 50, 128
+  offset: 10, 11
+  index: -1
+stt_06
+  rotate: true
+  xy: 163, 41
+  size: 34, 110
+  orig: 50, 128
+  offset: 9, 11
+  index: -1
+stt_07
+  rotate: true
+  xy: 775, 40
+  size: 35, 93
+  orig: 50, 128
+  offset: 8, 11
+  index: -1
+stt_08
+  rotate: true
+  xy: 682, 7
+  size: 36, 91
+  orig: 50, 128
+  offset: 8, 11
+  index: -1
+stt_09
+  rotate: true
+  xy: 591, 5
+  size: 37, 89
+  orig: 50, 128
+  offset: 7, 11
+  index: -1
+stt_10
+  rotate: true
+  xy: 590, 44
+  size: 31, 89
+  orig: 50, 128
+  offset: 6, 11
+  index: -1
+stt_11
+  rotate: true
+  xy: 870, 40
+  size: 35, 89
+  orig: 50, 128
+  offset: 6, 11
+  index: -1
+stt_12
+  rotate: true
+  xy: 775, 2
+  size: 36, 90
+  orig: 50, 128
+  offset: 6, 11
+  index: -1
+stt_13
+  rotate: true
+  xy: 867, 4
+  size: 34, 91
+  orig: 50, 128
+  offset: 7, 11
+  index: -1
+stt_14
+  rotate: true
+  xy: 681, 45
+  size: 30, 91
+  orig: 50, 128
+  offset: 9, 11
+  index: -1
+stt_15
+  rotate: true
+  xy: 493, 43
+  size: 32, 95
+  orig: 50, 128
+  offset: 8, 11
+  index: -1
+stt_16
+  rotate: true
+  xy: 488, 8
+  size: 33, 101
+  orig: 50, 128
+  offset: 7, 11
+  index: -1
+tt
+  rotate: false
+  xy: 73, 28
+  size: 88, 47
+  orig: 88, 47
+  offset: 0, 0
+  index: -1

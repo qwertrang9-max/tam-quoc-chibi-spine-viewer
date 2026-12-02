@@ -1,0 +1,153 @@
+
+sunquan_skill2_2.png
+size: 565,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian
+  rotate: false
+  xy: 306, 45
+  size: 24, 12
+  orig: 26, 15
+  offset: 1, 2
+  index: -1
+g
+  rotate: true
+  xy: 306, 59
+  size: 80, 79
+  orig: 80, 80
+  offset: 0, 1
+  index: -1
+guangdian0001
+  rotate: true
+  xy: 361, 10
+  size: 47, 46
+  orig: 50, 50
+  offset: 2, 2
+  index: -1
+guangdianquan
+  rotate: false
+  xy: 492, 17
+  size: 41, 41
+  orig: 50, 50
+  offset: 5, 6
+  index: -1
+guangquan0001
+  rotate: false
+  xy: 152, 8
+  size: 72, 29
+  orig: 80, 40
+  offset: 5, 6
+  index: -1
+guangquan0002
+  rotate: false
+  xy: 77, 7
+  size: 73, 29
+  orig: 80, 40
+  offset: 4, 6
+  index: -1
+guangquan0003
+  rotate: true
+  xy: 387, 67
+  size: 72, 29
+  orig: 80, 40
+  offset: 6, 6
+  index: -1
+guangquan0004
+  rotate: false
+  xy: 2, 2
+  size: 73, 30
+  orig: 80, 40
+  offset: 6, 6
+  index: -1
+guangzhu0001
+  rotate: false
+  xy: 2, 34
+  size: 59, 105
+  orig: 80, 120
+  offset: 10, 9
+  index: -1
+guangzhu0002
+  rotate: false
+  xy: 185, 43
+  size: 59, 96
+  orig: 80, 120
+  offset: 10, 14
+  index: -1
+guangzhu0003
+  rotate: false
+  xy: 246, 43
+  size: 58, 96
+  orig: 80, 120
+  offset: 10, 14
+  index: -1
+guangzhu0004
+  rotate: false
+  xy: 63, 38
+  size: 58, 101
+  orig: 80, 120
+  offset: 10, 14
+  index: -1
+guangzhu0005
+  rotate: false
+  xy: 123, 39
+  size: 60, 100
+  orig: 80, 120
+  offset: 8, 14
+  index: -1
+jian10001
+  rotate: false
+  xy: 296, 2
+  size: 63, 39
+  orig: 80, 56
+  offset: 16, 6
+  index: -1
+jian10002
+  rotate: true
+  xy: 409, 2
+  size: 63, 38
+  orig: 80, 56
+  offset: 12, 6
+  index: -1
+jian10003
+  rotate: false
+  xy: 501, 60
+  size: 62, 38
+  orig: 80, 56
+  offset: 9, 6
+  index: -1
+jian10004
+  rotate: false
+  xy: 501, 100
+  size: 62, 39
+  orig: 80, 56
+  offset: 5, 6
+  index: -1
+jian20001
+  rotate: true
+  xy: 449, 2
+  size: 67, 41
+  orig: 80, 56
+  offset: 2, 12
+  index: -1
+jian20002
+  rotate: false
+  xy: 226, 2
+  size: 68, 39
+  orig: 80, 56
+  offset: 6, 14
+  index: -1
+jian20003
+  rotate: true
+  xy: 418, 71
+  size: 68, 38
+  orig: 80, 56
+  offset: 10, 15
+  index: -1
+jian20004
+  rotate: true
+  xy: 458, 74
+  size: 65, 41
+  orig: 80, 56
+  offset: 15, 12
+  index: -1

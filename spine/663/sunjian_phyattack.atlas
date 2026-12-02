@@ -1,0 +1,48 @@
+
+sunjian_phyattack.png
+size: 239,519
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glow
+  rotate: false
+  xy: 141, 65
+  size: 96, 96
+  orig: 100, 100
+  offset: 2, 2
+  index: -1
+guangdian
+  rotate: false
+  xy: 141, 2
+  size: 61, 61
+  orig: 64, 64
+  offset: 2, 1
+  index: -1
+tx dilie
+  rotate: true
+  xy: 141, 163
+  size: 110, 29
+  orig: 110, 29
+  offset: 0, 0
+  index: -1
+tx0001
+  rotate: true
+  xy: 158, 324
+  size: 193, 77
+  orig: 193, 77
+  offset: 0, 0
+  index: -1
+tx0002
+  rotate: true
+  xy: 2, 275
+  size: 242, 154
+  orig: 242, 154
+  offset: 0, 0
+  index: -1
+tx0003
+  rotate: true
+  xy: 2, 23
+  size: 250, 137
+  orig: 250, 137
+  offset: 0, 0
+  index: -1

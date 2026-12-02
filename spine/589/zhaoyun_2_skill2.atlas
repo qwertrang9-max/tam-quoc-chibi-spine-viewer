@@ -1,0 +1,90 @@
+
+zhaoyun_2_skill2.png
+size: 570,162
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bdlan01
+  rotate: true
+  xy: 271, 3
+  size: 32, 48
+  orig: 60, 120
+  offset: 13, 0
+  index: -1
+ef/bdlan02
+  rotate: false
+  xy: 454, 72
+  size: 53, 88
+  orig: 60, 120
+  offset: 2, 1
+  index: -1
+ef/bdlan03
+  rotate: false
+  xy: 332, 64
+  size: 59, 96
+  orig: 60, 120
+  offset: 0, 12
+  index: -1
+ef/bdlan04
+  rotate: false
+  xy: 393, 72
+  size: 59, 88
+  orig: 60, 120
+  offset: 1, 26
+  index: -1
+ef/bdlan05
+  rotate: false
+  xy: 509, 83
+  size: 59, 77
+  orig: 60, 120
+  offset: 1, 40
+  index: -1
+ef/bdlan06
+  rotate: true
+  xy: 332, 4
+  size: 58, 68
+  orig: 60, 120
+  offset: 2, 52
+  index: -1
+ef/bdlan07
+  rotate: false
+  xy: 402, 16
+  size: 58, 54
+  orig: 60, 120
+  offset: 2, 66
+  index: -1
+ef/bdlan08
+  rotate: true
+  xy: 462, 15
+  size: 55, 45
+  orig: 60, 120
+  offset: 2, 75
+  index: -1
+ef/dd
+  rotate: false
+  xy: 509, 31
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/dpuy_01
+  rotate: false
+  xy: 169, 37
+  size: 161, 123
+  orig: 161, 123
+  offset: 0, 0
+  index: -1
+ef/quan33
+  rotate: true
+  xy: 2, 2
+  size: 158, 165
+  orig: 200, 200
+  offset: 25, 17
+  index: -1
+ef/tuoweig (5)
+  rotate: false
+  xy: 169, 13
+  size: 100, 22
+  orig: 100, 22
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,174 @@
+
+yuji_2_skill2_1.png
+size: 445,281
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bssa_02
+  rotate: true
+  xy: 300, 105
+  size: 29, 48
+  orig: 38, 76
+  offset: 3, 5
+  index: -1
+ef/bssa_03
+  rotate: true
+  xy: 300, 71
+  size: 32, 55
+  orig: 38, 76
+  offset: 3, 9
+  index: -1
+ef/bssa_04
+  rotate: true
+  xy: 357, 72
+  size: 32, 52
+  orig: 38, 76
+  offset: 3, 15
+  index: -1
+ef/bssa_05
+  rotate: true
+  xy: 67, 13
+  size: 33, 45
+  orig: 38, 76
+  offset: 3, 25
+  index: -1
+ef/bssa_06
+  rotate: false
+  xy: 2, 5
+  size: 31, 41
+  orig: 38, 76
+  offset: 4, 31
+  index: -1
+ef/bssa_07
+  rotate: true
+  xy: 114, 13
+  size: 33, 30
+  orig: 38, 76
+  offset: 3, 43
+  index: -1
+ef/bssa_08
+  rotate: false
+  xy: 411, 76
+  size: 31, 28
+  orig: 38, 76
+  offset: 3, 47
+  index: -1
+ef/dd_2
+  rotate: false
+  xy: 300, 136
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/gz
+  rotate: true
+  xy: 308, 2
+  size: 67, 84
+  orig: 67, 84
+  offset: 0, 0
+  index: -1
+ef/qb
+  rotate: false
+  xy: 353, 106
+  size: 90, 81
+  orig: 100, 100
+  offset: 5, 5
+  index: -1
+ef/quan32
+  rotate: false
+  xy: 353, 189
+  size: 90, 90
+  orig: 100, 100
+  offset: 5, 5
+  index: -1
+ef/quxnju
+  rotate: true
+  xy: 2, 158
+  size: 121, 114
+  orig: 133, 133
+  offset: 2, 10
+  index: -1
+ef/xz_01
+  rotate: false
+  xy: 146, 2
+  size: 52, 57
+  orig: 133, 133
+  offset: 12, 33
+  index: -1
+ef/xz_02
+  rotate: true
+  xy: 287, 188
+  size: 91, 64
+  orig: 133, 133
+  offset: 12, 25
+  index: -1
+ef/xz_03
+  rotate: true
+  xy: 237, 65
+  size: 105, 61
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_04
+  rotate: true
+  xy: 2, 48
+  size: 108, 59
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_05
+  rotate: true
+  xy: 63, 48
+  size: 108, 59
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_06
+  rotate: true
+  xy: 118, 171
+  size: 108, 57
+  orig: 133, 133
+  offset: 13, 26
+  index: -1
+ef/xz_07
+  rotate: true
+  xy: 124, 61
+  size: 108, 57
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_08
+  rotate: true
+  xy: 177, 171
+  size: 108, 55
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_09
+  rotate: true
+  xy: 234, 172
+  size: 107, 51
+  orig: 133, 133
+  offset: 13, 26
+  index: -1
+ef/xz_10
+  rotate: true
+  xy: 183, 62
+  size: 107, 52
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_12
+  rotate: false
+  xy: 200, 5
+  size: 106, 55
+  orig: 133, 133
+  offset: 14, 25
+  index: -1
+ef/xz_14
+  rotate: false
+  xy: 35, 12
+  size: 30, 34
+  orig: 133, 133
+  offset: 90, 33
+  index: -1

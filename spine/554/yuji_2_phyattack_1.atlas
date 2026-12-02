@@ -1,0 +1,146 @@
+
+yuji_2_phyattack_1.png
+size: 171,517
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/bssa_02
+  rotate: true
+  xy: 54, 8
+  size: 29, 48
+  orig: 38, 76
+  offset: 3, 5
+  index: -1
+ef/bssa_03
+  rotate: false
+  xy: 112, 186
+  size: 32, 55
+  orig: 38, 76
+  offset: 3, 9
+  index: -1
+ef/bssa_04
+  rotate: true
+  xy: 56, 39
+  size: 32, 52
+  orig: 38, 76
+  offset: 3, 15
+  index: -1
+ef/bssa_05
+  rotate: false
+  xy: 122, 139
+  size: 33, 45
+  orig: 38, 76
+  offset: 3, 25
+  index: -1
+ef/bssa_06
+  rotate: false
+  xy: 122, 96
+  size: 31, 41
+  orig: 38, 76
+  offset: 4, 31
+  index: -1
+ef/bssa_07
+  rotate: false
+  xy: 122, 64
+  size: 33, 30
+  orig: 38, 76
+  offset: 3, 43
+  index: -1
+ef/bssa_08
+  rotate: false
+  xy: 104, 2
+  size: 31, 28
+  orig: 38, 76
+  offset: 3, 47
+  index: -1
+ef/dd_2
+  rotate: false
+  xy: 2, 6
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/xz_01
+  rotate: true
+  xy: 112, 243
+  size: 52, 57
+  orig: 133, 133
+  offset: 12, 33
+  index: -1
+ef/xz_02
+  rotate: true
+  xy: 56, 73
+  size: 91, 64
+  orig: 133, 133
+  offset: 12, 25
+  index: -1
+ef/xz_03
+  rotate: false
+  xy: 2, 275
+  size: 105, 61
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_04
+  rotate: false
+  xy: 2, 456
+  size: 108, 59
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_05
+  rotate: false
+  xy: 2, 395
+  size: 108, 59
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_06
+  rotate: true
+  xy: 112, 407
+  size: 108, 57
+  orig: 133, 133
+  offset: 13, 26
+  index: -1
+ef/xz_07
+  rotate: true
+  xy: 112, 297
+  size: 108, 57
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_08
+  rotate: false
+  xy: 2, 338
+  size: 108, 55
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_09
+  rotate: true
+  xy: 59, 166
+  size: 107, 51
+  orig: 133, 133
+  offset: 13, 26
+  index: -1
+ef/xz_10
+  rotate: true
+  xy: 2, 58
+  size: 107, 52
+  orig: 133, 133
+  offset: 13, 25
+  index: -1
+ef/xz_12
+  rotate: true
+  xy: 2, 167
+  size: 106, 55
+  orig: 133, 133
+  offset: 14, 25
+  index: -1
+ef/xz_14
+  rotate: true
+  xy: 110, 32
+  size: 30, 34
+  orig: 133, 133
+  offset: 90, 33
+  index: -1

@@ -1,0 +1,104 @@
+
+zhouyu_sp_skill0_2.png
+size: 926,309
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ef/9_001
+  rotate: true
+  xy: 752, 23
+  size: 121, 90
+  orig: 200, 151
+  offset: 37, 9
+  index: -1
+ef/9_002
+  rotate: true
+  xy: 644, 2
+  size: 142, 106
+  orig: 200, 151
+  offset: 23, 9
+  index: -1
+ef/9_003
+  rotate: false
+  xy: 135, 4
+  size: 159, 113
+  orig: 200, 151
+  offset: 14, 9
+  index: -1
+ef/9_004
+  rotate: true
+  xy: 500, 137
+  size: 170, 120
+  orig: 200, 151
+  offset: 6, 9
+  index: -1
+ef/9_005
+  rotate: false
+  xy: 471, 8
+  size: 171, 122
+  orig: 200, 151
+  offset: 5, 9
+  index: -1
+ef/9_006
+  rotate: false
+  xy: 296, 2
+  size: 173, 124
+  orig: 200, 151
+  offset: 4, 9
+  index: -1
+ef/9_007
+  rotate: true
+  xy: 372, 132
+  size: 175, 126
+  orig: 200, 151
+  offset: 2, 10
+  index: -1
+ef/9_008
+  rotate: true
+  xy: 622, 146
+  size: 161, 139
+  orig: 200, 151
+  offset: 0, 6
+  index: -1
+ef/daodan
+  rotate: true
+  xy: 135, 119
+  size: 188, 58
+  orig: 188, 58
+  offset: 0, 0
+  index: -1
+ef/dd
+  rotate: false
+  xy: 844, 19
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+ef/dilie (3)
+  rotate: true
+  xy: 2, 24
+  size: 283, 131
+  orig: 300, 132
+  offset: 12, 1
+  index: -1
+ef/gq2
+  rotate: false
+  xy: 763, 151
+  size: 156, 156
+  orig: 156, 156
+  offset: 0, 0
+  index: -1
+ef/iceq
+  rotate: false
+  xy: 195, 128
+  size: 175, 179
+  orig: 200, 186
+  offset: 11, 5
+  index: -1
+ef/y
+  rotate: true
+  xy: 844, 71
+  size: 78, 80
+  orig: 80, 80
+  offset: 2, 0
+  index: -1
